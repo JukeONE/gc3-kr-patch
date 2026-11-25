@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- GovernorDefsText.xml -->
+ 
+ 
+  <StringTable>
+    <Label>AIHomeworld_Name</Label>
+    <String>AI 모성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIHomeworld_Dec</Label>
+    <String>AI 모성 총독</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIManufacturing_Name</Label>
+    <String>AI 생산 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIManufacturing_Dec</Label>
+    <String>생산 위주로 행성을 개발합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIResearch_Name</Label>
+    <String>AI 연구 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIResearch_Dec</Label>
+    <String>연구 위주로 행성을 개발합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIWealth_Name</Label>
+    <String>AI 재화 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIWealth_Dec</Label>
+    <String>재화 위주로 행성을 개발합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BalancedGovernor_Name</Label>
+    <String>균형형 총독</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BalancedGovernor_Dec</Label>
+    <String>행성을 고르게 균형 잡힌 형태로 개발합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingGovernor_Name</Label>
+    <String>생산형 총독</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingGovernor_Dec</Label>
+    <String>생산 위주로 행성을 개발합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchGovernor_Name</Label>
+    <String>연구형 총독</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchGovernor_Dec</Label>
+    <String>연구 위주로 행성을 개발합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealthGovernor_Name</Label>
+    <String>재화형 총독</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealthGovernor_Dec</Label>
+    <String>재화 위주로 행성을 개발합니다</String>
+  </StringTable>
+ 
+</StringTableList>

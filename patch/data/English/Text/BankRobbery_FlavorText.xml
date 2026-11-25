@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- BankRobbery_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>BankRobbery_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>방금 놀라운 소식이 들어왔습니다. 우리 함선 한 척이 유령선을 발견했는데, 화물칸에서 발견한 막대한 크레딧을 두고 승무원들이 서로 죽고 죽인 것 같습니다.  아직 도난 사실을 언급한 이가 없어서, 이 크레딧을 어떻게 해야 할지 모르겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BankRobbery_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 범죄의 피해자를 찾아 빼앗긴 것을 돌려줘야 합니다.
+[COLOR=BenevolentBlue](자애 +50, 외교 +5)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BankRobbery_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>피해자에게 크레딧을 돌려주도록 애써 봅시다. 물론 넉넉한 인양 수수료는 떼고요.
+[COLOR=PragmaticGold](실용 +50, 크레딧 +2500)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BankRobbery_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 발견했을 때 배는 비어 있었다고 피해자들에게 알려 주게.  참 안됐군.
+[COLOR=WarRed](악의 +50, 외교 -5, 크레딧 +5000)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

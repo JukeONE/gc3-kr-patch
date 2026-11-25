@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP1_AbilityText.xml -->
+ 
+  <StringTable>
+    <Label>WarriorsAbility_Name</Label>
+    <String>전사</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarriorsAbility_ShortName</Label>
+    <String>전사</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarriorsAbility_Dec</Label>
+    <String>함선이 받는 모든 피해의 10%를 무시합니다. 모든 무기의 사거리가 10% 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantAbility_Name</Label>
+    <String>경계 태세</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantAbility_ShortName</Label>
+    <String>경계 태세</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantAbility_Dec</Label>
+    <String>스타베이스의 효과 범위가 넓어집니다. 스타베이스 범위 안에서는 적 함선이 느려지고, 아군 함선은 공격 보너스를 얻습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AmphibiousAbility_Name</Label>
+    <String>양서류</String>
+  </StringTable>
+  <StringTable>
+    <Label>AmphibiousAbility_ShortName</Label>
+    <String>양서류</String>
+  </StringTable>
+  <StringTable>
+    <Label>AmphibiousAbility_Dec</Label>
+    <String>게임 초반부터 페널티 없이 수중 행성을 식민지로 삼을 수 있습니다. 기술 시대마다 수중 타일 1개를 추가로 테라포밍할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiscreetAbility_Name</Label>
+    <String>은밀함</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiscreetAbility_ShortName</Label>
+    <String>은밀함</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiscreetAbility_Dec</Label>
+    <String>게임마다 처음 시장과 조우할 때 무작위 1단계 용병을 무료로 받습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

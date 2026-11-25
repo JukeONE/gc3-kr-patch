@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetTraitText.XML -->
+
+ 
+  <StringTable>
+    <Label>ThuliumMoon_Name</Label>
+    <String>[ICON=PrecursorMoonIcon] 툴륨 위성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoon_Dec</Label>
+    <String>툴륨 노드로 만든 인공 위성을 지닌 선조 행성입니다. 이 행성이 후원하는 조선소는 내구도를 추가로 얻습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloud_Name</Label>
+    <String>[ICON=PrecursorCloudIcon] 듀란티움 구름</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloud_Dec</Label>
+    <String>포획한 듀란티움 소행성 구름을 지닌 선조 행성입니다. 이 행성이 후원하는 조선소에서 만든 함선은 매스 드라이버에 보너스를 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAccelerator_Name</Label>
+    <String>[ICON=PrecursorAcceleratorIcon] 선조 가속기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAccelerator_Dec</Label>
+    <String>거대한 프로메시온 가속기가 궤도를 도는 선조 행성입니다. 이 행성이 후원하는 조선소는 더 빠른 함선을 만듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellites_Name</Label>
+    <String>[ICON=PrecursorSatellitesIcon] 선조 위성망</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellites_Dec</Label>
+    <String>첨단 인공위성 배열이 궤도를 도는 선조 행성입니다. 이 위성들은 행성의 센서 범위를 넓혀 주고, 이 행성 조선소에서 만든 함선의 센서 범위도 늘려 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevator_Name</Label>
+    <String>[ICON=PrecursorElevatorIcon] 선조 엘리베이터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevator_Dec</Label>
+    <String>온전한 우주 엘리베이터를 지닌 선조 행성으로, 후원하는 조선소의 효율을 크게 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefinery_Name</Label>
+    <String>[ICON=PrecursorRefineryIcon] 프로메시온 정제 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefinery_Dec</Label>
+    <String>프로메시온 행성을 채굴해 만든 선조 행성입니다. 이 행성이 후원하는 조선소에서 만든 함선은 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorld_Name</Label>
+    <String>[ICON=PrecursorFactoryIcon] 선조 공장 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorld_Dec</Label>
+    <String>거대한 궤도 공장 고리를 지닌 선조 행성입니다. 행성의 생산 잠재력을 크게 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorld_Name</Label>
+    <String>[ICON=PrecursorResearchIcon] 선조 연구 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorld_Dec</Label>
+    <String>궤도에 온전한 선조 기지가 있는 선조 행성으로, 어떤 식민지든 연구 잠재력을 크게 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasury_Name</Label>
+    <String>[ICON=PrecursorWealthIcon] 선조 보물 창고</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasury_Dec</Label>
+    <String>고대의 귀중한 자원으로 가득한 거대한 고리가 궤도를 도는 선조 행성입니다. 어떤 식민지든 재화를 크게 늘려 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantine_Name</Label>
+    <String>[ICON=PrecursorQuarantineIcon] 선조 격리 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantine_Dec</Label>
+    <String>한때 부유했지만 선조 종족이 격리한 행성입니다. 남은 것은 너무 유독해서 손을 보지 않으면 식민지로 삼을 수 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorld_Name</Label>
+    <String>[ICON=PrecursorExperimentalIcon] 선조 실험 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorld_Dec</Label>
+    <String>선조 종족이 위험한 실험에 썼던 것으로 여겨지는 행성입니다. 안전하게 식민지로 삼으려면 많은 작업이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrison_Name</Label>
+    <String>[ICON=PrecursorPrisonIcon] 선조 감옥</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrison_Dec</Label>
+    <String>한때 선조 종족의 감옥으로 쓰인 수수께끼의 행성입니다. 대기가 오염되어 있어 많은 작업 없이는 식민지로 삼을 수 없습니다</String>
+  </StringTable>
+ 
+</StringTableList>

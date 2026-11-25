@@ -1,0 +1,2698 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+
+<StringTable>
+    <Label>MasterIndustrialSpecialization1_Name</Label>
+    <String>노동자 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization1_ShortDec</Label>
+    <String>모든 노동자의 레벨을 올립니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization1_Dec</Label>
+    <String>색다른 신형 생산 기술에는 새로운 훈련과 훨씬, 훨씬 더 좋은 안전 장비가 필요합니다. 이를 갖추면 모든 노동자의 효율을 높일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterIndustrialSpecialization_Name</Label>
+    <String>노동자 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization_ShortDec</Label>
+    <String>모든 노동자의 레벨을 올립니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization_Dec</Label>
+    <String>색다른 신형 생산 기술에는 새로운 훈련과 훨씬, 훨씬 더 좋은 안전 장비가 필요합니다. 이를 갖추면 모든 노동자의 효율을 높일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterIndustrialSpecialization2_Name</Label>
+    <String>기술자 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization2_ShortDec</Label>
+    <String>모든 기술자의 레벨을 올립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization2_Dec</Label>
+    <String>미세 중력에서 수학을 편하게 하는 후보자를 찾도록 채용 방식을 바꾸면 더 빠르고 유능한 기술자를 얻을 수 있을 것입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterConstructionOptimization1_Name</Label>
+    <String>효율적인 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization1_ShortDec</Label>
+    <String>생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization1_Dec</Label>
+    <String>우리는 오랫동안 회계사들을 생산 센터에 들이지 않았습니다. 작업이 위험하기도 하고, 아무도 그들을 좋아하지 않기 때문입니다. 하지만 그들이 몰래 들어올 방법을 찾아낸 뒤로, 인정하긴 싫지만 생산 비용을 줄일 방법을 여럿 찾아내긴 했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterConstructionOptimization_Name</Label>
+    <String>건설 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization_ShortDec</Label>
+    <String>생산 건물이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization_Dec</Label>
+    <String>사소해 보이는 개선도 큰 사업에 적용하면 큰 효과를 낼 수 있습니다. 그리고 우리는 지금 정말 큰 사업들을 벌이고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterConstructionOptimization2_Name</Label>
+    <String>지속 가능한 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization2_ShortDec</Label>
+    <String>생산 공장의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization2_Dec</Label>
+    <String>공장과 생산 시설에서는 처리 비용이 비싼 유독성 부산물이 많이 나옵니다. 생산 공정의 낭비를 조금만 줄여도 공장 수명 전반에 걸쳐 폭넓게 비용을 절감할 수 있을 것입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterResearchOptimization1_Name</Label>
+    <String>최적화된 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization1_ShortDec</Label>
+    <String>연구력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization1_Dec</Label>
+    <String>많은 연구 관행을 개선하고 효율화했습니다. 연구가 빨라지거나, 적어도 형식적인 절차에 불평하는 연구원은 줄어들 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterResearchOptimization_Name</Label>
+    <String>연구 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization_ShortDec</Label>
+    <String>연구 건물이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization_Dec</Label>
+    <String>연구원들은 발명에는 뛰어나지만, 의외로 발명을 '사업'으로 하는 데는 서툽니다. 비효율적인 연구 관행이 여럿 생겨났으니 꼭 개선해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterResearchOptimization2_Name</Label>
+    <String>연구 비용 절감</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization2_ShortDec</Label>
+    <String>연구 시설의 생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization2_Dec</Label>
+    <String>급속한 확장으로 얻은 새 데이터를 처리하고 분석하느라 서두르는 사이, 끔찍하게 낭비적인 연구 관행이 여럿 일상이 되었습니다. 이를 없애면 연구 비용을 꽤 줄일 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterResearchOptimization3_Name</Label>
+    <String>지속 가능한 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization3_ShortDec</Label>
+    <String>연구 시설의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization3_Dec</Label>
+    <String>연구소는 거의 항상 고장 나 있는 비싼 장난감으로 가득합니다. 이를 좀 더 지속 가능하게 운영할 방법을 고민하면 연구소 수명 전반에 걸쳐 폭넓게 비용을 절감할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterXenoResearchSpecialization2_Name</Label>
+    <String>연구 비밀회의</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoResearchSpecialization2_ShortDec</Label>
+    <String>연구 시설의 생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoResearchSpecialization2_Dec</Label>
+    <String>급속한 확장으로 얻은 새 데이터를 처리하고 분석하느라 서두르는 사이, 끔찍하게 낭비적인 연구 관행이 여럿 일상이 되었습니다. 이를 없애면 연구 비용을 꽤 줄일 수 있을 것입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterTechnologicalFocus1_Name</Label>
+    <String>집중 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus1_ShortDec</Label>
+    <String>연구력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus1_Dec</Label>
+    <String>순수 연구에 노력을 집중한 결과, 새로운 발견의 속도가 크게 향상되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTechnologicalFocus_Name</Label>
+    <String>기술 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus_ShortDec</Label>
+    <String>연구 건물이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus_Dec</Label>
+    <String>새로운 분야 일부를 연구하는 데 필요한 실험 장비는 엄청나게 비싸고 난해합니다. 가장 빠르게 진보하려면 연구 노력을 특화해야 할지도 모릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTechnologicalFocus2_Name</Label>
+    <String>연구 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus2_ShortDec</Label>
+    <String>연구 시설의 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus2_Dec</Label>
+    <String>연구 기반 시설에 노력을 집중한 결과, 새 시설을 짓는 비용을 줄일 수 있었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTechnologicalFocus3_Name</Label>
+    <String>연구 경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus3_ShortDec</Label>
+    <String>연구 시설의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus3_Dec</Label>
+    <String>연구원들의 작업 방식을 다듬고 낭비가 심한 실험 일부를 없앤 결과, 연구 시설의 유지비를 크게 줄일 수 있었습니다.</String>
+  </StringTable>
+ 
+   <StringTable>
+    <Label>MasterPlanetarySpecialization1_Name</Label>
+    <String>토양 개량</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization1_ShortDec</Label>
+    <String>식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization1_Dec</Label>
+    <String>농업 기술이 극적으로 발전하여 작물 수확량이 늘기 시작했습니다. 당근에서 아직 이상한 맛이 나긴 하지만, 개선 중입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPlanetarySpecialization_Name</Label>
+    <String>행성 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization_ShortDec</Label>
+    <String>농장이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization_Dec</Label>
+    <String>지난 몇 년간 식민지화 기술에서 큰 진전을 이뤘고, 이제 구체적으로 어느 분야를 개선할지 고민해 볼 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPlanetarySpecialization2_Name</Label>
+    <String>가속 성장</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization2_ShortDec</Label>
+    <String>인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization2_Dec</Label>
+    <String>외계 행성이 출산율에 미치는 영향을 조절할 수 있게 되면서 인구 증가율이 오르기 시작했습니다. 당장은 아기가 늘겠지만, 머지않아 노동자가 늘 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPlanetarySpecialization3_Name</Label>
+    <String>생산 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization3_ShortDec</Label>
+    <String>생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization3_Dec</Label>
+    <String>우리는 더 이상 새로운 세계에서 그저 살아남는 것이 아니라 번영하고 있습니다. 영양소 수확량과 보존 기술이 개선된 덕분에 노동자들은 더 오래, 더 열심히 일할 수 있고, 문명 전체의 생산 능력이 향상됩니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterFarmingFocus1_Name</Label>
+    <String>영양 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus1_ShortDec</Label>
+    <String>식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus1_Dec</Label>
+    <String>외계 토양에 사는 미생물은 우리가 익숙한 것과 다르게 영양분에 반응하기 때문에, 우리 작물에 양분을 주는 비료 기술을 세밀하게 조정하는 데 시간이 걸렸습니다. 하지만 이제 해냈으니 식량 생산량이 더욱 늘어날 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterFarmingFocus_Name</Label>
+    <String>농업 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus_ShortDec</Label>
+    <String>농장이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus_Dec</Label>
+    <String>농업 기술 개선에 이렇게 관심을 쏟으면 농부들이 가끔 불편해하지만(다들 자기 방식이 굳어 있거든요), 식량 생산 능력이 나아지는 효과는 무시하기에 너무 큽니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterFarmingFocus2_Name</Label>
+    <String>농장 적응성 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus2_ShortDec</Label>
+    <String>농장 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus2_Dec</Label>
+    <String>마침내 가장 다양한 환경에 적응하는 식물 종과 품종을 찾아냈습니다. 이 작물들에 생산 노력을 집중하면, 어떤 농장이든 초기 비용을 훨씬 감당하기 쉬워질 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterFarmingFocus3_Name</Label>
+    <String>농장 관리 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus3_ShortDec</Label>
+    <String>농장의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus3_Dec</Label>
+    <String>문명 곳곳의 농부들이 매일 저마다 독특한 농업 문제와 씨름하고 있습니다. 문명 전체에 정보 공유 체계를 갖추면 모범 사례를 더 널리 퍼뜨려 모든 곳의 농업 운영 비용을 줄일 수 있습니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterAgriculturalMastery1_Name</Label>
+    <String>농업의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery1_ShortDec</Label>
+    <String>식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery1_Dec</Label>
+    <String>식량 생산 능력이 또 한 단계 발전했습니다. 그리고 마침내 당근의 이상한 맛을 없앴는데, 알고 보니 다들 그 맛을 좋아하게 되어서 다시 넣어야 했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAgriculturalMastery_Name</Label>
+    <String>농업의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery_ShortDec</Label>
+    <String>농장이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery_Dec</Label>
+    <String>이제 우리 농장은 거의 무한한 수확을 내놓으며, 힘든 일 대부분은 식량이 스스로 합니다. 동식물이 스스로를 수확하는 걸 처음 보면 좀 섬뜩하긴 하고, 학교 현장 학습이 확실히 훨씬 어려워졌습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAgriculturalMastery2_Name</Label>
+    <String>풍요</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery2_ShortDec</Label>
+    <String>농장이 인구 증가율을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery2_Dec</Label>
+    <String>이제 식량이 너무 넘쳐나서, 많은 사람들이 그걸 전부 먹어 치울 수 있는 가족을 꾸리는 것을 거의 도전 과제처럼 여기고 있습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterInterstellarSpecialization1_Name</Label>
+    <String>하이퍼드라이브 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization1_ShortDec</Label>
+    <String>모든 함선의 속도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization1_Dec</Label>
+    <String>1세대 하이퍼드라이브가 어떻게 작동했는지(그리고 어떻게 작동하지 않았는지) 분석한 끝에, 함선 속도를 높일 방법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterInterstellarSpecialization_Name</Label>
+    <String>성간 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization_ShortDec</Label>
+    <String>함선 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization_Dec</Label>
+    <String>함선을 어둠 속으로 내보내고 대부분을 무사히 돌려받는 경험이 조금 쌓였으니, 장비와 항법 기술을 개선할 방법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterInterstellarSpecialization2_Name</Label>
+    <String>수송 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization2_ShortDec</Label>
+    <String>식민 및 건설 모듈의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization2_Dec</Label>
+    <String>커다란 지원 모듈을 우주로 밀고 다니는 것은 본질적으로 낭비입니다. 큰 부품을 소형화하고 최적화하면 함선에 더 많이 실을 수 있어, 그 어느 때보다 더 멀리, 더 빠르게 갈 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Master_ShortDec</Label>
+    <String>0</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterInterstellarSpecialization3_Name</Label>
+    <String>고급 순환 장치</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization3_ShortDec</Label>
+    <String>모든 함선의 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization3_Dec</Label>
+    <String>귀환한 승무원들의 불평과 기침 소리를 듣고 함선의 생명 유지 순환 장치를 개선했습니다. 유효 사거리가 조금 늘어날 것입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterIonOptimization1_Name</Label>
+    <String>고출력 드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization1_ShortDec</Label>
+    <String>모든 함선의 속도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization1_Dec</Label>
+    <String>이온 드라이브의 이온 포집 기술은 지독할 정도로 많은 조율이 필요한데, 함선 기술자들이 이제야 그 작업을 자동화하는 법을 배우고 있습니다. 이 작업이 끝나면 함대 전체의 속도가 조금 오를 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterIonOptimization_Name</Label>
+    <String>이온 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization_ShortDec</Label>
+    <String>드라이브가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization_Dec</Label>
+    <String>새 이온 드라이브 체계가 널리 쓰이는 것을 보고, 이를 더 효율적으로 만들 방법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterIonOptimization2_Name</Label>
+    <String>드라이브 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization2_ShortDec</Label>
+    <String>드라이브 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization2_Dec</Label>
+    <String>하이퍼필드 발생기는 더 이상 예전처럼 희귀한 장비가 아니며, 규모의 경제가 나타나기 시작해 개당 단가가 낮아졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterIonOptimization3_Name</Label>
+    <String>드라이브 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization3_ShortDec</Label>
+    <String>드라이브 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization3_Dec</Label>
+    <String>해마다 하이퍼드라이브는 더 효율적이고 작아지고 있습니다. 엔진이 차지하는 공간이 줄면 다른 것을 넣을 공간이 늘어나니, 우리가 떠올릴 수 있는 모든 종류의 함선에 이득입니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterWarpFieldFocus1_Name</Label>
+    <String>워프 필드 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus1_ShortDec</Label>
+    <String>모든 함선의 속도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus1_Dec</Label>
+    <String>겹쳐 쌓은 하이퍼필드의 배열을 여러 차원에 걸쳐 조율하다가, 워프 드라이브의 속도를 놀라울 만큼 저렴하게 높일 방법을 몇 가지 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWarpFieldFocus_Name</Label>
+    <String>워프 필드 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus_ShortDec</Label>
+    <String>드라이브가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus_Dec</Label>
+    <String>워프 필드 기술은 엄청나게 복잡해서, 연구원의 뇌를 살짝 녹인 경우도 적지 않습니다. 하지만 이제 다뤄 본 경험이 쌓였으니 설계를 개선할 방법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWarpFieldFocus2_Name</Label>
+    <String>필드 발생기 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus2_ShortDec</Label>
+    <String>드라이브 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus2_Dec</Label>
+    <String>이제 겹친 필드와 다중 필드 발생기를 쓰고 있으니, 비용 효율을 아주 조금만 개선해도 상당한 절감 효과를 볼 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWarpFieldFocus3_Name</Label>
+    <String>필드 발생기 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus3_ShortDec</Label>
+    <String>드라이브 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus3_Dec</Label>
+    <String>겹친 하이퍼필드의 효과를 다뤄 본 경험이 쌓이면서, 우리가 비효율적으로 필드를 쌓고 있었다는 것을 알게 되었습니다. 더 작은 필드 발생기로도 덩치 큰 이전 모델과 같은 효과를 낼 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHyperwarpMastery1_Name</Label>
+    <String>드라이브 생산의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery1_ShortDec</Label>
+    <String>드라이브 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery1_Dec</Label>
+    <String>은하의 어떤 문명도 드라이브를 만드는 손쉬움과 효율에서 우리를 따라오지 못합니다. 그런데도 인간의 독창성은 드라이브를 더 싸게 만들 방법을 찾아냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHyperwarpMastery_Name</Label>
+    <String>하이퍼워프 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery_ShortDec</Label>
+    <String>드라이브가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery_Dec</Label>
+    <String>우리 함선은 이미 은하에서 가장 빠르며, 우리 기술자들은 어디를 가든 영웅으로 칭송받습니다. 다행히 그들은 밖에 나가는 걸 별로 좋아하지 않고, 소중한 엔진을 더 개선할 방법을 찾는 쪽을 선호합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHyperwarpMastery2_Name</Label>
+    <String>드라이브 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery2_ShortDec</Label>
+    <String>드라이브 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery2_Dec</Label>
+    <String>우리는 하이퍼필드 기술을 거의 완벽히 익혀, 이제 가장 작은 엔진에서도 낼 수 있는 최대한의 속도를 짜낼 수 있습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterSensorOptimization1_Name</Label>
+    <String>센서 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization1_ShortDec</Label>
+    <String>센서 범위가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization1_Dec</Label>
+    <String>최신 세대 나노 프로세서 덕분에 센서가 보내오는 방대한 정보를 더 빠르게 처리할 수 있어, 센서 체계 전반의 효율이 향상되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterSensorOptimization_Name</Label>
+    <String>센서 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization_ShortDec</Label>
+    <String>센서가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization_Dec</Label>
+    <String>센서 체계를 최적화하는 데 노력을 집중하면 여러 가지 개선이나 효율 향상을 이룰 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterSensorOptimization2_Name</Label>
+    <String>센서 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization2_ShortDec</Label>
+    <String>센서 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization2_Dec</Label>
+    <String>우리 센서에 쓰이는 하이퍼필드 탐지기는 원래 남는 드라이브를 이리저리 짜 맞춰 만든 것이었습니다. 이제 센서 전용 생산 설비를 갖추었으니 비용을 크게 아낄 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSensorOptimization3_Name</Label>
+    <String>센서 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization3_ShortDec</Label>
+    <String>센서 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization3_Dec</Label>
+    <String>초기 센서는 조잡한 임시변통품이었습니다. 부품을 센서 전용 장비로 바꿔 나가면 무게를 크게 줄일 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+ <StringTable>
+    <Label>MasterEnergyFieldFocus1_Name</Label>
+    <String>센서 필드 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus1_ShortDec</Label>
+    <String>센서 범위가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus1_Dec</Label>
+    <String>기술자들이 손잡이 하나를 돌려 올리면 센서가 조금 더 멀리 볼 수 있다는 것을 알아냈습니다. 진작 몰랐던 게 좀 민망합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEnergyFieldFocus_Name</Label>
+    <String>에너지장 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus_ShortDec</Label>
+    <String>센서가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus_Dec</Label>
+    <String>장비를 현장에 보내면 흔히 그렇듯, 센서를 실제로 쓰는 기술자들이 곧 효율과 효과를 높일 여러 방법을 생각해 냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEnergyFieldFocus2_Name</Label>
+    <String>센서 효율 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus2_ShortDec</Label>
+    <String>센서 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus2_Dec</Label>
+    <String>센서 체계에는 중복된 부품이 여럿 있었는데, 이를 걷어 내자 더 저렴하고 효율적인 체계를 생산할 수 있게 되었습니다. 회계사들이 아주 신이 났습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEnergyFieldFocus3_Name</Label>
+    <String>고밀도 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus3_ShortDec</Label>
+    <String>센서 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus3_Dec</Label>
+    <String>고밀도 필드 탐지 부품을 만들면 센서가 더 작아져서, 함선 설계자들이 무기를 달 공간이 늘어날 것입니다. 모두가 이득입니다. 그 무기가 겨누는 상대만 빼고요.</String>
+  </StringTable>
+ 
+ 
+  <!--<StringTable>
+    <Label>MasterSubspaceSensors_Name</Label>
+    <String>아공간 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSubspaceSensors_ShortDec</Label>
+    <String>특수 센서를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSubspaceSensors_Dec</Label>
+    <String>아공간은 우리 우주와 직각을 이루며 살짝 뒤편에 놓인 12차원 공간으로, 그것을 들여다보는 법을 알아내는 데 아주 오랜 시간이 걸렸습니다. 그 결과 이제 매우 강력한 차세대 센서를 만들 수 있습니다.</String>
+  </StringTable>-->
+ 
+ 
+  <StringTable>
+    <Label>MasterSensorMastery1_Name</Label>
+    <String>센서 단순화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery1_ShortDec</Label>
+    <String>센서 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery1_Dec</Label>
+    <String>오합지졸 과학 회계사들이 최첨단 센서 체계에서 비용 절감 요소를 찾겠다고 뭉쳤을 때, 성공하리라 믿은 사람은 거의 없었습니다. 대놓고 비웃는 사람도 많았고, 침을 뱉는 사람도 있었습니다. 하지만 그들은 어떻게든 해냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterSensorMastery_Name</Label>
+    <String>센서의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery_ShortDec</Label>
+    <String>센서가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery_Dec</Label>
+    <String>이 우주를 떠나 다른 우주로 가기 전까지는 센서의 관측 범위가 더 늘어나리라 기대하지 않습니다. 하지만 조금 더 효율적으로 만들 수는 분명히 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterSensorMastery2_Name</Label>
+    <String>센서 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery2_ShortDec</Label>
+    <String>센서 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery2_Dec</Label>
+    <String>최신 센서 체계를 면밀히 분석한 결과, 몇몇 부품은 엄밀히 말해 이 우주에 존재할 필요가 없다는 것이 밝혀졌습니다. 그 작업을 다른 차원으로 옮기면, 우리 쪽에서 끌고 다녀야 할 질량을 줄일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTargetingAssistTech_Name</Label>
+    <String>조준 보조</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTargetingAssistTech_ShortDec</Label>
+    <String>조준 및 은폐 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTargetingAssistTech_Dec</Label>
+    <String>전투에서 함선들이 보인 성능을 연구한 결과, 전술 조준 체계를 여러 면에서 개선할 수 있었습니다. 동시에 적 센서를 교란할 체계도 고안했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTargetingSupport_Name</Label>
+    <String>조준 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTargetingSupport_ShortDec</Label>
+    <String>조준 및 전파 방해 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTargetingSupport_Dec</Label>
+    <String>전술 센서 개선 사항을 지원 모듈에 적용해, 함선 한 척이 함대 전체에 센서 정확도와 전파 방해 효과를 제공할 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLifeSupportOptimization1_Name</Label>
+    <String>개선된 생명 유지</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization1_ShortDec</Label>
+    <String>함선 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization1_Dec</Label>
+    <String>우주 여행의 혹독함을 겪은 경험과, 그 혹독함에 쓰러진 소수가 보내온 비명 섞인 무전 덕분에, 기존 생명 유지 장치에 적용할 수 있는 작은 개선점을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLifeSupportOptimization_Name</Label>
+    <String>생명 유지 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization_ShortDec</Label>
+    <String>생명 유지 장치가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization_Dec</Label>
+    <String>해군의 모든 이들은 우리가 생명 유지 장치를 최적화하려 한다는 소식에 무척 들떠 있으며, 공기를 아끼느라 바쁘지만 않았다면 분명히 환호했을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLifeSupportOptimization2_Name</Label>
+    <String>생명 유지 장치 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization2_ShortDec</Label>
+    <String>생명 유지 장치 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization2_Dec</Label>
+    <String>생명 유지 장치의 제작 비용을 줄이는 일은 자주 해야 하지만 너무 떠벌리고 싶지는 않은 일 중 하나입니다. 지금도 해군 신병을 구하기가 충분히 어렵거든요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLifeSupportOptimization3_Name</Label>
+    <String>생명 유지 장치 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization3_ShortDec</Label>
+    <String>생명 유지 장치 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization3_Dec</Label>
+    <String>생명 유지 장치가 차지하는 무게와 공간을 최소화하면 생명 감소 장치를 달 공간이 늘어납니다. 요즘은 무기를 그렇게 부릅니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterPromethionSupportSystems_Name</Label>
+    <String>프로메시온 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPromethionSupportSystems_ShortDec</Label>
+    <String>특수 생명 유지 장치를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPromethionSupportSystems_Dec</Label>
+    <String>프로메시온 지원 체계는 필드 생명 유지 기능을 한층 확장하여, 산소, 물, 식량 등 생명체에 필요한 모든 것을 둥둥 떠다니다 장비에 묻게 두는 대신 그 생명체에게 직접 공급합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterExplorationExtention_Name</Label>
+    <String>탐사 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterExplorationExtention_ShortDec</Label>
+    <String>고급 함대 생명 유지 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterExplorationExtention_Dec</Label>
+    <String>최신 프로메시온 지원 필드 기술을 함대 지원함에 적용하여 함대 전체의 이동 거리를 늘렸습니다. 또한 스타베이스 생명 유지 연장 모듈도 크게 개선했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOrbitalSpecialization1_Name</Label>
+    <String>숙련된 우주선 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization1_ShortDec</Label>
+    <String>조선소 생산력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization1_Dec</Label>
+    <String>아무에게나 우주복을 입혀 궤도에서 뭔가를 짓게 할 수는 없습니다. 알고 보니 대부분의 사람은 궤도가 뭔지 이해하지 못합니다. 훈련 프로그램을 개선하면 궤도 생산 능력이 극적으로 향상될 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterOrbitalSpecialization_Name</Label>
+    <String>궤도 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization_ShortDec</Label>
+    <String>군수가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization_Dec</Label>
+    <String>건설 사업 몇 개가 실수로 스스로 무너지는 것을 지켜본 뒤, 궤도 건설 기법을 개선할 방법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterOrbitalSpecialization3_Name</Label>
+    <String>개선된 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization3_ShortDec</Label>
+    <String>군수가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization3_Dec</Label>
+    <String>알맞은 궤도에 알맞은 때 물자를 보내는 일은 이제 겨우 감을 잡아 가는 중입니다. 궤도면 변경 기동이 정말 비싸다는 것도 알게 되었습니다. 하지만 규모를 키우고 나면 군수 능력이 크게 향상될 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOrbitalSpecialization2_Name</Label>
+    <String>적재 공간 극대화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization2_ShortDec</Label>
+    <String>선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization2_Dec</Label>
+    <String>아이러니하게도 우주에서는 공간이 귀합니다. 적어도 선체 안에서는요. 적재 효율을 조금만 높일 수 있어도 찾아낼 가치가 있습니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterZeroGravityOptimization1_Name</Label>
+    <String>선체 보강</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization1_ShortDec</Label>
+    <String>선체 내구도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization1_Dec</Label>
+    <String>선체 몇 개를 사격 연습용으로 내놓은 뒤 입은 구조적 손상을 살펴보고, 각 함선을 상당히 튼튼하게 만들 구조 보강 방법을 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterZeroGravityOptimization_Name</Label>
+    <String>무중력 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization_ShortDec</Label>
+    <String>선체가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization_Dec</Label>
+    <String>최근 진정한 무중력 건설 방식을 도입하면서 큰 걸음을 내디뎠습니다. 이제 몇 번의 시험 가동과 아주 쪼끄만 사고 한 번을 겪은 뒤, 기술자들이 더 개선할 부분을 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterZeroGravityOptimization3_Name</Label>
+    <String>조선소 효율</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization3_ShortDec</Label>
+    <String>선체 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization3_Dec</Label>
+    <String>궤도 환경에서의 작업장 계획은 정말 복잡한 일이지만, 이제 요령을 터득했으니 건조하는 모든 선체에서 상당한 비용 절감을 기대할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterZeroGravityOptimization2_Name</Label>
+    <String>고용량 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization2_ShortDec</Label>
+    <String>선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization2_Dec</Label>
+    <String>이제 아주 큰 압축 하중을 견디면서도 속이 빈 구조 부재를 만들 수 있습니다. 이를 최대한 활용하고 각종 보조 함선 체계를 그 빈 공간으로 통과시키면, 임무에 핵심적인 장비를 둘 공간을 확보할 수 있습니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterOrbitalConstructionFocus1_Name</Label>
+    <String>강화 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus1_ShortDec</Label>
+    <String>선체 내구도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus1_Dec</Label>
+    <String>직관에 어긋나 보이지만, 선체의 분자 구조에 아주 작은 약점을 넣으면 통제된 방식으로 변형되도록 만들 수 있어, 선체가 훨씬 강인해집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus_Name</Label>
+    <String>궤도 건설 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus_ShortDec</Label>
+    <String>선체가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus_Dec</Label>
+    <String>대규모 건설 실력은 날이 갈수록 늘고 있으며, 기술자들의 제도판에는 더 효율적인 설계 방식이 여럿 등장하기 시작했습니다. 원래부터 있던 불쾌한 낙서들과 함께요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus3_Name</Label>
+    <String>우주선 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus3_ShortDec</Label>
+    <String>선체 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus3_Dec</Label>
+    <String>최신 세대 자율 이동식 생산 장비 덕분에 작업자들이 선체 내부에서 훨씬 쉽게 움직일 수 있어, 건조의 어려움과 비용이 줄어듭니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus2_Name</Label>
+    <String>선체 용량 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus2_ShortDec</Label>
+    <String>선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus2_Dec</Label>
+    <String>선체가 점점 커지면서 선배들이 지녔던 적재 기술을 조금씩 잃어 가기 시작했습니다. 하지만 이제 함선 규모 덕분에, 적재 효율을 조금만 높여도 다른 모든 것을 둘 공간이 늘어납니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterHullMastery2_Name</Label>
+    <String>조선의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery2_ShortDec</Label>
+    <String>선체 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery2_Dec</Label>
+    <String>우리가 은하 최고의 함선을 만든다는 사실은 부정할 수 없지만, 정말 인상적인 건 그걸 이렇게 경제적으로 해낸다는 점입니다. 적들이 이토록 알뜰하게 위협받은 적은 없었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHullMastery_Name</Label>
+    <String>선체의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery_ShortDec</Label>
+    <String>선체가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery_Dec</Label>
+    <String>우리 조선소는 이미 문명화된 은하의 부러움을 사고 있지만, 여전히 개선할 방법을 찾고 있습니다. 비문명화된 은하에서는 그리 부러움을 사지 못하지만, 어차피 그 녀석들과는 사이가 좋았던 적이 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHullMastery1_Name</Label>
+    <String>선체 극대화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery1_ShortDec</Label>
+    <String>선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery1_Dec</Label>
+    <String>'빼곡함' 분야의 발전 덕분에 우리 함선은 그 어느 때보다 무기로 빼곡합니다. 다른 것으로도 빼곡할 수 있겠죠, 아마도.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterCarrierFocus_Name</Label>
+    <String>항공모함 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierFocus_ShortDec</Label>
+    <String>항공모함이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierFocus_Dec</Label>
+    <String>뭔가를 몇 번 해 보는 것만큼 자기가 얼마나 형편없는지 알게 해 주는 것도 없습니다. 몇 번의 웃긴 사고를 겪은 뒤, 항모 운용을 개선할 방법을 몇 가지 찾아냈습니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterLogisticalOptimization1_Name</Label>
+    <String>고급 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization1_ShortDec</Label>
+    <String>군수가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization1_Dec</Label>
+    <String>상대론적 여행이 시간 관리와 행정에 일으키는 문제 몇 가지를 해결하면서 군수 능력을 크게 향상시킬 수 있었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLogisticalOptimization_Name</Label>
+    <String>군수 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization_ShortDec</Label>
+    <String>군수가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization_Dec</Label>
+    <String>지금 이 순간에도 대부분의 사람들은 지루해서 눈치도 못 챌 군수 효율을 개선할 수 있는 신세대 우주 회계사들이 양성되고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLogisticalOptimization2_Name</Label>
+    <String>고출력 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization2_ShortDec</Label>
+    <String>채굴 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization2_Dec</Label>
+    <String>소행성 채굴 작업은 굴착기, 광석 운반선, 수리 드론이 소행성 주위를 떼 지어 움직이는 한 편의 발레와 같습니다. 이 모든 요소를 계속 움직이게 하기란 어렵고, 조직을 개선하는 것이 산출량을 늘리는 확실한 방법입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLogisticalOptimization3_Name</Label>
+    <String>지속 가능한 조선소</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization3_ShortDec</Label>
+    <String>조선소 노후화 속도가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization3_Dec</Label>
+    <String>조선소는 어떤 기준으로 보면 인류가 만든 가장 복잡한 구조물입니다. 이 괴물들의 관리와 운영을 조금만 개선해도 상당한 비용 절감으로 이어질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech1_Name</Label>
+    <String>조준 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech1_ShortDec</Label>
+    <String>모든 무기 체계의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech1_Dec</Label>
+    <String>기존 무기의 조준 체계를 상당히 개선했으며, 여기서 얻은 교훈은 앞으로의 무기 체계에도 적용될 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWeaponsSpecialization_Name</Label>
+    <String>무기 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecialization_ShortDec</Label>
+    <String>무기 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecialization_Dec</Label>
+    <String>연구원들은 특정 무기 기술 분야에 노력을 집중하면 더 효율적인 무기 체계를 여럿 내놓을 수 있다고 믿습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech2_Name</Label>
+    <String>소형화 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech2_ShortDec</Label>
+    <String>모든 무기 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech2_Dec</Label>
+    <String>기존 무기 체계의 질량을 줄였으며, 여기서 얻은 교훈은 앞으로의 무기에도 적용될 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech3_Name</Label>
+    <String>생산 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech3_ShortDec</Label>
+    <String>모든 무기 체계의 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech3_Dec</Label>
+    <String>기존 무기 체계의 비용을 줄였으며, 여기서 얻은 교훈은 앞으로의 무기에도 적용될 것입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterHighEnergyFocus1_Name</Label>
+    <String>빔 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus1_ShortDec</Label>
+    <String>빔 무기의 피해가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus1_Dec</Label>
+    <String>결정학의 발전으로 깨지지 않고 훨씬 많은 에너지를 감당할 수 있는 신세대 집속 결정이 탄생했습니다. 우리의 모든 빔 무기가 조금 더 무시무시해졌습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHighEnergyFocus_Name</Label>
+    <String>고에너지 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus_ShortDec</Label>
+    <String>빔 무기가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus_Dec</Label>
+    <String>현장에서 돌아온 데이터를 면밀히 분석한 결과 비효율이 여럿 드러났고, 다음 세대 빔 체계에서 이를 해결하기 시작할 수 있습니다. 빔 무기에서 나는 그 이상한 냄새도 드디어 없앨 수 있을지 모릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHighEnergyFocus2_Name</Label>
+    <String>빔 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus2_ShortDec</Label>
+    <String>빔 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus2_Dec</Label>
+    <String>빔 무기 생산은 과학인 만큼 예술이기도 해서, 고도로 훈련된 기술자가 무기 하나하나를 조율해야 합니다. 하지만 이를 조금 표준화하고 일부를 자동화하기까지 한다면 개당 비용을 줄일 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHighEnergyFocus3_Name</Label>
+    <String>저질량 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus3_ShortDec</Label>
+    <String>빔 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus3_Dec</Label>
+    <String>빔 무기에서 가장 무거운 부분은 언제나 충전 코일과 그에 딸린 냉각 장비였습니다. 하지만 최신 세대 초전도체 덕분에 이제 그 어느 때보다 작고 간결하게 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterBeamWeaponMastery1_Name</Label>
+    <String>빔 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery1_ShortDec</Label>
+    <String>빔 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery1_Dec</Label>
+    <String>플라스마 봉쇄 필드 제작 공급망에 해결해야 할 문제가 몇 가지 있었지만, 이제 해결했으니 훨씬 저렴하게 빔 무기를 만들 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponMastery_Name</Label>
+    <String>빔 무기의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery_ShortDec</Label>
+    <String>빔 무기가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery_Dec</Label>
+    <String>우리 빔 무기는 이제 터무니없이 강력해서, 어리석게도 인류의 눈 밖에 난 자들에게는 공포 그 자체입니다. 그런데도 무기 과학자들은 더 잘할 방법을 찾아냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponMastery2_Name</Label>
+    <String>고밀도 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery2_ShortDec</Label>
+    <String>빔 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery2_Dec</Label>
+    <String>이제 빔 무기를 물리 법칙이 허용하는 에너지 밀도 한계까지 밀어붙일 수 있습니다. 질량당 출력을 더 높이고 싶다면 다른 우주로 이사해야 할지도 모릅니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterWarheadFocus1_Name</Label>
+    <String>탄두 가속</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus1_ShortDec</Label>
+    <String>미사일 무기의 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus1_Dec</Label>
+    <String>더 많은 표적 드론이 우리의 영광을 위해 목숨을 바쳤고, 그 죽음을 면밀히 분석한 결과 성형 작약 분야에서 흥미로운 가능성이 드러났습니다. 이로써 탄두의 파괴력이 향상될 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWarheadFocus_Name</Label>
+    <String>탄두 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus_ShortDec</Label>
+    <String>미사일 무기가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus_Dec</Label>
+    <String>미사일 체계의 탄두 부품 연구에는 비교적 시간을 적게 썼지만, 이제 관심을 돌렸으니 약간의 노력으로 여러 효율 향상을 이룰 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWarheadFocus2_Name</Label>
+    <String>탄두 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus2_ShortDec</Label>
+    <String>미사일 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus2_Dec</Label>
+    <String>미사일 생산에서 가장 민감한 부분은 당연히 탄두였습니다. 하지만 최신 세대 초안정 폭약 덕분에 생산 비용과 작업장 사고가 모두 크게 줄어들 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWarheadFocus3_Name</Label>
+    <String>저질량 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus3_ShortDec</Label>
+    <String>미사일 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus3_Dec</Label>
+    <String>최신 세대 성형 작약 탄두로 파괴력은 그대로 두고 미사일 하나하나의 무게를 줄이면, 전체적으로 미사일 발사기를 더 달 공간이 생깁니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterPayloadMastery1_Name</Label>
+    <String>미사일 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery1_ShortDec</Label>
+    <String>미사일 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery1_Dec</Label>
+    <String>우리의 미사일 생산 시설은 이제 거의 완벽하게 효율적이어서 재료를 전혀 낭비하지 않습니다. 파괴가 이렇게 싸면 안 될 텐데, 현실은 이렇습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPayloadMastery_Name</Label>
+    <String>탄두의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery_ShortDec</Label>
+    <String>미사일 무기가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery_Dec</Label>
+    <String>이 우주의 여러 물리적 한계 때문에 이번 세대 탄두에서 파괴력을 더 짜낼 수는 없습니다. 하지만 더 싸고 가볍게 만들 수는 분명히 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPayloadMastery2_Name</Label>
+    <String>고밀도 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery2_ShortDec</Label>
+    <String>미사일 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery2_Dec</Label>
+    <String>역장을 이용해 최종 기동 능력을 제공하는 새로운 필드 기반 유도 체계 덕분에 미사일 체계의 무게를 조금 더 줄일 수 있을 것입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus1_Name</Label>
+    <String>무마찰 가속</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus1_ShortDec</Label>
+    <String>키네틱 무기의 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus1_Dec</Label>
+    <String>최신 초전도체와 그 덕분에 가능해진 가파른 에너지 공급 곡선은, 발사체가 작아지는 대신 포구 속도를 높여 줄 것입니다. 이 무기들은 피해 잠재력을 잃지 않으면서 유효 사거리가 더 길어질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus_Name</Label>
+    <String>키네틱 가속 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus_ShortDec</Label>
+    <String>키네틱 무기가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus_Dec</Label>
+    <String>최근 초전도 기술의 발전은 키네틱 무기의 핵심인 에너지 공급 체계의 개선으로 이어질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus2_Name</Label>
+    <String>저비용 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus2_ShortDec</Label>
+    <String>키네틱 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus2_Dec</Label>
+    <String>최신 세대 초전도 전자기 코일은 냉각 요구 조건이 덜 까다로워서 다루기가 훨씬 덜 조심스럽습니다. 생산 중에 깨뜨리는 일이 줄어들 테니 상당한 비용 절감을 기대할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus3_Name</Label>
+    <String>저질량 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus3_ShortDec</Label>
+    <String>키네틱 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus3_Dec</Label>
+    <String>새로운 초저항 전자석은 무게당 훨씬 강한 추진력을 내어 가속기의 질량을 줄여 줍니다. 이제 어디에 쑤셔 넣든 마음껏 더 많이 쑤셔 넣어도 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticMastery1_Name</Label>
+    <String>가속기 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery1_ShortDec</Label>
+    <String>키네틱 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery1_Dec</Label>
+    <String>'우리는 키네틱 무기를 더 빨리 만든다'는 아마 역사상 가장 멍청한 구호일 테지만, 공장 노동자들이 그걸 정말 자랑스러워해서 아무도 차마 말하지 못했습니다. 그리고 공정하게 말하자면, 요즘 정말 빠르고 싸게 만들긴 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticMastery_Name</Label>
+    <String>키네틱의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery_ShortDec</Label>
+    <String>키네틱 무기가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery_Dec</Label>
+    <String>여러 세대에 걸쳐 물건을 다른 물건에 최대한 빨리 던져 온 끝에, 과학자들은 이제 정말 꽤 잘하게 되었습니다. 이 분야에서 짜낼 효율은 몇 가지밖에 남지 않았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticMastery2_Name</Label>
+    <String>고밀도 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery2_ShortDec</Label>
+    <String>키네틱 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery2_Dec</Label>
+    <String>과학자들은 키네틱 무기를 거의 완벽히 익혀, 이론상 가능한 한계까지 질량 효율을 높였습니다. 덕분에 가장 작은 함선도 지독한 한 방을 날릴 수 있습니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterXenoCombatTechniques_Name</Label>
+    <String>외계 전투 기법</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoCombatTechniques_ShortDec</Label>
+    <String>방어나 다른 행성 침공을 위한 군단을 훈련시킬 수 있는 장군 특화를 해금합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoCombatTechniques_Dec</Label>
+    <String>행성은 모양도 크기도 제각각입니다. 냄새도 그렇습니다. 이 기술로 병사들에게 외계 환경에 대처하는 법을 가르치기 시작할 것입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterDefensiveFocus1_Name</Label>
+    <String>폭격 대피소</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus1_ShortDec</Label>
+    <String>모든 식민지가 행성 폭격에 면역이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus1_Dec</Label>
+    <String>가장 중요한 구조물을 지하로 옮기고 민간인과 병력을 위한 대피소도 마련하면, 대부분의 행성 폭격의 효과를 극적으로 줄일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDefensiveFocus_Name</Label>
+    <String>방어 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus_ShortDec</Label>
+    <String>고급 침공 방어가 해금됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus_Dec</Label>
+    <String>군사 이론가들이 은하에서 쓰이는 최신 침공 전술에 관한 보고서를 분석하고, 이에 맞설 우아한 방법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDefensiveFocus2_Name</Label>
+    <String>정보 체계 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus2_ShortDec</Label>
+    <String>모든 식민지가 정보전에 면역이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus2_Dec</Label>
+    <String>방어 전문가들이 지상 지휘 통제 체계에서 여러 취약점을 찾아냈고, 시급히 강화할 것을 권고합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDefensiveFocus3_Name</Label>
+    <String>적응형 백신</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus3_ShortDec</Label>
+    <String>모든 식민지가 생물학전에 면역이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus3_Dec</Label>
+    <String>알 수 없는 생물학적 공격에 대비해 기존 방식으로 백신을 접종하는 것은 불가능합니다. 적응형 백신은 공학적으로 만든 생명체로, 휴면 상태로 있다가 새로운 감염이 나타나는 순간 면역 체계를 신속히 돕습니다.</String>
+  </StringTable>
+ 
+ 
+ 
+  <StringTable>
+    <Label>MasterDefensiveSpecialization1_Name</Label>
+    <String>실드 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization1_ShortDec</Label>
+    <String>실드 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization1_Dec</Label>
+    <String>날아오는 무기 공격을 튕겨 내거나 분산시키는 일은 정말, 정말 어렵고, 우리는 아직 이를 제대로 이해하려면 멀었습니다. 최근 연구로는 기존 실드 체계를 조금 더 싸게 만드는 데 그쳤습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDefensiveSpecialization_Name</Label>
+    <String>방어 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization_ShortDec</Label>
+    <String>방어 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization_Dec</Label>
+    <String>전투에서 잃은 함선 몇 척의 잔해를 연구한 끝에, 기술자들이 방어 기술에 적용할 수 있는 여러 개선안을 내놓았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDefensiveSpecialization2_Name</Label>
+    <String>요격 방어 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization2_ShortDec</Label>
+    <String>요격 방어 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization2_Dec</Label>
+    <String>요격 방어 체계가 함선 주변 공간에 잡동사니를 더 많이 뿌리게 하는 건 복잡한 문제에 대한 단순한 해법입니다. 그래도 의외로 효과적입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDefensiveSpecialization3_Name</Label>
+    <String>장갑 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization3_ShortDec</Label>
+    <String>장갑 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization3_Dec</Label>
+    <String>장갑판의 크기와 배치를 조정해 겹침과 기타 비효율을 최소화한 결과, 이제 더 가벼운 무게로 같은 수준의 보호를 함선에 제공할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBarrierSystemFocus1_Name</Label>
+    <String>고출력 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus1_ShortDec</Label>
+    <String>실드 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus1_Dec</Label>
+    <String>방벽장 체계의 1세대 에너지 흡수기에 쓰인 축전기는 가끔 격렬하게 폭발했습니다. 승무원들은 이에 대해 확실히 복잡한 감정을 품었고, 그래서 조금 더 튼튼한 모델로 교체했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBarrierSystemFocus_Name</Label>
+    <String>방벽 체계 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus_ShortDec</Label>
+    <String>실드 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus_Dec</Label>
+    <String>방벽장 체계의 초기 구현을 꼼꼼히 설계 검토한 결과, 더 개선할 수 있는 여러 방향이 드러났습니다. 설계 검토가 재미없다고 누가 그랬나요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBarrierSystemFocus2_Name</Label>
+    <String>저비용 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus2_ShortDec</Label>
+    <String>실드 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus2_Dec</Label>
+    <String>첫 실드 방사기가 출고된 이후 이 체계의 생산에서 조금씩 규모의 경제를 이뤄 왔고, 앞으로의 모든 설치 비용이 줄어들었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBarrierSystemFocus3_Name</Label>
+    <String>저질량 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus3_ShortDec</Label>
+    <String>실드 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus3_Dec</Label>
+    <String>최신 세대 초전도체와 덜 까다로운 냉각 요구 조건 덕분에 최근 실드 발생기의 무게를 엄청나게 덜어 낼 수 있었습니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterShieldMastery1_Name</Label>
+    <String>실드 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery1_ShortDec</Label>
+    <String>실드 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery1_Dec</Label>
+    <String>더 싼 실드가 효과가 덜한 실드를 뜻한 적은 한 번도 없었고, 승무원들이 그걸 마침내 이해하는 데 고작 수십 년밖에 걸리지 않았습니다. 다행입니다. 이제 우리 실드는 기막힐 정도로 싸거든요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterShieldMastery_Name</Label>
+    <String>실드의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery_ShortDec</Label>
+    <String>실드 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery_Dec</Label>
+    <String>우리의 실드 기술은 완벽에 가까워지고 있으며, 기술자들은 실드 체계의 성능을 이론적 한계까지 끌어올리고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterShieldMastery2_Name</Label>
+    <String>고밀도 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery2_ShortDec</Label>
+    <String>실드 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery2_Dec</Label>
+    <String>기술자들은 실드의 에너지 방사기를 지금보다 더 고밀도로 만드는 것은 불가능하다고 주장합니다. 그런 주장을 자주 했다가 늘 나중에 철회하곤 했지만, 이번에는 꽤 확신하는 것 같습니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterCounterMeasureFocus1_Name</Label>
+    <String>적응형 대응 장비</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus1_ShortDec</Label>
+    <String>요격 방어 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus1_Dec</Label>
+    <String>미사일 설계자와 전자전 장비 설계자 사이에서는 세대를 거듭하는 앞서거니 뒤서거니가 늘 벌어지지만, 이번에는 최신 알고리즘 덕분에 우리가 악당들보다 한발 앞섰다고 봅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCounterMeasureFocus_Name</Label>
+    <String>대응 장비 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus_ShortDec</Label>
+    <String>요격 방어 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus_Dec</Label>
+    <String>전자전 장비의 성능에 관한 현장 데이터를 얻었으니, 그 설계와 제작을 개선할 여러 방법을 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCounterMeasureFocus2_Name</Label>
+    <String>대응 장비 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus2_ShortDec</Label>
+    <String>요격 방어 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus2_Dec</Label>
+    <String>초기 전자전 장비는 맞춤 설정이 매우 많아서 최상의 성능을 내려면 손으로 일일이 조율해야 했습니다. 이제 무엇이 통하는지 아니까 생산과 설치 과정의 훨씬 많은 부분을 자동화할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCounterMeasureFocus3_Name</Label>
+    <String>저질량 대응 장비</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus3_ShortDec</Label>
+    <String>요격 방어 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus3_Dec</Label>
+    <String>최초의 전자전 장비는 대여섯 가지 처리 장치와 송신기를 이리저리 짜 맞춘 것이었습니다. 그 뒤로 이를 훨씬 가벼운 단일 장치로 간소화했습니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterDroneSystemMastery1_Name</Label>
+    <String>요격 방어 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery1_ShortDec</Label>
+    <String>요격 방어 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery1_Dec</Label>
+    <String>공정하게 말하자면, 실제 전투 상황에서 서로를 쏜 드론 체계는 몇 개뿐입니다. 하지만 그걸 조금만 더 줄이면 요격 방어를 좀 더 비용 효율적으로 만들 수 있을 겁니다. 웃음거리는 좀 줄겠지만요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDroneSystemMastery_Name</Label>
+    <String>드론 체계의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery_ShortDec</Label>
+    <String>요격 방어 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery_Dec</Label>
+    <String>드론 체계는 요격 방어 능력의 총량을 극적으로 늘렸으므로, 설계를 조금만 개선해도 비용이나 무게를 크게 줄일 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDroneSystemMastery2_Name</Label>
+    <String>고밀도 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery2_ShortDec</Label>
+    <String>요격 방어 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery2_Dec</Label>
+    <String>요격 방어 드론에게 개인 공간이 별로 필요 없다는 걸 깨닫고 나서 훨씬 촘촘하게 채워 넣을 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorFocus1_Name</Label>
+    <String>장갑 적층</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus1_ShortDec</Label>
+    <String>장갑 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus1_Dec</Label>
+    <String>전투에서 손상된 함선을 면밀히 조사한 결과, 장갑 체계에서 그동안 몰랐던 약점이 드러났습니다. 쉽게 말해, 일부 장갑이 왜 두 동강 나고 있었는지 이제 압니다. 당장 손을 쓰겠습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorFocus_Name</Label>
+    <String>장갑 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus_ShortDec</Label>
+    <String>장갑 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus_Dec</Label>
+    <String>장갑 체계의 복잡성이 크게 높아졌고, 충격을 받을 때의 거동을 모형화하려는 노력은 이제야 따라잡고 있습니다. 이 연구는 더 효과적이거나 효율적인 설계로 이어질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorFocus2_Name</Label>
+    <String>장갑 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus2_ShortDec</Label>
+    <String>장갑 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus2_Dec</Label>
+    <String>승무원들이 물으면, 우리 장갑이 싸구려인 게 아니라 더 효율적인 생산 방법을 찾은 거라고 하십시오. 하지만 네, 꽤 싸긴 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArmorFocus3_Name</Label>
+    <String>장갑 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus3_ShortDec</Label>
+    <String>장갑 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus3_Dec</Label>
+    <String>듀란티움 복합재의 배열을 실험해 보니, 특정 층에서는 장갑 효과에 영향 없이 밀도가 약간 낮은 소재를 써도 된다는 것이 밝혀졌습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorMastery1_Name</Label>
+    <String>장갑의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery1_ShortDec</Label>
+    <String>장갑 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery1_Dec</Label>
+    <String>현대 장갑 체계에서는 장갑 설계가 함선의 형태를 결정하는 만큼 함선이 장갑을 결정하기도 합니다. 함선에 장갑을 제대로 두르려면 복잡한 절충을 여러 번 거쳐야 하고, 이를 제대로 해내면 훨씬 싼 값에 함선을 보호할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorMastery_Name</Label>
+    <String>장갑의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery_ShortDec</Label>
+    <String>장갑 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery_Dec</Label>
+    <String>경화 기술은 거의 완성 단계에 이르렀고, 은하는 우리 함선의 육중함에 떨고 있습니다. 하지만 완벽도 개선될 수 있나 봅니다. 조금만 더 노력하면 더 싸거나 효율적인 장갑 체계를 만들 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorMastery2_Name</Label>
+    <String>고밀도 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery2_ShortDec</Label>
+    <String>장갑 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery2_Dec</Label>
+    <String>무게 기준으로 우리 장갑 체계는 이제 가능한 한 최고로 효율적입니다. 설치된 전체 질량의 99.3%가 공격 에너지 흡수나 분산에 쓰입니다. 연구원들 말로는 이건 정말, 정말 좋은 수치랍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization1_Name</Label>
+    <String>외교적 추론</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization1_ShortDec</Label>
+    <String>다른 문명과의 외교 능력이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization1_Dec</Label>
+    <String>외계 종족을 상대할 때 쓸 다양한 수사적, 외교적 접근법을 모의 실험하기 시작했고, 그들이 우리를 대하는 태도를 개선할 방법을 몇 가지 찾아냈습니다. 쉽게 말해, 역할극 덕분에 말을 더 예쁘게 하게 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization_Name</Label>
+    <String>외교 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization_ShortDec</Label>
+    <String>외교 효과가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization_Dec</Label>
+    <String>우리가 쓰는 말은 사고방식에 어느 정도 영향을 미칩니다. 이웃들이 쓰는 어휘를 연구하면 그들의 사고방식에 대한 귀중한 통찰을 얻을 수 있을지도 모릅니다. 어쩌면 그들을 조종하는 방법까지도요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization2_Name</Label>
+    <String>영향력 있는 목소리</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization2_ShortDec</Label>
+    <String>모든 식민지의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization2_Dec</Label>
+    <String>우리 문화는 외교관이 전하지 못하는 것을 전하는 힘이 있습니다. 다른 문명이 우리 문화에 더 쉽게 접할 수 있게 하면, 협상 테이블에 앉기도 전에 그들의 마음을 얻을 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization3_Name</Label>
+    <String>효율적인 행정관</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization3_ShortDec</Label>
+    <String>문명이 거느릴 수 있는 행정관 수가 늘어납니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization3_Dec</Label>
+    <String>문명이 커질수록 멀리 흩어진 스타베이스를 감독할 행정관이 점점 더 많이 필요해집니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterPoliticalSpecialization1_Name</Label>
+    <String>연방주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization1_ShortDec</Label>
+    <String>연방주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization1_Dec</Label>
+    <String>연방주의 정당은 책임의 상당 부분을 하위의 지역 정부 단위에 넘기는, 비교적 약한 중앙 정부를 지지합니다. 이처럼 지역 규제를 선호하는 성향은 경제 발전을 촉진하는 것으로 보입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalSpecialization_Name</Label>
+    <String>정치 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization_ShortDec</Label>
+    <String>정당이 해금됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization_Dec</Label>
+    <String>우주 문명의 정부를 조직하는 큰 방식은 여럿 있고, 저마다 뚜렷한 장단점이 있습니다. 안심하십시오. 여기에 정답은 없습니다. 무엇을 고르든 모두가 잘못된 선택이라고 말할 테니까요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalSpecialization2_Name</Label>
+    <String>포퓰리스트당</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization2_ShortDec</Label>
+    <String>포퓰리스트당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization2_Dec</Label>
+    <String>포퓰리스트 정부 형태는 경제력을 희생하더라도 사람들을 행복하게 만들도록 설계되어 있습니다. 남을 기쁘게 하려는 이 끈질긴 관심의 부작용으로, 포퓰리스트 정부는 외교에 매우 능한 경우가 많습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPoliticalSpecialization3_Name</Label>
+    <String>보편주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization3_ShortDec</Label>
+    <String>보편주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization3_Dec</Label>
+    <String>보편주의 정부는 모든 사람에게 모든 것이 되려 합니다. 그 '모든 사람'은 꽤 많고 무엇 하나 합의하는 법이 없지만, 이런 균형 잡힌 접근 덕분에 적어도 정부에 약점은 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalFocus1_Name</Label>
+    <String>산업주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus1_ShortDec</Label>
+    <String>산업주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus1_Dec</Label>
+    <String>산업주의 정부는 시민을 오로지 생산성에 따라 보상하여 산업 역량을 극대화하려 합니다. 위에서 아래까지 사회 전체가 열심히 일하고 재미는 보지 않도록 짜여 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalFocus_Name</Label>
+    <String>정치 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus_ShortDec</Label>
+    <String>정당이 해금됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus_Dec</Label>
+    <String>우리 일을 계속 관리하고, 또 자주 잘못 관리하다 보니, 예전에는 실현 가능성이 없다고 여겼던 여러 정치 이론이 은하 규모에서는 실제로 매우 실용적일 수 있다는 것이 분명해졌습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalFocus2_Name</Label>
+    <String>중상주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus2_ShortDec</Label>
+    <String>중상주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus2_Dec</Label>
+    <String>중상주의자들은 신중한 협상, 지독히 불공정한 관세, 그리고 노골적인 첩보 활동을 통한 무역으로 문명의 번영을 보장하려 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPoliticalFocus3_Name</Label>
+    <String>기술주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus3_ShortDec</Label>
+    <String>기술주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus3_Dec</Label>
+    <String>두 문명이 만날 때마다 기술적으로 뒤처진 쪽이 손해를 봤습니다. 기술주의자들은 결코 그 덜떨어진 문명이 되지 않도록 정부의 모든 자원을 쏟아붓습니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterPoliticalMastery1_Name</Label>
+    <String>전쟁 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery1_ShortDec</Label>
+    <String>전쟁당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery1_Dec</Label>
+    <String>다른 모든 문명이 열등하다고 여겨서든, 그저 무섭다고 여겨서든, 전쟁당 당원들은 이에 대처하기 위해 문명 전체를 전시 체제로 돌릴 각오가 되어 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalMastery_Name</Label>
+    <String>정치의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery_ShortDec</Label>
+    <String>정당이 해금됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery_Dec</Label>
+    <String>은하 문명 전체의 방향을 조율하는 일은 엄청나게 어렵습니다. 하지만 기만술과 뇌 주입 기술의 발전 덕분에, 이제 이 모든 걸 완전히 전시 체제로 돌리거나, 원한다면 정반대로 돌릴 수도 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalMastery2_Name</Label>
+    <String>평화주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery2_ShortDec</Label>
+    <String>평화주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery2_Dec</Label>
+    <String>평화주의 정부는 공격과 군사화의 언어를 버리고 문화와 사회 복지 증진에 모든 노력을 기울입니다. 덕분에 은하 공동체에서 호감을 사고, 그들의 말은 멀리까지 퍼집니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterDiplomaticOptimization1_Name</Label>
+    <String>경제 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization1_ShortDec</Label>
+    <String>경제 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization1_Dec</Label>
+    <String>경제 조약은 사업 활동을 가로막는 관세와 기타 장애물을 낮춰 줍니다. 잘 설계된 조약은 양측 모두의 부를 늘려 줄 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticOptimization_Name</Label>
+    <String>외교 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization_ShortDec</Label>
+    <String>고급 조약이 해금됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization_Dec</Label>
+    <String>문명의 현재 상태에 따라 어떤 조약은 다른 조약보다 이득이 크므로, 곧바로 외교 자세를 그쪽으로 기울이기 시작해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticOptimization2_Name</Label>
+    <String>문화 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization2_ShortDec</Label>
+    <String>문화 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization2_Dec</Label>
+    <String>문화 상품의 교류를 늘리고 민간인이 국경을 더 쉽게 넘나들게 하면, 이웃에 대한 우리의 영향력을 키울 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDiplomaticOptimization3_Name</Label>
+    <String>연구 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization3_ShortDec</Label>
+    <String>연구 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization3_Dec</Label>
+    <String>다른 문명과 공식적인 정보 공유 협정을 맺으면, 연구원들이 현대 연구에 흔히 필요한 방대한 데이터를 더 쉽게 모을 수 있습니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterAllianceFocus1_Name</Label>
+    <String>군사 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus1_ShortDec</Label>
+    <String>군사 동맹을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus1_Dec</Label>
+    <String>공식 군사 동맹은 적들에게 인류와의 전쟁을 한층 버겁게 만들 것입니다. 대신 우리가 원치 않는 전쟁에 휘말릴 위험이 있습니다. 친구는 싸게 사귈 수 있지만, 동맹은 정말 비쌀 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAllianceFocus_Name</Label>
+    <String>동맹 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus_ShortDec</Label>
+    <String>고급 동맹이 해금됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus_Dec</Label>
+    <String>동맹에는 여러 종류가 있고, 그중 일부는 다른 것보다 우리에게 더 유리할 수 있습니다. 그런 협상에 들어가기 전에 문명의 우선순위와, 새 동맹이 실제로 무엇에 쓸모 있는지를 따져 봐야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAllianceFocus2_Name</Label>
+    <String>기술 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus2_ShortDec</Label>
+    <String>기술 동맹을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus2_Dec</Label>
+    <String>기술 동맹을 맺으면 동맹과의 연구 공유 사업이 극적으로 확대됩니다. 귀중한 정보이니, 이런 협정을 맺기 전에 그들의 우정을 확신해야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAllianceFocus3_Name</Label>
+    <String>문화 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus3_ShortDec</Label>
+    <String>문화 동맹을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus3_Dec</Label>
+    <String>공식 문화 동맹은 이웃과의 국경을 넘나드는 사람과 사상의 이동 장벽을 거의 모두 낮춰 줍니다. 서로 가까워질 뿐 아니라, 이웃의 문화에 더 큰 영향을 미칠 수 있을 것입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterEspionageSpecialization1_Name</Label>
+    <String>첩보 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization1_ShortDec</Label>
+    <String>모든 첩자의 레벨이 1 오릅니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization1_Dec</Label>
+    <String>더 영리한 첩자는 적을 불안정하게 만드는 데 더 효과적입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageSpecialization_Name</Label>
+    <String>첩보 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization_ShortDec</Label>
+    <String>문화 건물이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization_Dec</Label>
+    <String>문화 전달 수단을 맡은 예술가들은 우리가 퍼붓는 추가 자금은 좋아하지만, 일을 더 효율적으로 할 수도 있다는 제안은 달가워하지 않습니다. 그래도 할 수 있습니다. 아주 많이요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageSpecialization2_Name</Label>
+    <String> 감시 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization2_ShortDec</Label>
+    <String>모든 행성의 센서 범위가 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization2_Dec</Label>
+    <String>첩보의 핵심은 적 함대가 문 앞에 닥치기 전에 적이 무엇을 꾸미는지 파악하는 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDestabilizationTech_Name</Label>
+    <String>고급 불안정화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDestabilizationTech_ShortDec</Label>
+    <String>무료 요원 1명을 얻습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDestabilizationTech_Dec</Label>
+    <String>첩보 활동이 결실을 보기 시작해, 우리 활동에 합류하고 싶어 하는 자원자까지 나타나고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEspionageOptimization1_Name</Label>
+    <String>최적화된 훈련</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization1_ShortDec</Label>
+    <String>모든 첩자의 레벨이 1 오릅니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization1_Dec</Label>
+    <String>충분한 수의 요원이 임무 기간을 무사히 마치고 다음 세대를 위한 요령과 비법을 가지고 돌아왔습니다. 이 새 교관들은 신참 요원들이 훨씬 더 효율적으로 임무를 준비하도록 해 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageOptimization_Name</Label>
+    <String>첩보 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization_ShortDec</Label>
+    <String>문화 건물이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization_Dec</Label>
+    <String>문화 전달 수단을 맡은 예술가들은 우리가 퍼붓는 추가 자금은 좋아하지만, 일을 더 효율적으로 할 수도 있다는 제안은 달가워하지 않습니다. 그래도 할 수 있습니다. 아주 많이요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageOptimization2_Name</Label>
+    <String>최적화된 요원</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization2_ShortDec</Label>
+    <String>모든 스타베이스의 센서 범위가 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization2_Dec</Label>
+    <String>스타베이스의 감시 초소는 이웃의 수상한 활동을 지켜볼 때 훨씬 더 큰 우위를 줍니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarSurveillance_Name</Label>
+    <String>성간 감시</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSurveillance_ShortDec</Label>
+    <String>식민지에서 첩자를 모집할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSurveillance_Dec</Label>
+    <String>식민지가 성장하면서 첩보에 맞는 기질을 지닌 시민들이 모여들기 시작합니다. 약간만 노력하면 이들을 훌륭한 요원으로 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEspionageFocus1_Name</Label>
+    <String>요원 훈련 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus1_ShortDec</Label>
+    <String>모든 첩자의 레벨이 1 오릅니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus1_Dec</Label>
+    <String>첩보망이 워낙 효율적이 되어, 이제 현장에서 수년을 보낸 요원에 버금가는 첩자를 훈련시킬 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageFocus_Name</Label>
+    <String>첩보 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus_ShortDec</Label>
+    <String>문화 건물이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus_Dec</Label>
+    <String>문화 전달 수단을 맡은 예술가들은 우리가 퍼붓는 추가 자금은 좋아하지만, 일을 더 효율적으로 할 수도 있다는 제안은 달가워하지 않습니다. 그래도 할 수 있습니다. 아주 많이요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageFocus2_Name</Label>
+    <String>고급 감시</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus2_ShortDec</Label>
+    <String>모든 식민지와 스타베이스의 센서 범위를 더욱 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus2_Dec</Label>
+    <String>감시 능력이 이제 가장 외진 식민지와 스타베이스조차 더 이상 기습당하지 않는 수준에 이르렀습니다. </String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEspionageMasters_Name</Label>
+    <String>첩보의 대가</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageMasters_ShortDec</Label>
+    <String>모든 첩자의 레벨을 2 올립니다
+</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageMasters_Dec</Label>
+    <String>우리 첩자들은 이제 우주 최고이며, 가장 번영한 행성조차 마비시킬 수 있습니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterCommerceSpecialization1_Name</Label>
+    <String>부유한 인구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization1_ShortDec</Label>
+    <String>재화가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization1_Dec</Label>
+    <String>세율을 선별적으로 정하면 경제의 여러 분야를 장려할 수 있습니다. 예컨대 기업과 투자에 유리한 세금 정책은 결국 더 부유한 경제로 이어질 것입니다. 기업과 투자자들이 우리에게 거짓말을 한 게 아니라면요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCommerceSpecialization_Name</Label>
+    <String>상업 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization_ShortDec</Label>
+    <String>경제적 혜택이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization_Dec</Label>
+    <String>거대한 규모로 시장을 관리하고 규제해 본 경험이 조금 쌓였으니, 이제 우리가 원하는 구체적인 경제 개선을 겨냥할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCommerceSpecialization2_Name</Label>
+    <String>지지하는 인구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization2_ShortDec</Label>
+    <String>지지율을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization2_Dec</Label>
+    <String>노동자와 일반 시민을 지원하는 쪽으로 경제 정책을 맞추면, 문명을 쌓아 올릴 훨씬 넓은 지지 기반을 확보할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCommerceSpecialization3_Name</Label>
+    <String>지정 교역 상대</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization3_ShortDec</Label>
+    <String>무역로가 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization3_Dec</Label>
+    <String>무역을 장려하고 지원하는 것은 추가 수입을 올리는 동시에 이웃과 더 끈끈한 관계를 맺는 좋은 방법입니다. 돈을 벌 때는 모두가 행복하니까요.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterCulturalOptimization1_Name</Label>
+    <String>열정적인 대변</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization1_ShortDec</Label>
+    <String>영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization1_Dec</Label>
+    <String>이제 우리 문화가 이웃 행성들에 파고들었으니, 최고의 스타들이 그곳을 정기적으로 방문하고 휴가를 보내며 우리 생활 방식의 대사 역할을 하도록 장려해 이 영향력을 굳힐 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCulturalOptimization_Name</Label>
+    <String>문화 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization_ShortDec</Label>
+    <String>문화 건물이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization_Dec</Label>
+    <String>문화 전달 수단을 맡은 예술가들은 우리가 퍼붓는 추가 자금은 좋아하지만, 일을 더 효율적으로 할 수도 있다는 제안은 달가워하지 않습니다. 그래도 할 수 있습니다. 아주 많이요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCulturalOptimization2_Name</Label>
+    <String>효율적인 대변</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization2_ShortDec</Label>
+    <String>문화 건물 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization2_Dec</Label>
+    <String>예술가와 디자이너는 원래 돈 생각을 잘 안 하지만, 몇 명을 회계사와 함께 방에 잠시 가둬 뒀더니 작업을 더 효율적으로 할 방법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalOptimization3_Name</Label>
+    <String>자급자족형 대변</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization3_ShortDec</Label>
+    <String>문화 건물의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization3_Dec</Label>
+    <String>문화 시설은 유지하는 데 실제로 돈이 듭니다. 예술가와 감독들이 가능한 한 재료, 소품, 개그를 재활용하도록 장려하면 이런 사업의 운영 비용을 줄일 수 있습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterCulturalFocus1_Name</Label>
+    <String>연구 중심 문화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus1_ShortDec</Label>
+    <String>연구 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus1_Dec</Label>
+    <String>문화 상품이 과학자와 연구원을 더 좋게 그리도록 바꾸면, 연구 공동체에서 호응하는 관객을 얻을 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCulturalFocus_Name</Label>
+    <String>문화 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus_ShortDec</Label>
+    <String>특정 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus_Dec</Label>
+    <String>폭넓은 호응을 얻는 예술 작품과 문화 상품은 드물기 때문에, 어느 정도는 관객을 겨냥해야 할 때가 많습니다. 문화 상품의 어조와 내용을 세밀하게 조정하면 우리에게 특히 가치 있는 계층에게 호소할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCulturalFocus2_Name</Label>
+    <String>지지율 중심 문화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus2_ShortDec</Label>
+    <String>지지율이 높은 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus2_Dec</Label>
+    <String>지도자에게 초점을 맞춘 문화는 지도자가 일을 잘할 때는 좋은 것입니다. 지도자가 일을 못할 때는 신랄한 풍자와 달갑지 않은 성대모사로 가득하니, 그 점은 조심하십시오.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalFocus3_Name</Label>
+    <String>재화 중심 문화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus3_ShortDec</Label>
+    <String>부유한 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus3_Dec</Label>
+    <String>돈이 있는 사람이 그걸 부끄러워하게 만들지 맙시다. 과시적 소비와 부를 찬양하는 문화를 장려하면, 풍족하게 사는 사람들 사이에서 큰 영향력을 얻을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus1_Name</Label>
+    <String>선조 종족 기술자</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus1_ShortDec</Label>
+    <String>선조 종족 유물의 연구 혜택이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus1_Dec</Label>
+    <String>선조 종족의 아티팩트를 이해하려면 기술에 대한 많은 선입견을 버려야 합니다. 그들의 인터페이스는 우리의 신체 구조가 다르다고 가정할 뿐만 아니라, 사고방식 자체가 완전히 다르다고 가정합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus_Name</Label>
+    <String>선조 종족 유물 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus_ShortDec</Label>
+    <String>선조 종족 유물의 혜택이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus_Dec</Label>
+    <String>선조 종족 유물 몇 개를 손에 넣고 그것이 우리 연구와 문화에 미치는 영향을 관찰했으니, 이제 선조 종족 연구를 조정해 문명의 특정 분야에 도움이 되게 할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus2_Name</Label>
+    <String>선조 종족 문화 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus2_ShortDec</Label>
+    <String>선조 종족 유물의 문화적 혜택이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus2_Dec</Label>
+    <String>대중은 선조 종족에 매료된 듯하며, 우리가 찾아낸 유물들은 사회에 놀라운 영향을 끼쳤습니다. 이제 이런 문화적 이점을 활용해 볼 수 있습니다. 기념품. 엉뚱한 유행어. 그런 것들 말이죠.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus3_Name</Label>
+    <String>선조 종족 상업화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus3_ShortDec</Label>
+    <String>선조 종족 유물의 경제적 혜택이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus3_Dec</Label>
+    <String>우리가 찾아낸 선조 종족 유물 대부분은 수수께끼로, 예쁜 빛의 패턴을 만들어 내는 것 말고는 하는 일이 거의 없습니다. 그런데 알고 보니 예쁜 빛에 대한 소비자 시장이 엄청나게 크다고 하니, 이를 활용해 볼 만합니다.</String>
+  </StringTable>
+ 
+ 
+ <StringTable>
+    <Label>MasterEconomicFocus1_Name</Label>
+    <String>무역 경제</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus1_ShortDec</Label>
+    <String>무역로 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus1_Dec</Label>
+    <String>대외 무역을 우선하는 경제는 더 넓은 은하 공동체의 부를 활용하기에, 아니면 그냥 더 넓은 은하 공동체 자체를 이용해 먹기에 알맞을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEconomicFocus_Name</Label>
+    <String>경제 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus_ShortDec</Label>
+    <String>수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus_Dec</Label>
+    <String>은하 규모 경제의 특이한 점을 더 잘 이해하게 되었으니, 특정 산업과 분야에서 비효율을 일으키는 것으로 보이는 규제와 정책을 줄여 나갈 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEconomicFocus2_Name</Label>
+    <String>정교한 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus2_ShortDec</Label>
+    <String>외교 무역 수입이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus2_Dec</Label>
+    <String>조약의 틀을 짜는 데는 일종의 기술이 있어서, 대등한 양측 간의 협정에서도 한쪽이 '더 대등할' 수 있습니다. 우리가 그 '더 대등한' 쪽이 됩시다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEconomicFocus3_Name</Label>
+    <String>관광청</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus3_ShortDec</Label>
+    <String>관광 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus3_Dec</Label>
+    <String>외국인 관광객이 우리를 방문할 때 겪을 수 있는 장애물을 줄이면, 더 많은 관광객이 이곳을 찾고 더 많은 돈이 이곳에 머물게 할 수 있습니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterTradeOptimization1_Name</Label>
+    <String>무역로 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization1_ShortDec</Label>
+    <String>무역로의 전체 가치가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization1_Dec</Label>
+    <String>무역로의 보내는 쪽과 받는 쪽을 모두 최적화하여, 관련된 모두가 적당한 이익을 얻게 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTradeOptimization_Name</Label>
+    <String>무역 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization_ShortDec</Label>
+    <String>무역 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization_Dec</Label>
+    <String>무역은 과학인 만큼 예술이기도 하지만, 상인들이 과학을 조금만 더 쓰게 하면 특정 상대와 거래할 때 이익을 극대화할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTradeOptimization2_Name</Label>
+    <String>무역 확대</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization2_ShortDec</Label>
+    <String>무역로를 하나 더 개설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization2_Dec</Label>
+    <String>무역 수입을 늘리는 최선의 방법은 무역로를 더 개설하는 것이라고 봅니다. 약간의 노력으로 자원을 짜내어 하나 더 개설할 수 있었습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterPopulationDiversion_Name</Label>
+    <String>인구 오락화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPopulationDiversion_ShortDec</Label>
+    <String>고급 오락 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPopulationDiversion_Dec</Label>
+    <String>더 많은 오락! 더 큰 오락! 인간은 가끔 지독할 만큼 단순한데, 어떤 면에서는 괴롭지만 덕분에 다루기는 꽤 쉽습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterApprovalFocus1_Name</Label>
+    <String>쉽게 만족함</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus1_ShortDec</Label>
+    <String>식민지의 사기가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus1_Dec</Label>
+    <String>사람들이 더 자신감 있고 행복하게 느끼게 만들 수 있다는 것을 발견했습니다. 적절한 홍보만 있으면 비싼 기반 시설 없이도 시민을 행복하게 유지할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterApprovalFocus_Name</Label>
+    <String>지지율 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus_ShortDec</Label>
+    <String>특정 행성의 지지율이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus_Dec</Label>
+    <String>문화 기술자들에 따르면, 문화 자료를 잘 계획해서 조작하면 국민이 이미 가진 것에 더 만족하게 만들 수 있다고 합니다. 놓치기엔 너무 좋은 기회 같습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterApprovalFocus2_Name</Label>
+    <String>쉽게 한눈팖</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus2_ShortDec</Label>
+    <String>오락 시설의 건설 비용이 크게 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus2_Dec</Label>
+    <String>국민의 관심을 다른 데로 돌리려던 노력이 결실을 맺었습니다. 이제 무엇을 지어도 사람들은 그게 재미있다고 생각할 겁니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterApprovalFocus3_Name</Label>
+    <String>기꺼이 만족함</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus3_ShortDec</Label>
+    <String>오락 시설의 유지비가 크게 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus3_Dec</Label>
+    <String>우리 국민은 더 쉽게 만족할 뿐 아니라, 이제 스스로 즐거워지는 데 필요한 일 대부분을 공짜로 알아서 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSuperiorRecreation_Name</Label>
+    <String>최상급 여가</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSuperiorRecreation_ShortDec</Label>
+    <String>특수 오락 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSuperiorRecreation_Dec</Label>
+    <String>무중력 해변은 머리로 이해하기도 어렵고 짓기는 더 어려운 개념입니다. 그래도 엄청난 인기를 끄는 데는 아무 문제가 없었습니다. 일반 해변보다 모래가 머리카락과 이에 훨씬 더 많이 끼긴 하지만요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterContentmentTech_Name</Label>
+    <String>만족</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterContentmentTech_ShortDec</Label>
+    <String>궁극의 오락 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterContentmentTech_Dec</Label>
+    <String>알고 보니 우리가 내내 찾던 답은 그냥 두개골 밑동에 행복을 주입하는 것이었습니다. 가상 세계는 사람이 원하는 무엇이든, 실제로 그것을 주는 비용의 극히 일부로 제공합니다.</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterGalacticCruseLines_Name</Label>
+    <String>은하 크루즈 노선</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticCruseLines_ShortDec</Label>
+    <String>관광 시설을 건설할 수 있습니다. 관광 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticCruseLines_Dec</Label>
+    <String>날마다 문명 건설에 매달리지 않는 사람들에게 우주는 엄청나게 지루한 곳입니다. 여전히 조금 위험하기도 하고요. 하지만 조금만 꾸민다면 관광객을 보내서 돈을 벌 수 있을지도 모릅니다.</String>
+  </StringTable>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  </StringTableList>

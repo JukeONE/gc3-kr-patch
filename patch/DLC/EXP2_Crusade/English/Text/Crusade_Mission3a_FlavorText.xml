@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Crusade_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>테란이 텔레난스의 파편을 손에 넣었습니다. 포켓 차원에서 얻은 베인과 함께, 이제 테란은 드레드 로드 시대 이후 누구도 가져 본 적 없는 힘을 갖게 되었습니다. 어쩌면 그 이상일지도...</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>압도적인 힘에도 불구하고 테란 함대는 파편을 확보하지 못했습니다. 드렝긴 제국이 거의 건재한 지금, 지구가 자유를 지킬 가능성은 크게 줄었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 오래전부터 이날이 다가오는 걸 보았다, 인간. 머리 위 하늘이 불길로 변해 갈 때, 우리 종족은 이날을 다시 볼 수만 있다면 무엇을 할지, 어떻게 또 다른 비극을 막을지 이야기를 나누었다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>무슨 소리를 하는 거지?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>수수께끼는 그만해라, 벌레.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageA_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희는 파편을 차지하지 못할 거다, 인간. 너희는 수많은 차원, 수많은 미래를 파괴했다. 하지만 이번 미래만은 파괴하지 못할 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageA_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그래서 여기 있는 건가?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageA_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>비켜라, 탈란. 우리는 다시는 노예가 되지 않는다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 내내 텔레난스의 파편이 어디 있는지 알고 있었다. 이 현실에 도착한 이후 우리가 한 모든 일은 이날을 위한 준비였다.
+
+이제 우리 함대 전체가 너희 앞을 막고 있다. 행성 열 개의 자원을 쏟아부어 너희를 막아설 것이다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희는 우리를 막을 수 없다. 당장 비켜라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>행성을 더 가져왔어야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희가 노예가 될 필요는 없다. 하지만 그걸 위해 모든 걸 파괴할 수는 없다. 
+
+우리는 내내 텔레난스의 파편이 어디 있는지 알고 있었다. 이 현실에 도착한 이후 우리가 한 모든 일은 이를 위한 준비였다. 이제 우리 함대 전체가 너희 앞을 막고 있다. 행성 10개의 자원을 쏟아부어 너희를 막아설 것이다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희는 우리를 막을 수 없다. 당장 비켜라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>행성을 더 가져왔어야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 너희를 막아야 하기에 막을 수 있다. 존재하는 모든 것이 거기 달려 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희와는 말이 안 통하는군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령님, 탈란이 파편이 있는 성운 주위에 특수 스타베이스를 배치한 것 같습니다. 모종의 장을 방출해서 파편을 이 우주에서 격리하고 있습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그런 장은 질색이야. 끌 방법은 없나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령님, 탈란이 파편이 있는 성운 주위에 특수 스타베이스를 배치한 것 같습니다. 모종의 장을 방출해서 파편을 이 우주에서 격리하고 있습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그런 장은 질색이야. 끌 방법은 없나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령님, 탈란이 파편이 있는 성운 주위에 특수 스타베이스를 배치한 것 같습니다. 모종의 장을 방출해서 파편을 이 우주에서 격리하고 있습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그런 장은 질색이야. 끌 방법은 없나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbaseFollowUp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아마 고전적인 방법뿐일 겁니다. 그 스타베이스들을 파괴하면 파편이 다시 이 우주에 나타날 겁니다. 
+
+그게 끝나면 브래들리 제독께 크루세이더를 끌고 와서 확보하시라고 알리면 됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbaseFollowUp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>보고 고맙네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbaseFollowUp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>뭐, 그러려고 이 대포들을 다 가져온 거지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyA_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>인간들이여! 이걸 멈춰야 한다! 복수에 대한 생각은 내려놓아라! 너희가 아는 것보다 훨씬 많은 것이 걸려 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyA_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 말해 봐라. 뭐가 걸려 있지?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyA_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희 얘긴 충분히 들었다. 잘 가라, 탈란.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyB_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>인간들이여! 이걸 멈춰야 한다! 복수에 대한 생각은 내려놓아라! 너희가 아는 것보다 훨씬 많은 것이 걸려 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyB_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 말해 봐라. 뭐가 걸려 있지?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyB_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희 얘긴 충분히 들었다. 잘 가라, 탈란.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyC_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>인간들이여! 이걸 멈춰야 한다! 복수에 대한 생각은 내려놓아라! 너희가 아는 것보다 훨씬 많은 것이 걸려 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyC_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 말해 봐라. 뭐가 걸려 있지?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyC_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희 얘긴 충분히 들었다. 잘 가라, 탈란.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>텔레난스의 파편을 베인과 합치면, 창조의 시작 이래 본 적 없는 무기를 손에 넣게 된다. 상상할 수 없는 힘을 지닌 무기. 그 힘이 너무 커서, 어쩌면 창조 그 자체를 일으킨 것이 바로 그 무기일지도 모른다고 우리는 의심한다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇게 나쁘게 들리진 않는데.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희 얘긴 충분히 들었다. 잘 가라, 탈란.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>새로운 현실, 새로운 시간선을 창조하면 이 현실은 파괴된다. 이 무기로 드렝긴만 파괴할 방법은 없다. 너희는 모든 것을 파괴하게 될 거다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리더러 어쩌라는 거냐? 드렝긴이 우리에게 한 짓을 다 잊으라고?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴과의 싸움은 우리가 시작한 게 아니다. 하지만 끝은 우리가 낸다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 모든 악의 뿌리에는 너희의 복수심이 있다!
+
+제발! 아직 돌아서기에 늦지 않았다! 우리를 도와 새로운 미래를 만들어라. 모든 현실의 파멸로 끝나지 않는 미래를. 이것이 파편과 그것이 가져올 파멸을 거부할 정말로 마지막 기회다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>상관한테 혼나겠지만, 설득당했다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony4_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴과의 싸움은 우리가 시작한 게 아니다. 하지만 끝은 우리가 낸다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 종족이 모든 현실에서 눈물 흘린다. 너희는 위대한 일을 했다, 인간.
+
+이 새로운 미래의 기틀을 다지기 위해 여기서 할 일이 많다. 이제 이 섹터를 떠나 다오. 곧 다시 연락하겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony6_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>싸움을 끝내는 데 명예가 있다고 생각하나?
+
+너희는 증오로 가득하구나. 그리고 그건 새로운 것도, 드렝긴 때문에 생긴 것도 아니다. 그 증오는 오래전부터 있었다, 인간. 너희는 존재가 시작된 그 순간부터 악당이었다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony6_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그만. 잘 있어라, 탈란.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1First2Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 탈란 스타베이스까지 무너뜨렸습니다, 대령님.
+
+지금 브래들리 제독께 무전을 보내고 있습니다. 제독께서 직접 크루세이더를 끌고 성운 안으로 들어가 파편과 접촉하셔야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1First2Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1First3Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 탈란 스타베이스까지 무너뜨렸습니다, 대령님.
+
+지금 브래들리 제독께 무전을 보내고 있습니다. 제독께서 직접 크루세이더를 끌고 성운 안으로 들어가 파편과 접촉하셔야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1First3Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1FirstClose_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령. 잘했네.
+
+근처에서 자네의 진행 상황을 지켜보고 있었고, 지금 크루세이더를 이끌고 섹터로 들어가고 있네. 파편, 그리고 드렝긴의 종말이 눈앞에 있군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1FirstClose_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2First1Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 탈란 스타베이스까지 무너뜨렸습니다, 대령님.
+
+지금 브래들리 제독께 무전을 보내고 있습니다. 제독께서 직접 크루세이더를 끌고 성운 안으로 들어가 파편과 접촉하셔야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2First1Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2First3Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 탈란 스타베이스까지 무너뜨렸습니다, 대령님.
+
+지금 브래들리 제독께 무전을 보내고 있습니다. 제독께서 직접 크루세이더를 끌고 성운 안으로 들어가 파편과 접촉하셔야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2First3Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2FirstClose_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령. 잘했네.
+
+근처에서 자네의 진행 상황을 지켜보고 있었고, 지금 크루세이더를 이끌고 섹터로 들어가고 있네. 파편, 그리고 드렝긴의 종말이 눈앞에 있군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2FirstClose_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3First1Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 탈란 스타베이스까지 무너뜨렸습니다, 대령님.
+
+지금 브래들리 제독께 무전을 보내고 있습니다. 제독께서 직접 크루세이더를 끌고 성운 안으로 들어가 파편과 접촉하셔야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3First1Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3First2Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 탈란 스타베이스까지 무너뜨렸습니다, 대령님.
+
+지금 브래들리 제독께 무전을 보내고 있습니다. 제독께서 직접 크루세이더를 끌고 성운 안으로 들어가 파편과 접촉하셔야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3First2Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3FirstClose_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령. 잘했네.
+
+근처에서 자네의 진행 상황을 지켜보고 있었고, 지금 크루세이더를 이끌고 섹터로 들어가고 있네. 파편, 그리고 드렝긴의 종말이 눈앞에 있군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3FirstClose_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>안 돼. 우리가 실패했을 리 없어!
+
+제발, 인간! 이걸 멈춰야 한다! 다시 모든 걸 파괴해서는 안 된다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 뭘 하려는 것 같나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희 얘긴 충분히 들었다. 인간들도 너희 손에 죽었다, 탈란.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희는 스스로를 구할 것이다. 늘 그래 왔듯이. 앞으로도 늘 그러하듯이.
+
+그리고 그렇게 함으로써 다른 모두를 파멸시킬 것이다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그런 일은 없을 거다. 두고 봐라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇다면 우리는 실패했다. 어딘가 다른 차원에서는 누군가 성공했기를 바랄 수밖에.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>행운을 빈다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

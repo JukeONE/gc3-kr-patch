@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
+
+    <StringTable>
+        <Label>FIRST_HYPERGATE_NAME</Label>
+        <String>첫 하이퍼게이트</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_HYPERGATE_DESC</Label>
+        <String>당신의 함선이 하이퍼게이트의 최대 지평선 바로 바깥에서 대기 궤도에 들어섭니다. 함선이 자동으로 하이퍼게이트를 스캔해 수많은 에너지 다양체의 현재 상태를 탐지합니다. 하이퍼게이트는 정확히 알맞은 방식으로 자극해야 합니다. 그래야 통과한 여행자가 자기 위장 속에 내려앉는 일이 없으니까요. 수치에 만족한 당신은 컴퓨터에 파열 절차를 시작하라고 지시합니다...
+</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_HYPERLANE_NAME</Label>
+        <String>첫 하이퍼레인</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_HYPERLANE_DESC</Label>
+        <String>준비가 끝나고, 눈에 보이는 맥동과 함께 하이퍼게이트들이 연결됩니다. 이제 두 끝점 사이의 이동 시간이 크게 줄어들 것입니다. 단번에, 헤아릴 수 없이 광대한 우주가 조금 작아졌습니다. 조금 더 문명화되었습니다.</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_ARTIFACT_POWER_USED_NAME</Label>
+        <String>첫 유물 능력 사용</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_ARTIFACT_POWER_USED_DESC</Label>
+        <String>이 은하는 수십억 년 동안 외계 지성체의 고향이었습니다. 우리가 배운 것보다 더 많은 것이 발명되고 잊혔습니다. 하지만 이것은 아닙니다. 이것은... 이게 뭐든 간에... 우리 것이 될 것입니다. 명령을 내리자 에너지가 그 안으로 흐르기 시작합니다.</String>
+    </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CultureTraitText.xml -->
+ 
+<!-- Culture Trait Names and Descriptions -->
+ 
+ 
+  <StringTable>
+    <Label>CrusadeMercenary_Name</Label>
+    <String>밀수업자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeMercenary_Dec</Label>
+    <String>밀수업자는 은하계 곳곳의 항구를 눈에 띄지 않고 드나드는 묘한 능력이 있습니다. 그 능력은 '뇌물'이라고 부르는 게 더 맞겠지만, 밀수업자는 수수께끼로 남는 걸 좋아하니 그렇다고 해 두죠.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeMercenary_ShortDec</Label>
+    <String>[ICON=Shiprange_Icon] 매우 빠름
+[ICON=Shiprange_Icon] 사거리가 매우 깁니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrusadeMercenaryShip_Class_Name</Label>
+    <String>수상한 팔콘호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeMercenaryShip_Dec</Label>
+    <String>밀수업자의 함선입니다.
+
+[ICON=Shiprange_Icon] 매우 빠름
+[ICON=Shiprange_Icon] 사거리가 매우 깁니다.
+</String>
+  </StringTable>
+ 
+</StringTableList>

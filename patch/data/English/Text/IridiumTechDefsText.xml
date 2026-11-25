@@ -1,0 +1,1744 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- IridiumTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>IridiumTechTree_Name</Label>
+    <String>이리디움 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTechTree_ShortDec</Label>
+    <String>상업에 집중한 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTechTree_Dec</Label>
+    <String>상업에 집중한 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumColonizationTech_Name</Label>
+    <String>확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumColonizationTech_Dec</Label>
+    <String>성장은 사업과 문명 모두의 가장 근본적인 요건입니다. 사업을 한 행성에만 가둔 채 정체될 수는 없습니다. 이리디움 기업은 확장하거나, 아니면 소멸할 것입니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoIndustrializationTech_Name</Label>
+    <String>자본 투자</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoIndustrializationTech_Dec</Label>
+    <String>우리 기업 제국은 탄탄한 기반 위에 세워져야 합니다. 초기 식민지 건물을 최대한 유능하고 튼튼하게 만들어야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIndustrialSpecialization1_Dec</Label>
+    <String>식민지 이전 시대의 비효율적인 경영 기법 일부를 간소화하고 다듬으면 산업 부문이 현대화되어, 생산 품질과 생산 능력이 모두 높아질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIndustrialSpecialization2_Dec</Label>
+    <String>R &amp; D 부서에 투입한 자원은 거의 언제나 새로운 수익 사업 기회로 보답합니다. 하지만 그게 낭비적인 연구의 핑계가 될 수는 없으며, 적절한 감사를 통해 R &amp; D가 자본을 현명하게 쓰도록 해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIndustrialSpecialization3_Dec</Label>
+    <String>유지비는 피할 수 없지만 여전히 손익을 갉아먹는 골칫거리입니다. 이 비용을 통제하기 위해 할 수 있는 모든 일은 사업의 거의 모든 측면에 이득이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAdvancedConstruction_Name</Label>
+    <String>산업 투자</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAdvancedConstruction_Dec</Label>
+    <String>한 기업이 다른 기업보다 생산 능력에서 갖는 우위는 처음엔 아무리 작아도 시간이 갈수록 벌어지기만 합니다. 이리디움 기업과 하청 네트워크가 초반 우위, 그리고 결국 영구적인 우위를 확보하도록 해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumConstructionOptimization1_Dec</Label>
+    <String>생산되는 것에 대한 수요가 있는 한, 생산 능력 증가는 언제나 반갑습니다. 그리고 우리의 확장 속도를 생각하면 앞으로도 오랫동안 우리 상품에 대한 수요는 매우 강할 것으로 예상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumConstructionOptimization2_Dec</Label>
+    <String>더 효율적인 생산 공정은 재료 낭비를 줄이고 생산 비용을 낮춥니다. 생산 능력을 해치지만 않는다면 언제나 반가운 발전입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumConstructionOptimization3_Dec</Label>
+    <String>생산 센터를 서둘러 짓다 보니 초기 설계 일부는 유지 보수가 최대한 쉽지 않았습니다. 지금 이를 바로잡으면 공장 수명 전반에 걸쳐 유지비가 크게 줄어들 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoManufacturingMethods_Dec</Label>
+    <String>신세대 초정밀 대량 생산 장비로 생산 부문의 역량을 다시 한번 확장할 수 있을 것입니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumManufacturingFocus1_Dec</Label>
+    <String>공장을 군수 생산 특화로 조정하면 보안 부서가 더 빠르게 장비를 갖추어, 이 은하가 던져 올 다양한 고위험 위협에 더 잘 대처할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumManufacturingFocus2_Dec</Label>
+    <String>지속적이고 끊임없는 성장은 여전히 우리 기업의 제1목표이며, 민간 장비와 구조물의 건설 속도를 높이면 성장률을 크게 끌어올릴 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumManufacturingFocus3_Dec</Label>
+    <String>장비와 구조물을 더 싸게 짓기 위해 할 수 있는 모든 일은 이사회에서 크게 환영받을 것입니다. 이런 절감 계획들은 정말로 쌓이고 쌓입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIndustrialExpertise_Dec</Label>
+    <String>이리디움 생산 기술은 이미 은하의 부러움을 사고 있으며, 최신 공장은 원자 수준에서부터 소재를 만들어 낼 수 있습니다. 이제 누구도 상상하지 못한 규모로 무언가를 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIndustrialMastery1_Dec</Label>
+    <String>경쟁사들의 공격적인 태도가 경제 언론에서 많은 화제가 되고 있습니다. 군수 생산 능력을 강화하면 이리디움 보안 부서가 이 시장이 제기하는 도전에 맞설 장비를 갖추게 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIndustrialMastery2_Dec</Label>
+    <String>확장 계획이 이렇게 진척된 단계에서도 성장률을 개선할 여지는 아직 있습니다. 진보는 누구도 기다려 주지 않으며, 사회 및 경제 구조물의 건설 속도를 높일 수 있다면 우리 사업 전체가 이득을 볼 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPracticalFusion_Dec</Label>
+    <String>연쇄 핵융합로를 공개 시장에 판매하면 해결해야 할 보안 문제가 생길 것입니다. 하지만 이것이 생산 부문에 가져올 긍정적인 효과는 무시하기에 너무 큽니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumQuantumPower_Dec</Label>
+    <String>진공의 양자 영점 에너지에서 동력을 끌어오는 발전소는 생산 센터에 거의 무한한 에너지원을 제공할 것입니다. 이제 생산으로 돌파하지 못할 문제는 거의 없을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInstitutionalResearch_Name</Label>
+    <String>연구 &amp; 개발</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInstitutionalResearch_Dec</Label>
+    <String>사업이 모항성계를 벗어나 확장되면서 도저히 예측할 수 없는 기회들을 마주하게 될 것입니다. 전담 R &amp; D 부서가 있으면 무슨 일이 닥치든 수익을 내는 데 필요한 제품을 확보할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResearchOptimization1_Dec</Label>
+    <String>R &amp; D 부서의 번거로운 보고 의무 일부를 면제하고 나머지를 처리할 보조 인력을 붙여 주면, 연구원들이 실제 연구에 쓸 시간을 더 확보할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResearchOptimization2_Dec</Label>
+    <String>R &amp; D의 품질 관리자들이 간소화할 수 있는 구매 요청 절차를 몇 가지 찾아냈습니다. 연구원들에게 필요한 장비를 더 저렴하게 구할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResearchOptimization3_Dec</Label>
+    <String>연구원들이 연구소를 꾸릴 때 장기 유지비를 고려하게 만드는 건 거의 불가능합니다. 그래서 구매하는 모든 것을 먼저 유지 보수 편의성 측면에서 검토하는 새로운 감독 절차를 도입했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResearchCenters_Name</Label>
+    <String>싱크탱크</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResearchCenters_Dec</Label>
+    <String>싱크탱크는 단순한 기초 연구 시설 이상이 되도록 의도되었습니다. 가장 재능 있는 사상가들이 자신의 재능을 보완하는 기술을 지닌 이들과 함께 일하는 안전한 피난처가 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIntegratedResearch_Dec</Label>
+    <String>R &amp; D에 기대되는 속도로 계속 돌파구를 내놓으려면 신세대 통합 학제 간 연구 시설이 필요할 것입니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResearchMatrixTech_Dec</Label>
+    <String>우리 사업이 배출할 수 있는 최고의 인재들로 가득 찬 도시만 한 연구 시설이라면 전례 없는 속도로 돌파구를 만들어 낼 수 있을 것입니다. 때로는 문제에 사람을 더 투입하는 게 답일 만큼 간단합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDeeperKnowledge_Dec</Label>
+    <String>소수의 박식가 팀이 우주의 깊은 측면을 끈질기게 파고드는 새로운 연구 방법론이 흥미롭고 매우 수익성 있는 발견을 내놓고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumQuantumUnderstanding_Dec</Label>
+    <String>심층 연구팀이 공간 구조 자체에 깃든 신비를 꿰뚫기 시작했습니다. 그들의 발견은 새로운 사업 방식이 바로 코앞에 있을지도 모른다는 것을 보여 주고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeyondMortality_Dec</Label>
+    <String>승천은 이리디움 기업을 새로운 현실로 이끌어, 성장과 확장의 순환을 다시 시작하게 할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResearchCoordination_Name</Label>
+    <String>정보 공유</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResearchCoordination_Dec</Label>
+    <String>우리는 절차와 조율의 달인이며, 여러 행성에 흩어진 연구 노력을 조직하는 일쯤은 아무것도 아닙니다. 새 연구 조정 센터는 모든 곳의 연구 노력을 끌어올려 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumNeroLinking_Dec</Label>
+    <String>뇌와 뇌 사이의 직접 소통은 우리 연구에 엄청난 기회입니다. 물론 이 기술의 윤리적 파장은 상당하며, 수익성이 없는 것으로 드러난다면 사업을 접을 훌륭한 핑계가 되어 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPlanetaryImprovement_Name</Label>
+    <String>행성 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPlanetaryImprovement_Dec</Label>
+    <String>원자재의 잠재력을 알아보고 실현하는 것은 모든 사업에서 가장 중요한 능력 중 하나이며, 식민지 개발도 다르지 않습니다. 하지만 꾸준히 해내려면 알맞은 도구가 필요할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPlanetarySpecialization1_Dec</Label>
+    <String>식량이 충분하지 않으면 식민지 성장률은 금세 정체되어 기업의 장기적 잠재력을 해칠 것입니다. 식량 생산을 늘리면 식량처럼 사소한 것이 사업의 발목을 잡는 일은 없을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPlanetarySpecialization2_Dec</Label>
+    <String>사업 성장을 극대화하려 한다면, 그 근본 요건이 무엇인지 부끄러워하지 맙시다. 인구 증가는 더 많은 노동자, 더 많은 소비자, 그리고 더 많은 모든 것을 뜻합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPlanetarySpecialization3_Dec</Label>
+    <String>노동력이 늘어나도 비효율적으로 일한다면 소용이 없습니다. 생산을 장려하도록 설계된 환경 개선 사업은 작업장 생산성을 최대한 높여 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoAgriculturalAdaptation_Dec</Label>
+    <String>식량은 가장 중요한 상품 중 하나이며, 외계 환경에서 생산하기 어렵다는 점을 생각하면 점점 더 값진 상품이 되고 있습니다. 개선된 농장은 식민지가 최대한 잘 먹도록 도와줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAgriculturalOptimization1_Dec</Label>
+    <String>농장은 더 쓸모 있는 다른 구조물에 쓸 수 있는 귀한 공간을 차지합니다. 단위 면적당 최대한 많은 식량을 생산할 수 있는 공급업체에 식량 공급 계약을 우선 배정해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAgriculturalOptimization2_Dec</Label>
+    <String>식량 공급업체들에게 표준화된 장비와 조립식 구조물을 쓰도록 요구하면 새 농장을 최대한 비용 효율적으로 지을 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAgriculturalOptimization3_Dec</Label>
+    <String>외계 행성에서 비료와 영양분을 만드는 건 특히 어려운 일이지만, 공급업체들에게 대신 하게 만들 수 있다면 행성 밖에서 비료를 수입하는 데 드는 비용을 크게 줄일 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIntensiveFarming_Name</Label>
+    <String>다수확 작물</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIntensiveFarming_Dec</Label>
+    <String>인구 수용량 대비 토지 비율을 극대화하려면(식민지 관리자들은 분명히 그래야 한다고 장담합니다) 최대한 효율적인 다수확 농장을 개발해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumFarmingFocus1_Dec</Label>
+    <String>토양에 직접 심은 지능형 비료 분산 필드는 작물의 건강과 성장 속도를 감시하고 최적의 속도로 영양분을 공급하여 작물 수확량을 크게 늘릴 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumFarmingFocus2_Dec</Label>
+    <String>공급업체들은 이미 농장 작업 상당 부분을 자동화했지만, 일회용 기계에서 적응형 다목적 장치로 바꾸면 초기 비용을 더욱 줄일 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumFarmingFocus3_Dec</Label>
+    <String>작물 선택을 가장 단순하고 노동력이 덜 드는 품종으로 제한하여, 공급업체들은 모든 농장의 운영 전가 비용을 줄일 수 있었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLosslessFarming_Dec</Label>
+    <String>비료를 다른 자본과 똑같이 철저하게 관리하기 시작하자 거의 완벽하게 효율적인 농장을 짓게 되었고, 모든 영양분이 분자 수준에서 하나하나 추적됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAgriculturalMastery1_Dec</Label>
+    <String>식량 공급업체들은 이제 개선의 여지가 전혀 남지 않았고, 농업 과학의 한계에 도달했으며, 작물이 화학이 허용하는 최대한의 식량을 만들어 내고 있다고 장담합니다. 우리에게는 새 공급업체를 찾을 때가 되었다는 소리로 들립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAgriculturalMastery2_Dec</Label>
+    <String>식량 공급업체들이 작물로 출산율을 높이게 만들어, 사업의 풍부한 식량을 풍부한 신규 노동자로 바꾸는 방법을 찾아냈습니다. 농업이 섹시할 수 없다고 누가 그랬나요?</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumFoodDistributionTech_Dec</Label>
+    <String>전용 식량 유통 구조물은 저장이나 운송 중에 식량이 상하는 일을 없애, 결국 행성 전체의 식량 생산량을 늘려 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoIrrigation_Dec</Label>
+    <String>관개 사업을 중앙 집중화하면 이 체계에 들인 상당한 투자를 더 잘 공유하고 효율적으로 쓸 수 있습니다. 그 결과 행성 전체의 식량 생산량이 늘어날 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBiomassResequencing_Dec</Label>
+    <String>바이오매스를 식품으로 직접 배열하는 일은 오래전부터 가능했지만, 그 결과물이 맛있었던 적은 없습니다. 하지만 비료 보충원으로는 행성 내 모든 농장의 효율을 높이는 데 아주 알맞습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoBiology_Dec</Label>
+    <String>노동자들이 외계 행성에서 살아남을 수 있도록 해야 합니다. 도덕적인 이유로, 사기 진작을 위해, 그리고 네, 물론 생산성을 위해서도요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBioReplication_Dec</Label>
+    <String>번식은 우리 사업의 성공에 너무나 중요해서 노동자들 손에만 맡겨 둘 수 없습니다. 마침내 이에 대해 손쓸 기술을 갖추었으니, 인구 증가 곡선이 극적으로 가팔라질 것으로 기대합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnvironmentalEngineering_Name</Label>
+    <String>자산 관리</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnvironmentalEngineering_Dec</Label>
+    <String>행성의 지형도 다른 자원처럼 관리할 수 있으며, 제대로 하면 시설이 더 원활하고 효율적으로 돌아갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumExtremeWorldColonization_Dec</Label>
+    <String>극한 행성이 주는 기회를 무시할 수는 없습니다. 짓고 성장할 빈 땅은 엄청나게 값지기 때문입니다. 그곳에 배치된 노동자들의 삶이 고달플지라도요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumColonizationFocus1_Dec</Label>
+    <String>개선된 부유식 및 잠수식 구조물은 해양 행성의 생산 잠재력을 높여, 우리 사업의 다른 어느 곳 못지않게 생산적으로 만들어 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumColonizationFocus2_Dec</Label>
+    <String>빙결 행성 건설 방식을 완성하기까지 몇 번의 반복과 손가락 몇 개를 잃어야 했습니다. 하지만 이제 완성했으니 그곳의 생산량이 크게 늘어날 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumColonizationFocus3_Dec</Label>
+    <String>최근 시장에 나온 수분 재활용 제품들 덕분에 불모 행성의 생산 능력이 크게 늘어날 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAtmosphericCleansing_Dec</Label>
+    <String>방사능 행성과 유독 행성은 우리 사업 활동에 어려움을 주지만, 넘지 못할 벽은 아닙니다. 그리고 이제는 도저히 무시할 수 없는 성장의 길을 열어 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBiospherePerfection1_Dec</Label>
+    <String>방사능 행성의 노동자와 관리자들은 더 이상 경력을 괴롭히던 무작위 돌연변이를 견딜 필요가 없습니다. 사기가 오르는 것은 물론이고, 모두의 생산성도 높아질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBiospherePerfection2_Dec</Label>
+    <String>모든 직원과 하청업체는 여전히 밖에 나가지 말 것을 강력히 권고받지만, 식민지 구조물 안에서라면 이제 유독 행성의 삶도 훨씬 쾌적하고 생산적입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTerraformingTech_Dec</Label>
+    <String>땅 자체를 더 생산적으로 만드는 것은 훌륭한 목표이며, 사업을 세우는 행성들의 척박한 지형 일부를 활용하기 시작할 수 있게 해 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHabitatImprovement_Dec</Label>
+    <String>자연 생태계는 예쁠지 몰라도 현대 사업 용도로는 한심할 만큼 쓸모없는 경우가 많습니다. 최신 테라포밍 장비가 이를 바로잡아 줄 것이고, 어떤 의미에서는 더 예쁘게 만들어 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSoilReclamation_Dec</Label>
+    <String>이제 자연이 스스로 할 수 있었던 것보다 훨씬 효율적으로 행성의 땅덩어리를 관리할 수 있습니다. 행성의 거의 모든 지형을 잠재적으로 활용할 수 있게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnvironmentalResequencing_Dec</Label>
+    <String>환경 재배열은 우리 기업의 모든 행성에서 사용 가능한 토지를 늘려, 비생산적인 식물 몇조 그루만 희생하고 생산 잠재력을 극적으로 높여 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEngineeringTech_Dec</Label>
+    <String>이 새로운 하이퍼드라이브 발명품은 그야말로 파괴적 기술의 정의 그 자체입니다. 이리디움 사람들은 이토록 무한한 잠재력을 지닌 것을 가져 본 적이 없습니다. 이토록 무한한 위험도요. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarTravel_Dec</Label>
+    <String>우주 함대에도 다른 모든 곳과 똑같은 모범 경영 방식을 적용해야 합니다. 사업을 성공시키려면 모든 우주 운항 체계에서 즉시 개선점을 찾아야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarSpecialization1_Dec</Label>
+    <String>하이퍼드라이브가 빨라지면 함선이 빨라지고, 결국 우리 사업이 확장할 수 있는 속도도 빨라집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarSpecialization3_Dec</Label>
+    <String>개선된 생명 유지 순환 체계는 귀중한 승무원의 안전을 보장할 뿐 아니라 함선의 사거리를 늘려, 잠재적 성장 기회의 목록을 넓혀 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIonDriveTech_Dec</Label>
+    <String>이온 드라이브는 하이퍼드라이브 비행 중 자기장으로 이온을 포집해 추가 반응 질량으로 씁니다. 함선이 크게 빨라지고, 목표 달성 지표도 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIonOptimization1_Dec</Label>
+    <String>자기장 외피를 조정하면 이온 드라이브의 이온 포집 기술이 개선되어, 더 많은 질량을 포집하고 결과적으로 속도가 높아질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIonOptimization2_Dec</Label>
+    <String>부서의 ROI를 높일 방법을 찾던 여러 엔진 관리자들이 새 이온 드라이브를 설치할 때 쓸 수 있는 비용 절감 방안을 여럿 찾아냈습니다. 이 방식을 최대한 빨리 함대 전체에 적용해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIonOptimization3_Dec</Label>
+    <String>최근 시장에 나온 새로운 필드 생성 코일을 쓰면 하이퍼드라이브의 질량 효율을 높일 수 있습니다. 함선에 수익을 내는 장비를 둘 공간이 늘어나니 추구할 가치가 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarpFieldTheory_Dec</Label>
+    <String>사내 R &amp; D가 하이퍼필드의 공간 왜곡 성질을 증폭하는 방법을 찾아내, 이른바 '워프 필드'를 개발했습니다. 이제 우리 함선은 그 어느 때보다 빠르고 생산적일 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarpFieldFocus1_Dec</Label>
+    <String>R &amp; D가 겹친 하이퍼필드의 다양한 배열을 실험한 끝에 이전 버전보다 조금 더 효과적인 새로운 워프 드라이브 구성을 찾아냈습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarpFieldFocus2_Dec</Label>
+    <String>예산 압박은 언제든 찾아올 수 있으며, 드라이브 체계가 비싸질수록 늘 비용 절감의 표적이 될 것입니다. R &amp; D에게 선제적으로 대응해, 필요해지기 전에 비용 절감 방안을 찾으라고 지시합시다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarpFieldFocus3_Dec</Label>
+    <String>R &amp; D가 기성품을 개조해 더 간결한 새로운 하이퍼필드 발생기를 만드는 방법을 찾아냈습니다. 이전의 더 무거운 모델과 같은 성능을 내므로, 모든 드라이브가 조금 가벼워질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHyperwarpWaves_Dec</Label>
+    <String>하이퍼워프 드라이브는 함선이 사실상 미리 압축된 공간을 지나가게 해, 전례 없는 속도로 이동하게 합니다. 이는 우리 사업의 모든 부문에 헤아릴 수 없는 우위를 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHyperwarpMastery1_Dec</Label>
+    <String>이제 우리 드라이브는 엄청나게 경제적으로 만들 수 있으며, 기술자들이 자기 일에 보이는 헌신은 회사 전체의 빛나는 본보기가 되고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHyperwarpMastery2_Dec</Label>
+    <String>가능하리라 생각한 이는 거의 없었지만, R &amp; D가 엔진을 더 소형화할 방법을 몇 가지 더 찾아냈습니다. 개선을 향한 우리의 끈질긴 추진력은 물리 법칙마저 비웃습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumStellarFoldingTech_Dec</Label>
+    <String>항성 접기 드라이브는 함선을 그 어느 때보다 빠르게 만들어, 이리디움 기업을 은하에서 가장 먼 시장까지 데려다줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHyperfieldProjection_Dec</Label>
+    <String>속도 증강 모듈을 쓰면 제대로 장비를 갖춘 함선 한 척이 함대 전체의 속도를 높일 수 있습니다. 이런 체계가 열어 주는 기회는 함대 관리자들에게 큰 도움이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGravityFieldManipulation_Dec</Label>
+    <String>중력자 연구에서 R &amp; D가 최근 이룬 돌파구 덕분에 대규모 인공 중력장을 만들 수 있어, 고위험 보안 작전에 투입된 함선의 기동성이 높아질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHyperfieldDisruption_Dec</Label>
+    <String>이제 함대 속도 증강 모듈에 하이퍼필드 기술을 쓸 수 있어 효과가 높아졌습니다. 또한 관련된 신제품으로 보안 위험이 되는 함선의 속도를 제한할 수도 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumStellarFieldProjection_Dec</Label>
+    <String>항성 필드 투사기를 쓰면 최고의 함선이 함대 안에서 함께 이동하는 다른 모든 함선의 속도를 높일 수 있습니다. 이 놀라운 기술은 함대 관리자들이 함대를 편성할 때 엄청난 유연성을 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarSurvey_Dec</Label>
+    <String>함선 관리자들이 함선을 효과적으로 운용하려면 올바른 정보가 필요하며, 그 시작은 주변에 무엇이 있는지 아는 것입니다. R &amp; D에게 더 나은 센서와 탐사 체계를 만들기 시작하라고 지시해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSensorOptimization1_Dec</Label>
+    <String>센서 체계의 처리 능력을 높이면 수신한 정보를 더 효과적으로 걸러 내어 전반적인 성능이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSensorOptimization2_Dec</Label>
+    <String>대기 중인 공급업체 네트워크를 활용해 일부 센서 부품 생산을 외주로 돌리면 비용을 절감할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSensorOptimization3_Dec</Label>
+    <String>이전 세대 센서는 쓸데없이 조잡해서 이리디움 사람들의 공식 인증을 달기엔 부끄러운 수준이었습니다. 최신 모델은 가장 최신의 가벼운 부품을 써서 무게 효율이 훨씬 뛰어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnergyFieldSensors_Dec</Label>
+    <String>하이퍼드라이브가 내뿜는 필드는 함선의 정상적인 광원뿔을 훨씬 넘어선 거리에서도 탐지됩니다. 그리고 시장에 나오는 최신 세대 센서는 그 필드를 예전보다 더 먼 거리에서 탐지할 수 있다고 약속합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnergyFieldFocus1_Dec</Label>
+    <String>센서 장비 주변에 새로운 모델의 차폐재를 설치하면 우리 엔진이 일으키는 간섭을 줄여, 센서가 조금 더 효과적으로 작동하게 할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnergyFieldFocus2_Dec</Label>
+    <String>센서실의 배치를 조정해 시장의 최신 세대 센서 체계에 맞게 표준화하면 새 센서 장비의 설치 비용을 크게 줄일 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnergyFieldFocus3_Dec</Label>
+    <String>필드 감지 배열을 고밀도 모델로 바꾸면 센서가 더 간결해질 것입니다. 아무리 중요해도 센서가 함선에서 가장 핵심적인 장비인 경우는 드물며, 여기서 줄인 무게는 다른 곳에서 요긴하게 쓰일 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSubspaceSensors_Dec</Label>
+    <String>R &amp; D가 최근 마케팅 부서가 '아공간'이라 부르고 싶어 하는 12차원 공간 영역을 통해 함선을 탐지하는 새로운 센서를 개발했습니다. 뭐라고 부르든, 차세대 센서는 매우 효과적일 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSensorMastery1_Dec</Label>
+    <String>우리 센서 체계는 이제 너무 복잡해서 가장 유능한 내부 감사관만이 생산 공정을 검토할 수 있습니다. 하지만 그들이 검토를 마쳤으니, 비용 절감 요소를 몇 가지 더 짜낼 수 있게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSensorMastery2_Dec</Label>
+    <String>팀 빌딩 행사 중에 한 센서 관리자가 센서 일부 부품은 엄밀히 말해 더 이상 이 우주에 존재할 필요가 없다고 지적했습니다. 그 부품을 다른 차원으로 옮기면 센서 배열 전체의 무게를 줄일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTargetingAssistTech_Dec</Label>
+    <String>고위험 보안 상황에서 개선된 전술 조준 체계와 적 센서를 교란하는 체계는 보안 부대에 중요한 경쟁 우위를 줄 것입니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTargetingSupport_Dec</Label>
+    <String>전술 센서 강화 및 회피 모듈이 이제 함대 전체를 지원할 수 있어, 함대 관리자들이 고위험 보안 상황을 관리할 때 중요한 안전성을 확보할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoArcheology_Dec</Label>
+    <String>선조 종족이라 알려진 외계 집단이 한때 이 우주를 고향으로 삼았습니다. 그들의 유물은 그들이 지녔던 놀라운 기술을 엿보게 해 주며, 그런 발견을 하나하나 수익화하려 하지 않는다면 우리 사업에 손해를 끼치는 셈입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPrecursorStudies_Dec</Label>
+    <String>선조 종족 유물에 대한 초기 연구로 연구 노력의 틀을 잡을 기본 지침이 드러났습니다. 앞으로의 모든 선조 종족 연구가 이 작업에서 큰 덕을 볼 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPrecursorRelicFocus1_Dec</Label>
+    <String>최고의 연구원들을 선조 종족 연구 부서로 옮겨, 그 부서의 생산성과 연구 속도를 높이고자 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPrecursorRelicFocus2_Dec</Label>
+    <String>직원들은 선조 종족이라는 개념에 무척 들떠 있으며, 그들의 문명과 시장이 어땠을지 온갖 추측을 쏟아 내고 있습니다. 조금만 노력하면 새 유물이 우리 문화에 미치는 영향을 더 키울 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPrecursorRelicFocus3_Dec</Label>
+    <String>선조 종족과 관련된 것은 무엇이든 시장에서 엄청난 수익을 내고 있으며, 금세 모방 디자인과 문양이 쏟아져 나옵니다. 제대로 된 제품 기획만 있으면 이를 더 충분히 수익화할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPrecursorExploitation_Dec</Label>
+    <String>선조 종족 연구 부서가 일하려면 독특하고 비싼 장비가 필요합니다. 하지만 그 장비만 있으면 곧 선조 종족 기술을 재현하기 시작할 수 있다고 예측합니다. 마케팅 부서는 벌써 군침을 흘리고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPrecursorEngineering_Dec</Label>
+    <String>선조 종족과 비슷한 기술을 만들려면 특수 장비와 영업 비밀을 지키기 위한 대폭 강화된 보안 조치가 필요할 것입니다. 하지만 이 장비에 대한 시장의 식욕을 생각하면 모든 비용을 들일 가치가 분명히 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPrecursorUnderstanding_Dec</Label>
+    <String>이제 우리는 선조 종족과 거의 맞먹는 수준으로 장비를 만들 수 있으며, 그들과 그들의 시장을 이해하는 데 그 어느 때보다 가까워졌습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupport_Name</Label>
+    <String>사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupport_Dec</Label>
+    <String>생명 유지 장치는 함선의 유효 사거리를 제한하는 요인입니다. 그리고 산업 보건 위원회의 엄격한 요건을 생각하면 아낄 수도 없는 부분입니다. 성장률을 지키려면 생명 유지 장치를 개선해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupportOptimization1_Name</Label>
+    <String>개선된 사거리</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupportOptimization1_Dec</Label>
+    <String>생명 유지 장치를 개선할 때 고려할 또 다른 요소는 함선 승무원 훈련에 드는 비용입니다. 생명 유지 장치를 개선하는 것은 윤리적일 뿐 아니라 우리의 투자를 지키는 일이기도 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupportOptimization2_Dec</Label>
+    <String>어떤 사업 분야든 낭비에는 변명의 여지가 없습니다. 생명 유지 장치처럼 꼭 필요한 것도 최대한 비용 효율적으로 만들어야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupportOptimization3_Dec</Label>
+    <String>생명 유지 장치의 무게를 줄이면 실제로 수익을 내는 장비를 둘 공간이 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSupportFieldGeneration_Name</Label>
+    <String>시장 확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSupportFieldGeneration_Dec</Label>
+    <String>최근 생명 유지 장치 설계/시공 계약을 따낸 업체가 필드로 승무원에게 영양분을 전달하는 역장 기반 생명 유지 장치를 제안했습니다. 이 혁신적인 해법은 함선의 사거리를 더욱 늘려 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSupportFieldFocus1_Dec</Label>
+    <String>영양 밀도를 더 높이고 공기를 주입해 승무원에게 전달되는 부피를 늘린 죽 덕분에 함선이 더 멀리 갈 수 있고, 그동안 겪던 지저분함 문제도 최소화할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSupportFieldFocus2_Dec</Label>
+    <String>떠다니는 영양 죽 덩어리 문제를 해결하는 것과 더불어, R &amp; D가 필드 기반 생명 유지 장치를 더 경제적으로 제작할 방법도 여럿 찾아냈습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSupportFieldFocus3_Dec</Label>
+    <String>물류 부서의 떠오르는 스타가 체구가 작은 승무원을 우선 채용하면 생명 유지 장치의 질량 요구량을 최소화할 수 있다고 지적했습니다. 우리 승무원들은 날마다 작아지고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPromethionSupportSystems_Dec</Label>
+    <String>프로메시온 지원 체계는 영양분과 산소를 생명체에 직접 주입하는 방식으로 기존 체계를 개선합니다. 작업장 사기가 다소 떨어지는 대가가 있지만 낭비가 극적으로 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupportMastery1_Dec</Label>
+    <String>작업장 사기를 유지하면서 생명 유지 장치 비용을 줄이는 건 까다로운 과제로 드러나고 있습니다. 영양분에 가벼운 각성제를 조금 섞으면 좀 도움이 된다는 걸 알아냈습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupportMastery2_Dec</Label>
+    <String>영양분 자체에 작은 프로메시온 필드 방사기를 심으면 무거운 고정 장비의 무게를 아낄 수 있습니다. 사용한 방사기는 배설물과 함께 회수해 세척 후 재사용하지만, 안내 책자에서는 그 부분을 대충 넘어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLosslessSupportSystems_Dec</Label>
+    <String>생명 유지 장치의 마지막 개선으로 장치가 거의 완벽하게 효율적이 되었고, 승무원들이 기뻐하게도 쓰기가 훨씬 덜 굴욕적이 되었습니다. 더 이상의 개선은 필요 없어 보이고, 가능하지도 않아 보입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSupportFieldMastery_Name</Label>
+    <String>장거리 수송대</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSupportFieldMastery_Dec</Label>
+    <String>표준화된 영양 블록 덕분에 생명 유지 부담을 함대의 다른 함선에 덜어 주거나, 제대로 장비를 갖춘 우주항에서 보충받을 수도 있어 함대 편성이 훨씬 유연해집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumExplorationExtention_Dec</Label>
+    <String>프로메시온 기술은 함대 지원함을, 그리고 스타베이스 지원 모듈을 더욱 유능하게 만들 것입니다. 이것이 주는 유연성은 아무리 강조해도 지나치지 않습니다. 함대 관리자들은 그 어느 때보다 쓸모 있는 함대를 꾸릴 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumOrbitalManufacturing_Dec</Label>
+    <String>궤도 환경은 건설 부서에 독특한 이점과 과제를 함께 안겨 줍니다. 거대한 구조물을 지을 수 있다는 가능성이 가장 큰 매력이지만, 거기까지 가려면 할 일이 많습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumOrbitalSpecialization1_Dec</Label>
+    <String>궤도 건설의 가장 큰 문제는 작업자에게 필요한 엄청난 훈련 요건입니다. 그 과정을 개선하거나 간소화하기 위해 할 수 있는 모든 일은 건설 속도를 높여 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumOrbitalSpecialization3_Dec</Label>
+    <String>궤도는 대부분의 일반인이 이해하는 것보다 훨씬 복잡하며, 그 특성에 맞게 물류 방식을 조정하기는 어려웠습니다. 하지만 해낸다면 함대 지원 능력이 크게 향상될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumOrbitalSpecialization2_Dec</Label>
+    <String>함선 선체에 장비를 더 많이 실을수록 더 많은 수익을 낼 수 있습니다. 보안 부대라면 수익 보호 장비를 더 많이 실을 수 있고요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumZeroGravityConstruction_Dec</Label>
+    <String>새로운 공개 입찰로 궤도 건설 규모를 키울 장비와 인력을 갖춘 하청업체들을 찾아내, 새로운 등급의 함선으로 가는 문을 열었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumZeroGravityOptimization1_Dec</Label>
+    <String>하청업체들에게 건조 중 대체 규격 자재 사용을 최소화하도록 요구하면 선체가 조금 더 튼튼해질 것이며, 고위험 보안 상황에서 쓸모가 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumZeroGravityOptimization3_Dec</Label>
+    <String>하청업체들에게 우주 작업장 계획을 개선하도록 강제하면 건조 전에 필요한 자재가 필요한 곳에 확실히 준비되어, 지연을 최소화하고 비용을 낮출 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumZeroGravityOptimization2_Dec</Label>
+    <String>하청업체들이 속이 빈 구조 부재 안에 3차 함선 체계를 심는 영리한 방법을 찾아내, 수익 창출이나 보호 장비에 쓸 공간을 확보했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLargeScaleConstruction_Dec</Label>
+    <String>여러 하청업체가 더 큰 함선을 지을 수 있다고 약속하며 나섰습니다. 이 사람들은 큰소리만 치고 결과는 못 내는 게 문제라서, 계약서에 강력한 이행 조항을 넣어야 할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumOrbitalConstructionFocus1_Dec</Label>
+    <String>선체가 압력을 받을 때 예측 가능한 방식으로 변형될 수 있다면 더 강인해지며, 선체에 충격 흡수 구역을 넣으려는 최근의 노력으로 선체가 훨씬 튼튼해질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumOrbitalConstructionFocus3_Dec</Label>
+    <String>새로운 종류의 건설 드론은 감독 없이도 장시간 작업할 수 있어, 훨씬 적은 인력으로 24시간 건설이 가능합니다. 시간과 비용을 모두 아낄 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumOrbitalConstructionFocus2_Dec</Label>
+    <String>내부 설계가 잘된 함선은 같은 크기의 다른 함선보다 더 많은 가용 공간을 제공할 수 있습니다. 함선의 유연성과 적재 능력을 높이기 위해 할 수 있는 모든 일은 결국 더 쓸모 있는 함선으로 이어집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMassiveScaleConstruction_Dec</Label>
+    <String>우리 함선은 이제 은하 역사상 가장 크며, 우리 시장 지배력의 강력한 상징입니다. 이 거대한 함선들을 함대에 거느린 이상, 이리디움의 사업이 이보다 안전했던 적은 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHullMastery2_Dec</Label>
+    <String>지금 같은 규모로 함선을 짓는 건 끔찍하게 비쌀 수 있습니다. 하지만 이 정도 규모라면 새로운 효율을 찾기 쉽고, 금세 상당한 절감으로 불어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHullMastery1_Dec</Label>
+    <String>주머니 차원에 관한 실험적 연구 덕분에, 필요하지만 거의 쓰지 않는 장비를 엄밀히 말해 존재하지 않는 곳에 보관할 수 있게 되어, 늘 존재해야 하는 장비를 둘 공간이 늘어났습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHullStrengthening_Dec</Label>
+    <String>함선 구조 안에 심은 강화 필드는 함선을 더 강인하게 만들어, 함선에 들인 상당한 투자를 보호합니다. 덤으로 승무원들도 더 안전해집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHullRepairSystems_Dec</Label>
+    <String>최신 버전의 강화 필드 기술로, 이제 시간이 허락하는 상황이라면 전투로 손상된 선체를 부분적으로 수리할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSelfHealingHulls_Dec</Label>
+    <String>눈에 보이지 않을 만큼 작은 자동 기계들로 이루어진 수리 체계는 전투 상황에서도 함선과 스타베이스를 수리할 수 있어, 보안 부서에 분명한 이점을 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCarrierTech_Dec</Label>
+    <String>보안 상황에서는 압도적인 무력이 손실을 줄이는 경우가 많습니다. 항모 기반 보안 전투기를 쓰면 고위험 위협에 수많은 무기를 집중해, 그들이 효과적으로 공격하지 못하도록 압도할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHighCapacityCarriers_Dec</Label>
+    <String>시장에 나오는 최신 세대 소형 전투기를 쓰는 고용량 항공모함은 보안 부대에 그 어느 때보다 큰 수익 보호 역량을 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarLogistics_Dec</Label>
+    <String>중간 관리자는 평판이 나쁘지만, 함대가 임무를 수행하는 데 필요한 연료, 탄약, 인력을 꾸준히 공급하는 힘든 일을 하는 것은 바로 그들입니다. 군수 능력의 향상은 기업 전체에 이득이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLogisticalOptimization1_Dec</Label>
+    <String>상대론적 여행은 기록 관리 체계에 큰 혼란을 일으켰지만, 이를 감당할 방법을 찾고 나니 모든 내부 운영 효율 지표가 크게 올랐습니다. 그 결과 함대 군수 지원이 개선될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLogisticalOptimization2_Dec</Label>
+    <String>소행성 채굴처럼 복잡한 작업은 품질 관리자들에게 말 그대로 노다지입니다. 복잡한 활동이 넘쳐나는 그곳은 효율 개선점을 찾기에 완벽한 장소입니다. 그들의 작업은 채굴 생산량 증가로 이어질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLogisticalOptimization3_Dec</Label>
+    <String>조선소 유지비는 이 정도 규모로 사업을 키우는 데서 가장 골치 아픈 부분 중 하나입니다. 유지비를 줄이면 순이익을 크게 높이는 데 도움이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumFleetLogisticsTech_Dec</Label>
+    <String>실망스럽게도 군수 운영이 처음 구상했던 만큼 확장성이 좋지 않다는 것을 알게 되었습니다. 내부 절차를 대대적으로 손보고 몇몇 인원을 내보내야 했지만, 이제 마침내 더 큰 함대를 지원할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDeepSpaceLogistics_Dec</Label>
+    <String>사업이 커질수록 군수 운영의 복잡성은 기하급수적으로 늘어납니다. 사업의 구석구석까지 물자를 넉넉히 대려면 신세대 보급 드론과 은폐된 보급 저장고가 필요할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGalacticLogistics_Dec</Label>
+    <String>우리는 그 어떤 기업도 따라올 수 없을 만큼 대규모 군수에 통달했으며, 필요한 곳에 필요한 때 물자를 전달하는 능력은 모든 경쟁사의 부러움을 삽니다. 정말 신나는 일이며, 모두가 크게 자부심을 가질 만합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarMining_Name</Label>
+    <String>자원 조달</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarMining_Dec</Label>
+    <String>자원 추출은 우리 사업의 토대입니다. 소행성 채굴의 속도와 효율을 높이려는 노력을 결코 멈춰서는 안 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHighEfficiencyMining_Dec</Label>
+    <String>채굴 작업을 끈질기게 검토한 결과 여러 돌파구가 생겨, 예전보다 더 많은 자원을 생산하는 개선된 고효율 광산을 갖추게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResourceExtraction_Dec</Label>
+    <String>지하 추출 드론을 쓰면 소행성을 안에서부터 쪼갤 수 있어, 자원 수집 속도가 극적으로 빨라집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLosslessMining_Dec</Label>
+    <String>소형화된 자원 추출 탐사정은 손실 없이 자원을 추출할 수 있게 해 줍니다. 게다가 이 새 드론은 가장 희귀한 자원을 스스로 찾아내 추출할 만큼 지능적입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarfareTech_Dec</Label>
+    <String>이리디움 기업은 지속적인 평화의 수익 잠재력을 알지만, 은하의 나머지도 그러리라고 가정할 수는 없습니다. 투자를 보호할 보안 부대를 꾸리기 시작해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWeaponsSystemsTech_Dec</Label>
+    <String>순수하게 방어적인 보안 부대라도 무기는 필요합니다. 무기 체계 개발을 시작했으니, 현재와 미래의 활용 가능성을 즉시 평가하기 시작해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeamWeapons_Dec</Label>
+    <String>위압감만 놓고 보면 빔 무기만큼 효과적인 무기는 드뭅니다. 억지 수단으로 이상적이며, 보안 부대에 결국 필요하다면 엄청난 파괴력도 지니고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeamWeaponOptimization1_Dec</Label>
+    <String>조달 관리자들이 새로운 종류의 초투명 집속 결정을 공급할 수 있는 업체를 찾아냈습니다. 빔 무기의 분해능과 피해 잠재력을 높이는 데 도움이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeamWeaponOptimization2_Dec</Label>
+    <String>이제 대량으로 구매하다 보니 빔 무기에 쓰이는 에너지 저장 및 전송 장비의 가격이 내려가기 시작했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeamWeaponOptimization3_Dec</Label>
+    <String>빔 무기의 질량 효율을 높이면 보안 부대가 더 많이 실을 수 있고, 수익을 내는 함선에도 몇 개 실어 어느 정도 보안 능력을 갖추게 할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMatterDisruption_Dec</Label>
+    <String>R &amp; D가 강한 핵력을 교란하는 입자를 찾아냈습니다. 이를 무기화하면 비할 데 없는 파괴력을 지닌 빔 무기가 탄생할 것입니다. 이것으로 무장한 우리 보안 부대는 그 어느 때보다 안전해질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHighEnergyFocus1_Dec</Label>
+    <String>이전 세대 집속 결정은 무기에 필요한 양의 에너지를 깨지지 않고 감당하지 못했습니다. 결정 성장 공정을 조정하면 더 강인한 결정과 그에 따른 더 강력한 무기를 얻을 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHighEnergyFocus2_Dec</Label>
+    <String>빔 무기에 쓰이는 장비 상당수가 과잉 규격으로, 쓸데없이 높은 공차로 비싸게 만들어지고 있었습니다. 조달 기준을 적절히 개정하여 모든 빔 무기의 생산 비용을 줄이고자 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHighEnergyFocus3_Dec</Label>
+    <String>빔 무기의 냉각 체계를 가장 필요한 곳으로 옮기면 이 무기의 악명 높은 과도한 배관을 줄일 수 있습니다. 이제 빔 무기는 그 어느 때보다 가벼워질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPlasmaProjection_Dec</Label>
+    <String>차세대 빔 무기를 시장에서 공모했고, 제안 요청서 경쟁에서 이긴 업체가 이전 체계보다 훨씬 큰 파괴력을 낼 수 있다는 새로운 형태의 평행 플라스마 무기를 제안했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeamWeaponMastery1_Dec</Label>
+    <String>공급업체가 플라스마 봉쇄 필드 발생기 제작 공정의 문제를 해결하는 데 시간이 좀 걸렸지만, 이제 해결했으니 비용 절감 효과가 우리에게 돌아올 것으로 기대합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeamWeaponMastery2_Dec</Label>
+    <String>최근의 질량 감소 노력 끝에, 하청업체들은 이제 에너지 밀도 면에서 이 우주가 허용하는 엄격한 한계에 다다랐다고 말합니다. 화이트보드 앞에서 아무리 브레인스토밍을 해도 이건 넘을 수 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnergyPhasing_Dec</Label>
+    <String>사내 경진 대회에 자극받은 R &amp; D의 한 팀이 페이저 입자라는 것을 합성해 냈습니다. 엄청나게 파괴적인 무기에 쓸 수 있습니다. 이것으로 우리 보안 부대는 정말 아주 안전해질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDoomRayTech_Dec</Label>
+    <String>안타깝게도 파멸 광선을 팔 시장은 거의 없습니다. 솔직히 누구에게 감히 팔겠습니까? 물질 분해 반응 속도를 대폭 높인 페이저 개량형인 파멸 광선은 가장 단단한 장갑에도 효과적일 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeamWeaponAugmentation_Dec</Label>
+    <String>빔 증강 체계는 외부 필드를 이용해 빔 무기의 에너지 저장 용량과 피해 출력을 높입니다. 이런 장치를 갖춘 보안 함대는 위협에 훨씬 잘 대처할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHighEnergyTransfer_Dec</Label>
+    <String>한 공급업체가 빔 무기의 실드 관통력을 크게 높이는 새 체계를 개발했습니다. 더 인상적인 건, 같은 체계를 변형하면 우리 실드가 경쟁사의 빔 공격을 부분적으로 흡수할 수 있다는 점입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHighEnergyMagnification_Dec</Label>
+    <String>최신 증강 체계로 우리 빔 무기는 실드를 완전히 무력화할 수 있습니다. 이제 우리 보안 부대에 심각한 위협이 될 경쟁사는 거의 없을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMissileWeapons_Dec</Label>
+    <String>미사일 체계는 보안 함대에 가장 경제적인 자기 방어 수단을 제공하여, 가장 매력적인 수익 보호 방법 중 하나가 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMissileOptimization1_Dec</Label>
+    <String>미사일 발사기를 더 빨리 쏘게 하는 건 단순하고, 거의 유치할 만큼 뻔한 발상입니다. 그래서 지금 관리자 열두 명쯤이 자기 공이라고 주장합니다. 실제로 구현하는 건 훨씬 어려웠지만, 원래 늘 그렇지 않나요?</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMissileOptimization2_Dec</Label>
+    <String>이미 뛰어난 미사일 체계의 비용 효율을 더 높이기 위해 할 수 있는 모든 일은 이사회에 보안 예산 배정을 설득하기 조금 더 쉽게 만들어 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMissileOptimization3_Dec</Label>
+    <String>미사일 무기 체계의 질량을 줄이는 데 연구 노력을 일부 쏟으면 보안 함선에 더 많이 실을 공간이 생겨 억지 잠재력이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHarpoonTech_Dec</Label>
+    <String>최신 자율 유도 억지 수단인 하푼 미사일은 속도, 사거리, 파괴력 면에서 이전 세대를 크게 능가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarheadFocus1_Dec</Label>
+    <String>가벼운 성형 작약 탄두는 더 적은 질량으로 같은 파괴력을 냅니다. 남는 공간에 추진제를 더 실을 수 있어 미사일이 훨씬 먼 거리를 날아갈 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarheadFocus2_Dec</Label>
+    <String>더 안정적인 새로운 폭약을 개발하려는 집중적인 노력은 훨씬 안전하고, 그 결과 더 싸게 만들 수 있는 무기로 이어질 것입니다. 작업장 사고는 재정을 엄청나게 갉아먹습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarheadFocus3_Dec</Label>
+    <String>성형 작약 탄두는 같은 피해 잠재력을 지닌 재래식 탄두보다 가볍습니다. 그만큼 줄인 무게로 보안 함선에 미사일 발사기나 기타 수익 보호 장비를 더 실을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPhotonicWarheads_Dec</Label>
+    <String>충돌 순간 고에너지 광자를 방출해 실드와 장갑을 모두 관통하는 새로운 체계가 시장에 나왔습니다. 광자 탄두라 불리는 이 체계는 자기 방어 기술의 최첨단입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPayloadMastery1_Dec</Label>
+    <String>공급업체에 압력을 넣어 노동자 임금을 낮추게 하면 미사일을 더 싸게 만들 수 있을 겁니다. 미사일을 만드는 회사는 거기 하나뿐이니, 노동자들이 다른 데로 갈 수 있는 것도 아니죠.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPayloadMastery2_Dec</Label>
+    <String>새로운 초경량 외피 덕분에 차세대 미사일 체계는 그 어느 때보다 가벼워질 것입니다. 이제 보기 좋은 다양한 색상으로도 나옵니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPhotonTorpedos_Dec</Label>
+    <String>사양서는 그럴듯합니다. 광대역 고해상도 광자 기반 관통 체계에 최신 차세대 반물질 탄두를 결합했다고요. 그게 다 무슨 뜻이든, 이 새 광자 미사일은 보안 부대의 억지 요구를 충족해 줄 것이라고 약속합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumNightmareTorpedoTech_Dec</Label>
+    <String>악몽 어뢰는 영리한 마케팅의 산물로, 이름이 어뢰 발명보다 몇 년이나 먼저 나왔습니다. 그래도 엄청난 잠재력을 지닌 끔찍한 무기입니다. 경고 문구만 봐도 꽤 무시무시합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMissileAugmentation_Dec</Label>
+    <String>R &amp; D가 기존 미사일 플랫폼을 보완해 추적 능력과 사거리를 높이는 새 체계를 개발했습니다. 보안 함대를 더 안전하게 만들 뿐 아니라, 새로운 액세서리 시장도 열어 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAdvancedMissileGuidance_Dec</Label>
+    <String>요격 방어 체계에 미사일을 잃는 것이 더 이상 방어 사업의 비용일 필요는 없습니다. 최신 미사일 지원 체계는 적의 요격 방어를 무력화하는 대응 장비 무력화 기능을 제공해 미사일 낭비를 줄이고 수익을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIntelligentWarheads_Dec</Label>
+    <String>최신 지능형 집속 탄두는 적의 요격 방어 체계를 노릴 수 있어, 뒤이은 일제 사격이 방해 없이 통과할 수 있게 합니다. 또한 R &amp; D가 미사일 지원 액세서리를 더 개선할 방법을 찾아내 정확도와 사거리가 늘어났습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticWeapons_Dec</Label>
+    <String>키네틱 무기는 강력한 전자석으로 발사체를 엄청난 속도로 가속하여, 보안 부대에 간단명료한 자기 방어 수단을 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticOptimization1_Dec</Label>
+    <String>더 작은 포신과 그에 맞는 더 작은 발사체를 쓰면, 같은 충전 코일로도 키네틱 무기의 포구 속도를 높일 수 있습니다. 체계의 피해량은 늘지 않지만 유효 사거리는 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticOptimization2_Dec</Label>
+    <String>새로운 전자기 코일 공급업체가 아주 좋은 가격에 제품을 제공하기 시작해, 모든 키네틱 무기의 가격이 내려갈 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticOptimization3_Dec</Label>
+    <String>기존 공급업체가 키네틱 무기의 축전기와 관련 충전 체계를 크게 가볍게 만드는 데 성공했습니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPulseCannonTech_Dec</Label>
+    <String>최근 학회에서 연구자들이 기존 키네틱 무기의 탄환을 입자 다발로 대체하는 연구를 공개했습니다. 펄스 캐논이라 불리며, R &amp; D는 이것이 이전 세대 무기보다 훨씬 강력할 것으로 봅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticAccelerationFocus1_Dec</Label>
+    <String>최신 초전도체 덕분에 발사체에 훨씬 빠르게 에너지를 전달할 수 있습니다. 전달되는 총에너지는 크게 늘지 않지만, 더 작은 질량을 더 빠르게 가속할 수 있어 유효 사거리가 길어집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticAccelerationFocus2_Dec</Label>
+    <String>이리디움 기업이 이제 엄청난 물량을 주문하다 보니, 공급업체들이 초전도체를 아주 좋은 가격에 제공할 수 있게 되었습니다. 키네틱 무기의 단가가 크게 줄어들 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticAccelerationFocus3_Dec</Label>
+    <String>시장에 나온 최신 초전도체는 냉각 요구 조건이 훨씬 덜 까다로워서, 키네틱 무기를 훨씬 가볍게 싣고 다닐 수 있게 해 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGravitonThrower_Dec</Label>
+    <String>R &amp; D가 중력자를 합성하는 방법을 찾아냈습니다. 이를 입자포에 쓰면 고위험 보안 위협의 선체에 막대한 피해를 줄 수 있습니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticMastery1_Dec</Label>
+    <String>자동화 확대로 인건비가 줄었을 뿐 아니라 키네틱 무기 체계의 고장률도 낮아졌습니다. 가격이 크게 내려갔고, 노동자들은 다들 아마 다른 곳에서 잘 자리 잡았을 거라고 들었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticMastery2_Dec</Label>
+    <String>우리 키네틱 무기는 이제 놀라울 만큼 질량 효율이 좋아서, 보안 부대가 더 많이 싣고 불과 몇 년 전보다 훨씬 큰 억지력을 투사할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumQuantumDrivers_Dec</Label>
+    <String>최신 무기는 충돌 시 이웃 차원에서 막대한 질량을 끌어오는 작은 입자를 발사할 수 있습니다. 엄청나게 파괴적이지만, 다른 차원의 질량을 쓰는 것의 법적 파장은 아직 검토 중입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSingularityDrivers_Dec</Label>
+    <String>특이점 드라이버는 키네틱 기술의 정점으로, 이리디움의 성장 잠재력을 감히 위협하는 고위험 보안 위협의 함선을 초토화할 수 있는 미세 특이점입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticAugmentation_Dec</Label>
+    <String>관성 감쇠 체계를 쓰면 이 우주가 허용해야 할 속도보다 훨씬 빠르게 발사체를 쏠 수 있습니다. 이런 체계를 갖춘 보안 함대는 모든 키네틱 무기의 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMassManipulation_Dec</Label>
+    <String>관성 감쇠 필드를 발사체 안에 들어갈 만큼 소형화하면 고밀도 외피를 만들어 장갑 관통력을 높일 수 있습니다. 키네틱 증강 체계도 다시 한번 조금씩 개선되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInertialMagnification_Dec</Label>
+    <String>이제 우리 발사체는 적 장갑판을 직접 공격해 충돌 시 부숴 버릴 수 있습니다. 또한 최신 버전의 함대 관성 변형 체계는 이전 모델보다 더 빠른 위협 무력화 능력을 약속합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionTech_Name</Label>
+    <String>인수</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionTech_ShortDec</Label>
+    <String>군사 효율이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionTech_Dec</Label>
+    <String>우리 사업은 성장해야 합니다. 은하가 성장할 빈 행성을 내주지 않는다면, 다른 당사자에게서 인수해야 할지도 모릅니다. 지금 그 도구와 기법을 개발해 두는 것은 신중함 이상의 일입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization1_Name</Label>
+    <String>무기 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization1_ShortDec</Label>
+    <String>무기 체계의 품질이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization1_Dec</Label>
+    <String>사내 R &amp; D 자원을 무기 체계 효과 개선에 투입하면, 보안 부대가 무기를 써야 할 때 두 번 쓸 필요가 없게 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization2_Name</Label>
+    <String>방어 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization2_ShortDec</Label>
+    <String>방어 체계의 품질이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization2_Dec</Label>
+    <String>보안 함대를 보호하는 방어 기술 개선에 집중하면, 보안 작전이나 인수 작전 중에 그 귀중한 자산이 낭비되지 않을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization3_Name</Label>
+    <String>함선 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization3_ShortDec</Label>
+    <String>함선의 내구도가 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization3_Dec</Label>
+    <String>보안 함대가 쓰는 함선을 더 튼튼하게 만들면 고위험 보안 작전이나 인수 작전에서 효과와 지구력이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMilitarizationTech_Dec</Label>
+    <String>군사 장비의 좋은 점은 모든 게 비싸다는 것입니다. 지상 및 궤도 구조물을 군사화하면 상당한 경제적 파급 효과가 기대됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPlanetaryInvasion_Dec</Label>
+    <String>보안 부대가 행성을 인수하려면 행성 착륙선이 필요합니다. 언제나 어려운 결정이지만, 성장이 제약된 환경에서는 다른 선택지가 없을 수도 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInvasionOptimization1_Dec</Label>
+    <String>행성 폭격은 고위험 인수 작전에서 보안 부대의 위험을 낮추는 분명히 효과적인 방법입니다. 하지만 기반 시설에 줄 수 있는 피해를 생각하면 가볍게 결정해서는 안 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInvasionOptimization2_Dec</Label>
+    <String>정보전은 인수 작전 중 적대적인 상대방이 보안 부대에 맞서 방어하는 능력을 떨어뜨릴 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInvasionOptimization3_Dec</Label>
+    <String>바이러스성 인수 강화 배치는 인수 작전 중 보안 부대에 맞서려는 적대적인 상대방을 심각하게 약화시킬 것입니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumStallerMarines_Dec</Label>
+    <String>적대적 인수를 포함한 지상 보안 상황에 대해 보안 부대에 강화된 훈련을 제공하면 효과를 크게 높일 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGravitationalFocus1_Dec</Label>
+    <String>강력한 중력장은 적대적인 상대방의 발밑에 홍수는 물론 지각 활동까지 일으켜, 우리의 인수 절차를 방해하는 능력을 떨어뜨릴 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGravitationalFocus2_Dec</Label>
+    <String>강력한 중력자 광선으로 대규모 화산 활동을 일으키는 것은, 적대적인 상대방을 아예 판에서 치워 버리지는 못하더라도 사기를 꺾는 데는 확실히 효과적인 방법입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDroneSoldiers_Dec</Label>
+    <String>드론은 기존의 이전 세대 병사보다 보안 잠재력이 훨씬 커서, 지상 보안 작전을 한층 더 효과적으로 만들어 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDefenseSystemTech_Dec</Label>
+    <String>수익을 내는 함선이든 보안 함선이든, 우리 함선은 보호 없이 두기에 너무 귀합니다. 이 은하가 품은 미지의 위험을 생각하면 최대한 빨리 어떤 형태로든 방어 기술을 갖춰야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDefensiveSpecialization1_Dec</Label>
+    <String>굴절장 체계에 쓰이는 방사기는 완전히 새로운 기술이라 만드는 데 매우 비쌌습니다. 시장에 나온 새 버전은 비용을 어느 정도 낮춘 것으로 보입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDefensiveSpecialization2_Dec</Label>
+    <String>요격 방어 체계의 급탄 장치를 만드는 공급업체가 처리량이 더 높은 새 버전을 납품했습니다. 발사 속도가 높아져 요격 방어가 약간 더 효과적이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDefensiveSpecialization3_Dec</Label>
+    <String>장갑은 워낙 단순한 체계라, 계약서에 어떤 장려책을 넣어도 개선하기가 좀 어렵습니다. 공급업체들이 해낸 최선은 장착 부품에서 무게를 좀 덜어 낸 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldSystems_Dec</Label>
+    <String>제품 설명서에 따르면, 굴절장 배열의 밀도를 높이고 배치를 바꾸면 훨씬 강한 보호를 제공하는 신세대 '실드' 체계가 된다고 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldOptimization1_Dec</Label>
+    <String>출력이 더 높은 새 버전의 필드 방사기는 추가 비용 없이 실드를 조금 더 효과적으로 만들어 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldOptimization2_Dec</Label>
+    <String>실드는 꽤 비싸서, 적어도 몇몇 스프레드시트는 차라리 함선 손실률이 높아지는 걸 감수하자고 제안했습니다. 실드 비용을 줄이면 그런 주장을 잠재울 수 있습니다. 보안 부서의 사기도 지킬 수 있고요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldOptimization3_Dec</Label>
+    <String>공급업체들이 실드 체계의 필드 방사기 질량을 줄이는 방법을 찾아냈습니다. 그만큼 방사기를 더 달거나 다른 수익 보호/창출 장비를 둘 공간이 생깁니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBarrierFieldGeneration_Dec</Label>
+    <String>방벽장은 날아오는 공격 에너지의 일부를 흡수해, 그 공격을 막아 낼 실드 자체를 충전할 수 있습니다. 에너지 대차대조표 관점에서만 봐도 엄청나게 매력적인 전망입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBarrierSystemFocus1_Dec</Label>
+    <String>새 실드 공급업체가 방벽장을 조금 더 강하게 만들기 위해 더 새롭고 튼튼한 에너지 흡수기 모델을 설치하기 시작하라고 권했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBarrierSystemFocus2_Dec</Label>
+    <String>새 공급업체가 실드 발생기를 예전보다 낮은 비용으로 납품할 수 있다고 약속합니다. 어떻게 만드는지 너무 캐묻지 않는다는 조건으로요. 문제없다고 했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBarrierSystemFocus3_Dec</Label>
+    <String>알고 보니 이전 하청업체가 나중에 손쉽게 줄여서 성과 목표를 달성하려고 실드 발생기를 일부러 비효율적으로 설계했던 모양입니다. 이 오류를 바로잡아 모든 실드 체계의 질량이 줄었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumForceFieldTech_Dec</Label>
+    <String>시장에 나온 최신 세대 실드는 적대적인 에너지가 날아오는 특정 방향으로 막대한 에너지를 집중할 수 있다고 약속합니다. 이런 기술 뒤라면 보안 부대가 훨씬 안전하고 효과적일 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldMastery1_Dec</Label>
+    <String>공급업체는 언제든 더 싼 업체에게 밀릴 수 있습니다. 자살적으로 낮은 입찰가를 써낼 업체는 늘 있으니까요. 다만 실드에 그런 짓을 한다는 소문이 나지 않길 바랍니다. 직원들은 우리가 실드에 돈을 많이 쓴다고 믿고 싶어 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldMastery2_Dec</Label>
+    <String>더 가벼운 실드 방사기 개발을 장려하기 위한 최신 성과 목표가 마침내 달성되어, 공급업체가 충전 체계의 무게를 조금 더 덜어 냈습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInvulnerabilityTech_Dec</Label>
+    <String>엄청나게 강력하긴 하지만, '무적'은 무엇보다 마케팅 용어에 가깝습니다. 하지만 좋은 용어라서 그대로 쓰기로 했습니다. 이 실드가 실제로 얼마나 무적이든, 모두가 무적이라고 믿으면 보안 부대에 도움이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldSupportSystems_Dec</Label>
+    <String>새로운 형태의 실드 액세서리로 함선이 함대 내 다른 함선의 실드 체계를 지원할 수 있습니다. 함대 전체의 생존성을 높일 뿐 아니라, 공급업체 시장이 경쟁할 새로운 제품군도 만들어 냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldAugmentation_Dec</Label>
+    <String>공급업체들이 독점 방벽장 기술을 역설계하는 새 방법을 찾아내 실드 증강 체계 개선에 활용해, 그 어느 때보다 강하게 만들었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnergyFieldManipulation_Dec</Label>
+    <String>시장에 나온 최신 실드 액세서리는 적의 실드를 방해해 크게 약화시킬 수 있습니다. 또한 표준 실드 증강 체계도 다시 한번 개선되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPointDefenses_Dec</Label>
+    <String>요격 방어 체계는 미사일 기반 위협으로부터 보안 부대를 지키는 훌륭한 수단입니다. 다른 위협에는 별로지만, 시장이 곧 해법을 내놓으리라 낙관합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPointDefenseOptimization1_Dec</Label>
+    <String>요격 방어 사격 제어 장치의 최근 펌웨어 업데이트로 정확도가 다소 높아져, 전반적인 방어 능력이 강해졌습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPointDefenseOptimization2_Dec</Label>
+    <String>요격 방어 공급업체가 더 싼 하위 부품 공급원으로 바꾸면서 절감액 일부를 우리에게 넘겨줄 수 있게 되었습니다. 물론 전부는 아니지만, 그건 그들의 권리죠.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPointDefenseOptimization3_Dec</Label>
+    <String>요격 방어 체계가 쓰는 탄약은 섬세하지 않은데, 초기 모델에서는 과잉 포장되어 있었습니다. 더 얇고 간결한 탄약 보관 모듈을 쓰면 체계 전체의 무게가 줄어들 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCounterMeasures_Dec</Label>
+    <String>최근 무역 박람회에서 조달 관리자들이 날아오는 미사일 공격을 혼란시킨다는 전자 대응 장비를 소개하는 부스를 방문했습니다. 가격만 정리되면 함대에 배치할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCounterMeasureFocus1_Dec</Label>
+    <String>간단한 펌웨어 패치만으로 전자전 장비가 적 미사일을 더 잘 혼란시키게 할 수 있습니다. 자동 업데이트 덕분에 미사일 업계가 발전하더라도 이 우위는 사라지지 않을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCounterMeasureFocus2_Dec</Label>
+    <String>이제 우리가 전자전 장비 공급업체의 최대이자 사실상 유일한 고객이니, 그 지위를 활용해 더 좋은 가격을 받아 낼 수 있습니다. 조용히 말하자면, 시장의 비효율은 우리에게 유리하게 돌아갈 때 정말 좋습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCounterMeasureFocus3_Dec</Label>
+    <String>전자전 장비의 최신 업데이트는 일부 장비를 하나의 모듈로 통합해 전체 체계의 무게를 크게 줄였습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDroneSentrySystems_Dec</Label>
+    <String>최신 모델의 요격 방어 체계는 드론 플랫폼을 이용해 보안 함선 주변의 보호 범위를 넓힙니다. 브랜드 이미지를 위해 많은 드론에 귀여운 이름도 붙였습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDroneSystemMastery1_Dec</Label>
+    <String>드론 공급업체가 커다란 도장이 달린 컨베이어 벨트처럼 생긴 새로운 생산 기법을 찾아내, 예전보다 훨씬 낮은 비용으로 드론을 찍어 낼 수 있게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDroneSystemMastery2_Dec</Label>
+    <String>최신 버전의 요격 방어 드론은 정육면체에 더 가까운 모양이라 훨씬 쌓기 쉬워서, 각종 드론 보관 및 발진 체계의 무게를 줄여 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArreonMissileDefenseTech_Dec</Label>
+    <String>에레온 드론의 안내 책자는 정말 대단하게 들립니다. 나노 드론. 스마트 레일건. 적응형 전자전 장비. 고해상도 채프. 이렇게 멋진 수식어가 붙은 거라면 좋은 물건이 분명합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPointDefenseSupportSystem_Dec</Label>
+    <String>요격 방어의 장거리 추적 능력을 높이는 센서 모듈로 함선 한 척이 보안 함대 전체의 요격 방어 능력을 높일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPointDefenseAugmentation_Dec</Label>
+    <String>최신 요격 방어 액세서리 모듈에는 함대 전체의 대응 장비 효과를 높이는 개선된 미사일 교란기가 추가되어, 보안 부대에 꼭 필요했던 보안층을 하나 더해 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPointDefenseManipulation_Dec</Label>
+    <String>함대 전체를 아우르는 드론 체계가 방어 경계를 한층 더 넓혀 줍니다. 또한 최신 요격 방어 교란기 덕분에 우리 미사일 공격이 고위험 위협의 요격 방어를 더 쉽게 뚫을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorSystems_Dec</Label>
+    <String>장갑에는 묘하게 매력적인 복고풍 느낌이 있어서, 시장에는 장식용 리벳 같은 걸 단 브랜드가 넘쳐납니다. 그래도 이 시대에도 장갑은 의외로 효과적이니, 보안 부대의 요구에 맞는다면 써 봅시다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorOptimization1_Dec</Label>
+    <String>새로운 제작 공정을 갖춘 공급업체가 더 조밀하고 질긴 장갑판을 납품할 수 있다고 약속합니다. 보안 함선이 고위험 보안 위협을 막아 내는 능력이 조금 더 좋아질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorOptimization2_Dec</Label>
+    <String>새 공급업체가 장갑판을 더 낮은 가격에 공급할 수 있다고 약속합니다. 알고 보니 이전 업체는 노동자들을 위한 불필요한 보건 &amp; 안전 절차에 돈을 너무 많이 쓰고 있었던 모양입니다. 그게 소비자에게 전가되다니 안타까운 일이죠.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorOptimization3_Dec</Label>
+    <String>알고 보니 그 장식용 리벳과 기타 장식이 안 그래도 육중한 장갑 체계에 쓸데없는 무게를 더하고 있었습니다. 꼭 필요한 것만 남기고 걷어 내면 싣고 다닐 짐이 가벼워질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDurantiumCompositeTech_Dec</Label>
+    <String>듀란티움은 고분자 업계의 한 컨소시엄이 개발했습니다. 여러 물질로 된 복합재인 듀란티움은 기존 장갑판을 훨씬 뛰어넘는 엄청난 피해 흡수 능력을 지녔습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorFocus1_Dec</Label>
+    <String>듀란티움 복합재에는 수명이 다할 무렵의 일반적인 압력에도 완전히 두 동강 나 버리는 특이한 문제가 있습니다. 새로운 애프터마켓 적층 공정이 이를 해결해 함선을 조금 더 튼튼하게 만들어 준다고 약속합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorFocus2_Dec</Label>
+    <String>보안 함선을 계속 운용하는 것은 우리 사업에 큰 가치가 있으며, 그래서 기꺼이 장갑을 두릅니다. 하지만 더 싸게 할 수 있다면, 뭐, 아마 조금 더 기꺼이 두르겠죠.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorFocus3_Dec</Label>
+    <String>최신 버전의 듀란티움은 층 구성이 약간 달라서, 파괴 회피 능력은 그대로 두고 더 가벼운 제품이 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKanviumLaminateTech_Dec</Label>
+    <String>칸비움이라는 신제품은 충격을 받으면 부분적으로 유체화되어 들어오는 힘을 분산시키는 적층 장갑 제품이라고 주장합니다. 마케팅 헛소리든 아니든, 빠르게 움직이는 것을 막는 데는 확실히 더 효과적으로 보입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorMastery1_Dec</Label>
+    <String>함선 설계 과정 초기에 장갑 요구 사항을 고려하면, 제품 관리자들이 훨씬 적은 장갑으로도 똑같이 튼튼한 함선을 설계할 수 있습니다. 장갑 공급업체들에겐 안됐지만, 그게 사업이죠.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorMastery2_Dec</Label>
+    <String>장갑 공급업체를 설계 과정에 참여시키면 겹침을 최소화하고 장갑 배치 효율을 극대화할 방법을 찾는 데 도움이 되어 전체 장갑 질량이 줄어들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumZeroPointArmorTech_Dec</Label>
+    <String>영점 장갑 제조사는 이 장갑이 양자 진공의 영점 에너지를 끌어다 날아오는 에너지에 맞선다고 설명합니다. 그게 사실인지 확인할 방법은 없지만, 확실히 훨씬 튼튼해 보입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorSupportSystems_Dec</Label>
+    <String>새로운 종류의 장갑 액세서리가 시장에 나왔습니다. 장거리 경화 필드를 이용해 함선 한 척이 함대의 모든 장갑을 상당히 튼튼하게 만들 수 있습니다. 함대 관리자들이 이 소식에 몹시 기뻐한다고 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorEnhancement_Dec</Label>
+    <String>일종의 '극' 장치, 아니면 그냥 마케팅 문구 덕분에 함대용 장갑 액세서리가 한층 더 효과적이 되었습니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIntegrityFieldProjection_Dec</Label>
+    <String>최신 모델의 장갑 액세서리는 함대 내 피격된 장갑에 소재 유체화와 형태 복원을 일으킬 수 있습니다. 제조사는 이걸 단 함선 한 척이면 함대를 거의 무적으로 만들 수 있다고 약속합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEconomicsTech_Name</Label>
+    <String>경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEconomicsTech_Dec</Label>
+    <String>이 은하에 다른 지성체가 존재한다는 것은 우리 사업이 마주한 가장 중요한 시장 성장 기회입니다. 잠재 고객들과 더 잘 소통하기 위해 할 수 있는 모든 일을 해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTranslatorTech_Dec</Label>
+    <String>수신한 외계 언어 단편을 분석하는 크라우드소싱 작업으로 그들의 언어를 완전히 이해하게 되었습니다. 이 작업과 함께 개발된 만능 번역기로 미래의 고객들과 소통할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticSpecialization1_Dec</Label>
+    <String>어떤 것인지 파악했으니, 이제 외교관들이 여러 종족이 좋게 반응하는 손짓과 목구멍 소리 버릇을 활용할 수 있을 것입니다.  </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarGovernance_Dec</Label>
+    <String>말 그대로 별들에 걸친 사업을 어떻게 관리할지는 흥미로운 과제입니다. 조직도에 계층을 더 늘리면 심각한 비효율이 생길 수 있습니다. 하지만 사업 규모를 생각하면 다른 선택지가 있을까요?</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalSpecialization1_Dec</Label>
+    <String>지역 관리자에게 더 많은 권한을 주면 기업 전체의 결속력은 약해질 수 있지만, 지역 관리자만이 내릴 수 있는 현명한 결정이 지역 경제를 끌어올려 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalSpecialization2_Dec</Label>
+    <String>직무 만족도를 높이는 정책은 우리가 쌓으려는 기업 이미지에 분명히 도움이 될 것입니다. 내부 지지율이 오를 뿐 아니라, 이 이미지는 외교 노력에도 큰 힘이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalSpecialization3_Dec</Label>
+    <String>통치에서 중도적인 접근을 택하는 것은 부끄러운 일이 아닙니다. 우리 앞에 놓인 시장의 다양성을 생각하면, 모든 사람에게 모든 것이 되려 노력함으로써 막대한 이익을 얻을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGalacticGovernance_Dec</Label>
+    <String>기업의 전체 방향을 정하는 데 노동자들의 발언권을 늘리는 것은 참신한 발상입니다. 하지만 기대되는 노동자 만족도 상승과 생산성 향상을 생각하면 감수할 만한 위험입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalFocus1_Dec</Label>
+    <String>산업 역량 강화에 집중한다는 것은 더 많은 동기 부여 세미나, 생산성 표창, 그리고 엄격한 내부 품질 관리를 뜻합니다. 생산성이 이리디움 기업의 생활 신조가 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalFocus2_Dec</Label>
+    <String>무역 수익 극대화에 기반한 경영 철학은 손익에 미치는 분명한 영향을 생각하면 아마 우리 국민에게 가장 잘 맞을 것입니다. 우리의 '공격적인' 시장 조사 활동도 이 접근법의 덕을 볼 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalFocus3_Dec</Label>
+    <String>R &amp; D에 전념한다는 것은 사내 경진 대회, 내부의 빠른 승진, 그리고 첨단 제품을 지닌 하청업체의 신속한 인수를 뜻합니다. 우리는 업계의 선두 주자로 알려질 것입니다. 모든 업계에서요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarDemocracyTech_Dec</Label>
+    <String>우리사주 제도는 노동자들이 이익을 나눌 뿐 아니라 조직 경영에 직접 목소리를 낼 수 있게 해 줍니다. 지지율과 생산성이 엄청나게 오를 것으로 예상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalMastery1_Dec</Label>
+    <String>이리디움 기업 전체와 공급업체 네트워크를 전시 체제로 돌리는 것은 가볍게 할 일이 아닙니다. 하지만 공격적인 인수가 성장으로 가는 유일하게 실현 가능한 길이라면 다른 선택지가 없을 수도 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalMastery2_Dec</Label>
+    <String>열린 시장이 있고 성장 전망이 닫힌 사고에 가로막히지 않는 환경이라면, 평화로운 경영 철학이 우리 기업 이미지를 최대한 널리 존경받게 해 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumStarFederationTech_Dec</Label>
+    <String>수십 년에 걸친 내부 절차의 끊임없는 개선 끝에 기업 지배 구조의 정점인 이것에 이르렀습니다. 다른 모든 조직 모델은 우리 것에 비하면 초라할 뿐입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomacyTech_Name</Label>
+    <String>계약</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomacyTech_Dec</Label>
+    <String>이웃과 공식 조약을 맺으면 국경과 시장이 우리에게 계속 열려 있어, 고통 없는 성장으로 가는 길이 순탄해질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticOptimization1_Name</Label>
+    <String>경제 계약</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticOptimization1_Dec</Label>
+    <String>경제 조약은 성장을 옥죄는 관세와 수입 금지를 없애 줄 것입니다. 양측 모두에 이로워야 하지만, 그게 불가능하다면 최소한 우리에게는 이롭도록 하겠습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticOptimization2_Name</Label>
+    <String>문화 계약</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticOptimization2_Dec</Label>
+    <String>문화 조약은 이웃에 대한 영향력을 높여 줄 것입니다. 상인들과 기타 기업 대사들이 시장에 대한 무제한 접근에 헌신하는 문명의 빛을 그들에게 보여 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticOptimization3_Name</Label>
+    <String>연구 계약</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticOptimization3_Dec</Label>
+    <String>이웃과의 정보 공유 협정은 사내 R &amp; D 부서에 큰 도움이 될 수 있으며, 양측 모두 연구를 가속할 수 있게 해 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarAlliances_Name</Label>
+    <String>성간 협력</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarAlliances_Dec</Label>
+    <String>공식 동맹은 흥미로운 발상입니다. 우리의 운명을 외계 기업의 운명에 묶는 것은 유난히 위험한 결정 같습니다. 하지만 고위험 보안 위협으로 가득한 은하에서 친구와의 관계를 굳히는 데는 가치가 있을지도 모릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAllianceFocus1_Name</Label>
+    <String>군사 협력</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAllianceFocus1_Dec</Label>
+    <String>공식 군사 동맹은 위기 때 보안 부대에 귀중한 추가 지원을 제공할 것입니다. 하지만 우리 사업에 별 이득이 없는 분쟁에 휘말릴 위험도 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAllianceFocus2_Name</Label>
+    <String>기술 협력</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAllianceFocus2_Dec</Label>
+    <String>동맹과의 정보 공유 사업 범위를 넓히면 양측 모두 연구에서 극적인 성과를 거둘 것입니다. 경쟁 우위를 내주지만 않는다면 그 이점은 분명합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAllianceFocus3_Name</Label>
+    <String>문화 협력</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAllianceFocus3_Dec</Label>
+    <String>동맹과의 국경을 넘나드는 사람과 사상의 자유로운 이동은 그들의 시장이 우리에게 계속 열려 있게 하고, 그들의 생각에 영향을 미칠 엄청난 기회를 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEminenceTech_Name</Label>
+    <String>탁월함</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEminenceTech_Dec</Label>
+    <String>거래의 기술에 대한 우리의 통달은 워낙 존경받아서, 이제 많은 당사자가 자기 문제를 해결해 달라고 우리를 찾아옵니다. 이제 우리 목소리에는 무게가 실리고, 우리 사업은 그 덕을 봅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMajestyTech_Name</Label>
+    <String>우월성</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMajestyTech_Dec</Label>
+    <String>이리디움의 시장 기반 생활 방식이 우월하다는 것은 너무나 명백해서, 이제 많은 문화권이 먼저 다가와 극도로 후한 조건으로 자신들의 자산을 인수해 달라고 애원합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumUnitedPlanetsLobbyist_Dec</Label>
+    <String>행성 연합 회의는 놀라울 만큼 조잡하며, 협상의 미묘함을 거의 이해하지 못하는 존재들로 가득합니다. 우리 외교관들은 그들의 단순함을 엄청나게 쉽게 이용합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumUnitedPlanetsClout_Dec</Label>
+    <String>동맹들이 행성 연합 안건에서 우리와 같은 표를 던지도록 설득하는 건 어렵지 않았습니다. 우리 장기 성장 계획이 서로에게 이롭다는 건 그들에게도 명백하니까요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingTech_Name</Label>
+    <String>마케팅</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingTech_ShortDec</Label>
+    <String>이리디움 상점을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingTech_Dec</Label>
+    <String>우리 매장과 시장은 단순히 이익을 내는 곳 이상입니다. 물론 이익도 확실히 냅니다만. 이곳은 회사의 얼굴이자 우리가 누구인지를 가장 진실하게 보여 주는 곳이며, 시장에서 영향력을 넓히는 데 도움이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingSpecialization1_Name</Label>
+    <String>브랜드 인지도</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingSpecialization1_ShortDec</Label>
+    <String>상점 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingSpecialization1_Dec</Label>
+    <String>제품 품질에 초점을 맞춘 마케팅은 브랜드 수용도를 높여 잠재 고객층이 계속 늘어나게 해 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingSpecialization2_Name</Label>
+    <String>브랜드 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingSpecialization2_ShortDec</Label>
+    <String>상점 수익이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingSpecialization2_Dec</Label>
+    <String>제대로 된 마케팅 공세만 있으면 소비자들이 이리디움 제품을 최고 품질로, 그리고 곧 매기기 시작할 프리미엄 가격을 치를 만한 가치가 있는 것으로 믿게 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumStellarEmigration_Dec</Label>
+    <String>이리디움 시장의 이점은 누가 봐도 분명하며, 우리 상인들은 가는 곳마다 존경받습니다. 이주 절차를 더 쉽게 만들면 이리디움의 영향력이 은하 전역에 더 빨리 퍼질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCulturalAssimilation_Dec</Label>
+    <String>우리 문화에 새로 들어온 이들은 공공 서비스와 시설에 대해 시대착오적인 기대를 고집하는 경우가 많습니다. 그들을 이리디움 생활 방식에 빠르게 동화시키면 이 전환을 수월하게 하고 우리 문화의 영향력을 높일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCulturalDomination_Dec</Label>
+    <String>열린 사상의 시장에서 단련된 문화가 우월하리라는 건 전적으로 예측 가능한 일이었습니다. 이제 은하 곳곳의 지성체는 우리 생활 방식의 이점을 인정하는 것 말고는 선택의 여지가 거의 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCulturalAffinity_Dec</Label>
+    <String>성장은 결코 멈출 수 없으며, 현실과 현실 사이의 경계도 이 단순한 사실 앞에서는 아무것도 아닙니다. 제품 관리자들은 이미 말 그대로 새로운 차원의 제품을 위한 계획을 짜고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoCommerce_Name</Label>
+    <String>고객 관계</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoCommerce_Dec</Label>
+    <String>이리디움 기업과 공급업체 네트워크, 그리고 모든 고객이 새로 열리는 경제를 활용할 수 있도록, 전용 특화 무역 시설을 지어야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCommerceSpecialization2_Name</Label>
+    <String>고객 지지</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCommerceSpecialization2_Dec</Label>
+    <String>행복하고 만족한 고객층은 우리 생활 방식 전체의 토대입니다. 특히 행복한 고객은 거의 언제나 내년 모델을 살 의향이 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCommerceSpecialization3_Name</Label>
+    <String>고객 만족</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCommerceSpecialization3_Dec</Label>
+    <String>무역 활동을 늘리면 우리 상품이 가장 필요로 하는 고객에게 팔리게 됩니다. 그리고 우연이 아니게도, 가장 많은 돈을 낼 의향이 있는 고객에게요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarCommerce_Name</Label>
+    <String>성간 상업</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarCommerce_ShortDec</Label>
+    <String>이리디움 센터 시설을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarCommerce_Dec</Label>
+    <String>최신 제품과 서비스를 가장 돋보이게 선보이려면 신세대 소매 거점이 필요할 것입니다. 이리디움 센터는 건설되는 모든 행성의 경제 산출량을 높여 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarBanking_Name</Label>
+    <String>성간 금융</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarBanking_ShortDec</Label>
+    <String>투자 센터를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarBanking_Dec</Label>
+    <String>노동자들이 소매 투자 안내 센터를 더 쉽게 이용하게 하면 자본이 그냥 묵혀 있지 않고, 가장 빨리 불어날 수 있는 곳에 신속히 재투자될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEconomicFocus1_Dec</Label>
+    <String>대외 무역 활동이 유난히 수익성이 좋다면, 거래 물량을 늘리든 고마진 상품을 포함하도록 제품 구성을 바꾸든 그걸 확대하는 게 합리적입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEconomicFocus2_Dec</Label>
+    <String>가장 수완 좋은 협상가 몇 명을 대외 조약 부서로 재배치하면 그쪽에서 수입이 조금 더 늘 것으로 기대할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEconomicFocus3_Dec</Label>
+    <String>관광은 경제에 외부 수익을 가져다주는 엄청나게 매력적인 사업입니다. 감당할 기반 시설만 있다면, 관광객을 더 많이 끌어들이는 건 사실상 공짜로 돈을 찍어 내는 것과 같습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingMasters_Name</Label>
+    <String>마케팅의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingMasters_ShortDec</Label>
+    <String>이리디움 월드 시설을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingMasters_Dec</Label>
+    <String>은하 곳곳의 지성체가 이리디움 월드 복합 단지의 경이로움을 이야기합니다. 궁극의 소비 경험을 제공하는 이리디움 월드는 다른 어떤 구조물도 따라오지 못할 만큼 해당 행성의 경제를 끌어올립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumFinancialSectorsTech_Dec</Label>
+    <String>현대 사업에 필요한 빠른 데이터 및 운송 연결망을 갖춘 전용 금융 부문은 최고의 금융 및 경영 인재들에게 최선의 성과를 내는 데 필요한 모든 도구를 제공할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGalacticStockMarket_Dec</Label>
+    <String>은하의 다른 이들에게 자기 사업의 지분을 이리디움 거래소에서 거래하는 게 이롭다고 설득하는 데 꽤 공이 들었습니다. 하지만 이제 설득했으니, 이 거래소가 우리 경제에 줄 이득은 상당할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarTrade_Dec</Label>
+    <String>상품 공급이 제한되면, 예를 들어 아주 먼 곳에서 온다면, 그 상품의 가격이 왜곡됩니다. 무역 활동을 늘리면 그런 왜곡을 최소화해 더 완벽한 시장에 다가갈 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGalacticTrade_Dec</Label>
+    <String>상설 무역 거점은 더 많은 민간 상인이 우리에게 유리한 곳에 활동 기반을 두도록 장려할 것입니다. 네트워크 효과 덕분에 그들의 활동은 우리 무역의 수익성을 높이고, 그 반대도 마찬가지입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGalacticFacilitation_Dec</Label>
+    <String>무역 수익을 극대화하려면 개선된 화물 처리 장비와 적시 공급 물류 역량이 필요하며, 이를 위한 새 시설이 필요할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTradeMasters_Dec</Label>
+    <String>이리디움 기업은 시장 전반에서 은하 최고이자 가장 정직한 거래자로 여겨집니다. 우리 바자는 단순한 시장이 아니라, 우리 생활 방식의 우월함을 보여 주는 살아 숨 쉬는 증거입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumXenoEntertainment_Dec</Label>
+    <String>노동자들이 자기 직업에 냉소적이거나 불만을 품게 둬서는 안 됩니다. 문화에 미치는 영향으로 몇 년 동안 생산성이 떨어질 수 있습니다. 그들을 즐겁게 할 시설을 짓는 것은 첫걸음에 불과합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarTourism_Dec</Label>
+    <String>은하의 인구를 생각하면 관광 산업은 엄청난 미개척 잠재력을 지니고 있습니다. 행성 밖 방문객을 끌어들이고 즐겁게 할 개선된 시설은 그 부의 일부를 거둬들이기 시작하는 데 도움이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPopulationDiversion_Dec</Label>
+    <String>이리디움 노동자들은 다음 대유행을 소비하는 걸 좋아하며, 시장 조사 결과 기존 오락 단지를 새로 단장해야 한다는 것이 드러났습니다. 더 크고 좋은 오락은 사기와 생산성을 유지하는 데 크게 도움이 될 것입니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>IridiumIndustrialSpecialization_Dec</Label>
+    <String>산업 공정을 행성 밖 환경에 맞추는 일은 예상보다 어려웠습니다. 하지만 품질 경영과 지속적 개선에 대한 의지가 있다면, 생각보다 빨리 상황이 나아질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumConstructionOptimization_Dec</Label>
+    <String>품질 관리자들이 자신들의 방법론을 행성 밖 생산 환경에 맞추는 데 큰 성공을 거두었고, 건설 부문에서 개선할 기회를 찾아내기 시작했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumManufacturingFocus_Dec</Label>
+    <String>아무리 다듬어진 것처럼 보여도 생산 기법에는 언제나 개선의 여지가 있습니다. 아주 작은 효율 향상이라도 흥분할 가치가 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIndustrialMastery_Dec</Label>
+    <String>우리 생산 부문은 이제 거의 완벽하게 효율적이어서, 최고의 관리자들조차 개선의 여지를 찾느라 애를 먹고 있습니다. 물론 포기한 건 아닙니다. 다듬을 부분이 분명 몇 가지는 남아 있을 겁니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumResearchOptimization_Dec</Label>
+    <String>뛰어나지만 정신없는 연구원들이 궤도를 벗어나지 않고 연구 목표를 달성하면서 비용도 낮게 유지하도록, R &amp; D는 늘 단단히 고삐를 쥐고 있어야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTechnologicalFocus_Dec</Label>
+    <String>연구 노력을 특화할 때는 늘 신중해야 합니다. 앞으로 우리 사업에 무엇이 필요할지 예측하기 어렵기 때문입니다. 어떤 특화를 추구하든 다른 분야의 연구 능력을 해치지 않도록 해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPlanetarySpecialization_Dec</Label>
+    <String>식민지 관리자들은 지난 몇 년간 훌륭한 성과를 냈으며, 초기 절차 일부를 다듬기 시작해 식민지의 특정 측면을 개선할 수 있게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAgriculturalOptimization_Dec</Label>
+    <String>농업 업무 상당 부분을 외부 서비스 업체에 넘기면 노동자들을 최대한 효율적으로 먹일 수 있을 것입니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumFarmingFocus_Dec</Label>
+    <String>늘 흙을 다루다 보면 사람이 안일해지고 자기 방식을 고집하게 되는 모양입니다. 식량 공급업체들이 지속적 개선 목표를 놓치지 않도록 계속 압박해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAgriculturalMastery_Dec</Label>
+    <String>공급업체들은 농업 기술을 거의 완벽히 익혔고, 이리디움 농장은 효율성으로 은하 곳곳에서 업계 상을 여럿 받았습니다. 하지만 그렇다고 쉴 이유는 없습니다. 최고도 개선될 수 있으니까요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumColonizationFocus_Dec</Label>
+    <String>극한 행성 식민지의 가장 큰 문제는 끔찍한 삶의 질을 빼면 당연히 낮은 생산 잠재력입니다. R &amp; D 자원을 투입해 이런 행성의 생산을 개선하면, 더 많은 행성을 쓸 만한 곳으로 만들 수 있을지도 모릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBiospherePerfection_Dec</Label>
+    <String>유독 행성과 방사능 행성의 전초 기지는 여전히 생산 능력 면에서 충격적일 만큼 제한적입니다. 이를 바로잡기 위해 할 수 있는 모든 일을 해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInterstellarSpecialization_Dec</Label>
+    <String>선택한 체계를 겨냥해 설계를 검토하면 경영진이 이전에 놓쳤던 개선점을 찾아낼 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumIonOptimization_Dec</Label>
+    <String>엔진 관리자들 사이의 정기 원격 회의 덕분에 요령과 정비 비법을 공유하게 되었고, 함대 전체의 이온 드라이브 체계에 적용할 수 있는 개선점이 여럿 드러났습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarpFieldFocus_Dec</Label>
+    <String>워프 엔진의 초기 구현에는 개선할 여지가 많았던 모양입니다. R &amp; D는 이 체계에서 아직 찾지 못한 효율이 여럿 있다고 봅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHyperwarpMastery_Dec</Label>
+    <String>이리디움 R &amp; D는 드라이브 기술 연구에서 은하를 선도하고 있어, 우리의 모든 거래에 엄청난 경쟁 우위를 줍니다. 그리고 적절한 직원 장려책 덕분에 그들은 여전히 지칠 줄 모르고 우위를 넓힐 방법을 찾고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSensorOptimization_Dec</Label>
+    <String>공급업체 네트워크가 센서 체계 개선에 도움을 줄 수 있을 것 같습니다. 적절한 애프터마켓 업그레이드와 액세서리를 쓰면 센서 체계를 더 효과적으로, 아니면 적어도 더 효율적으로 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEnergyFieldFocus_Dec</Label>
+    <String>센서 관리자들은 업무를 더 효과적으로 할 방법을 찾으면 보너스를 받을 수 있는데, 이 관행 덕분에 최근 여러 훌륭한 아이디어가 지휘 계통을 타고 올라왔습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSensorMastery_Dec</Label>
+    <String>R &amp; D는 이 우주의 피할 수 없는 제약 때문에 센서 범위를 더는 늘릴 수 없을 거라고 꽤 확신하는 것 같습니다. 하지만 더 가볍거나 싸게 만들려고 노력하지 못할 이유는 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPrecursorRelicFocus_Dec</Label>
+    <String>선조 종족 유물은 기술 조각만 주는 게 아니라 상당한 문화적, 경제적 효과도 줍니다. 원한다면 선조 종족 연구를 조정해 이런 부수 효과를 극대화할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupportOptimization_Dec</Label>
+    <String>제품 관리자들이 생명 유지 장치를 개선할 방법은 다양합니다. 더 가볍게, 더 효과적으로, 아니면 그냥 더 비용 효율적으로 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumSupportFieldFocus_Dec</Label>
+    <String>필드 기반 생명 유지 장치를 납품한 하청업체는 초기 장치가 남긴 숱한 엉망진창 때문에 해고되었습니다. 이제 사내 R &amp; D가 이 장치를 개선할 방법을 찾고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLifeSupportMastery_Dec</Label>
+    <String>우리의 직접 영양 주입 기술은 은하 생명 유지 장치 시장을 선도하고 있으며, 모든 경쟁사가 자기 버전을 만들려고 필사적입니다. 하지만 앞서 있다고 해서 개선을 멈출 이유는 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumOrbitalSpecialization_Dec</Label>
+    <String>정기 회의에 모인 궤도 건설 관리자들이 궤도 건설 방식을 개선하기 시작할 방법을 여럿 내놓았습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumZeroGravityOptimization_Dec</Label>
+    <String>계약 관리자들이 건설 하청업체들의 성과를 감시하다가 여러 미흡한 점을 찾아냈습니다. 개선을 강제하는 해당 조항이 발동되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumOrbitalConstructionFocus_Dec</Label>
+    <String>다소 덜컹거린 전환기를 거쳐 새 건설 하청업체들이 자리를 잡았고, 벌써 작업을 개선할 방법을 찾아내고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHullMastery_Dec</Label>
+    <String>하청업체들은 함선 건조를 완벽히 익혔다고 주장합니다. 하지만 추가 개선은 언제나 가능합니다. 우리의 품질 경영 체계 전체가 그 사실 위에 서 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCarrierFocus_Dec</Label>
+    <String>초기 항모 모듈 사용자들의 피드백으로 추진할 수 있는 개선 방향이 여럿 드러났습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumLogisticalOptimization_Dec</Label>
+    <String>새 버전의 품질 경영 절차가 기업 전체와 하청업체들에 도입되고 있습니다. 개선이 가장 먼저 나타날 분야는 핵심 군수 운영일 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWeaponsSpecialization_Dec</Label>
+    <String>R &amp; D 부서에 무기 연구를 특화하라고 지시하면, 결국 선택한 무기 계열에서 더 많은 돌파구가 나오고 단기적으로는 더 효율적인 무기를 얻게 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeamWeaponOptimization_Dec</Label>
+    <String>많은 하청업체가 빔 무기에 쓰이는 소재 개발에서 큰 진전을 이루고 있습니다. 이 새 소재는 우리 무기고에 여러 새로운 개선을 가져올 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumHighEnergyFocus_Dec</Label>
+    <String>빔 무기 체계를 검토한 결과 설계 과정에서 최선이 아닌 결정이 여럿 내려졌다는 것이 드러났습니다. 듣자 하니 누구의 탓도 아니라는데, 그래도 여러 명이 해고될 것입니다. 그동안 R &amp; D는 이 무기를 개선하는 작업에 착수했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBeamWeaponMastery_Dec</Label>
+    <String>빔 무기 분야에서 이리디움 시장에 견줄 곳은 드물며, 우리 무기는 은하의 어떤 무기 못지않게 강력합니다. 하지만 현 세대에서 짜낼 작은 효율이 몇 가지 남아 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMissileOptimization_Dec</Label>
+    <String>기술 자체가 근본적으로 단순하다 보니, R &amp; D가 미사일 체계를 개선할 방법을 찾는 데 큰 노력이 들지는 않을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumWarheadFocus_Dec</Label>
+    <String>탄두 개발은 자격을 갖춘 공급업체가 극히 적은 특수 산업이라 시장 비효율이 여럿 생깁니다. 공급업체들이 더 잘하도록 강제하려면 집중적인 노력이 필요할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPayloadMastery_Dec</Label>
+    <String>광자 탄두 체계 공급업체의 계약서에는 합의된 기한 안에 개선된 체계를 납품하도록 하는 성과 장려 조항이 여럿 들어 있으며, 그 기한이 빠르게 다가오고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticOptimization_Dec</Label>
+    <String>키네틱 무기에는 엄청나게 많은 부품이 필요합니다. 공급업체들이 그 부품의 개선된 버전을 내놓는 건 시간문제이며, 그러면 우리 무기도 개선될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticAccelerationFocus_Dec</Label>
+    <String>최근 초전도체 분야에서 나온 돌파구는 키네틱 무기 체계에 여러 개선을 가져올 것으로 보입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumKineticMastery_Dec</Label>
+    <String>이리디움 기업과 관련 공급업체들은 이제 은하에서 견줄 곳이 거의 없는 키네틱 무기 기술의 달인으로 널리 인정받고 있습니다. 이 분야에서 찾을 효율은 몇 가지밖에 남지 않았습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization_Name</Label>
+    <String>인수 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization_ShortDec</Label>
+    <String>군사 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAcquisitionSpecialization_Dec</Label>
+    <String>보안 부대가 쓰는 도구가 최고 수준이라면 다른 자산을 인수하기가 훨씬 수월해질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumInvasionOptimization_Dec</Label>
+    <String>일부 행성 인수는 다른 것보다 더 어려울 수 있으며, 그런 경우 보안 부대가 임무를 수행하는 데 필요한 고급 전술과 장비를 확실히 갖추도록 해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumGravitationalFocus_Dec</Label>
+    <String>최근 중력자를 완벽히 다루게 되면서, 보안 부대는 인수 절차 초기 단계에서 특히 말을 안 듣는 상대방을 다룰 때 더 큰 유연성을 갖게 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDefensiveSpecialization_Dec</Label>
+    <String>방어 체계의 능력을 개선하는 데는 큰 노력이 들지 않을 것입니다. 어떤 기술이든 1세대에는 언제나 상당한 개선의 여지가 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldOptimization_Dec</Label>
+    <String>실드 공급 계약에는 공급업체가 실드 체계를 개선하도록 유도하는 성과 장려 조항이 여럿 들어 있습니다. 조만간 그 결실을 보게 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumBarrierSystemFocus_Dec</Label>
+    <String>현재 실드 체계 공급업체의 경쟁사가 계약을 따내면 개선된 실드를 납품할 수 있다고 약속합니다. 기존 계약을 깨면 위약금이 발생할 수 있지만, 때로는 그게 진보의 대가입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumShieldMastery_Dec</Label>
+    <String>열린 경쟁 시장에 대한 우리의 헌신이 주는 이점을 생각하면, 우리가 실드 기술을 이토록 완벽히 익힌 것은 놀랄 일이 아닙니다. 그리고 그 과정은 끝나지 않습니다. 더 많은 개선이 분명 뒤따를 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPointDefenseOptimization_Dec</Label>
+    <String>주요 세대 사이사이에 공급업체들은 약간의 성능 향상을 담은 소규모 장비 업데이트를 내놓곤 합니다. 요격 방어 체계라고 다를 거라 생각할 이유는 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCounterMeasureFocus_Dec</Label>
+    <String>모든 신기술 계약과 마찬가지로 전자전 장비 계약에도 업그레이드 조항을 넣어 두었습니다. 그리고 업체는 이미 다음 업데이트에 담길 수 있는 유망한 가능성 여럿을 넌지시 내비쳤습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDroneSystemMastery_Dec</Label>
+    <String>드론 체계는 요격 방어에 워낙 많은 장비를 더했기 때문에, 거기서 찾는 작은 비용이나 무게 절감도 크게 불어날 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorOptimization_Dec</Label>
+    <String>장갑은 워낙 단순해서 기꺼이 만들어 주겠다는 공급업체가 꽤 다양하며, 모두가 지금 가진 것보다 개선된 걸 내놓겠다고 약속합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorFocus_Dec</Label>
+    <String>완벽한 체계는 없으며, 장갑 제조사들은 지금의 시장 점유율을 지키려면 끊임없이 혁신을 추구해야 한다는 것을 압니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumArmorMastery_Dec</Label>
+    <String>이리디움 보안 함선은 이미 은하에서 가장 튼튼한 축에 속합니다. 하지만 맞서야 할 고위험 위협들도 위험 수준을 계속 높이고 있습니다. 앞서 나가려면 장갑 체계를 끊임없이 혁신해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticSpecialization_Dec</Label>
+    <String>이웃들이 쓰는 언어를 면밀히 연구하면 그들의 사고방식에 대한 귀중한 통찰을 얻을 수 있을지도 모릅니다. 외교가 수월해지는 건 물론이고, 광고 업계에는 엄청난 호재가 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalSpecialization_Dec</Label>
+    <String>은하에 걸친 사업에서 기업 지배 구조를 어떻게 운영할지에 대해서는 여러 철학이 경쟁하고 있습니다. 이 선택지들 중에서 매우 신중하게 골라야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalFocus_Dec</Label>
+    <String>핵심 경영 방침조차 지속적 개선 과정을 거쳐야 합니다. 최근 몇 년간 여러 새로운 경영 철학이 개발되었으니 신중히 검토하는 게 현명할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumPoliticalMastery_Dec</Label>
+    <String>가장 발전된 경영 기법 중 일부는 직원들의 전적인 동의가 필요합니다. 신세대 잠재의식 동기 부여 뇌파를 도입하고 나서야 이런 기법 일부를 고려해 볼 수 있게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticOptimization_Name</Label>
+    <String>계약 협상</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumDiplomaticOptimization_Dec</Label>
+    <String>사업상 필요에 따라, 가장 우호적인 경쟁사들과 특정 유형의 외교 조약을 추진할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAllianceFocus_Name</Label>
+    <String>협력 관계</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumAllianceFocus_Dec</Label>
+    <String>우리 협상가들은 이 은하에서 견줄 이가 없으며, 동맹을 원하는 방향 어디로든 기울일 수 있습니다. 그런 협상에 들어가기 전에 사업상 필요를 신중히 고려해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingSpecialization_Name</Label>
+    <String>마케팅 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingSpecialization_ShortDec</Label>
+    <String>마케팅 잠재력이 향상됩니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumMarketingSpecialization_Dec</Label>
+    <String>마케팅은 우리 사업에서 가장 중요한 측면 중 하나입니다. 이익을 늘리거나 기업 이미지를 개선할 잠재력은 엄청나며, 여기에 쓰는 자원은 분명 현명하게 쓰는 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumCommerceSpecialization_Dec</Label>
+    <String>정기 시장 조사 결과, 고객들에게는 빠르게 성장하는 우리 경제가 채워 줄 수 있는 다양한 고유 요구가 있다는 것이 드러났습니다. 그중 일부를 구체적으로 겨냥할 만할지도 모릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumEconomicFocus_Dec</Label>
+    <String>이리디움 기업은 여러 사업 분야에 관여하여 건전한 수익원 구성을 갖추고 있습니다. 하지만 사업 여건이 요구한다면 특정 분야에 특화해 그 분야의 수입을 극대화할 수도 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTradeOptimization_Dec</Label>
+    <String>고객이 무엇을 필요로 하는지 이해하는 것은 모든 사업의 핵심이며, 대외 무역도 다르지 않습니다. 특정 유형의 고객에 무역을 집중하면 노력에 비해 더 두둑한 이익을 얻을 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumTradeFocus_Dec</Label>
+    <String>모든 사업 활동은 서로를 보완해야 하며, 무역 부서가 특정 사업 부문을 끌어올릴 수 있다면 이를 추진하지 않는 건 어리석은 일입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IridiumApprovalFocus_Dec</Label>
+    <String>시장 조사로 우리 사업 내에서 특정 유형의 오락 상품에 더 잘 호응할 만한 고객층을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

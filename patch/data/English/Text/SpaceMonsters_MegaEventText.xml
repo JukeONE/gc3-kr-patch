@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>SpaceMonsters_SpaceMonsters_Name</Label>
+    <String>우주 괴물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsters_SpaceMonsters_Dec</Label>
+    <String>우주 괴물들이 은하에 다시 나타났습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsters_SpaceMonsters_ShortDec</Label>
+    <String>우주 괴물들이 은하에 다시 나타났습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

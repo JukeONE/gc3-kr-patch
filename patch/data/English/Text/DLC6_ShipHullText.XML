@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- DLC5_ShipHullText.XML -->
+
+ 
+  <StringTable>
+    <Label>UnitedEarth_Tiny_Hull_00_Name</Label>
+    <String>초소형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Tiny_Hull_00_Dec</Label>
+    <String>초소형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Small_Hull_00_Name</Label>
+    <String>소형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Small_Hull_00_Dec</Label>
+    <String>소형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Medium_Hull_00_Name</Label>
+    <String>중형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Medium_Hull_00_Dec</Label>
+    <String>중형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Large_Hull_00_Name</Label>
+    <String>대형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Large_Hull_00_Dec</Label>
+    <String>대형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Huge_Hull_00_Name</Label>
+    <String>초대형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Huge_Hull_00_Dec</Label>
+    <String>초대형 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Cargo_Hull_00_Name</Label>
+    <String>화물 기본형</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Cargo_Hull_00_Dec</Label>
+    <String>화물 기본형</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnitedEarth_Starbase_Hull_00_Name</Label>
+    <String>스타베이스 기본형</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnitedEarth_Starbase_Hull_00_Dec</Label>
+    <String>스타베이스 기본형</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,786 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ShipComponentText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Tier0Mercenary00_Name</Label>
+    <String>용병</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier0Mercenary00_Dec</Label>
+    <String>템플릿 제작 시 배치용 용병입니다. 완성판에서는 플레이어에게 보이지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent01_Name</Label>
+    <String>날쌘 보릭</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent01_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Moves_Icon] 빠름
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent02_Name</Label>
+    <String>아드라스토스 바냐</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent02_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Shiprange_Icon] 사거리가 매우 깁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent03_Name</Label>
+    <String>케인 루인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent03_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Shiprange_Icon] 함대와 사거리를 공유합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent04_Name</Label>
+    <String>미라주 이센</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent04_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Stat_Credits_Icon] 이상 현상을 탐사할 때마다 25 크레딧을 법니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent05_Name</Label>
+    <String>랜소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent05_Dec</Label>
+    <String>[ICON=ImmuneToNebula] 성운 효과에 면역
+[ICON=Stat_Special_Icon] 해적이 무시함                                                                                                                                                                                                                                                </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent06_Name</Label>
+    <String>애러틱 켄</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent06_Dec</Label>
+    <String>[ICON=Shiprange_Icon] 매우 빠름
+[ICON=Shiprange_Icon] 사거리가 매우 깁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent07_Name</Label>
+    <String>시저 세인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent07_Dec</Label>
+    <String>[ICON=SensorRange_Icon] 센서 범위가 매우 넓습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent08_Name</Label>
+    <String>블랜던 주트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent08_Dec</Label>
+    <String>[ICON=Mining_Icon] 함선이 주둔한 채굴 스타베이스의 자원 산출량 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent09_Name</Label>
+    <String>칸의 피초타</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent09_Dec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 함선이 주둔한 스타베이스의 턴당 영향력 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent10_Name</Label>
+    <String>레투이오 3세</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent10_Dec</Label>
+    <String>[ICON=AreaofEffectIcon] 함선이 주둔한 스타베이스의 효과 범위 +3.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent11_Name</Label>
+    <String>앙게키오 지 박사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent11_Dec</Label>
+    <String>[ICON=CanColonizeIcon] 식민지 주민을 더 많이 태웁니다
+[ICON=Stat_Manufacturing_Icon] 이 함선으로 세운 식민지에 기본 생산력 +20%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent12_Name</Label>
+    <String>빈 비보</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent12_Dec</Label>
+    <String>[ICON=CanColonizeIcon] 수중, 동토, 사막 극한 행성을 식민지로 삼을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent13_Name</Label>
+    <String>빈 슬롯</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent13_Dec</Label>
+    <String>[ICON=CanInvadeIcon] 전쟁의 시대 이전에도 행성을 침공할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent14_Name</Label>
+    <String>건설자 드레딜릭</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent14_Dec</Label>
+    <String>[ICON=StarbaseSupport] 모듈 5개가 무료로 달린 스타베이스를 건설합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent15_Name</Label>
+    <String>아바타-278</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent15_Dec</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 함선이 주둔한 행성에 기본 생산력 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent16_Name</Label>
+    <String>트'이'트'느'프</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent16_Dec</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 함선이 주둔한 행성에 생산 +15%.
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent17_Name</Label>
+    <String>크레인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent17_Dec</Label>
+    <String>[ICON=Stat_Research_Icon] 함선이 주둔한 행성에 연구 점수 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent18_Name</Label>
+    <String>앤자넷 실</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent18_Dec</Label>
+    <String>[ICON=ApprovalStatIcon] 함선이 주둔한 행성에 사기 점수 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent19_Name</Label>
+    <String>친절한 마이크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent19_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] 함선이 주둔한 행성에 턴당 크레딧 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent20_Name</Label>
+    <String>실바이누</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent20_Dec</Label>
+    <String>[ICON=Stat_Military_Power_Icon] 회피 +75%
+[ICON=KineticRangeIcon] 높은 매스 드라이버 공격력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent21_Name</Label>
+    <String>퀄런 도그</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent21_Dec</Label>
+    <String>[ICON=Hitpoints_Icon] 중형 함선만큼의 내구도</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent22_Name</Label>
+    <String>비투리안 왕자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent22_Dec</Label>
+    <String>[ICON=BeamRangeIcon] 빔 사거리 +50%
+[ICON=ShieldStrengthIcon] 빔 피해의 75%를 무시합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent23_Name</Label>
+    <String>소심한 지크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent23_Dec</Label>
+    <String>[ICON=Stat_Special_Icon] 받는 모든 피해의 30%를 무시합니다.
+[ICON=BeamAugmentIcon] 강력한 시제 빔 무기.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent24_Name</Label>
+    <String>태드 스톰브링어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent24_Dec</Label>
+    <String>[ICON=MissileAugmentIcon] 강력한 시제 미사일.
+[ICON=Stat_Handy_Icon] 전투가 끝나면 즉시 수리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent25_Name</Label>
+    <String>레인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent25_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 강력한 시제 빔 무기
+[ICON=Shiprange_Icon] 긴 사거리
+[ICON=Moves_Icon] 시제 하이퍼드라이브.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent26_Name</Label>
+    <String>카울의 맨크스 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent26_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 자신과 함대 내 모든 함선의 빔 공격력 +50%.
+[ICON=Stat_Planetary_Defense_Icon] 높은 방어력과 내구도.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent01_Name</Label>
+    <String>리프 파시어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent01_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Shiprange_Icon] 긴 사거리
+[ICON=Moves_Icon] 빠름</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent02_Name</Label>
+    <String>빈 슬롯</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent02_Dec</Label>
+    <String>게임 메커니즘 변경으로 예전 모듈이 제거되었습니다. (자리 표시용으로 남겨 둠)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent03_Name</Label>
+    <String>빈 슬롯</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent03_Dec</Label>
+    <String>게임 메커니즘 변경으로 예전 모듈이 제거되었습니다. (자리 표시용으로 남겨 둠)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent04_Name</Label>
+    <String>안타르제아의 예슈아</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent04_Dec</Label>
+    <String>[ICON=StarbaseSupport] 건설 즉시 영향력 100점.
+[ICON=InfluenceGrowth_Icon] 이후 턴당 영향력 100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent05_Name</Label>
+    <String>피트리오스 폼파도스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent05_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] 산출량이 평소의 두 배인 교역로를 개설합니다.
+[ICON=Stat_Special_Icon] 파괴되면 고향 행성에서 다시 나타납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent06_Name</Label>
+    <String>존디 이언스 박사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent06_Dec</Label>
+    <String>[ICON=AscensionPointsStatIcon] 선조 연구로 얻는 보너스가 두 배가 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent07_Name</Label>
+    <String>심문관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent07_Dec</Label>
+    <String>[ICON=ApprovalStatIcon] 함선이 주둔한 행성에 지지율 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent08_Name</Label>
+    <String>칼리 다툰</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent08_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] 함선이 주둔한 행성에 턴당 크레딧 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent09_Name</Label>
+    <String>멜키우르 사반테</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent09_Dec</Label>
+    <String>[ICON=Stat_Research_Icon] 함선이 주둔한 행성에 연구 점수 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent10_Name</Label>
+    <String>그흐흐흐흐스크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent10_Dec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 함선이 주둔한 행성의 턴당 영향력 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent11_Name</Label>
+    <String>언어의 달인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent11_Dec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 함선이 주둔하는 동안 식민지의 기본 영향력 +150점.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent12_Name</Label>
+    <String>LL-88</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent12_Dec</Label>
+    <String>[ICON=Malevolent_Icon] 함선 또는 소속 함대가 전투에서 이길 때마다 악의 이념 점수 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent13_Name</Label>
+    <String>키프리아트의 채찍</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent13_Dec</Label>
+    <String>[ICON=BeamRangeIcon] 빔 사거리 +50%
+[ICON=BeamAccuracyIcon] 빔 명중률 +50%
+[ICON=Stat_Military_Power_Icon] 회피 +50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent14_Name</Label>
+    <String>바실리스크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent14_Dec</Label>
+    <String>[ICON=KineticAugmentIcon] 시제 매스 드라이버
+[ICON=Moves_Icon] 빠름
+[ICON=Shiprange_Icon] 사거리가 매우 깁니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent15_Name</Label>
+    <String>스핀</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent15_Dec</Label>
+    <String>[ICON=FightersCap_Icon] 요격 드론 5기를 싣고 다닙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent16_Name</Label>
+    <String>와로 제독</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent16_Dec</Label>
+    <String>[ICON=MissileAugmentIcon] 강력한 시제 미사일 무기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent17_Name</Label>
+    <String>밤의 주먹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent17_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 강력한 시제 빔 무기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent18_Name</Label>
+    <String>워터슨 비테</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent18_Dec</Label>
+    <String>[ICON=Moves_Icon] 함대 내 모든 함선의 이동력 +50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent19_Name</Label>
+    <String>크뢰거 폰 트란트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent19_Dec</Label>
+    <String>[ICON=ShieldStrengthIcon] 함대 내 모든 함선이 실드 방어력 10점을 무료로 받습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent20_Name</Label>
+    <String>홀로파이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent20_Dec</Label>
+    <String>[ICON=AllWeaponsIcon] 함대 내 모든 무기의 사거리 +30%
+[ICON=AllWeaponsIcon] 함대 내 모든 무기의 발사 속도 +30%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent21_Name</Label>
+    <String>스트래퍼드 리트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent21_Dec</Label>
+    <String>[ICON=BeamAugmentIcon]  함대 내 모든 함선의 회피 +30% 
+[ICON=BeamAugmentIcon]  함대 내 모든 무기의 명중률 +30%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent22_Name</Label>
+    <String>일리아의 반 쇠르트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent22_Dec</Label>
+    <String>[ICON=KineticAttackIcon] 함대 내 모든 함선이 매스 드라이버 피해의 75%를 무시합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent23_Name</Label>
+    <String>이이즈 지이이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent23_Dec</Label>
+    <String>[ICON=StatTooltipBreakdown_Military_Icon] 함선이 주둔한 행성에 군사 생산 +100%.
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent24_Name</Label>
+    <String>에벨론 마샤</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent24_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] 함대 회피 +50%, 전투에서 살아남을 때마다 250 크레딧을 회수합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent01_Name</Label>
+    <String>라크트 리처</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent01_Dec</Label>
+    <String>[ICON=AreaofEffectIcon] 함선이 주둔한 스타베이스의 효과 범위 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent02_Name</Label>
+    <String>마지막 보야르</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent02_Dec</Label>
+    <String>[ICON=CanColonizeIcon] 죽은 행성 하나를 16등급 거주 가능 행성으로 바꿉니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent03_Name</Label>
+    <String>루이레 포다크 누</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent03_Dec</Label>
+    <String>[ICON=AreaofEffectIcon] 효과 범위 안의 수도가 아닌 행성을 즉시 전향시킵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent04_Name</Label>
+    <String>닥-탓-섬</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent04_Dec</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 함선이 주둔한 행성에 생산 +25%.
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent05_Name</Label>
+    <String>맨셀 슬레이더</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent05_Dec</Label>
+    <String>[ICON=Stat_Research_Icon] 함선이 주둔한 행성에 연구 +25%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent06_Name</Label>
+    <String>벨룸의 선제후</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent06_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] 함선이 주둔한 행성에 턴당 크레딧 +25%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent07_Name</Label>
+    <String>LK 시스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent07_Dec</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 함선이 주둔한 행성에 기본 생산력 +10%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent08_Name</Label>
+    <String>아치 세인그레이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent08_Dec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 함선이 주둔한 행성에 기본 영향력 +250점, 턴당 영향력 +100%.
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent09_Name</Label>
+    <String>무리 지도자 잣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent09_Dec</Label>
+    <String>[ICON=FightersCap_Icon] 강습 드론 4기
+[ICON=FightersCap_Icon] 호위 드론 4기
+[ICON=FightersCap_Icon] 강습 전투기 5기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent10_Name</Label>
+    <String>리제트 드 우르트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent10_Dec</Label>
+    <String>[ICON=KineticAugmentIcon] 강력한 시제 매스 드라이버
+[ICON=Stat_Planetary_Defense_Icon] 모든 종류의 높은 방어력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent11_Name</Label>
+    <String>얼 스트라테고</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent11_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 강력한 빔 무기
+[ICON=ShipLogistics_Icon] 군수 점수를 2점만 차지합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent12_Name</Label>
+    <String>라즈 플리트슨</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent12_Dec</Label>
+    <String>[ICON=MissileAugmentIcon] 강력한 미사일 무기
+[ICON=Shiprange_Icon] 긴 사거리
+[ICON=Moves_Icon] 빠름</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent13_Name</Label>
+    <String>포엘라카</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent13_Dec</Label>
+    <String>[ICON=AllWeaponsIcon] 모든 종류의 강력한 무기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent14_Name</Label>
+    <String>XRT80-DEF</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent14_Dec</Label>
+    <String>[ICON=FightersCap_Icon] 호위 드론 6기
+[ICON=FightersCap_Icon] 강습 전투기 10기
+[ICON=JammingIcon] 함대 내 모든 함선 회피 50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent15_Name</Label>
+    <String>에노프리움타 쉬</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent15_Dec</Label>
+    <String>[ICON=KineticAugmentIcon]  강력한 매스 드라이버
+[ICON=KineticRangeIcon] 매스 드라이버 사거리 +100%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent16_Name</Label>
+    <String>장로 크리앗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent16_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 강력한 빔 무기
+[ICON=BeamAugmentIcon] 빔 피해의 75%를 무시합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent17_Name</Label>
+    <String>레스먼 신부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent17_Dec</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] 함대 내 모든 방어력 +50%
+[ICON=JammingIcon] 회피 75%
+[ICON=BeamAugmentIcon] 빠름</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent18_Name</Label>
+    <String>혼 말퇴즈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent18_Dec</Label>
+    <String>[ICON=AllWeaponsIcon] 강력한 시제 무기
+[ICON=Shiprange_Icon] 긴 사거리
+[ICON=Moves_Icon] 빠름</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent19_Name</Label>
+    <String>켈피 위트크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent19_Dec</Label>
+    <String>[ICON=Moves_Icon] 함대 내 모든 함선의 이동력 +50%
+[ICON=Shiprange_Icon] 함대 전체에 사거리 350칸 부여</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent20_Name</Label>
+    <String>브루투스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent20_Dec</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] 함대 내 모든 방어력 +10
+[ICON=Stat_Special_Icon] 모든 피해의 75%를 무시합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent21_Name</Label>
+    <String>그림자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent21_Dec</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon]  강력한 매스 드라이버
+[ICON=Stat_Ship_Maintenance_Icon] 함대 전체의 전략·전술 수리가 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent22_Name</Label>
+    <String>빈 슬롯</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent22_Dec</Label>
+    <String>게임 메커니즘 변경으로 예전 모듈이 제거되었습니다. (자리 표시용으로 남겨 둠)</String>
+  </StringTable>
+ 
+</StringTableList>

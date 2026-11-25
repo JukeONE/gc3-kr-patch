@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- BrainsNotBrawn_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>BrainsNotBrawn_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>브레이니악이라는 새로운 종족이 숨어 있다가 모습을 드러냈습니다.  매우 뛰어난 연구자들인 것 같고, 기술을 거래할 의향도 있습니다. 하지만 군사력은 형편없다는 것도 알아냈습니다. 참모들은 이 위험한 은하에서 도움 없이는 그들이 독립을 유지하지 못할 거라고 봅니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BrainsNotBrawn_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 새 종족과 친구가 되어 더 폭력적인 이웃들로부터 지켜 줘야 합니다. [COLOR=BenevolentBlue](자애 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BrainsNotBrawn_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 보호해 주는 대가로 기술 일부를 기꺼이 거래하려 할 겁니다. [COLOR=PragmaticGold](실용 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BrainsNotBrawn_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연구자는 이미 충분합니다.  그들의 행성은 우리가 잘 활용할 수 있을 겁니다.
+ [COLOR=WarRed](악의 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

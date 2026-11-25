@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>DreadLordsReturn_DreadLordsReturn_Name</Label>
+    <String>드레드 로드의 귀환</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreadLordsReturn_DreadLordsReturn_Dec</Label>
+    <String>잠들어 있던 드레드 로드 식민지가 깨어났습니다. 그들이 너무 강해져 은하계의 모든 생명을 쓸어버리기 전에 막으십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreadLordsReturn_DreadLordsReturn_ShortDec</Label>
+    <String>잠들어 있던 드레드 로드 식민지가 깨어났습니다. 그들이 너무 강해져 은하계의 모든 생명을 쓸어버리기 전에 막으십시오.</String>
+  </StringTable>
+ 
+</StringTableList>

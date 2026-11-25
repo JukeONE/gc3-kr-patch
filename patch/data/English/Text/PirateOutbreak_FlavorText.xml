@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PirateOutbreak_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>PirateOutbreak_MegaEvent_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>해적 활동이 크게 급증했다는 보고가 들어오고 있습니다. 누군가 그들에게 첨단 기술, 어쩌면 함선까지 제공하고 있는 것 같습니다.
+그들을 상대할 때 평소의 예방책으로는 더 이상 충분하지 않을까 걱정됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>PirateOutbreak_MegaEvent_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 가엾은 자들로부터 스스로를 지켜야 합니다.  우리에게서 멀리 떨어져 있는 한 우리가 신경 쓸 일은 아닙니다. [COLOR=BenevolentBlue](자애 +40)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>PirateOutbreak_MegaEvent_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 함선과 국경을 지켜야 합니다.  동맹들과 협력해 이 위협을 제거하겠습니다. [COLOR=PragmaticGold](실용 +40)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>PirateOutbreak_MegaEvent_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 기생충들을 하나도 남김없이 추적해서 해적질이 얼마나 어리석은 짓인지 가르쳐 주겠습니다. [COLOR=WarRed](악의 +40)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

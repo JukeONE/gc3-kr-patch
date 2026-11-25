@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetFeatureText.XML -->
+
+ 
+  <StringTable>
+    <Label>NaturalWonder_Name</Label>
+    <String>자연의 경이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaturalWonder_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이곳에 지은 명소는 은하계 가장 먼 곳에서도 관광객을 끌어들입니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientRuins_Name</Label>
+    <String>고대 유적</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientRuins_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 선조 유적은 그들의 이색적인 기술을 연구하기에 아주 좋은 장소입니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GeothermalSprings_Name</Label>
+    <String>지열 온천</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GeothermalSprings_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 온천은 제조 공장과 온수 수영장에 동력을 공급합니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cataract_Name</Label>
+    <String>대폭포</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cataract_Dec</Label>
+    <String>[COLOR=UIDefaultHot]거대한 폭포가 거의 공짜나 다름없는 에너지를 제조나 연구에 제공합니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Planetfall_Name</Label>
+    <String>최초 착륙지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Planetfall_Dec</Label>
+    <String>[COLOR=UIDefaultHot]최초의 정찰대가 이 행성에 처음 발을 디뎠다고 알려진 장소입니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientWonder_Name</Label>
+    <String>고대 불가사의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientWonder_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 고대 불가사의의 명성은 영향력을 넓히고 관광객을 끌어들일 수 있습니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreciousMetals_Name</Label>
+    <String>귀금속</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreciousMetals_Dec</Label>
+    <String>[COLOR=UIDefaultHot]귀금속 광맥이 있어 수익을 내기에 이상적인 장소입니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RareStones_Name</Label>
+    <String>희귀 보석</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RareStones_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이곳에서 발견되는 희귀 보석은 은하계 전역에서 값진 것으로 여겨집니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MineralRich_Name</Label>
+    <String>광물 풍부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MineralRich_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이곳의 광물은 우주선 건조에 매우 유용합니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RareEarth_Name</Label>
+    <String>희토류 금속</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RareEarth_Dec</Label>
+    <String>[COLOR=UIDefaultHot]희토류 금속 덕분에 훨씬 이색적인 연구 방법을 쓸 수 있습니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Floodplain_Name</Label>
+    <String>범람원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Floodplain_Dec</Label>
+    <String>[COLOR=UIDefaultHot]현지에서 구할 수 있는 식량이 더 큰 도시를 뒷받침합니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WildGrain_Name</Label>
+    <String>야생 곡물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WildGrain_Dec</Label>
+    <String>[COLOR=UIDefaultHot]현지에서 구할 수 있는 식량이 더 큰 도시를 뒷받침합니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Wasteland_Name</Label>
+    <String>황무지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Wasteland_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 황량한 지역은 거의 쓸모가 없어서 무언가를 터뜨리기에 딱 좋습니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Caverns_Name</Label>
+    <String>동굴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Caverns_Dec</Label>
+    <String>[COLOR=UIDefaultHot]깊은 천연 동굴로, 거의 모든 종류의 공격에 대비한 요새로 삼기에 완벽합니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_Name</Label>
+    <String>헤이븐</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 목가적인 지역은 너무나 아름다워서 이곳에 살면 사람들이 행복해집니다.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Paradise_Name</Label>
+    <String>낙원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Paradise_Dec</Label>
+    <String>[COLOR=UIDefaultHot]모두가 살고 싶어 하는, 아니면 적어도 평생 한 번은 가 보고 싶어 하는 낙원의 한 조각입니다.[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

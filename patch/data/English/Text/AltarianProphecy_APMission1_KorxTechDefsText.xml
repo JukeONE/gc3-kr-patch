@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- APMission1_KorxTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>APMission1_KorxTechTree_Name</Label>
+    <String>APMission1 코르크스 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxTechTree_ShortDec</Label>
+    <String>기본 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxPracticalFusion_ShortDec</Label>
+    <String>개선된 발전소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxQuantumPower_ShortDec</Label>
+    <String>특수 발전소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxPhotonTorpedos_Name</Label>
+    <String>광자 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxPhotonTorpedos_ShortDec</Label>
+    <String>파괴적인 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxKineticOptimization1_Name</Label>
+    <String>키네틱 사거리 확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxQuantumDrivers_ShortDec</Label>
+    <String>파괴적인 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxArreonMissileDefenseTech_Name</Label>
+    <String>아레온 미사일 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxCommunicationsTech_Name</Label>
+    <String>통신</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

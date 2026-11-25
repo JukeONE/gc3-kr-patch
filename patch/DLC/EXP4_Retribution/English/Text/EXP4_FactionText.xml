@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_Name</Label>
+    <String>코라스 씨족</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_ShortName</Label>
+    <String>코라스</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_LeaderName</Label>
+    <String>킨다르 아아골 </String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_Dec</Label>
+    <String>코라스 씨족은 한때 정예였던 드렝긴 전사들로 이루어져 있으며, 드렝긴이 아닌 종족을 쓸어버리려는 맹렬한 욕망과 실제로 그럴 수 있는 능력으로 동족과 자신들을 구별했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_LeaderDec</Label>
+    <String>코라스 중에서도 가장 화가 많은 (그건 대단한 말입니다) 킨다르 아아골은 씨족이 드렝긴 제국에서 떨어져 나와 부상하는 데 앞장섰습니다. 공포와 두려움의 대상인 그의 가장 큰 소망은 언젠가 원망의 대상도 되는 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_Callsign</Label>
+    <String>K.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_StartupTitle</Label>
+    <String>약자를 짓밟아라</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_StartupDescription</Label>
+    <String>드렝긴 제국 안에서 코라스 씨족은 언제나 드렝긴이 아닌 종족의 파멸을 가장 큰 목소리로 외쳐 왔습니다. 하지만 차원을 넘나드는 드레드 로드가 나타나고 나서야 코라스는 스스로 이 목표를 추구할 수 있게 되었습니다. 드레드 로드의 사악한 에너지에 뒤틀린 코라스는 이제 드렝긴으로부터 독립했고, 독특한 외모도 얻었습니다.
+
+최강의 전사인 코라스는 예리한 군사적 두뇌를 지녔으며 모든 군사 문제에서 우위를 점합니다. 외교에는 약하지만, 애초에 외교를 쓸 일이 별로 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_StartupTraitsDescription</Label>
+    <String>코라스는 병력과 함선 전투에 보너스가 있지만, 지나치게 호전적인 성향 탓에 경제 발전이 다소 제한됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_Name</Label>
+    <String>드라스 군단</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_ShortName</Label>
+    <String>드라스</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_LeaderName</Label>
+    <String>엠브리스 드라켄</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_Dec</Label>
+    <String>그림자 속에서 움직이기를 좋아하는 수수께끼의 생물인 드라스는 계략과 조종의 달인입니다. 은하계의 모든 주요 분쟁 뒤에 그들이 있다는 소문이 있지만, 그 소문을 퍼뜨린 것도 그들 자신일 가능성이 큽니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_LeaderDec</Label>
+    <String>드라스 군단에서 권력을 쥐려면 스스로가 기만의 전문가여야 하므로, 엠브리스 드라켄과 그녀의 배경에 관한 수많은 이야기 중 무엇이 사실인지 말하기 어렵습니다. 그녀 자신이 은밀한 조종의 전문가라는 것만은 확실해 보입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_Callsign</Label>
+    <String>D.L.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_StartupTitle</Label>
+    <String>그림자 속에서 움직이다</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_StartupDescription</Label>
+    <String>수수께끼에 싸여 있고 교활한 드라스는 알타리안에 대한 독특하고 불가사의한 증오로 유명합니다. 드라스는 심지어 자신들이 알타 행성에서 기원했으며 그곳의 진정한 주인이라고 주장하지만, 그게 어떻게 가능한지 이해하는 이는 거의 없습니다.
+
+알려진 것은 그들이 영리하고 교활하다는 점입니다. 본성이 공격적이지 않고 타고난 성장률도 낮아, 드라스는 넓게 확장하는 편이 아닙니다. 하지만 지나칠 정도로, 아니 수상할 정도로 높은 외교와 경제 능력으로 이를 보완합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_StartupTraitsDescription</Label>
+    <String>드라스는 외교와 경제 능력에 보너스가 있지만, 타고난 출산율이 낮아 발목을 잡힙니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

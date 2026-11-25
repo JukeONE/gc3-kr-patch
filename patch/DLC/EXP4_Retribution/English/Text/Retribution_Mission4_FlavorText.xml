@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Retribution_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>새날이 밝았습니다. 드렝긴 제국은 패배했지만 살아남았습니다. 탈란이 예언한 미래는 오지 않을 것이고, 탈란 자신도 사라져 가고 있습니다.   이제 은하 문명들이 다 함께 한숨 돌릴 때가 된 것 같습니다.   지금도 과학자들은 하이퍼게이트 기술로 수십 년 안에 다른 은하에도 갈 수 있을 거라고 예측합니다.  테란 연합은 은하의 초강대국으로 떠올랐지만, 저 너머에 또 어떤 세력이 있을지 누가 알까요? 하지만 지금은 성공을 만끽합시다.  평화가 눈앞에 있습니다. 당신이 승리했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>발키리호와 함께 텔레난스의 마지막 파편을 잃은 D.L. 브래들리에게는 베인으로 드렝기를, 그리고 드렝긴 제국을 완전히 파괴하는 것 말고는 선택지가 없습니다. 
+
+하지만 그렇게 함으로써 그는 그 안에 깃든 고대의 사악한 힘을 풀어놓습니다. 그렇게 결국 이 우주의 파멸로만 끝날 악에 맞선 그의 대성전이 시작되고, 드래기놀의 순환이 다시 한번 시작됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝기 성계에 도착했습니다. 에너지 신호로 보아 너무 늦었을지도 모르겠습니다. 드렝기 주변의 전투는 우리가 이제껏 본 적 없는 규모입니다. 그 화력과 참상은 경외스러운 만큼 끔찍합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>크루세이더와 연락을 시도해. 브래들리가 베인을 쓰기 전에 막아야 한다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>신호는 찾았지만 응답하지 않습니다.
+
+제1함대의 나머지가 드렝긴과 교전 중인데도 움직이지 않는 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>위치를 알려 줘. 지금 당장 크루세이더로 가야 한다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DestroyDrengi_VictoryOveride</InternalName>
+    <FlavorTextOption>
+      <Text>제나 케이시 대령과 그녀의 작은 생존자 함대는 드렝긴 제국이 완전히 파괴되는 것을 목격했습니다. 스승이자 친구를 이 어둠의 힘에 잃었음을 깨달은 테란 저항군의 잔존 세력은 파멸에 등을 돌리고 지구를 향해 달아납니다.
+
+크루세이더에서 마지막 메시지가 옵니다. 그녀가 더 이상 알아볼 수 없는 남자의 목소리로.
+
+"이것은 시작일 뿐이다. 그 무엇도 우주 전역의 모든 악을 섬멸하려는 우리를 막지 못한다. 이 성전으로부터 숨을 곳은 어디에도 없을 것이다."</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>나쁜 소식이 있습니다. 브래들리는 드렝긴 함대 반대편에 있습니다. 제1함대가 확실히 우세하지만, 그 사이에 있는 드렝긴 함대는 약해진 상태라도 우리가 상대할 수 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>최대한 빨리 뚫고 갈 길을 찾아야 한다.
+[COLOR=BenevolentBlue](+30 자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>적 전열의 약점을 찾아라. 베어 내고 지나가겠다. [COLOR=PragmaticGold](+30 실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제1함대가 모루라면 우리는 망치가 될 수 있다. [COLOR=WarRed](+30 악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DestroyTheBane_VictoryOveride</InternalName>
+    <FlavorTextOption>
+      <Text>마스크리투스가 나타나자 베인과 파편은 섬광 속에 사라집니다. D.L. 브래들리는 비틀거리며, 마치 큰 짐을 내려놓은 듯 깊은 숨을 몰아쉽니다. 이어 마스크리투스의 목소리가 함선 곳곳에 울려 퍼집니다.
+
+"드래기놀의 순환은 결국 내 우주의 죽음으로 이어졌다. 이 우주는 그 순환을 끊었고, 그에 대해 나는 영원히 감사한다. D.L. 브래들리, 그대는 큰 절제를 보여 베인의 유혹을 물리쳤고, 그로써 죽음보다 훨씬 끔찍한 운명을 피했다. 오늘 그대와 그대의 종족이 한 행동으로 더 넓은 우주가 그대들에게 열렸다. 잘 있거라."</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>들키지 않고 통과하는 건 불가능할 겁니다. 드렝긴이 제국 전역에서 증원군을 불러들이고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>최근에 우리가 해낸 불가능한 일 목록이 꽤 길어졌지. 하나 더 추가하면 된다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>조심해야 할 겁니다. 드렝긴이 제국 전역에서 증원군을 불러들이고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>안타깝게도 우리 증원군은 섹터 반대편에 있고 호출에 응답하지 않습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제1함대가 그들을 약화시켰지만 드렝기는 여전히 방비가 탄탄합니다. 드렝긴 제국 각지에서 증원군이 계속 들어오고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse3Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>함대 전체를 잃어도 상관없다. 무슨 수를 써서라도 파편을 크루세이더에 전달해야 한다.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Incoming1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 드렝긴 증원군이 우리 후방에서 들어오고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Incoming1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>바우어 식민지에 위협을 경고하고, 가능할 때 지원이 갈 거라고 전해라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReinfocmentsMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴 증원군이 계속 도착하고 있습니다. 섹터 곳곳에서 들어오는 것 같습니다. 모두 드렝기를 향하고 있습니다.  피하는 게 좋겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReinfocmentsMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>추가 증원군을 계속 경계하고, 그들의 길을 피해라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령, 우리 종족은 우리 행동이 어리석었음을 깨달았다. 우리 중 소수가 너희를 돕겠다고 자원했다. 이제 너희가 우리의 유일한 희망이라는 것만은 분명하다. 모든 것이 위태로운 지금, 우리가 돕게 해 주길 바란다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>한발 늦었군요, 대사. 늘 그런 것 같습니다만.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇다. 하지만 내 도움을 받아 주길 바란다. 우리는 과거에 자주 동맹이었다. 마지막으로 한 번 더 힘을 합치자.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>당신 종족을 금방 다시 믿진 않겠지만, 당신은 믿겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>명령에 따르는 한 당신 함선은 환영입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessageResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>내 함대는 이제 너희 것이다. 함께 이 일을 끝내자.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessageResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너무 늦지 않았다면요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessageResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>내 함대는 이제 너희 것이다. 더 이상 우리 때문에 곤란할 일은 없을 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessageResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 말이 사실이길 바랍니다, 대사. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReinfocmentsMessage3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제1함대가 드렝긴을 초토화하고 있습니다.  하지만 끊임없는 증원군 때문에 제1함대가 드렝기에 더 다가가지 못하는 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReinfocmentsMessage3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>운이 좋다면 드렝긴이 우리가 크루세이더에 닿을 때까지 그들을 붙잡아 둘 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령, 네 작은 함대도 다 보이고 있다. 제1함대를 처리하고 나서 너희를 상대해 주지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우린 친구였던 적이 없지만, 지나가게 해 준다면 이 광기를 멈출 수 있을지도 모른다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어떻게 말이지? 너희의 보잘것없는 함대는 드렝긴의 힘 앞에 아무것도 아니다.
+
+벌레처럼 쓸려 나가고 싶지 않다면 당장 이 섹터에서 달아나라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>브래들리에겐 너희 행성을 파괴할 힘이 있다. 그걸 막게 해 다오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희는 받을 걸 받는 거다. 우리는 아무 데도 안 간다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessageResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>인간의 말을 믿을 만큼 어리석지 않다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessageResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴과 말이 통하리라 기대한 내가 바보였지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessageResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희가 점액에서 기어 나오기 전에 너희 행성에 포자를 뿌렸어야 했는데. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessageResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>걱정 마라. 그 후회를 안고 살 날도 얼마 남지 않았으니.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령, 뭘 하고 있는 건가? 어디 있었나?
+
+이븐 III에서 알아낸 게 있나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제 말을 잘 들으시고 지금 당장 베인 사용을 멈추셔야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>무슨 소린가? 
+
+우리가 드렝긴을 모행성까지 몰아낼 수 있었던 건 베인 덕분이야. 놈들을 영원히 없애고 완전한 평화를 이룰 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이븐에서 갇혀 있던 드레드 로드를 찾았습니다... 설명할 게 너무 많습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>낭비할 시간 없네, 대령! 드렝기로 마지막 진격을 준비하고 있어.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제발요, 제독님! 저희가 도착할 때까지만 베인으로 아무것도 하지 말고 기다려 주십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>물러나십시오!  무엇이 걸려 있는지 모르십니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessageResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>서두르게. 오래 기다리지 않을 걸세. 합당한 이유가 있어야 할 거야, 대령.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessageResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>가고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessageResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령, 명령 불복종은 용납하지 않네. 충분히 빨리 온다면 얘기는 듣겠지만, 나는 치러야 할 전쟁이 있어. 
+
+내 길을 막지 말게. 경고했네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessageResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ValkyrieLost_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제독님을 믿은 게 잘못이었습니다. 우린 모두 끝장입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>여기는 제나 케이시 대령, TAS 크루세이더에 고한다.  물러날 것을 명한다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>여기는 TAS 크루세이더. D.L. 브래들리 대령이다.  그 요청은 거부한다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>브래들리 대령님, 저희가 텔레난스의 파편을 가지고 있습니다. 
+
+베인으로 드렝기를 파괴하셔서는 안 됩니다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴 제국은 위협이야. 이제 놈들을 영원히 제거할 기회가 왔어.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이븐 III에서 알아낸 바로는, 베인을 쓸 때마다 그 안에 깃든 사악한 힘에 대한 속박이 약해진다고 합니다.
+
+아르노르는 그것을 라와 지노의 힘, 즉 복수와 응징의 영이라고 불렀습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탈란의 예언이 사실이라는 건가?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader3_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>
+
+  제독님은 드래기놀의 순환을 다시 시작하게 될 거고, 그건 이 현실의 파멸로 이어질 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그걸로 행성 하나를 통째로 파괴하신다면 D.L.이라는 존재는 사라지고, 그 영들이 제독님과 합쳐져 다른 무언가, 더 어두운 무언가가 될 겁니다. 드래기놀의 순환이 다시 시작되고, 그 결과 이 현실은 파멸할 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>승선하게, 대령. 나머지 보고를 들어 봐야겠군.
+[COLOR=BenevolentBlue](파편으로 베인을 무력화한다)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader4_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탈란 대사와 함께 케이시 대령은 텔레난스의 파편을 들고 크루세이더에 올라 D.L. 브래들리를 만납니다. 
+
+두 고대 유물이 한데 모이자 그들 위 공간에 거대한 균열이 나타납니다.  오래되었지만 다정한 목소리가 방을 가득 채웁니다. 
+
+"나는 이 우주의 수호자 미스릴라의 마지막 존재, 마스크리투스다. 마침내 순환이 끊어졌다"</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader4_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그만하면 됐다. 당장 이 섹터를 떠나라. 아니면 드렝긴과 함께 파괴될 것이다.
+[COLOR=WarRed](베인으로 드렝기를 파괴한다)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

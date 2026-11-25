@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Retribution_Name</Label>
+    <String>응징</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_Name</Label>
+    <String>임박한 종말</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_Dec</Label>
+    <String>탈란 대사가 인류가 곧 은하계를 파멸시킬 것이라는 예언을 공개했습니다. 이 소식을 걱정한 D.L. 브래들리는 소규모 함대를 보내, 잊힌 선조 감옥 행성을 조사하고 다가올 종말의 증거를 찾게 했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_ShortDec</Label>
+    <String>탈란 대사가 인류가 곧 은하계를 파멸시킬 것이라는 예언을 공개했습니다. 이 소식을 걱정한 D.L. 브래들리는 소규모 함대를 보내, 잊힌 선조 감옥 행성을 조사하고 다가올 종말의 증거를 찾게 했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission1_EXP4_M1_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission1_EXP4_M1_Drath_Name</Label>
+    <String>드라스 군단</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission1_EXP4_M1_Korath_Name</Label>
+    <String>코라스 씨족</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_CaptureYiven_Message</Label>
+    <String>이븐 III 조사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_DestroythKorath_Message</Label>
+    <String>코라스 격파 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_AssisttheDrath_Message</Label>
+    <String>드라스 지원 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_Name</Label>
+    <String>엘리멘탈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_Dec</Label>
+    <String>D.L. 브래들리는 텔레난스의 마지막 파편을 찾기 위해 케이시 대령을 알타리아로 파견했습니다. 하지만 불행히도 요르가 이미 알타리아를 점령하고 섹터를 요새화하기 시작했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_ShortDec</Label>
+    <String>D.L. 브래들리는 텔레난스의 마지막 파편을 찾기 위해 케이시 대령을 알타리아로 파견했습니다. 하지만 불행히도 요르가 이미 알타리아를 점령하고 섹터를 요새화하기 시작했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission2_EXP4_M2_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission2_EXP4_M2_Yor_Name</Label>
+    <String>요르 </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_RetrieveShard_Message</Label>
+    <String>미스릴라의 파편 회수</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_UncoverYorShipyard_Message</Label>
+    <String>초공간 교란기 돌파.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_DestroytheYor_Message</Label>
+    <String>요르 격파 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_Name</Label>
+    <String>비상대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_Dec</Label>
+    <String>제나 케이시 대령이 텔레난스의 마지막 파편을 확보했습니다. 이제 그녀는 너무 늦기 전에 제1함대에 도착해, D.L. 브래들리가 파편으로 베인의 힘을 무력화하도록 설득해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_ShortDec</Label>
+    <String>제나 케이시 대령이 텔레난스의 마지막 파편을 확보했습니다. 이제 그녀는 너무 늦기 전에 제1함대에 도착해, D.L. 브래들리가 파편으로 베인의 힘을 무력화하도록 설득해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission3_EXP4_M3_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission3_EXP4_M3_Thalan_Name</Label>
+    <String>탈란 비상대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_GettoHypergate_Message</Label>
+    <String>파편을 하이퍼게이트로 운반</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_KeepValkyrieAlive_Message</Label>
+    <String>T.A.S. 발키리 보호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_SecureHypergate_Message</Label>
+    <String>하이퍼게이트 확보</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_Name</Label>
+    <String>파편의 타락</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_Dec</Label>
+    <String>드렝기에서 최후의 전투가 시작되었습니다. 제나 케이시 대령은 강력한 T.A.S. 크루세이더에 탄 D.L. 브래들리에게 가야 합니다. 그곳에서 그녀는 그가 이 길을 계속 간다면 모두에게 닥칠 파멸을 그에게 납득시켜야 합니다. 그래야만 텔레난스의 파편으로 베인을 잠재우고 이 파괴의 순환을 끝낼 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_ShortDec</Label>
+    <String>드렝기에서 최후의 전투가 시작되었습니다. 제나 케이시 대령은 강력한 T.A.S. 크루세이더에 탄 D.L. 브래들리에게 가야 합니다. 그곳에서 그녀는 그가 이 길을 계속 간다면 모두에게 닥칠 파멸을 그에게 납득시켜야 합니다. 그래야만 텔레난스의 파편으로 베인을 잠재우고 이 파괴의 순환을 끝낼 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission4_EXP4_M4_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission4_EXP4_M4_Crusade_Name</Label>
+    <String>테란 성전</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission4_EXP4_M4_Drengin_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_GettotheCrusader_Message</Label>
+    <String>T.A.S. 크루세이더에 도달</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_KeepValkyrieAlive_Message</Label>
+    <String>T.A.S. 발키리 보호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_DestroyDrengi_Message</Label>
+    <String>드렝기 파괴 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_DestroyTheBane_Message</Label>
+    <String>베인 격파 (선택)</String>
+  </StringTable>
+ 
+</StringTableList>

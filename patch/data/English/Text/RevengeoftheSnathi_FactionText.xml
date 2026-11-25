@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- RevengeoftheSnathi_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_LeaderName</Label>
+    <String>D.L. 브래들리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>제1함대는 인류가 만든 가장 강력한 함선인 T.A.S. 크루세이더가 이끕니다. 헤아릴 수 없는 힘을 지닌 선조 아티팩트로 움직이는 이 함선은 지구 해방의 열쇠가 될 것입니다. 제1함대는 규모는 작지만 치명적입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_Name</Label>
+    <String>스나시 복수단</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_ShortName</Label>
+    <String>스나시</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_LeaderName</Label>
+    <String>스나키 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_Dec</Label>
+    <String>이미 사악한 종족 가운데서도 가장 사악한 분파인 스나시 복수단은 지난 천 년 동안 선조 종족에 의해 머나먼 행성에 갇혀 있었습니다.  마침내 자유를 얻은 그들은 은하계에 진정한 악의 얼굴을 가르쳐 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_LeaderDec</Label>
+    <String>스나시의 지도자 스나키 경은 그의 이빨만큼이나 날카로운 머리로 유명합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_HomeworldName</Label>
+    <String>스나시 프라임</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_Callsign</Label>
+    <String>S.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_StartupTitle</Label>
+    <String>스나시의 복수!</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_StartupDescription</Label>
+    <String>위대한 선조 전쟁의 마지막 나날에 우리가 창조되었다. 장엄한 창조주 드레드 로드께서는 순수한 증오로 우리를 빚어 궁극의 생물 병기로 쓰고자 하셨다. 하찮은 바이러스나 독이 아니라, 우리 스나시는 은하계에서 열등한 종족들을 쓸어버리기 위해 창조되었다.
+
+그러나 우리가 온전한 힘을 얻기도 전에 우리의 신들께서 사라지셨다. 아르노르의 악마들은 우리를 은하계 끝자락의 감옥 행성으로 추방했다. 우리 주위는 창조주들께서 파괴하신 세계들의 잔해로 둘러싸여 있다.  거대한 로봇 함선들이 우리가 결코 감옥을 떠나지 못하도록 지키고 있다.
+
+수천 년 동안 우리는 간수들에게서 벗어나, 증오하도록 창조된 자들을 찾아 나설 기회를 기다려 왔다. 우리는 복수를 기다려 왔다!</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_StartupTraitsDescription</Label>
+    <String>우리에게는 증오와 무엇이든 무기로 만들겠다는 의지밖에 없다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_Name</Label>
+    <String>아르노르 감시자</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_ShortName</Label>
+    <String>감시자</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_LeaderName</Label>
+    <String>아르르</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_Callsign</Label>
+    <String>감시자</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_StartupTraitsDescription</Label>
+    <String>스나시가 감옥 행성에서 탈출하지 못하도록 아르노르가 남겨 둔 거대한 로봇 함선들입니다.</String>
+  </StringTable>
+ 
+</StringTableList>

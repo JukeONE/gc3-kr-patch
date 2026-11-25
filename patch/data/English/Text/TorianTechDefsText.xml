@@ -1,0 +1,696 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- TorianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>TorianTechTree_Name</Label>
+    <String>토리안 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechTree_ShortDec</Label>
+    <String>수생 종족에 특화된 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechTree_Dec</Label>
+    <String>수생 종족에 특화된 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTorianColonizationTech_Dec</Label>
+    <String>여러 세대 동안 토리안은 다른 행성에 발과 지느러미를 딛는 꿈을 꾸어 왔습니다. 그 꿈이 이제 현실이 되었습니다. 다른 행성에 발이 디뎌지고, 지느러미가 담가지고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianInfrastructureTech_Name</Label>
+    <String>수륙 기반 시설</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAdvancedConstruction_Name</Label>
+    <String>수륙 건설</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianXenoManufacturingMethods_Name</Label>
+    <String>수륙 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydromechanicalMining_Name</Label>
+    <String>수력 기계 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydromechanicalMining_ShortDec</Label>
+    <String>식민지마다 중앙 광산을 하나씩 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydromechanicalMining_Dec</Label>
+    <String>번거로운 배수 작업 없이 지하수면 아래에서 채굴할 수 있어, 대부분의 대기 호흡 종족보다 더 깊고 큰 광산을 운영할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPracticalFusion_Name</Label>
+    <String>실용 핵융합</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPracticalFusion_ShortDec</Label>
+    <String>개선된 발전소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPracticalFusion_Dec</Label>
+    <String>연쇄 핵융합로를 튼튼하고, 조작이 어렵고, 전반적으로 재앙에 강하게 만드는 데는 많은 노력이 들었습니다. 하지만 이제 해냈으니 생산력은 늘고 재앙은 최소한으로만 일어날 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianEducationalResearch_Name</Label>
+    <String>수륙 교육</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianEducationalResearch_ShortDec</Label>
+    <String>고급 대학을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianEducationalResearch_Dec</Label>
+    <String>가장 뛰어난 인재들에게는 교육, 그리고 더 중요하게는 연구를 이어 갈 장소가 필요합니다. 대학은 이 귀중한 연구를 장려할 최고의, 가장 촉촉한 환경을 제공할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization1_Name</Label>
+    <String>최적화된 학교</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization1_Dec</Label>
+    <String>토리안 교육 관행을 바꿔 생각이 가장 빠른 토리안들이 함께 무리 지어 배우도록 장려했습니다. 신기술 개발이 빨라지고, 생각이 빠른 토리안들이 괴롭힘을 덜 당하게 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization2_Name</Label>
+    <String>비용 효율적인 학교</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization2_Dec</Label>
+    <String>토리안은 교육용 연못에 드는 비용이라면 무엇이든 기꺼이 써 왔습니다. 그 탓에 비용 효율은 별로였습니다. 가장 지혜로우면서 아직 귀 뒤가 축축한 토리안들에게 예산을 맡기면 연구 학교가 더 효율적이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization3_Name</Label>
+    <String>지속 가능한 학교</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization3_Dec</Label>
+    <String>우리 학교에는 토리안을 더 똑똑한 토리안으로 만드는 데 필요한 값비싼 실험 장비가 가득합니다. 수업마다 장비를 버리는 대신 일부를 재사용하면 유지비를 크게 줄일 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCities_Name</Label>
+    <String>학문의 도시</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCities_ShortDec</Label>
+    <String>전용 학문의 도시를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCities_Dec</Label>
+    <String>국민 교육이 계속 결실을 맺고 있습니다. 이제 특화된 공동체에서 함께 살며 일하고 싶어 하는 독립 학자 집단이 많이 생겼습니다. 이 흐름을 장려하면 지속적인 기술 발전을 보장할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus1_Name</Label>
+    <String>집중 대학</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus1_Dec</Label>
+    <String>토리안 교육 제도의 폭넓은 범위는 우리 문화의 소중한 부분으로, 토리안이 지적 관심이 이끄는 대로 떠다닐 수 있게 해 줍니다. 하지만 순수 연구에 노력을 조금만 더 집중하면 신기술을 발견하는 속도를 높일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus2_Name</Label>
+    <String>대학 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus2_Dec</Label>
+    <String>토리안 학자들이 자기 시설을 직접 짓도록 하는 토리안 교육의 새 패러다임이 새 연구 시설의 건설 비용을 줄이는 데 도움이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus3_Name</Label>
+    <String>경제적인 대학</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus3_Dec</Label>
+    <String>토리안 학자는 지혜로워질수록 낭비가 심해지는 것 같습니다. 그 작은 지느러미에 축복을. 학습 활동의 정당성을 조금만 더 입증하게 하면 연구 시설의 유지비를 줄일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCommunes_Name</Label>
+    <String>연구 공동체</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCommunes_ShortDec</Label>
+    <String>연구 공동체를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCommunes_Dec</Label>
+    <String>가장 위대한 학자들이 이제 지식 공유에 바탕을 둔 독특한 문화를 이루었습니다. 이 공동체는 모든 종류의 지식 발전에 헌신하는, 뜻이 맞는 학자들로 가득한 번영하는 연구 공동체로 성장했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTorianPlanetaryImprovement_Name</Label>
+    <String>행성 정착</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTorianPlanetaryImprovement_ShortDec</Label>
+    <String>민간 건물을 건설할 수 있으며, 식민지의 질이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTorianPlanetaryImprovement_Dec</Label>
+    <String>새 연못에 정착하는 재미의 절반은 내 입맛에 맞게 꾸미는 데 있습니다. 그 연못이 외계 행성에 있고 물이 살짝 너무 산성이라면 더 어렵겠지만, 마침내 그런 문제를 해결할 도구와 기술을 개발했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetarySpecialization1_Name</Label>
+    <String>양식업 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetarySpecialization1_Dec</Label>
+    <String>양식 기술이 극적으로 발전하여 작물 수확량이 늘기 시작했습니다. 말미잘에서 아직 이상한 맛이 나긴 하지만, 개선 중입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetarySpecialization2_Dec</Label>
+    <String>식단을 이용해 외계 행성이 출산율에 미치는 영향을 조절할 수 있게 되면서 인구 증가율이 오르기 시작했습니다. 당장은 아기가 늘겠지만, 머지않아 노동자가 늘 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydroponicFarming_Name</Label>
+    <String>수경 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydroponicFarming_Dec</Label>
+    <String>농업 전문성을 다양한 외계 환경에 맞추는 일은 어려웠고, 물, 양식 과학, 조류에 대한 이해가 동시에 여러 번 발전해야 했습니다. 이 노력을 통제된 시설로 옮기면 식량 생산이 크게 늘 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization1_Name</Label>
+    <String>가속 수경 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization1_Dec</Label>
+    <String>고향 행성의 다시마, 조류 등 식재료를 외계 행성의 수질 차이에 맞추는 데는 많은 노력이 듭니다. 하지만 이제 해냈으니 수경 시설의 수확량이 늘어날 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization2_Name</Label>
+    <String>효율적인 수경 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization2_Dec</Label>
+    <String>양식 기술자들은 이제 식민지가 세워지기 전에 어떤 수질 조정 장비가 필요할지 미리 예측할 수 있어, 초기 비용이 낮아졌습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization3_Name</Label>
+    <String>지속 가능한 수경 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization3_Dec</Label>
+    <String>적응력을 높이도록 개량한 신세대 작물로 수경 시설의 운영 비용을 줄일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAdvancedHydroponicFarming_Name</Label>
+    <String>고급 수경 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAdvancedHydroponicFarming_Dec</Label>
+    <String>마른 땅에서 식량을 기른다는 건 불쾌한 발상이지만, 최신 고급 수경 시설 덕분에 평범한 토리안 식객은 그 차이를 결코 모를 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus1_Name</Label>
+    <String>수경 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus1_Dec</Label>
+    <String>외계 물속의 미생물은 토리안 작물에 예측할 수 없는 방식으로 반응합니다. 이제야 소중한 식량을 이 작은 짐승들이 먹어 치우지 못하게 지키는 법을 배웠으니, 식량 생산이 늘어날 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus2_Name</Label>
+    <String>수경 적응력 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus2_Dec</Label>
+    <String>토리안 학자들이 마침내 가장 다양한 외계 수중 기후에 적응하는 식물 품종을 골라냈습니다. 토리안 정착민들에게 실제로 원하는 게 아니라 이 작물을 먹게 하면 수경 농장의 초기 비용을 낮출 수 있습니다. 식민지화가 쉬울 거라고 말한 적은 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus3_Name</Label>
+    <String>수경 관리 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus3_Dec</Label>
+    <String>양식업을 하는 토리안들은 늘 비밀스러운 편이라, 경험을 이웃보다 자기 새끼들과 나누기를 좋아했습니다. 그들이 조금만 더, 특히 다른 행성의 토리안과 협력하게 만들면 모범 사례를 퍼뜨려 농장 운영 비용을 줄일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAutomatedHydroponicFarming_Name</Label>
+    <String>자동 수경 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAutomatedHydroponicFarming_Dec</Label>
+    <String>재활용 및 양분 공급 체계가 개선되어 거의 완벽하게 효율적인 농장이 탄생했습니다. 이제 농부들은 손에 물 한 방울 묻힐 필요가 없고, 사실 그 점에 대해 좀 유난을 떨기 시작했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery1_Name</Label>
+    <String>양식의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery1_Dec</Label>
+    <String>마침내 양식가들이 말미잘의 이상한 맛을 없앴습니다. 그걸 기르느라 많은 생산 능력을 낭비해 왔는데, 이제 토리안이 다시 먹기 시작할 테니 실질 식량 생산량이 크게 늘었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery2_Name</Label>
+    <String>수중의 풍요</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery2_Dec</Label>
+    <String>우리 수경 농장은 이제 너무나 완벽하게 효율적이고, 너무나 토리안다워서 많은 정착민이 농장에서 살고 싶어 합니다. 농장에서 식탁까지의 지표는 기록적이며, 인구 증가율은 그 어느 때보다 높습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianXenoBiology_Dec</Label>
+    <String>외계 물속의 미생물 환경에 우리 몸이 어떻게 적응하는지 이해하는 것은 별을 식민지화할 때 생존 가능성을 좌우할 것입니다. 재앙적인 설사로 식민지 하나를 잃는 일은 절대 있어선 안 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPopulationEnhancement_Name</Label>
+    <String>산란 연못 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPopulationEnhancement_Dec</Label>
+    <String>낭만은 좀 사라지지만, 식민지가 성공하려면 토리안 새끼가 필요하고, 그것도 빨리 필요합니다. 출산율 향상과 분위기 있는 음악에 자원을 더 투입하면 도움이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianBioReplication_Dec</Label>
+    <String>번식에서 재미있는 부분을 전부 빼 버리자 증가율을 극적으로 높일 수 있었습니다. 물론 생체 복제가 우리를 악몽 같은 세상으로 이끌고 있을지도 모르지만, 어떻게든 해낼 겁니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianEnvironmentalEngineering_Name</Label>
+    <String>수문 공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianColonizationFocus3_Dec</Label>
+    <String>불모 행성은 우리 종족에게 악몽이었지만, 비싸고 엄청나게 낭비적인 물 생성 기술 덕분에 이제 토리안도 불모 행성에서 견딜 만하게 살 수 있으며, 다른 곳과 거의 비슷하게 생산적입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHabitatImprovement_Dec</Label>
+    <String>생물권을 조작하는 능력이 발전하여, 이제 대륙 전체를 하나의 캔버스처럼 다루며 원하는 대로 운하와 연못을 수놓을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSoilReclamation_Name</Label>
+    <String>행성 적시기</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWarpFieldTheory_Dec</Label>
+    <String>학자들은 이제 하이퍼드라이브의 공간 왜곡 필드를 '겹쳐 쌓아' 가속 효과를 증폭할 수 있습니다. 이렇게 겹친 배열을 '워프 필드'라고 부르며, 이를 이용해 훨씬 강력한 엔진을 만들고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHyperwarpMastery1_Dec</Label>
+    <String>은하의 어떤 문명도 드라이브를 만드는 손쉬움과 효율에서 우리를 따라오지 못합니다. 그런데도 토리안의 독창성은 드라이브를 더 싸게 만들 방법을 찾아냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAquaticSupportSystems_Name</Label>
+    <String>수중 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAquaticSupportSystems_ShortDec</Label>
+    <String>개선된 수중 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAquaticSupportSystems_Dec</Label>
+    <String>수중 지원 체계는 첨단 여과 및 재활용 기술로 토리안 승무원에게 우주에서 살아남는 데 필요한 물, 공기, 식량을 효율적으로 공급하여, 순수 대기 호흡 종족보다 더 멀리 여행할 수 있게 해 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization1_Name</Label>
+    <String>개선된 수중 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization1_Dec</Label>
+    <String>신세대 여과 장치와 보글보글 작은 펌프 덕분에 수중 지원 체계의 효과가 개선되어 함선 사거리가 더욱 늘어났습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization2_Name</Label>
+    <String>수중 지원 장치 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization2_Dec</Label>
+    <String>생명 유지 장치에 쓰는 물은 싸지만, 수질을 유지하는 데 필요한 자잘한 화학 물질은 꽤 비쌀 수 있습니다. 더 효율적인 점적 공급 장치를 써서 생명 유지 장치 전체 비용을 줄였습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization3_Name</Label>
+    <String>수중 지원 장치 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization3_Dec</Label>
+    <String>물은 무겁습니다. 가속하는 데도, 멈추는 데도 에너지가 듭니다. 물을 쓰고 물속에서 사는 방식을 바꿔, 토리안 승무원들이 더 적은 양으로 버티도록 설득해야 했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianRecyclingAquaticSupportSystems_Name</Label>
+    <String>재활용 수중 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianRecyclingAquaticSupportSystems_ShortDec</Label>
+    <String>고급 수중 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianRecyclingAquaticSupportSystems_Dec</Label>
+    <String>수중 지원 체계를 거의 자급자족할 수 있을 만큼 최적화했습니다. 이제 그 어느 때보다 은하 깊숙이 여행할 수 있으며, 작은 함선조차 체계를 보충하기 전에 은하의 넓은 영역을 가로지를 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus1_Dec</Label>
+    <String>현재 수중 생명 유지 체계의 가장 큰 병목은 배설물 처리입니다. 쉽게 말해 토리안들이 아무 데서나 '볼일'을 봅니다. 1번, 2번, 3번 볼일을 전용 통에서 보게 하면 함선 생명 유지 체계가 더 효과적이고 더 멀리 갈 수 있게 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus2_Dec</Label>
+    <String>아주 작은 플레이크로 된 신세대 식품은 엄청나게 효율적입니다. 이 즐거운 새 플레이크는 생명 유지 장치의 비용 효율을 극적으로 높였고, 맛은 이전 제품보다 70%만 더 나쁩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus3_Dec</Label>
+    <String>간단한 공기 주입기와 물을 흉내 내는 필드 발생기만으로 토리안이 물을 쓰는 실용적, 문화적 용도 대부분을 재현할 수 있어, 함선이 예전에 싣던 물 질량의 극히 일부만으로 여행할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLosslessAquaticSupportSystems_Name</Label>
+    <String>무손실 수중 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLosslessAquaticSupportSystems_ShortDec</Label>
+    <String>무손실 수중 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLosslessAquaticSupportSystems_Dec</Label>
+    <String>최신 프로메시온 필드 작동기로 물을 재현하여 실제 물이 전혀 필요 없게 함으로써 수중 지원 체계를 완성했습니다. 이제 함선은 물을 보충할 필요가 없어 사거리가 거의 무한히 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery1_Name</Label>
+    <String>수중 지원 체계 조립</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery1_Dec</Label>
+    <String>초효율 초건조 생명 유지 장치를 조립하는 토리안들은 그걸 써야 하는 승무원들이 너무 안쓰러워서 동정심에 더 열심히 일하기 시작했습니다. 승무원들에게는 아무 도움이 안 되지만, 만드는 비용은 싸집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery2_Name</Label>
+    <String>수중 지원 장치 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery2_Dec</Label>
+    <String>신세대 프로메시온 필드 작동기는 조금 덜 무겁습니다. 물론 여전히 문화적 혐오의 대상이지만요. 그래도 그게 전쟁의 대가입니다. 좋은 점은, 많은 토리안 승무원이 이제 가족의 물을 가슴팍에 두른 특수 주머니에 담아 다닌다는 건데, 좀 감동적입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHullStrengthening_Dec</Label>
+    <String>새로운 역장 기술로 함선 구조 내부에 강화 필드를 심을 수 있게 되어, 손상에 대한 저항력이 크게 높아졌습니다. 이제 핥으면 찌릿찌릿합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCarrierFocus2_Dec</Label>
+    <String>이 튼튼한 작은 드론들은 지원함과 주력함을 끝까지 지키며, 파괴되더라도 인명 손실은 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLogisticalOptimization3_Dec</Label>
+    <String>조선소는 어떤 기준으로 보면 토리안이 만든 가장 복잡한 구조물입니다. 이 괴물들의 관리와 운영을 조금만 개선해도 상당한 비용 절감으로 이어질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResourceExtraction_Name</Label>
+    <String>자원 흡수</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWarfareTech_Name</Label>
+    <String>보호</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWarfareTech_Dec</Label>
+    <String>드렝긴은 아직 저 밖에 있습니다. 어쩌면 더 끔찍한 외계인들도요. 이제부터 우리 함선은 무장해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianMatterDisruption_Dec</Label>
+    <String>학자들이 강한 핵력을 교란하는 평행 입자 빔을 무기화하는 데 성공했습니다. 이 빔은 원자핵을 묶어 두는 결합을 끊어, 물질을 더 작은 물질 조각으로 만들어 버립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianMissileAugmentation_Dec</Label>
+    <String>무기 학자들이 미사일의 추적 능력, 나아가 사거리를 높여 줄 함선 및 스타베이스 모듈을 여럿 고안했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianKineticMastery1_Dec</Label>
+    <String>'우리는 키네틱 무기를 더 빨리 만든다'는 아마 역사상 가장 멍청한 구호일 테지만, 그걸 지어낸 토리안들이 정말 자랑스러워해서 아무도 차마 말하지 못했습니다. 그리고 공정하게 말하자면, 요즘 정말 빠르고 싸게 만들긴 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianMilitarizationTech_Name</Label>
+    <String>방어 대비</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianMilitarizationTech_Dec</Label>
+    <String>우리는 이미 궤도와 지상에 상당한 구조물을 가지고 있으며, 약간의 추가 투자와 새 제복만 있으면 모두 군사화할 수 있습니다. 토리안이 무장한 채 우주로 나가는 걸 보는 건 슬프지만, 다시는 노예가 되어서는 안 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetaryInvasion_Dec</Label>
+    <String>행성에 상륙해 무력으로 점령하는 데 필요한 장비와 전술을 개발했습니다. 토리안이 이제 외계 침략자라니 상상하기 좀 어렵지만, 이 은하가 우리를 이렇게 만들었다는 걸 받아들여야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianGravitationalFocus1_Dec</Label>
+    <String>적의 지상 방어 시설에 강력한 중력장을 쏘아 홍수는 물론 지각 활동까지 일으킬 수 있습니다. 파도가 적의 머리 위로 덮칠 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAdvancedInvasionTactics_Dec</Label>
+    <String>신세대 침공 수송선과, 조개껍데기처럼 쌓여도 개의치 않는 신세대 병사 덕분에 그 어느 때보다 빠르게 지상에 병력을 투입할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianUnbrokenSpirt_Name</Label>
+    <String>꺾이지 않는 영혼</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianUnbrokenSpirt_ShortDec</Label>
+    <String>함선의 내구도를 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianUnbrokenSpirt_Dec</Label>
+    <String>우리 승무원들은 노예의 채찍을 맛보았지만 꺾이지 않았습니다. 이제 그들과 그들의 함선은 가장 혹독한 맹공도 견딜 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveDiscipline_Name</Label>
+    <String>방어 수련</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveDiscipline_ShortDec</Label>
+    <String>방어 기동 중 함선 승무원의 효율이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveDiscipline_Dec</Label>
+    <String>조종사들은 함선과 연결하는 법을 익혔으며, 수련된 생각으로 일반적인 수동 조종을 훨씬 뛰어넘는 민첩함으로 함선을 움직일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveTrance_Name</Label>
+    <String>방어 무아지경</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveTrance_ShortDec</Label>
+    <String>함선의 피해 저항 능력이 크게 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveTrance_Dec</Label>
+    <String>재능이 뛰어난 일부 조종사들이 방어 수련을 새로운 경지로 끌어올렸습니다. 무아지경에 빠져 함선과 하나가 되어, 자기 몸처럼 함선을 조종할 수 있습니다. 그 결과 집중 포화 속에서도 흔들림 없이 움직일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefenseSystemTech_Dec</Label>
+    <String>토리안은 악명 높을 만큼 물렁하고, 진공 속에서 움직이는 함선 안에서 보호하기도 어렵습니다. 하지만 뭔가 조치를 해야 합니다. 안 그러면 아무도 함선에 타지 않을 겁니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianInvulnerabilityTech_Dec</Label>
+    <String>'무적'은 조금 과장일지도 모릅니다. 학자들은 이론상 일부 무기가 이 실드를 뚫을 수 있다고 인정합니다. 하지만 그건 꽤 끔찍한 무기일 테고, 그런 무기 앞에서도 이 실드 뒤에 있는 편이 없는 것보다 낫습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorSystems_Name</Label>
+    <String>갑각 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorOptimization1_Name</Label>
+    <String>강화 갑각</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorOptimization2_Name</Label>
+    <String>저비용 갑각</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorOptimization3_Name</Label>
+    <String>갑각 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorFocus1_Name</Label>
+    <String>갑각 적층</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorFocus2_Name</Label>
+    <String>갑각 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorFocus3_Name</Label>
+    <String>갑각 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorMastery2_Name</Label>
+    <String>고밀도 갑각</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorMastery2_Dec</Label>
+    <String>무게 기준으로 우리 장갑 체계는 이제 가능한 한 최고로 효율적입니다. 설치된 전체 질량의 99.3%가 공격 에너지 흡수나 분산에 쓰입니다. 학자들 말로는 이건 정말, 정말 좋은 수치랍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianZeroPointArmorTech_Name</Label>
+    <String>영점 갑각</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorSupportSystems_Name</Label>
+    <String>갑각 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorEnhancement_Name</Label>
+    <String>갑각 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCommunicationsTech_Dec</Label>
+    <String>우리는 이 은하에 혼자가 아니라는 것을 이미 압니다. 사실 이미 이 은하의 다른 이들에게 노예가 된 적도 있습니다. 그런 일이 다시 일어나기 전에 잠재적인 적을 친구로 바꿀 기술을 개발합시다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTranslatorTech_Dec</Label>
+    <String>비열한 드렝긴 말을 다뤄 본 경험과 다른 외계 언어 분석을 바탕으로, 앞으로 만날 어떤 새로운 종족과도 소통할 수 있는 만능 번역기를 만들었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianInterstellarGovernance_Dec</Label>
+    <String>이 정도 규모의 문명을 다스리는 일은 수백 년 전 우리 바다를 탐험하던 경험과 닮았습니다. 그 역사를 서둘러 다시 익혀 두는 게 좋겠습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDiplomacyTech_Dec</Label>
+    <String>이웃과의 동맹이 가져올 수 있는 이익은 늘 고려해야 합니다. 그게 안 되더라도, 대화하는 비용은 전쟁을 벌이는 비용, 그리고 노예가 되지 않으려 드는 비용의 극히 일부에 불과할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDiplomaticOptimization3_Dec</Label>
+    <String>다른 문명과 공식적인 정보 공유 협정을 맺으면, 학자들이 현대 연구에 흔히 필요한 방대한 데이터를 더 쉽게 모을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAllianceFocus1_Dec</Label>
+    <String>공식 군사 동맹은 적들에게 우리 민족과의 전쟁을 한층 버겁게 만들 것입니다. 대신 우리가 원치 않는 전쟁에 휘말릴 위험이 있습니다. 친구는 싸게 사귈 수 있지만, 동맹은 정말 비쌀 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianUnitedPlanetsClout_Dec</Label>
+    <String>동맹들은 오래전부터 우리와의 우정이 이롭다고 확신해 왔습니다. 이제 그들은 우리의 지혜와 지도력이 이롭다는 것도 압니다. 행성 연합의 모든 사안에서 그들의 변함없는 지지를 더는 기대할 수 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCulturalInfluence_Name</Label>
+    <String>촉촉한 영향력</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCulturalInfluence_Dec</Label>
+    <String>우리 행성과 이웃 행성에서의 강한 문화적 존재감은 장기적으로 엄청난 잠재력을 지닙니다. 새로운 질량 투사기처럼 본능적인 매력은 없지만, 길게 보면 토리안 정권의 미래를 지키는 데 훨씬 효과적일지도 모릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCulturalFocus1_Dec</Label>
+    <String>문화 상품이 과학자와 학자를 더 좋게 그리도록 바꾸면, 연구 공동체에서 호응하는 관객을 얻을 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianStellarEmigration_Dec</Label>
+    <String>토리안은 은하 곳곳에서 존경받고 있으며, 이는 우리 문명의 성공을 보여 줍니다. 이주 절차를 더 쉽게 만들면 영향력을 더욱 넓게 퍼뜨릴 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCulturalAffinity_Dec</Label>
+    <String>다른 우주들도 토리안의 지혜와 문화의 혜택을 누릴 자격이 있습니다. 사실 그들이 아직 그걸 모른다는 게 좀 불쾌할 정도입니다. 우리 사상가들은 이제 다음 세계, 그리고 그 너머에 우리의 빛을 비출 계획을 준비하기 시작했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTradeOptimization2_Dec</Label>
+    <String>무역 수입을 늘리는 최선의 방법은 무역로를 더 개설하는 것이라고 봅니다. 약간의 노력으로 자원을 짜내어 하나 더 개설할 수 있었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTradeFocus2_Dec</Label>
+    <String>무역로가 늘면 무역 수입도 늡니다. 관세나 '사치품' 따위가 무슨 필요입니까. 때로는 기본에 충실한 게 최고입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHealingWatersTech_Name</Label>
+    <String>치유의 물</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHealingWatersTech_ShortDec</Label>
+    <String>치유의 물 시설을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHealingWatersTech_Dec</Label>
+    <String>공기 호흡 행성에서도 살 수 있게 되었지만, 우리는 여전히 조상들의 치유의 물을 영원히 그리워합니다. 이제 그 물을 새 행성에 가져와 우리 국민이 몸을 담그고 기운을 되찾게 할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWellnessFallsTech_Name</Label>
+    <String>건강의 폭포</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWellnessFallsTech_ShortDec</Label>
+    <String>건강의 폭포 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWellnessFallsTech_Dec</Label>
+    <String>건강의 폭포는 국민의 사기를 회복시키고 활력을 불어넣을 뿐 아니라, 일상으로 돌아갔을 때 생산성도 높여 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianApprovalFocus1_Dec</Label>
+    <String>흐르는 물소리 하나만으로, 보통 필요한 값비싼 기반 시설 없이도 사람들이 더 자신감 있고 행복하게 느끼게 만들 수 있다는 것을 발견했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianApprovalFocus2_Dec</Label>
+    <String>국민의 관심을 다른 데로 돌리려던 노력이 결실을 맺었습니다. 이제 무엇을 지어도 사람들은 그게 재미있고 멋지다고 생각할 겁니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>TorianResearchOptimization_Name</Label>
+    <String>교육 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization_Dec</Label>
+    <String>학교 행정가들이 교육 제도를 개선할 때 어디에 힘을 쏟아야 할지 지시해 달라고 요청합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus_Name</Label>
+    <String>교육 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus_Dec</Label>
+    <String>토리안 학자들은 지혜롭지만 가끔 연구가 표류하는 버릇이 있습니다. 그들의 노력을 특정 방향으로 다시 모아야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetarySpecialization_Dec</Label>
+    <String>별에 닿은 이후 수경 농업은 큰 진전을 이뤘습니다. 이제 구체적으로 어느 분야를 개선할지 고민해 볼 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization_Dec</Label>
+    <String>양식 공정을 최적화하면 우리 문명에 아주 오랫동안 도움이 될 여러 이점이 생길 것입니다. 토리안이 더 이상 음식을 필요로 하지 않을 때까지는요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus_Dec</Label>
+    <String>새로운 양식 공정은 토리안 전통주의자들을 화나게 하곤 합니다. 하지만 땅에 발을 딛고 우주로 나갔을 때도 그랬고, 그게 우리에게 무엇을 해 줬는지 보십시오. 우리는 앞으로 나아가 수경 농장을 더욱 효율적으로 만들 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery_Dec</Label>
+    <String>이제 우리 수경 시설은 거의 무한한 수확을 내놓으며, 수확은 대부분 슈퍼 다시마가 스스로 합니다. 그런데도 양식가들은 더 할 수 있는 일이 있다고 우깁니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWarpFieldFocus_Dec</Label>
+    <String>워프 필드 기술은 엄청나게 복잡해서, 학자의 뇌를 살짝 녹인 경우도 적지 않습니다. 하지만 이제 다뤄 본 경험이 쌓였으니 설계를 개선할 방법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization_Name</Label>
+    <String>수중 지원 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization_Dec</Label>
+    <String>해군의 모든 이들은 우리가 생명 유지 장치를 최적화하려 한다는 소식에 무척 들떠 있습니다. 듣자 하니 물에서 냄새가 좀 나기 시작했다고 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus_Name</Label>
+    <String>수중 지원 체계 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus_Dec</Label>
+    <String>필드 기반 생명 유지 장치 실험은 엄청난 잠재적 이점을 줍니다. 승무원들이 이 장치의 물 흉내 효과를 좋아할지는 두고 봐야겠지만요. 그래도 청구서를 내는 건 그들이 아닙니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery_Name</Label>
+    <String>수중 지원의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery_Dec</Label>
+    <String>토리안 생명 유지 장치는 은하에서 견줄 데가 없으며, 아주 적은 비용으로 승무원들을 촉촉하고 행복하게 지켜 줍니다. 이 장치에서 짜낼 효율은 몇 가지밖에 남지 않았습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWeaponsSpecialization_Dec</Label>
+    <String>학자들은 특정 무기 기술 분야에 노력을 집중하면 더 효율적인 무기 체계를 여럿 내놓을 수 있다고 믿습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianBeamWeaponOptimization_Dec</Label>
+    <String>무기 학자들은 발명품을 최대한 활용하려면 다른 여러 분야의 발전도 따라잡아야 합니다. 지금은 재료 과학의 최근 발전이 더 효율적인 신세대 무기로 가는 문을 열고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianBeamWeaponMastery_Dec</Label>
+    <String>우리 빔 무기는 이제 터무니없이 강력해서, 어리석게도 토리안 전함의 눈 밖에 난 자들에게는 공포 그 자체입니다. 그런데도 무기 과학자들은 더 잘할 방법을 찾아냅니다.</String>
+  </StringTable>
+ 
+</StringTableList>

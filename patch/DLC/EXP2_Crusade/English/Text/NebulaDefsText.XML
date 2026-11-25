@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+  <!-- Created with the Gal Civ 3 Editor -->
+  <!-- NebulaDefsText.XML -->
+
+
+  <StringTable>
+    <Label>NormalNebula_Name</Label>
+    <String>성운 -75% 이동력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NormalStorm_Name</Label>
+    <String>
+      먼지 구름
+      -100% 방어 체계
+    </String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GasStorm_Name</Label>
+    <String>
+      가스 구름
+      -25% 전술 이동
+      -50% 이동력 - 센서
+    </String>
+  </StringTable>
+
+  <StringTable>
+    <Label>RadiationStorm_Name</Label>
+    <String>
+      방사선 폭풍
+      -25% 내구도
+      -50% 이동력 - 센서
+    </String>
+  </StringTable>
+
+</StringTableList>

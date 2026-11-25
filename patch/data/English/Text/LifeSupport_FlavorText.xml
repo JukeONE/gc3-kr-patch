@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- LifeSupport_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>LifeSupport_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 화물선 한 척의 기관팀이 생명 유지 장치를 크게 개선할 방법을 찾아냈습니다. 안타깝게도 이 소식은 이미 다른 종족들에게 새어 나갔습니다. 우리가 개입하지 않으면 그 함선의 함장은 이 돌파구를 그들과 공유할 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LifeSupport_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>기술을 공유하게 두십시오. 어쩌면 그걸로 호의를 살 수 있을 겁니다.
+[COLOR=BenevolentBlue](자애 +25, 외교 +9, 모두의 함선 항속 거리 +100%) [/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LifeSupport_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어차피 비밀이 새어 나갔으니, 함장이 지식을 공유하는 대가를 제대로 받도록 하십시오.
+[COLOR=PragmaticGold](실용 +25, 크레딧 +2500, 모두의 함선 항속 거리 +100%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LifeSupport_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>승무원을 구금하고, 이 돌파구의 세부 내용이 우리 연구진하고만 공유되도록 하십시오.
+[COLOR=WarRed](악의 +25, 우리 함선 항속 거리 +100%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

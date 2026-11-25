@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+  <StringTable>
+    <Label>Hyperlane_Name</Label>
+    <String>하이퍼레인</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Hyperlane_Bonus_Description</Label>
+    <String>하이퍼레인 +{VALUE}% 이동력</String>
+  </StringTable>
+  
+</StringTableList>

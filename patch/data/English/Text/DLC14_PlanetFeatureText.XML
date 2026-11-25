@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetFeatureText.XML -->
+
+ 
+  <StringTable>
+    <Label>VolcanicRifts_Name</Label>
+    <String>화산 균열</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VolcanicRifts_Dec</Label>
+    <String>지하의 열을 뽑아 생산에 쓸 수 있습니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>FloatingMountains_Name</Label>
+    <String>떠다니는 산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FloatingMountains_Dec</Label>
+    <String>이 기이한 산을 연구하면 연구에 도움이 될 수 있습니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>IsolatedBiome_Name</Label>
+    <String>고립된 생물군</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IsolatedBiome_Dec</Label>
+    <String>이 지역 고유의 동식물은 연구에 도움이 됩니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>FluorescentForests_Name</Label>
+    <String>형광 숲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FluorescentForests_Dec</Label>
+    <String>이 숲의 나무들이 내는 자연스러운 빛은 관광객들에게 아름다운 볼거리입니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>NutrientRichLand_Name</Label>
+    <String>영양이 풍부한 땅</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NutrientRichLand_Dec</Label>
+    <String>토양의 풍부한 영양분이 번성하는 인구를 뒷받침합니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>Ravine_Name</Label>
+    <String>협곡</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Ravine_Dec</Label>
+    <String>이 지역의 멋진 경치가 관광객을 끌어들입니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>VaporMines_Name</Label>
+    <String>증기 광산</String>
+  </StringTable>
+ 
+  <StringTable>
+	 <Label>VaporMines_Dec</Label>
+    <String>이 광산에서 채굴하면 상당한 재화 보너스를 얻을 수 있습니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>PermanentRainbow_Name</Label>
+    <String>영원한 무지개</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PermanentRainbow_Dec</Label>
+    <String>아름다운 무지개가 지역 주민의 기분을 좋게 해 줍니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>Auroras_Name</Label>
+    <String>오로라</String>
+  </StringTable>
+ 
+  <StringTable>
+	<Label>Auroras_Dec</Label>
+    <String>이곳 하늘을 가득 채운 오로라는 보는 이 모두를 사로잡습니다.</String>
+  </StringTable>
+ 
+   <StringTable>
+    <Label>BeastsOfBurden_Name</Label>
+    <String>짐 끄는 짐승</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeastsOfBurden_Dec</Label>
+    <String>이 토착 생물들을 부려 식민지 주민들을 돕게 할 수 있습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GiantMushrooms_Name</Label>
+    <String>거대 버섯</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GiantMushrooms_Dec</Label>
+    <String>기괴할 만큼 큰 이 버섯들은 넉넉한 식량원입니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>UndergroundRelics_Name</Label>
+    <String>지하 유물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UndergroundRelics_Dec</Label>
+    <String>이 귀중한 유물을 차지하면 영향력이 넓어집니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>PristineLakes_Name</Label>
+    <String>깨끗한 호수</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PristineLakes_Dec</Label>
+    <String>맑은 호수에는 다양한 수중 생물이 살고 있어 낚시하기에 제격입니다.</String>
+  </StringTable>
+  
+     <StringTable>
+    <Label>GoldFields_Name</Label>
+    <String>황금 들판</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GoldFields_Dec</Label>
+    <String>귀한 금이 가득한 들판으로, 채굴하는 자를 부유하게 만들어 줄 것입니다.</String>
+  </StringTable>
+  
+     <StringTable>
+    <Label>ImpactCrater_Name</Label>
+    <String>충돌 크레이터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ImpactCrater_Dec</Label>
+    <String>이 장소를 연구하면 이 행성의 역사에 대한 통찰을 얻을 수 있습니다.</String>
+  </StringTable>
+  
+    <StringTable>
+    <Label>UnstableMaterials_Name</Label>
+    <String>불안정한 물질</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnstableMaterials_Dec</Label>
+    <String>함대에 무기로 쓰면 치명적일 수 있는 미발견 물질입니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>RestorativeHerbs_Name</Label>
+    <String>회복의 약초</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RestorativeHerbs_Dec</Label>
+    <String>이 약초의 회복력은 의료용으로 쓸 수 있습니다.</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>ThrivingReef_Name</Label>
+    <String>번성하는 산호초</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThrivingReef_Dec</Label>
+    <String>주변 바다의 풍성한 산호초는 넋을 잃게 하는 장관입니다.</String>
+  </StringTable>
+ 
+ 
+
+ 
+</StringTableList>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- RaceTypeText.xml -->
+ 
+  <StringTable>
+    <Label>CarbonBasedLife_Name</Label>
+    <String>[ICON=RaceType_CarbonBased_Icon] 탄소 기반 생명체</String>
+  </StringTable>
+  <StringTable>
+    <Label>CarbonBasedLife_ShortName</Label>
+    <String>탄소 기반</String>
+  </StringTable>
+  <StringTable>
+    <Label>CarbonBasedLife_Dec</Label>
+    <String>탄소 기반 종족은 물과 탄화수소를 화학 작용의 기초로 삼습니다.  인구가 늘어나려면 농장이 필요합니다.        </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AmphibiousAbility_Name</Label>
+    <String>[ICON=RaceType_Aquatic_Icon] 수생</String>
+  </StringTable>
+  <StringTable>
+    <Label>AmphibiousAbility_ShortName</Label>
+    <String>수생</String>
+  </StringTable>
+  <StringTable>
+    <Label>AmphibiousAbility_Dec</Label>
+    <String>수생 종족은 생애 대부분을 깊은 바다에서 보내며, 몇 가지 고유한 수생 기술을 사용할 수 있습니다. 게임 초반부터 페널티 없이 수중 행성을 식민지로 삼을 수 있고, 기술 시대마다 수중 타일 1개를 추가로 테라포밍할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SiliconBasedLife_Name</Label>
+    <String>[ICON=RaceType_SiliconBased_Icon] 규소 기반 생명체</String>
+  </StringTable>
+  <StringTable>
+    <Label>SiliconBasedLife_ShortName</Label>
+    <String>규소 기반</String>
+  </StringTable>
+  <StringTable>
+    <Label>SiliconBasedLife_Dec</Label>
+    <String>규소 생명체는 암석과 희귀 광물로 이루어져 있습니다.  농장이 필요 없으며, 대신 귀중한 프로메시온을 섭취해 인구를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SyntheticLife_Name</Label>
+    <String>[ICON=RaceType_Synthetic_Icon] 합성 생명체</String>
+  </StringTable>
+  <StringTable>
+    <Label>SyntheticLife_ShortName</Label>
+    <String>합성 생명체</String>
+  </StringTable>
+  <StringTable>
+    <Label>SyntheticLife_Dec</Label>
+    <String>합성 생명체는 생존에 식량이 필요 없는 로봇 생명체로, 다양한 환경에서 활동할 수 있습니다.  물렁한 유기 종족과 달리 합성 생명체는 인구를 직접 제조하므로 사실상 제약 없이 늘어날 수 있습니다. 모두 은하계를 지배한다는 목적의식을 품고 만들어졌기에 사기는 아무 의미가 없습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

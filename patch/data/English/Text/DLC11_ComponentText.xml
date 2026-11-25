@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+  
+  <StringTable>
+    <Label>JeffComponent_Name</Label>
+    <String>제프</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JeffComponent_Dec</Label>
+    <String>[ICON=Stat_Research_Icon] 함선이 주둔한 행성에 연구 +25%.
+
+  [ICON=ApprovalStatIcon] 함선이 주둔한 행성에 사기 +25%.</String>
+  </StringTable>
+  </StringTableList>

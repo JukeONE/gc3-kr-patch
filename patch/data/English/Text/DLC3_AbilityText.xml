@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AbilityText.xml -->
+ 
+<!-- Abilities Traits -->
+ 
+  <StringTable>
+    <Label>ScavengersAbility_Name</Label>
+    <String>약탈자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScavengersAbility_ShortName</Label>
+    <String>약탈자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScavengersAbility_Desc</Label>
+    <String>[COLOR=UIDefaultHot]격파한 적의 함선을 25% 확률로 나포합니다.[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

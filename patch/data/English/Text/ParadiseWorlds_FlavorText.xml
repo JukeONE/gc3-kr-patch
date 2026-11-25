@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ParadiseWorlds_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>ParadiseWorlds_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이전에 알려지지 않은 25등급 행성 여러 개가 발견되었다는 소문이 들려왔습니다. 정보원들이 행성 위치는 밝히지 않았지만, 보고는 사실인 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ParadiseWorlds_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 행성들을 악용할 자들의 손에 들어가기 전에 찾아내도록 노력해야 합니다. [COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ParadiseWorlds_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>정찰선을 보내 이 행성들을 찾고, 필요한 만큼 새 식민선을 건조해야 합니다. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ParadiseWorlds_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 행성들을 찾아내서, 우리가 차지하기 전에 다른 문명이 근처에도 오지 못하게 하겠습니다. [COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

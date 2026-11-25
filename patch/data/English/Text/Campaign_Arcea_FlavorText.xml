@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Campaign_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Arcea_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>테란 제1함대가 아르케아 섹터를 탈환했습니다. 이제 테란 연합은 지구로 돌아갈 발판이 될 교두보를 확보했습니다.
+
+ 드렝긴 제국은 큰 타격을 입었지만 치명상은 아닙니다. 아르케아 섹터의 병력은 지구를 포위한 병력에 비하면 그림자에 불과했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Arcea_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>기적에 가까웠던 테란 제1함대의 귀환은 비극으로 끝났습니다. T.A.S. 크루세이더의 압도적인 힘에도 불구하고, 함대는 끝없이 팽창하는 드렝긴 제국의 발밑에 짓밟혔습니다.
+
+이제 인류에게 남은 것은 선조 방어막 뒤에 갇힌 지구뿐입니다. 어쩌면 영원히.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ThankYou Note - 1) DL thanks Cory for his help, too bad Arcea did not make it.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ThankYou_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사령관, 우리가 이 우주로 돌아오는 데 자네가 한 역할에 감사하네. 아르케아를 구할 만큼 제때 돌아오지 못해 유감이군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ThankYou_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들은 용감히 싸웠지만, 드렝긴 제국은 더욱 강해졌습니다. [COLOR=BenevolentBlue](자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ThankYou_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케안 제국은 너무 약했습니다. 그들의 행성은 우리가 더 잘 쓰겠습니다. [COLOR=WarRed](악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- YourWelcome1 Note - 1a) Remorseful response-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_YourWelcome1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들은 한때 위대한 종족이었네. 우리가 그들의 복수를 해 주고, 언젠가는 재건을 도울 수도 있겠지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_YourWelcome1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그러길 바랄 수밖에 없겠지요. 지금은 그들의 모행성을 해방하는 게 좋은 첫걸음입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- YourWelcome2 Note - 1b) Xenophobic Response-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_YourWelcome2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 없는 동안 힘든 싸움이 있었지만, 은하의 모든 종족을 드렝긴 기준으로 판단해서는 안 되네. 아르케안은 한때 충실한 동맹이었어.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_YourWelcome2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>노력하겠습니다만, 동맹의 도움을 얻기는 어려울 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TakeCommand1 Note - 2b1) Lets make the galaxy better, take command.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 문제로 말인데, 사령관, 자네 도움이 필요하네. 자네가 함대의 작전 지휘를 맡아 줬으면 하네. 포켓 우주에서 가져온 유물이 하나 있는데 내가 직접 살펴봐야 하거든.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>영광입니다. 명령을 내려 주십시오. [COLOR=PragmaticGold](실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케아를 지키는 드렝긴 함대를 뚫을 만한 화력은 가져왔네. 첫 번째 명령은 간단하네. 드렝긴에게서 아르케아를 되찾게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케안은 도움이 필요합니다. 학술 연구보다 함대를 이끄는 게 더 중요하지 않습니까? [COLOR=BenevolentBlue](자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TakeCommand2 Note - 2b2) Your kind of jerk, but take command-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 문제로 말인데, 사령관, 자네 도움이 필요하네. 자네가 함대의 작전 지휘를 맡아 줬으면 하네. 포켓 우주에서 가져온 유물이 하나 있는데 내가 직접 살펴봐야 하거든.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>영광입니다. 명령을 내려 주십시오. [COLOR=PragmaticGold](실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케아를 지키는 드렝긴 함대를 뚫을 만한 화력은 가져왔네. 첫 번째 명령은 간단하네. 드렝긴에게서 아르케아를 되찾게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>복수보다 중요한 유물이 대체 뭡니까? [COLOR=WarRed](악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- Artifact1 Note - 2b1a) The bane is no joke.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>내가 이 유물을 다루는 법을 익히지 못하면 이 함대는 지구에 닿지 못하네. 나도 내 몫을 할 걸세. T.A.S. 크루세이더가 왜 역사상 가장 강력한 함선인지 곧 알게 될 거야.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 이 전투에서 함대를 이끌게 되어 영광입니다. 명령을 내려 주십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케아를 지키는 드렝긴 함대를 뚫을 만한 화력은 가져왔네. 첫 번째 명령은 간단하네. 드렝긴에게서 아르케아를 되찾게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- Artifact2 Note - 2b2b) The bane is no joke now STFU.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>선을 넘지 말게! 자네에게 지휘를 맡기고 싶지만, 자네는 군인이야. 나도 내 몫을 할 걸세. T.A.S. 크루세이더가 왜 역사상 가장 강력한 함선인지 곧 알게 될 거야.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 성급했던 점 용서하십시오. 명령을 내려 주십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케아를 지키는 드렝긴 함대를 뚫을 만한 화력은 가져왔네. 첫 번째 명령은 간단하네. 드렝긴에게서 아르케아를 되찾게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ResearchHelp Note - 3) On Research screen opening we tell the player that the roles of the pocket universe no longer apply. We are going to have to do things the hard way now.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResearchHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>반갑네, 사령관. 포켓 우주에서 쓰던 기술 중 일부는 이곳에서 쓸 수 없을 것 같네. 여기서는 그냥 작동하지 않아. 그렇다고 우리가 무력한 건 아니지. 아직 작동하는 것들을 바탕으로 쌓아 올릴 수 있네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResearchHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 함대라면 빠르게 재건할 수 있을 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResearchHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>쉬운 일은 없지요. 있는 것으로 어떻게든 해 보겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResearchHelp_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어디서부터 시작하면 될지만 알려 주십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- DestoyFlagShip Note - 4) You beat the armada, and killed the drengin flag ship.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_DestoyFlagShip_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>잘했네, 사령관. 하지만 자만하지 말게. 정보가 맞다면 이 함대는 드렝긴 병력 중 찌꺼기들로 이루어져 있었네. 지구를 둘러싼 함대는 T.A.S. 크루세이더가 앞장선다 해도 이렇게 쉽게 무너지지 않을 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_DestoyFlagShip_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 그래도 앞으로 닥칠 일을 그놈들에게 보여 준 건 통쾌했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_DestoyFlagShip_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 그놈들은 받아 마땅한 대가를 받았습니다. 앞을 가로막는 드렝긴 함선은 모두 그렇게 될 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- CaptureArcea Note - 5) On taking Arcea, Advisor explains that we will have a lot of work to .-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CaptureArcea_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사령관님, 아르케아는 우리 것입니다! 드렝긴은 이 행성을 험하게 다뤘습니다. 다행히 너무 늦기 전에 아르케안 노예 대부분을 해방할 수 있었습니다. 드렝긴 생존자도 꽤 있는데, 어떻게 할까요?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CaptureArcea_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 누구도 해칠 수 없는 곳에 격리하게. [COLOR=BenevolentBlue](자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CaptureArcea_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케안 생존자들에게 넘겨서 그들 뜻대로 처리하게 하게. [COLOR=PragmaticGold](실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CaptureArcea_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>놈들이 만든 노예 구덩이로 보내고 저항하는 자는 처형하라! [COLOR=WarRed](악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- CongratulationsArcea Note - 6) Congratulations on liberating Arcea-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CongratulationsArcea_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>승리를 축하하네, 사령관! 우리가 없는 동안 드렝긴은 정말 강해졌군. 예상보다 많은 함선을 잃었지만, T.A.S. 크루세이더가 있는 한 함대는 재건할 수 있네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CongratulationsArcea_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>함선을 잃은 건 목숨을 잃은 것에 비하면 아무것도 아닙니다. 그들은 영웅으로 기억될 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CongratulationsArcea_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 우리 상대가 안 됩니다. 놈들의 행성을 하나씩 빼앗겠습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- NewOrders Note - 7) Now that we have the planet, go clear the rest of the sector.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_NewOrders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 여기서 재건하는 동안 자네는 이 섹터의 나머지를 확보해 주게. 드렝긴이 장악한 성계가 적어도 두 곳 더 있다는 보고가 있네. 아르케아만큼 방비가 탄탄하다면 꽤 고생하게 될 거야.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_NewOrders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다! </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_NewOrders_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그리고 사령관, 내 함선은 조심히 다뤄 주게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ResourceReminder Note - 8) Remind Player to mine resources to get better ships.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResourceReminder_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 이 섹터의 자원을 대대적으로 채굴해 왔습니다. 저희도 그렇게 하길 권합니다. T.A.S. 크루세이더만큼 강력한 함선을 만들려면 이 자원이 필요할 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResourceReminder_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋은 조언이군. 그렇게 하도록 하지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResourceReminder_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 싸워야 할 전쟁이 있다! 채굴은 섹터를 확보한 뒤에 해도 된다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ColonizeLocalWorlds Note - 9) Adviseor, we have heard reports to tow empy planets in near by-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeLocalWorlds_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>정찰선들의 보고에 따르면 이 지역에 버려진 옛 아르케안 행성이 여럿 있습니다. 그곳에 다시 식민지를 세우면 섹터를 확보하는 데 도움이 될 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeLocalWorlds_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케아가 제대로 돌아가기 시작하면 그 행성들도 잘 활용할 방법을 찾겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeLocalWorlds_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>식민지 건설은 평시에나 하는 일이다. 점령해서 재건할 드렝긴 점령 행성이 널려 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ColonizeHammer Note - 9a) You colonized Hammer-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeHammer_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 행성은 한때 아르케아의 오른팔이었지만 이제는 불타 버린 껍데기에 불과합니다. 재건할 수는 있겠지만 꽤 공을 들여야 할 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeHammer_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 자기들이 한 짓을 후회하게 될 거다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ColonizeFarsight Note - 9b) You colonized Farsight-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeFarsight_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 행성은 원래 그리 좋은 곳은 아니었지만 자원이 풍부한 지역에 있습니다. 잘 활용할 수 있을 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeFarsight_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>한 번에 하나씩. 먼저 식민지부터 제대로 돌아가게 하자.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ColonizeVega Note - 9c) You colonized Vega Prime-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeVega_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 행성은 아르케안의 마지막 위대한 지도자의 이름을 땄습니다. 아마 그래서 드렝긴이 주민을 몰살하고 썩게 내버려 뒀는지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeVega_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>베가 경은 위대한 지도자였다. 이 행성을 그 이름에 걸맞은 곳으로 만들겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- WipeOutDrengin Note - 11) Victory, Wipe the Drengin off the map-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_WipeOutDrengin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>자네에게 함대를 맡긴 게 옳았던 것 같군. 이 섹터를 확보했으니 이곳을 작전 기지로 삼을 걸세. 지구를 해방하기 위한 긴 원정 동안 보급을 유지하려면 이 행성들이 필요하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_WipeOutDrengin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다! 빨리 시작하고 싶습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_WipeOutDrengin_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아침에 새 명령을 내리겠네. 축하하네, 사령관. 좀 쉬게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

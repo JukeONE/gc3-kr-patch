@@ -1,0 +1,3658 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FACTION_KRYNN_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린 기술 트리</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>개종</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>은하의 나머지에 닿는 속도를 높일 방법을 찾습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>인간들의 발명품인 이 하이퍼드라이브는 은하의 나머지를 도로 개종시키려는 우리의 노력에 극적인 속도를 붙여 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>고급 공장은 생산 능력을 높여, 우리 민족이 길을 따라 여정을 이어 가는 데 필요한 도구를 갖추게 해 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>그림자의 길을 따르는 크린은 오랫동안 자기들의 사악한 목적을 위해 자금을 빼돌리는 생산 부문의 신성 모독자들과 싸워 왔습니다. 그들을 막기 위해 할 수 있는 모든 것을 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoManufacturingMethods_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들의 깨우친 노력 덕분에, 이제 새로운 세대의 특수 생산 센터를 지을 수 있게 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린의 내면이 질서 정연할수록 주변 세상도 질서 정연하게 만듭니다. 가장 깨우친 생산 노동자를 우선 승진시키면 생산 부문을 개선할 수 있을지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>아직 도를 보지 못한 크린에게는 군대의 필요성이 늘 분명하지는 않습니다. 하지만 모든 지성체가 힘으로라도 길을 걷기 시작하기 전에는 승천이 불가능하다는 것을 이해시키면 그 필요성이 더 분명해집니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>민간 생산 덕분에 사람들에게 길을 보여 주는 데 필요한 문화 구조물과 크린 시설을 지을 수 있습니다. 종족, 계급, 씨족을 막론하고 모든 크린은 분명 이를 알 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>내부 감사, 이단 심문, 무작위 사물함 검사로 생산 부문에 남은 이단자들을 잡아내고 생산 비용을 조금 더 줄일 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들이 원자 하나하나의 수준에서 물질을 조작하는 방법을 찾아냈습니다. 도의 장엄함을 이해하는 이에게는 조잡한 일이지만, 이런 물질 통달로 생산 능력을 더욱 높일 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 민족은 도로 이끄는 길을 통달한 것과 마찬가지로 생산을 통달했습니다. 하지만 우리는 완벽과는 거리가 먼 필멸자입니다. 아직 찾아야 할 개선점이 남아 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 군수 생산은 이제 가능한 한 최고로 효율적입니다. 곧 길의 찬란함에 저항해 온 모든 자의 정신에 길을 강제로 새겨 넣을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>국민의 삶의 질을 보장하고 길의 전파를 돕는 구조물을 이제 훨씬 적은 자원으로 지을 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>도를 온전히 이해하는 우리에게 물질 세계 연구는 하찮아 보일 수 있습니다. 하지만 도가 모든 지성체에게 퍼질 때까지 우리는 이 물질 세계에 머물러야 합니다. 시간이 좀 걸릴 테니, 이 일을 잘하게 되는 편이 좋습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들은 거의 다른 어떤 크린보다 길에 헌신하지만, 세상 물정에는 여전히 순진합니다. 적절히 감독하면 그들의 일이 우리 필요에 가장 알맞은 방식으로 길을 퍼뜨리도록 할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>길은 대부분이 아는 것보다 유연하며, 적절히 조정하면 충실한 연구원들에게 길이 요구하는 영적 의무를 지키면서도 연구에 필요한 시간을 줄 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들은 연구와 길에 대한 헌신에 눈이 멀어 있습니다. 돈 같은 하찮은 세속적인 것에 신경 쓸 겨를이 없을 만큼요. 알맞은 관리자를 두면 연구 비용을 꽤 줄일 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구가 아무리 중요해도 비밀 교단은 정부가 자원을 낭비하는 것을 용납하지 않을 것입니다. 연구 시설이 최대한 적은 자원을 쓰도록 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>고급 연구 시설은 연구원들에게 물질 세계의 어둠의 장막을 걷어 낼 도구를 주어, 이 세계를 걸림 없는 빛의 세계인 도에 조금 더 가깝게 만들 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들은 연구 노력을 특화하기 시작하면 길을 더 빨리 퍼뜨리는 데 도움이 될 도구로 이어질 거라고 장담합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>고급 학술원은 더 크고 복잡한 사업을 맡은 연구팀들을 수용하고, 그 연구원들이 길 위에서 각자의 정진을 이어 가는 데 필요한 영적 지원을 제공할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchMatrixTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>도시만 한 거대 연구 시설은 연구원들에게 가장 큰 돌파구를 내는 데 필요한 시간을 줄 것입니다. 그리고 일반 대중과 떨어뜨려 두면 신성 모독자들의 괴로운 외침으로부터 보호하기도 쉬워집니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>물질 세계와 도 사이에는 흥미로운 유사점이 있습니다. 이 일치점을 연구하는 데 전념하는 연구팀이 놀라운 돌파구를 낼 수 있을지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>놀랄 일도 아니지만, 도에 대한 우리의 이해는 양자 세계에 관한 놀라운 진실로 우리를 이끌었습니다. 이 차원과 다음 차원 모두가 우리 앞에 열리고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeyondMortality_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>승천은 우리를 불멸로 만들어, 이 세계 너머의 차원에 도를 전하게 해 줄 것입니다. 비밀 교단은 이 변화가 자신들의 통제력에 무슨 의미일지 떨며 기뻐하는 동시에 두려워하고 있습니다. 하지만 이제 이 과정은 멈출 수 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>아무리 독실해도 연구원들은 본래 조금 정신이 없습니다. 조정 센터를 지어 그들의 작업을 조직하고 당면한 과제에 집중하게 하면 그들에게서 최대한을 끌어낼 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>NeroLinking_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>뇌와 뇌 사이의 직접 소통은 연구원들의 효율을 크게 높이고, 신성 모독적인 생각이나 외부 영향이 있는지 감시하기도 훨씬 쉽게 해 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryImprovement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리가 정착하는 행성에는 식량 생산, 예배, 내부 감시를 위한 다양한 구조물이 필요할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetarySpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 농부들은 길에 대한 이해가 기초적인 수준인 소박한 이들입니다. 그들이 신경 쓰는 건 흙과 그것을 일굴 도구뿐입니다. 그러니 더 나은 도구를 주겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetarySpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들이 외계 환경에 잘 적응하는, 우리 고향 행성에서 잊혔던 작물 품종을 찾아냈습니다. 그 결과 식량 생산량이 늘어날 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetarySpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>길의 해당 부분을 몇 가지 간단히 고치면, 음식에 관한 일부 의식을 출산의 중요성과 엮을 수 있습니다. 적절한 손길과 은근한 눈짓을 곁들이면 인구 증가율이 오를 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetarySpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>일부 작물에 가벼운 각성 성분을 넣도록 개량하면 노동자들이 더 오래, 더 열심히 일할 수 있어, 길을 걷는 데 필요한 시간을 해치지 않고도 생산 능력이 향상됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoAgriculturalAdaptation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 문명 내 신성 모독자들은 고향 행성보다 식민지에서 영향력이 훨씬 약합니다. 농업 잠재력을 높여 식민지를 더 빨리 넓히면 더 많은 크린이 올바르고 참된 길에 머물게 할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>농장처럼 단순한 곳조차 낭비에서 자유로울 수 없습니다. 비밀 교단이 이에 대해 조치를 해 달라고 요청, 아니 요구하고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>농장마다 충실한 보좌 사제를 두어 생산되는 식량을 '축복'하게 하면 생산 중에 '사라지는' 식량이 줄어, 간접적으로 농장 생산량이 늘어날 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>농부들에게 암시장의 부당하게 부풀려진 가격을 강요하는 대신 초기 장비를 직접 조달해 주면, 농장의 초기 비용을 어느 정도 줄일 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>농장 주변에 그림자의 길 일원을 배치하는 건 슬픈 일이지만, 기물 파손과 갈취 협박이 줄어든다면 농장 운영비가 더 싸질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntensiveFarming_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>다종족으로 이루어진 우리는 이미 다양한 식단에 맞춰 여러 작물을 기르는 데 익숙합니다. 필요한 작물의 다양성과 그에 필요한 공간 덕분에 우리 농부들은 가장 척박한 환경에서도 재배하는 전문가가 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FarmingFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>농부들은 간소화된 길을 따르는 순박한 이들이라, 가끔 우리가 쏟는 관심을 못마땅해합니다. 하지만 사회에서 식량 생산이 차지하는 중요성은 전적으로 그들 손에 맡기기엔 너무 큽니다. 우리 농장은 더 나아져야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FarmingFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들은 농부들에게 다른 비료 규범을 따르게 하면 식량 생산량이 늘어날 것이라는 사실을 알아냈습니다. 농부의 길을 개정해야겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FarmingFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>비밀 교단이 농부들에게 돈을 덜 주는 것만으로 농장 초기 비용을 줄이자고 조용히 제안했습니다. 농부들은 달가워하지 않지만, 어쩔 수 없으니 일은 합니다. 비밀 교단은 현명합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FarmingFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>창조주께서는 은하 곳곳의 행성에 우리가 먹을 수 있는 식물을 축복으로 내려 주셨습니다. 가장 다양한 환경에 적응하는 품종과 종을 골라 쓰면 농장을 훨씬 비용 효율적으로 운영할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessFarming_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들이 식량이 생산되자마자 재고 추적 장치를 심는 방법을 개발했습니다. 이단자들의 절도 탓으로 돌려 온 의문의 손실이 극적으로 줄어들 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린의 농장은 은하 최고 수준이며, 농부들의 솜씨와 신앙과 근면은 우리 모두의 본보기입니다. 하지만 그들의 방식에는 아직 몇 가지 개선할 점이 남아 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>감시 보좌 사제를 자동 식량 축복 체계로 대체하면 식량 생산 능력을 가로막던 병목을 없앨 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>농부들이 보여 준 본보기는 이제 크린 다산의 상징이 되었으며, 길을 적절히 고치면 그 상징에 법적 의미를 부여할 수 있습니다. 이제 농장 근처에 있기만 해도 우리 국민은 번식을 더 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FoodDistributionTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린의 수많은 종족에게 각기 다른 종류의 식량을 분배하는 일은 수천 년 전에 이미 통달했습니다. 이 도구와 기법을 새 행성에 맞추는 일은 이토록 깨우친 민족에게 작은 과제일 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIrrigation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>비밀 교단의 한 일원이 자기 조직이 식민지에 대규모 관개 시설을 짓기 시작하도록 허가해 달라고 요청해 왔습니다. 그냥 내주기엔 큰 계약이지만, 식량 생산에 미칠 이점은 부정할 수 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiomassResequencing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>바이오매스 재배열기로 퇴비를 식량으로 바꿀 수 있게 됩니다. 이웃 농장의 생산이 늘겠지만, 퇴비 암시장도 생길 것입니다. 시작하기 전에 비밀 결사가 그 사업에 발을 들이도록 해 둡시다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoBiology_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>독특한 내력 덕분에 크린은 이미 여러 종족에 걸친 의료 문제에 익숙합니다.  이 철학을 외계 생물권이 제기하는 과제에 맞추는 건 작은 걸음이지만, 그래도 내디뎌야 할 걸음입니다. 우리 국민은 제대로 된 의료를 받을 자격이 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PopulationEnhancement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>길은 우리 국민이 서서히 도에 다가가는 동안 삶을 어떻게 살아야 하는지를 다스립니다. 길은 고정된 것이 아니며, 현명하게 조정하면 강한 인구를 이루는 데 필요한 출산 진료소에 국민이 다니도록 요구할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BioReplication_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>인구 증가율에 미치는 효과가 무시하기엔 너무 크긴 하지만, 생체 복제에는 심오한 윤리적 문제가 따릅니다. 범죄에 악용될 가능성도 매우 현실적입니다. 비밀 교단이 내놓는 제안 중 일부는 소름 끼칩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnvironmentalEngineering_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들의 노력 덕분에, 이제 국민의 마음과 생각을 빚는 것만큼이나 쉽게 행성의 지형을 다룰 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ExtremeWorldColonization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>다양한 환경 조건에서 살아남을 수 있는 여러 종족으로 이루어진 덕분에, 크린은 단일 종족 문명에게는 너무 험난한 행성도 식민지로 만드는 독특한 능력을 지녔습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>극한 행성에 사는 불쌍한 바보들의 여건을 개선해 줄 수 있다면 분명 고마워할 것입니다. 비밀 교단은 누군가 자기들에게 신세 지는 걸 아주 좋아합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>환경 및 공학 연구의 여러 동시다발적 진전 덕분에, 해양 행성의 생산량이 더 이상 줄지 않으며 이제 모든 크린 종족이 정착할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 빙결 행성에서 우리 국민이 덜 죽을 것입니다. 물론 그림자의 길의 심문관들이 필요하다고 판단할 때는 예외입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>헌신적인 연구원들 덕분에 이제 불모 행성의 삶이 훨씬 견딜 만해졌습니다. 그런 행성에 사는 이들에게는 이제 길의 특별 규정에 따라 기도로 그 연구원들에게 감사를 표해야 할 의무가 생겼습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AtmosphericCleansing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>길을 이루고 해석하는 경전을 우리가 통제하는 덕분에, 크린을 가장 지독하고 유독한 행성 환경에서도 살게 만들 수 있습니다. 비밀 교단의 적들이 이상적인 후보입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>가장 극한의 행성으로 강제 이주시키는 것은 이단 심문 때 휘두르기에 이상적인 처벌이었습니다. 하지만 은하는 이런 행성을 비생산적으로 내버려 두기엔 너무 붐빕니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>돌연변이도 길을 따를 수 있으며, 크린 사회에서는 다른 곳보다 더 잘 받아들여집니다. 하지만 그렇다고 쓸데없이 돌연변이를 만들 이유는 없습니다. 우리 기술 덕분에 이제 방사능 행성은 완벽하게 안전합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>최신 기술 덕분에 더 이상 지옥 같은 유독 환경에서 크린을 잃지 않을 것입니다. 그렇게 잃은 이들을 위해 기도하며, 도가 모든 이에게 닿아 내세에서 그들과 다시 만날 수 있을 때까지 쉬지 않겠다고 약속합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TerraformingTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>여러 종족으로 이루어진 민족은 덜 다양한 문명보다 훨씬 다양한 생물군계를 활용할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HabitatImprovement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>가장 발전된 테라포밍 공정이 신성 모독자들의 손에 들어가지 않도록 반드시 지켜야 합니다. 비밀 교단은 이 기술이 무엇보다 자신들의 목적에 쓰여야 한다고 주장합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SoilReclamation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 거의 아무것도 없는 데서 땅을 만들어 낼 수 있어, 크린이 예전에는 쓸 수 없던 지형에서도 각자의 길을 걸을 수 있게 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnvironmentalResequencing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>환경 재배열은 우리 권역의 모든 행성에 사용 가능한 토지를 늘려 줍니다. 필멸자의 손에 있어서는 안 될 기념비적인 기술입니다. 비밀 교단이 그토록 현명하게 권력을 휘두르니 다행입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarTravel_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>더 빠르고, 더 멀리 보고, 더 오래 버티는 더 나은 함선을 만들 수 있다면 도를 더 빨리 전할 수 있습니다. 그리고 더 편안한 함선은 보상하고 싶은 크린에게 줄 중요한 특혜가 될 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>신실한 연구원들이 장비와 항법 기술을 개선할 방법을 여럿 내놓았습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>인간들의 이 하이퍼드라이브에는 비효율이 여럿 있습니다. '영리하지만 지혜롭지는 않다'는 말이 그들을 잘 설명해 줍니다. 지금은 드라이브를 개선하고, 인간은 나중에 개선하겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>개선된 생명 유지 순환 체계는 함선의 유효 사거리를 늘릴 뿐 아니라, 승무원을 더 편안하게 해 길에 더 잘 머물게 해 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonDriveTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들이 하이퍼드라이브 비행 중 이온을 포집해 기존 엔진 배기구에 더하면 더 빨리 이동할 수 있다는 걸 알아냈습니다. 비밀 교단은 이 연구원들의 천재성에 보상하라고 강력히 요구합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새 이온 드라이브 체계 설계에 바로잡아야 할 비효율이 여럿 있었던 모양입니다. 정직한 실수였기를, 그리고 연구원들이 이단적인 생각에 오염된 징후가 아니기를 기도합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>자기장 포집 장치를 개조하면 이온 포집률이 높아지고 함선의 속도가 빨라질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이온 드라이브의 필드 코일이 과잉 규격으로 만들어지고 있었습니다. 아마 비밀 교단과 연줄이 닿은 공급업체에 꿀 같은 거래를 주려고 그랬을 겁니다. 이를 바로잡아 드라이브 비용이 줄 것이며, 이 문제를 그림자 속 주인들에게 어떻게 조심스럽게 꺼낼지 고민 중입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>초기 하이퍼드라이브는 매우 무거웠는데, 그다지 유능하지 못했던 비밀 교단 측 인사가 만든 것이었습니다. 숱한 내부 진통 끝에 그의 계약을 박탈하고 더 가벼운 드라이브를 납품할 다른 '친구'를 찾아냈습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldTheory_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>'겹쳐 쌓은' 하이퍼필드는 가속 효과를 증폭합니다. 이 워프 필드 덕분에 은하의 먼 구석구석까지 훨씬 빠르게 도를 전할 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새로운 하이퍼드라이브 기술에는 늘 개선의 여지가 있는 것 같으며, 그게 연구원들의 타락을 뜻하는 건 전혀 아니었습니다. 그러기를 기도했었죠.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>언제나 경건한 연구원들이 겹친 하이퍼필드를 배열하는 새로운 방법을 찾아내, 모든 워프 드라이브의 속도가 향상되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>하이퍼필드 발생기의 핵심 부품을 만들던 공급업체가 비밀 교단의 친구들이 몇 번 밤늦게 방문한 뒤로 가격을 낮추겠다고 나섰습니다. 그의 너그러움에 축복을.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 하이퍼필드 발생기를 병렬로 장착한다는 점을 반영해 재설계하면 체계 전체의 질량이 줄어들 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpWaves_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>하이퍼워프는 연쇄 워프 필드를 이용해 드라이브가 이미 압축된 공간을 한 번 더 압축하게 해 줍니다. 연구원들의 정신을 비추는 빛은 때로 경이롭습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린 드라이브는 은하에서 가장 강력한 축에 속하며, 연구원들의 탁월함은 우리가 내놓을 수 있는 무엇보다 도의 정당함을 확실히 보여 줍니다. 그런데도 그 축복받은 지성들은 더 잘할 수 있다고 고집합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>하이퍼드라이브 건조 과정의 낭비를 모두 없앤 건 아닙니다. 대부분 없애긴 했지만요. 다만 남은 낭비가 모두 올바른 곳으로 흘러가고 있을 뿐입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>비밀 교단이 새로운 저질량 플라스마 도관을 이전 모델과 같은 가격에 납품하겠다는 공급업체를 찾아냈습니다. 도를 전하는 데 보탬이 되고자 스스로 희생할 각오가 된 크린이 이토록 많다니 우리는 얼마나 복 받은 걸까요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSurvey_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 여러 민족의 역사를 통틀어 성공은 언제나 상대보다 더 많이 아는 데 달려 있었습니다. 센서와 탐사 장비는 우리에게 은하를 밝혀 앞으로 나아갈 길을 보여 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들은 다음 돌파구를 추구하면서도 작은 개선점을 찾느라 센서 체계에 끊임없이 매달리고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들이 센서가 보내오는 정보를 처리하는 새 알고리즘을 개발해, 더 먼 거리의 데이터를 쓸 만한 정보로 바꿀 수 있게 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 센서는 하이퍼필드가 내뿜는 섭동을 감지해 빛보다 빠르게 움직이는 함선을 탐지합니다. 이에 쓰이는 장비는 처음엔 꽤 비쌌지만, 연구원들이 가격을 조금 낮출 방법을 찾아냈습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>함선에 센서 장비를 더 많이 쑤셔 넣을수록 좋으니, 연구원들이 개발한 이 새 경량 센서 장비는 정말 귀중합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldSensors_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>하이퍼드라이브로 이동하는 함선이 내뿜는 공간 접기 섭동은 예전에 생각했던 것보다 훨씬 먼 거리에서도 탐지됩니다. 연구원들이 이 새 기법을 쓰는 센서를 개발했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>많은 함선 승무원이 걸핏하면 길을 모독하고 지급받은 장비를 만지작거립니다. 우리는 대개 못 본 척하지만, 그들의 조정이 개선으로 이어진다면 이를 활용하지 않는 건 어리석은 일입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>센서를 싣고 있는 함선이 내뿜는 에너지로부터 센서를 격리하는 추가 차폐재가 센서 능력을 높여 주는 것으로 보입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>승무원들이 기본 제공 소프트웨어와 똑같이 작동하면서 훨씬 싼 애프터마켓 처리 소프트웨어를 써 오고 있었습니다. 함대 전체에 이 변경을 적용하겠지만, 비효율적인 공급업체가 어떻게 그런 알짜 계약을 따냈는지는 아마 조사하지 않을 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 센서 장비는 제조사에서 불필요한 부속물이 잔뜩 달린 채 나오는데, 승무원들이 그걸 떼어 내고 있었습니다. 함대 전체에서 그렇게 하면 모두의 센서가 가벼워질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SubspaceSensors_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>아공간은 이 현실의 밑바닥에 있는 현실입니다. 지성체가 없어서 보통은 도를 전하는 이들의 관심 밖에 있지만, 연구원들은 그곳에 접근하면 센서가 더 멀리 볼 수 있다고 지적합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린이 센서 기술을 이토록 쉽게 통달한 것은 놀랄 일이 아닙니다. 지식은 우리 존재의 주춧돌입니다. 가장 지혜롭고 경건한 과학자들이 이제 걸작에 마무리 손질을 하고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>센서 부품 공급망에서 수십 년 동안 우리에게 과다 청구를 해 온 조직의 아주 교묘한 사기를 뿌리 뽑았습니다. 이제 센서는 더 싸질 것이고, 그 악당들은 더 상세한 심문을 받게 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>과학자들이 자기들이 고른 공급업체로 센서를 만들어야 한다고 고집합니다. 비밀 교단의 이익 보호 같은 세속적인 필요 때문에 오랫동안 그럴 수 없었습니다. 하지만 이제 기대되는 무게 절감은 무시하기엔 너무 클지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TargetingAssistTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>외계 종족에게 힘으로 길을 소개해야 하는 상황에서, 개선된 조준 및 은폐 체계는 우리 함선에 필요한 우위를 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TargetingSupport_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 전술 센서 및 교란 모듈이 함대 전체에 도움이 될 수 있습니다. 이 장비의 효과를 극대화하려면 협력이 필요하지만, 그건 크린이 늘 뛰어났던 분야입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoArcheology_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>선조 종족은 거대한 수정이 산산조각 나면서 창조된 최초의 존재였습니다. 그들이 알던 것 대부분은 우리에게 잊혔지만, 그들의 유물을 분석하면 그들의 역사를 더 많이 짜 맞춰 도를 더 밝게 비출 수 있을지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorStudies_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>선조 종족의 기술은 오래전 산산조각 난 수정 조각과 모든 생명체에 깃든 일종의 '암흑 에너지'를 쓰는 것으로 보입니다. 이 기술을 직접 재현하려면 아직 배울 게 많습니다. 하지만 끈기를 가져야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리가 찾는 선조 종족 유물은 크린에게 경이감, 흥분, 심지어 탐욕까지 불러일으키는 기묘한 효과가 있습니다. 감정을 다루는 우리의 솜씨라면 원할 경우 특정 이점을 활용할 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>가장 경건한 연구원들을 골라 선조 종족 아티팩트 연구를 맡기면, 연구가 빨라질 뿐 아니라 그 비밀이 우리 문화의 그림자 속에 숨은 이단자들에게 새어 나가지 않게 할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새로 발견한 선조 종족 아티팩트와 도 사이의 유사점을 부각하면, 은하에서 여전히 보기를 거부하는 이들에게 우리 길의 지혜를 더 분명히 보여 줄 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새 선조 종족 아티팩트에 대해, 산업과 사업에 관한 길의 가르침을 뒷받침하는 세부 사항을 신중히 공개하면, 이 아티팩트들이 우리 국민에게 일으키는 듯한 경제 활성화 효과를 높일 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorExploitation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>선조 종족 연구원들은 이 유물들에 필요한 암흑 에너지 흐름을 다루기 위해 매우 특수한 장비가 필요합니다. 이 장비를 갖춘 전용 시설을 지으면 아티팩트 연구 능력이 높아질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorEngineering_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 선조 종족의 놀라운 장치에 동력을 공급하던 바로 그 암흑 에너지를 이용해 그들의 기술 일부를 재현하려 하고 있습니다. 믿음이 흔들리던 모든 크린이 이제 믿음을 되찾고 있습니다. 이단자들조차 우리가 뭔가 큰 것에 가까워졌음을 압니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorUnderstanding_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리는 완전히 이해합니다. 선조 종족, 그들의 타락한 창조주, 그들의 몰락. 우리는 모든 것을 압니다. 나아가 이제 승천으로 가는 새로운 길, 길이 우리를 도로 이끌 수 있는 새로운 경로가 보입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupport_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린을 이루는 수많은 종족을 생각하면 생명 유지는 우리에게 복잡한 과제입니다. 하지만 깨우치지 못한 자들에게 길을 소개하려면 정면으로 부딪쳐야 할 과제입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>죽은 이에게까지 구원을 주려는 우리지만, 크린이 까닭 없이 죽게 둘 수는 없습니다. 생명 유지 장치는 더 나아져야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>조선소에서 일하는 신성 모독자들이 생명 유지 장치를 사보타주하여 함선 사거리를 제한해 왔습니다. 손상을 바로잡았으며, 이 악당들을 뿌리 뽑기 위해 철저한 심문을 벌일 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>비밀 교단의 담당자 한 명에게 생명 유지 장치 비용 문제를 얘기한 지 며칠 뒤, 생명 유지용 식량 공급업체가 자발적으로 가격을 내렸습니다. 이런 우연은 늘 반갑습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>공기 순환 및 여과 체계의 질량을 줄이면, 함선이 다른 더 영적인 목적에 쓸 수 있는 무게를 아낄 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldGeneration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>지원 필드 체계는 역장으로 영양이 풍부한 죽을 승무원에게 흘려 넣습니다. 함선의 사거리가 늘어나고, 비밀 교단이 신세를 져야 할 누군가에게 줄 수 있는 귀중한 죽 공급 계약도 생깁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>필드 기반 생명 유지 장치는 조금 지저분합니다. 승무원들이 우리의 관리에 대한 믿음을 잃지 않도록 이에 대해 조치를 취해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>사용자 맞춤 조작이 가능한 더 정교한 역장으로 지원 필드 체계의 지저분함과 낭비가 줄었습니다. 죽 공급업체는 예전의 낭비적인 방식을 더 좋아했을지 모르지만, 이제 우리 함선은 훨씬 멀리 갈 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새 역장 공급업체가 출처를 너무 캐묻지 않겠다고 약속하면 더 싼 브랜드의 방출기를 생명 유지 장치에 쓸 수 있다고 장담합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>생명 유지 장치에 출력이 낮은 역장 방사기를 쓰면 귀중한 무게를 아낄 수 있습니다. 연구원들은 그 추가 출력이 애초에 필요 없었고, 오히려 지저분함의 상당 부분을 일으키고 있었다고 지적합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PromethionSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>프로메시온 기술은 생명 유지 장치의 주입 및 재활용 능력을 높여, 배설물에서 직접 소량의 새 식량을 만들어 냅니다. 승무원들은 이 발상에 거부감을 보이지만, 길을 간단히 고치면 그것이 도덕적 의무가 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 크린 승무원들은 식민지 주민만큼 잘 먹고 잘 보살핌을 받습니다. 덜 총애받는 일부 식민지 주민보다는 더 나을지도 모르고요. 하지만 이 장치에는 아직 몇 가지 개선할 점이 남아 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>신앙에 호소해도 안 될 때는, 그림자의 길 일원들이 때맞춰 몇 번 방문하면 대개 공급업체들이 가격을 내립니다. 말 그대로 팔다리가 걸린 일이라 안타깝지만, 그렇게 할 수밖에 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연구원들이 영양분에 직접 심을 수 있는 새로운 유형의 프로메티온 장 효과기를 고안해, 무겁고 고정된 기존 장치에 비해 무게를 꽤 줄였습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무손실 체계는 불편한 개념입니다. 낭비에서 나오는 이익이야말로 크린 문화의 그림자가 번성해 온 터전이었으니까요. 하지만 장거리 함선이 그 어느 때보다 멀리 도를 전하는 데 도움이 된다는 사실은 무시할 수 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새 기술로 생명 유지 요구량 일부를 함대의 다른 함선이나 근처 스타베이스에 넘길 수 있게 됩니다. 함대 사거리를 늘리는 훌륭한 방법이자, 덜 신실한 승무원들을 어느 정도 통제할 수단이기도 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ExplorationExtention_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 함대 지원함도 프로메시온 지원 기술을 쓸 수 있습니다. 이 함선들은 함대 전체의 운명과 안녕을 좌우하므로, 가장 부패하지 않는 승무원들로 채워야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalManufacturing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>함선 건조를 궤도 환경으로 옮기면 더 큰 선체를 지을 수 있을 것입니다. 하지만 이 새 산업에서 부패가 생길 가능성을 줄이려면, 먼저 비밀 교단이 자기 사람들을 배치할 기회를 갖도록 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>궤도 건설은 통제하기 어렵습니다. 매수해야 할 이해관계자가 너무 많고, 노동자들은 너무 부유해서 종교적 의무로 단속되지 않습니다. 더 엄격한 관리 기법이 필요할지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>가장 충성스러운 이들만 함선 건조 학교를 맡게 하면 현장에 나가는 노동자들이 부패하지 않도록 할 수 있습니다. 그 결과 생산은 늘고 신성 모독은 훨씬 줄어들 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>함대 군수 장교들에게 광범위한 신학 교육을 받도록 요구하면, 그 자리에 앉는 이들이 오직 우리 영향만 받게 할 수 있습니다. 부패가 줄고 군수 능력이 높아질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>게으르거나 의욕 없는 조선공은 나태함 때문에 함선의 가용 공간을 쉽게 줄여 버릴 수 있습니다. 제대로 동기를 부여하면 함선이 최대한의 가용 공간을 갖추게 할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>축복받은 연구원들이 궤도 건조를 위한 새 기법을 개발했습니다. 구원을 전하는 데 더 알맞은 더 큰 함선으로 이어질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>궤도 건설은 여전히 위험한 직업이며, 설명할 수 없는 사고가 잦아 생산성이 떨어집니다. 신실한 노동자들을 위해서라도 이 부문에서 적대 세력의 영향력을 제한하기 위해 할 수 있는 일을 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>근면의 미덕과 도를 전하는 우리 함선의 성공에 초점을 맞춘 새로운 일일 동기 부여 설교가 노동자들에게 더 좋고 튼튼한 함선을 짓도록 영감을 준 듯합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>궤도 건조가 복잡해질수록 부정과 뇌물의 기회도 무성해집니다. 관리자와 기획자들을 면밀히 감시하다가 부패의 첫 징후가 보이면 신성 모독자로 쫓아내야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>충성스러운 조선 노동자 한 명이 속이 빈 구조 부재 안에 여러 작은 함선 체계를 넣을 수 있다는 걸 깨달아 다른 장비를 둘 공간을 아꼈습니다. 제대로 설계하면 함선 내구성에도 영향이 없습니다. 그의 탁월함은 크게 보상받을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LargeScaleConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>더 큰 선체 덕분에 우리 민족과 문화, 그리고 도를 그 어느 때보다 빠르게 퍼뜨릴 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>조선소에서 최악의 부패 요인을 제거했으니, 이제 순수한 연구원들을 안전하게 현장에 보내 놀라운 마법을 부려 건조를 개선하게 할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>선체의 분자적 약점이 통제된 방식으로 변형되게 만들어 선체 전체의 강인함을 높일 수 있다는 깨달음은 엄청나고, 거의 기적 같은 통찰이었습니다. 이를 생각해 낸 연구원은 이제 살아 있는 전설입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>노동자 상당수가 신성 모독자일 수도 있었을 때는 감히 그들에게 중장비를 맡길 수 없었습니다. 이제 적절한 신학적 감독 체계가 갖춰졌으니, 이 장비로 건조가 더 빠르고 저렴해질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>공간을 절약하는 아이디어를 낸 노동자에게 길이 요구하는 의무의 특별 면제나 심지어 현금 같은 보상을 주어, 모든 함선의 적재 효율을 높일 수 있었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MassiveScaleConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린 함선은 이제 은하 역사상 가장 큰 축에 속하며, 선조 종족의 함선에 견줄 정도입니다. 이제 원시적인 자들이 도를 배우는 것을 막을 수 있는 건 거의 없을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이미 훌륭하지만, 적절한 동기만 부여하면 노동자와 설계자들이 더 나은 함선을 만들 수 있을 것입니다. 그리고 신앙과 돈 사이에서 우리는 지성체에게 알려진 최고의 동기 부여 도구를 갖추고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>건조 부문의 마지막 부패까지 뿌리 뽑았으며, 남은 소량의 낭비는 비밀 교단의 필요에 맞는 곳으로 흘러가고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린 함선은 이제 최대한 효율적으로 설계되어, 우리가 맡기는 어떤 영적 또는 세속적 임무도 해낼 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullStrengthening_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>길에 대한 헌신 덕분에 모든 크린이 지닌 내면의 힘은 이제 단순한 비유 이상입니다. 함선 선체에 강화 필드를 심어 우리만큼 강인하게 만들 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullRepairSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 선체 안에는 비유가 계속 넘쳐납니다. 최신 기술은 교정 필드로 함선의 전투 손상을 수리하는데, 이는 길이 무지 앞에서 우리의 목적의식을 되살려 주는 방식과 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SelfHealingHulls_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>나노봇은 전투 중에도 함선과 스타베이스를 수리할 수 있는 자동 기계입니다. 범죄에 악용될 가능성이 엄청나므로, 가장 충성스러운 함선에만 배치해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CarrierTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>항모전은 선택된 크린을 과도한 위험에 노출시키는 대신 주력함에 남은 이들을 보호합니다. 조종사들이 위험을 이해한다면 이를 허용하되, 그들의 미래 구원을 보장하기 위한 모든 노력을 계속하겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CarrierFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>전투기 조종사들은 극도로 경건하며 다른 누구보다 길에 헌신합니다. 그래서 부패하지 않을 뿐 아니라 믿을 만한 지혜의 원천이기도 합니다. 항공모함 개선에 관한 그들의 아이디어에 귀 기울여야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighCapacityCarriers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새로운 소형 전투기와, 비좁은 숙소를 개의치 않는 조종사 무리가 늘어나면서 고용량 항모 모듈을 배치하기 시작할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarLogistics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 군수 부서에서 부패가 일어날 가능성은 엄청납니다. 조금이라도 성공할 희망이 있으려면, 이곳은 가장 경건한 크린으로 채우고 가장 엄격한 감시를 받게 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새로 세운 군수 신학교는 신세대 군수 인력을 양성할 뿐 아니라, 기존 운영에 적용할 수 있는 놀라운 개선안도 내놓고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>상대론적 여행은 신앙만으로는 거의 해결할 수 없는 장부 관리의 악몽을 일으킵니다. 이에 대응해 새로운 기록 관리 체계를 개발했으며, 군수 능력이 향상될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>광산은 언제나 부패의 온상일 것입니다. 그곳에서 일하기로 한 크린은 거의 언제나 구원받을 수 없는 자들입니다. 그래도 제대로 관리하면 최악의 사기와 부정은 막아, 간접적으로 채굴 산출량을 늘릴 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>조선소는 엄청나게 복잡한 사업장이며, 비효율과 부패의 원천이 될 수 있는 사람과 집단으로 가득합니다. 조선소 관리자들이 최고의 도덕성을 갖추도록 하면 낭비를 어느 정도 줄일 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FleetLogisticsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>고향 행성에서 여러 종족이 모두 지성을 얻었기에, 크린은 다른 문명이 따라오지 못할 만큼 협력에 능합니다. 부패만 억제할 수 있다면 우리 함대 군수 작전은 계속 은하의 부러움을 살 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeepSpaceLogistics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>함대가 커질수록 보급의 어려움도 커집니다. 스타베이스에는 신실하고 정직한 크린이 근무하지만, 보급망의 일부는 여전히 쉽게 부패합니다. 함대에 보급이 끊이지 않도록 노력을 배가해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticLogistics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 군수는 아마 우리 문명에서 가장 존경받는 직업일 것입니다. 그 사제들은 모두 경건함과 청렴함으로 이름나 있으며, 오직 우리(그리고 비밀 교단)의 명령에만 응합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>개선된 채굴 기술 덕분에 광산 생산량이 늘어날 것입니다. 거기서 일하는 사악한 자들이 상당량을 낭비하더라도요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEfficiencyMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>적절한 훈련(과 방탄복)을 제공한 뒤, 충성스러운 성직자들을 광산 관리에 투입하기 시작했습니다. 그곳에서 일하는 쓰레기들에게 약간의 구원을 주는 동시에, 결국 우리 손에 들어오는 산출량도 늘리기 위해서입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResourceExtraction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>광부를 자원 추출 탐사정으로 대체하면 절도의 기회가 줄 뿐 아니라, 예전에는 너무 농도가 낮아 시간 낭비라 여겼던 광물까지 추출할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>소형화된 자원 추출 탐사정으로 거의 완벽하게 손실 없는 자원 추출이 가능해졌습니다. 이제 가장 희귀한 자원까지 노려서 추출할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarfareTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>종교 재판</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarfareTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>은하는 닫힌 마음으로 가득합니다. 말이 통하지 않을 때는 힘으로 이 이단자들에게 길을 소개해야 할 것입니다. 우리 자신의 구원이 거기에 달려 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WeaponsSystemsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>그림자의 길에 맹세한 연구원들에게는 무기 설계에 남다른 재주가 있어, 우리 함선용 기본 무기를 개발했습니다. 귀중한 집단이지만, 도덕관이 유연한 탓에 일반 연구 공동체와는 분리해 두어야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WeaponsSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들은 특정 무기 기술 분야에 노력을 쏟으라고 권하며, 그러면 더 파괴적인 무기를 개발하기 쉬워질 거라고 합니다. 그림자의 길을 따르는 이들은 피에 굶주린 무리입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeapons_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>빔 무기에는 순수하고 심지어 아름다운 무언가가 있습니다. 길에 갓 입문한 이조차 그 맹렬한 빛에서 비유를 읽어 낼 수 있습니다. 그리고 새 빔 무기는 한층 더 밝게 비출 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들은 더 평화로운 이라면 멈췄을 한계를 걸핏하면 넘어서며, 파괴력에 대한 갈망으로 재료 과학에 대한 우리 이해의 한계를 밀어붙입니다. 그래도 결과를 반박하기는 어렵습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새로운 종류의 집속 결정은 빔 무기가 내세우는 논거를 조금 더 날카롭게 만들어 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>빔 무기 개발 비용에 좌절한 무기 연구원들이 비밀 교단의 동료들에게 도움을 청했습니다. 갑자기 많은 공급업체가 빔 무기 부품을 할인해 주겠다고 나서고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들의 괴로운 정신이 파괴력을 전혀 잃지 않으면서 빔 무기의 질량 효율을 높이는 방법을 생각해 냈습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MatterDisruption_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들 말로는 물질 붕괴기는 강한 핵력을 교란하는 입자를 쓴다고 합니다. 우리에게는 별 의미 없는 말이었지만, 우리 함선이 훨씬 설득력 있어질 거라고 약속했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들이 빔 체계 연구에서 몇 가지 실수를 찾아냈습니다. 그들의 자기 채찍질은 우리가 인정하는 어떤 길에도 속하지 않지만, 개선으로 이어진다면 못 본 척할 용의가 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>지능적인(하지만 지성은 없는) 결정 성장 공정을 쓰면 훨씬 높은 에너지 처리량을 감당하는 집속 결정을 만들어, 모든 빔 무기를 조금 더 강하게 만들 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들에게 빔 무기 생산에서 신비주의를 좀 걷어 내라고 지시했습니다. 더 짧고 덜 정교한 축복 의식과 자동화 확대로 개당 비용이 줄어들 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>빔 무기 냉각 장비의 질량을 줄인 건 멋진 재주지만, 무기 연구원들은 어떻게 해냈는지 밝히기를 거부합니다. 일종의 산업 스파이 짓이었을 것 같지만, 캐묻지 않겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlasmaProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 무기 연구원들에게 이 무기들이 어떻게 작동하는지 그만 묻기로 했습니다. 이번 것은 플라스마를 쓴다는 것까지는 알아냈습니다. 이 미치광이들이 우리 편이라니 축복받은 일입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들은 우리 무기가 완벽한 효율에 가까워지고 있다고 경고합니다. 하지만 길은, 그림자의 길조차 휴식을 허락하지 않습니다. 그들은 늘 더 잘하려 애써야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>플라스마 봉쇄 필드 공급업체 중 한 곳이 최선의 가격을 제시하지 않고 있었습니다. 그러다 불운한 사고를 겪은 뒤 갑자기 자기 잘못을 깨닫고는, 가격을 내리고 죄를 뉘우쳤습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 우리 빔 무기는 이 현실이 허용하는 만큼 질량 효율이 높습니다. 이 한계를 넘으려면 더 높은 차원으로 승천해야 할 것입니다. 하지만 그때가 되면 더 이상 무기가 전혀 필요 없을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyPhasing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>페이저 입자는 무기 연구원들이 지금까지 발명한 것 중 가장 알쏭달쏭합니다. 물질 세계를 이런 식으로 비트는 건 위험할 만큼 신성 모독에 가까운 느낌입니다. 하지만 도는 전해져야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DoomRayTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>파멸 광선은 그 어느 때보다 강력한 끔찍한 물건입니다. 이제 비밀 교단조차 무기 연구원들의 정신 상태를 걱정합니다. 머지않아 그들에 대해 무슨 조치를 취해야 할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>역장에 기반한 새로운 의식을 이용해 무기 연구원들이 함대 전체의 빔 출력을 증강하는 방법을 찾아냈습니다. 우리 민족의 타고난 협력 성향을 활용한 축복받은 발전입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyTransfer_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>영리한 악당 같은 무기 연구원들이 빔을 실드에 더 효과적으로 만드는 체계를 개발했습니다. 비슷한 체계로 불신자들의 빔 공격을 흡수할 수도 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyMagnification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 우리 빔 무기는 실드를 완전히 꿰뚫을 수 있습니다. 이제 불신자들은 움츠려 숨을 곳이 없을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileWeapons_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이 새 미사일은 더 파괴적일 뿐 아니라, 그 자율 유도 능력은 길이 단순한 정신에게도 줄 수 있는 인도를 깔끔하게 상징합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들이 새 장난감으로 소행성을 부수느라 바쁩니다. 이상한 무리지만 우리가 그들을 의심할 처지는 아니며, 비밀 교단은 그들이 미사일 체계에서 찾아내는 개선에 흡족해하는 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들이 미사일을 더 많이 쏠 수 있는 새 발사기를 개발했습니다. 그들은 초점 없는 광기 어린 눈으로, 이런 폭력이 더 많은 이에게 길을 전하는 데 도움이 될 거라고 우깁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>비밀 교단은 비용 효율이 좋아 더 많은 자원을 쓰지 않고 자기들 통제 아래 남겨 둘 수 있다는 이유로 늘 미사일을 높이 평가해 왔습니다. 그리고 이제 미사일이 또 조금 더 싸졌습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>탄약 거치대를 간단히 재설계해 미사일 발사기의 질량을 줄였습니다. 작은 걸음이지만, 긴 여정은 언제나 작은 걸음에서 시작됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HarpoonTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>하푼 미사일은 불신자의 선체를 때릴 때 더 큰 폭발을 일으켜, 말만으로는 줄 수 없는 무게를 우리 논거에 실어 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들이 폭발물 시험 시설에 틀어박혔습니다. 그렇게 경건한 집단에 어울리지 않을 만큼 웃음소리가 많이 새어 나오지만, 결국 결과로 평가받게 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>최신 세대 폭약을 쓴 경량 탄두로 미사일의 유효 사거리가 늘어나, 우리 함선이 더 먼 곳에서 설교를 전할 수 있게 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새로운 초안정 폭약은 일하는 소박하고 정직한 크린을 보호할 안전장치가 덜 필요하므로 제조 비용이 더 쌀 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새로운 경량 탄두로, 강력한 논거를 전달하는 능력은 해치지 않고 미사일 하나하나의 무게를 줄일 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PhotonicWarheads_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>광자 탄두는 광자 외피로 표적의 실드와 장갑을 꿰뚫어 효과를 높입니다. 불신자의 방어를 비집고 들어가 마침내 그들의 눈을 뜨게 하는 잘 다듬은 논증에 딱 맞는 비유입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들의 탁월함은 신비로운 그림자의 길이 정한 한계 외에는 아무런 제약이 없어 걱정스럽습니다. 하지만 결과는 반박할 수 없습니다. 이제 크린 탄두는 은하 전역에서 두려움의 대상입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>미사일 생산이 마침내 전부 비밀 교단이 선호하는 공급업체들의 손에 들어갔습니다. 모든 미사일의 비용이 줄어들 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>한 무기 연구원이 탄약 거치대를 역장 기반 봉쇄 장치로 바꾸는 통찰을 보여, 체계마다 질량이 줄어들 것입니다. 그녀의 탁월함은 이미 그림자 속 주인들에게 보상받았습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PhotonTorpedos_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>광자 어뢰는 일종의 과학으로 이전 탄두의 관통 기술을 개선한 것입니다. 무기 연구원들이 이상한 말을 쓰니, 이게 더 효과적일 거라는 그들의 말을 그저 믿을 수밖에 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>NightmareTorpedoTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>악몽 어뢰는 무기 연구원들이 너무 멀리 갔다는 증거입니다. 비밀 교단조차 그들의 타락에 질려 얼굴이 하얘집니다. 그래도 그들의 뒤틀린 발명품을 쓰기는 하겠지만, 오직 최후의 수단으로만 쓰겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>축복받은 무기 연구원들이 함선이나 스타베이스가 함대 전체의 미사일 추적 능력을 높일 수 있는 체계를 고안했습니다. 이런 협력은 길의 여러 가르침에서 중요하게 다뤄집니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedMissileGuidance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 우리 미사일 체계는 불신자들의 요격 방어를 더 잘 뚫을 것입니다. 미사일 협력 및 조율 체계도 개선되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntelligentWarheads_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>서로 협력하는 반지능형 탄두가 이제 요격 방어 체계를 무력화해 불신자들을 무방비 상태로 만들 수 있습니다. 미사일 협력 체계에도 더 큰 힘이 깃들었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticWeapons_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>발사체 무기는 단순하며, 그 올바른 사용법에 관해서는 이미 길에 여러 교리가 확립되어 있습니다. 이 새 버전은 더 강력해서, 도의 아름다움을 보려 하지 않는 자들에게 설득력 있는 최후의 논거가 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들이 키네틱 무기의 에너지 공급 체계에 기묘한 과학 의식을 행하고 있습니다. 이 체계에 여러 개선을 가져올 수 있을 거라고 약속합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들의 영리함으로, 발사체를 약간 작게 바꾸고 더 빨리 충전되는 코일을 달면 발사체를 조금 더 빨리 쏴서 무기마다 유효 사거리를 늘릴 수 있다는 것을 알아냈습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>전자석 공급업체들이 제품을 더 싼 가격에 공급하기로 했습니다. 도를 더 빨리 전하는 데 보탬이 되려는 거라지만, 세속적인 압력도 좀 있었을 거라는 데는 의심의 여지가 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>전자기 코일을 감는 이상한 새 방식 덕분에 예전과 똑같이 효과적이면서 더 가볍고 간결한 코일이 나왔습니다. 그림자의 길이 기묘하고 구불구불한 자기만의 길을 걸어 우리와 같은 목적지에 이르는 것처럼요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PulseCannonTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>입자는 한꺼번에 많이 쏘면 발사체보다 더 효과적일 수 있습니다. 이 펄스 캐논은 다른 키네틱 무기와 전술적 특성이 비슷해서, 함선 지휘에 관한 길의 조항을 개정할 필요는 없을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>한 민간 기업이 새로운 형태의 초전도체를 개발했습니다. 그림자의 길의 일부 세력이 이미 이 기술을 '입수'해 무기 연구원들에게 넘겨, 키네틱 무기 개선에 쓰이고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이 새 초전도체로 무기에 에너지를 더 빠르게 전달할 수 있어, 속도가 빨라지고 유효 사거리가 훨씬 길어집니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이 새 초전도체 덕분에 전자기 코일에 냉각이 덜 필요해져 개당 비용이 줄어듭니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들은 이 새 초전도체로 더 작고 간결한 가속 코일을 만들어, 질량당 설득력을 높일 수 있다고 자신하는 듯합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitonThrower_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들은 우리가 걷는 길로는 그걸 이해할 수 없다며 중력자가 무엇인지 알려 주지 않습니다. 거슬리는 주장이지만, 이 새 입자를 쓰는 무기의 효과는 부정할 수 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린 함선은 이제 불신자들에게 깨달음을 전하는 속도와 힘으로 은하 전역에 이름을 떨치고 있습니다. 하지만 무기 연구원들은 아직 끝나지 않았다며 더 많은 개선이 남아 있다고 주장합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 초전도체 산업의 상당 부분에 그림자의 길을 따르는 크린이 침투해 있습니다. 이제 비밀 교단이 앞으로의 모든 키네틱 무기 부품을 최선의 가격에 받도록 보장합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>키네틱 무기 체계의 무게를 줄이려는 무기 연구원들의 노력 덕분에, 이제 가장 작은 함선조차 설득력 있게 논쟁할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumDrivers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>양자 드라이버는 이 현실에 존재하지 않는 질량으로 불신자들을 타격합니다. 이제 모든 존재의 차원이 도를 전하는 우리의 전쟁을 돕습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SingularityDrivers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>특이점 드라이버는 작은 블랙홀로 불신자들을 공격해 그 안에 갇힌 영혼까지 파괴합니다. 끔찍한 일입니다. 오직 최후의 수단으로만 쓸 것이며, 이 무기 연구원들과 그 뒤틀린 정신을 억제할 조치를 즉시 취하겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>관성 감쇠 체계로 알맞은 모듈을 갖춘 크린 함선들이 협력해 키네틱 무기의 사거리를 높일 수 있습니다. 우리의 논거는 함께할 때 더 강해질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MassManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 우리 키네틱 무기는 초고밀도 외피를 만들어 불신자의 장갑 체계에 더 효과적으로 맞설 수 있습니다. 함대 키네틱 협력 체계도 다시 개선되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InertialMagnification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 불신자들의 장갑을 완전히 부숴 우리의 논리 앞에 무방비로 만들 수 있습니다. 그리고 타고난 협력 성향 덕분에 함대 키네틱 지원 체계를 개선할 방법도 찾아냈습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>군을 책임지는 크린을 이끄는 길의 일부를 조금씩 조정해, 그들의 노력을 특별한 관심이 필요한 분야로 돌릴 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>병사들만을 위해 마련한 길의 특수한 분파는 영적 의무를 소홀히 하지 않으면서도 훈련할 시간을 더 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>시민의 의무와 방위를 길의 필수 요소로 만들면, 상상할 수 없는 일이 일어나 불신자들이 우리 문 앞에 닥치더라도 정착민들이 더 효과적인 민병대가 될 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>주민들에게 기본적인 저항 전술을 훈련시키면 어떤 상황에도 대비하게 할 수 있습니다. 침공을 받았을 때 준비된 주민은 종종 승패를 가르는 요소가 됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryInvasion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>불신자들이 자기 행성에 움츠린 채 신성 모독을 떠벌린다면, 가까이 다가가 그들의 잘못을 보여 주어야 할 것입니다. 행성에 상륙해 무력으로 점령할 전술과 장비가 필요할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리가 구원을 얻으려면 모든 지성체가 도를 받아들여야 합니다. 이는 설득과 논증으로 이룰 수 있습니다. 아니면 지성체의 수를 줄이는 것으로 이룰 수도 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>누군가의 머리 위에 아주 무겁고 아주 빠른 것을 떨어뜨리는 건 자신의 정당함을 설득하는 좋은 방법이 아닙니다. 하지만 그걸 목격한 생존자들을 설득하는 데는 좋은 방법입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>정보전은 불신자들이 지상 방어를 조율하는 능력을 갉아먹습니다. 그 뒤에도 길의 진리를 보기를 거부한다면, 그들에게 일어나는 일은 자업자득입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>모호한 태도는 있을 수 없습니다. 우리는 모든 생명을 도로 개종시켜야 합니다. 이를 거부하는 존재는 은하에 설 자리가 없으며, 생물학전 같은 전술조차 길이 허락합니다. 그들의 죽음이 우리의 구원으로 이어질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StallerMarines_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>가장 경건한 병사들을 가려 뽑아 추가 훈련과 영적 인도를 제공하면, 도를 전하는 신성한 의무를 수행할 때 훨씬 효과적이 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitationalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들이 중력장을 조작하는 도구를 개발했습니다. 이 끔찍한 무기는 다른 모든 설득 수단이 실패했을 때만 써야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitationalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>홍수를 일으키면 우리 영혼을 하나도 위험에 빠뜨리지 않고 불신자들을 익사시키고 방어를 분쇄할 수 있습니다. 약해진 바보들은 개종에 훨씬 덜 저항할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitationalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>화산과 지각 활동을 일으키는 것은 불신자들에게 분명한 신호를 보냅니다. 자연의 힘조차 길의 영광 앞에 고개를 숙인다는 것을.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSoldiers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>똑똑한(하지만 지성은 없는) 드론 병사는 크린의 영혼을 위험에 빠뜨리지 않고도 기존 병력보다 더 큰 설득력을 제공합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedInvasionTactics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>고밀도 병력 수송선으로 그 어느 때보다 빠르게 불신자들의 집에 더 큰 설득력을 전달할 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Fortification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>불신자들이 저항 없이 진리를 받아들이리라 가정할 순 없습니다. 이 닫힌 마음들의 맹목적인 몸부림을 막아 낼 수 있도록 우리 식민지를 대비시켜야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>불신자들이 우리 집에 쳐들어올 때 그들이 명예롭게 싸울 거라고 믿는 척할 순 없습니다. 그들의 사악한 장치에 맞설 방어 수단을 개발해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>기반 시설과 가장 중요한 영적 건축물을 땅에 묻으면, 민간인과 병사들에게 궤도 폭격으로부터의 피난처를 마련해 그 효과를 줄일 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>컴퓨터를 다룰 수 있는 정신을 축복받은 경건한 크린들이 불신자의 공격에 맞서 컴퓨터를 강화할 방법을 여럿 찾아냈습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>생물학적 공격은 끔찍하지만, 다행히 축복받은 연구원들이 불신자들이 던질 수 있는 최악의 공격도 막아 낼 적응형 백신을 고안했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalDefencePlatform_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>궤도 방어 플랫폼은 불신자들이 우리 식민지의 신성함을 위협하기 훨씬 전에 우주에서 그들을 막아 낼 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryDefenseDome_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>보호막과 강화장, 그리고 신성한 강화 의식 덕분에 이제 거의 모든 형태의 궤도 폭격을 막아 낼 돔을 개발할 수 있게 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefenseSystemTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>함선에 탑승한 크린의 생명을 지켜야 합니다. 그들의 일은 도를 전하는 우리 사명에서 가장 힘들고 결정적인 임무이며, 그만한 대우를 받아 마땅합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>교활한 무기 연구원들이 고안하는 무기로부터 우리를 지킬 방법을 찾기 위해 독실한 연구원들로 별도의 팀을 꾸렸습니다. 이 축복받은 지성들은 벌써 자신들의 일을 개선할 방법을 찾아내고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방어 연구원들이 실드 발생기를 더 효율적으로 배치하는 방법을 찾아내, 실드 조립 비용이 줄어들 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>요격 방어 체계의 발사 속도를 높이는 것은 단순하지만 효과적인 개선 방법입니다. 길은 단순한 해법이 최선인 경우가 많다고 말합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방어 연구원들이 장갑판 제작 방식을 바꾸어 함선에 더 쉽게 맞출 수 있게 되었고, 전체 장갑 무게가 줄어들 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>실드는 이전의 굴절장보다 훨씬 뛰어나며, 가장 격렬한 공격으로부터도 승무원들에게 피난처가 되어 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방어 연구원들의 성실한 노력 덕분에 우리 실드는 계속 좋아지고 있습니다. 그들의 일은 길을 따르는 정신이 무엇을 해낼 수 있는지 보여 주는 빛나는 본보기입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>설치할 때 의식으로 축복받은 더 크고 튼튼한 장 방출기는 우리 보호막 체계의 강도를 높일 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>실드 체계는 여러 공급업체가 만드는데, 그들 모두가 마땅히 그래야 하는 만큼 도를 전하는 데 헌신하는 건 아닙니다. 비밀 교단의 연락책들에게 좀 더 세속적인 수단으로 가격을 낮추도록 설득해 달라고 부탁했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방어 연구원들이 보호막 체계에 쓰이는 장 방출기를 날씬하게 만드는 방법을 찾아내, 보호막의 질량이 줄었습니다. 이제 우리 함선은 보호막을 더 싣거나, 필요하다면 더 설득력 있는 장비를 실을 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierFieldGeneration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방벽장은 자신을 때리는 에너지의 일부를 흡수하는 방식으로 이전 실드를 개선합니다. 새로운 종족을 우리 문명에 흡수하는 능력과 닮았다는 점이 흐뭇하며, 우리의 도가 유일한 참된 도라는 확실한 증거입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방어 연구원들은 방벽장 구현에서 몇 가지를 놓친 것을 부끄러워하고 있습니다. 자기 정화 의식을 마치는 대로 즉시 이 체계를 개선하겠다고 약속합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>초기 방벽장은 에너지 흡수 체계에 규격이 맞지 않는 축전기를 썼습니다. 이를 알맞은 모델로 교체하면 실드가 훨씬 강인해질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방어 연구원들 보고로는 실드 발생기를 지금보다 훨씬 싸게 만들 수 있다고 합니다. 비밀 교단이 업체들과 접촉해 이 차이의 원인을 조사하겠다고 약속했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무기 연구원들이 최근 손에 넣은 새로운 초전도체는 냉각 요구 조건이 덜 까다로워서, 실드의 부피를 크게 줄이는 데에도 쓸 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ForceFieldTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>최신 보호막은 과학적 의식을 통해 에너지가 가장 필요한 부분으로 향하게 합니다. 길이 가르치는 대로, 가장 필요로 하는 이들에게 길을 전하는 방식을 훌륭히 비유하는 셈이지요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린 함선의 실드는 은하 전역에서 유명하며, 불신자들조차 그 효과를 부정하지 못합니다. 하지만 길에는 끝이 없으며, 방어 연구원들은 그 탁월함을 더 개선할 방법을 계속 찾고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 자원은 한정되어 있고, 그것을 필요로 하는 곳은 많습니다. 실드가 아무리 중요해도 비용을 줄일 수 있다면 감사할 일입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>더 조밀하고 간결한 실드 덕분에, 가장 닫힌 마음에 도를 전하는, 실드가 가장 필요한 함선에 더 많이 설치할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvulnerabilityTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 크린 함선은 사실상 무적입니다. 신실한 승무원들은 원래 두려움을 몰랐지만, 이 새 실드 덕분에 앞으로도 알 필요가 없을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>먼 거리에서 실드를 증강하는 새 기술로, 크린 함선들은 크린이 일상에서 협력하는 것과 같은 방식으로 전투에서 협력할 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방벽장 체계의 흡수 특성을 접목해 실드 협력 체계를 다시 한번 개선했습니다. 이제 감히 크린 함대를 위협할 불신자는 거의 없을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>불신자들의 실드 체계를 방해하는 새 체계 덕분에, 이제 실드는 그들에게 피난처가 되지 못할 것입니다. 또한 우리 실드 지원 체계에도 더 큰 힘이 깃들었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenses_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>요격 방어는 작은 레일건으로 불신자들이 쏘는 미사일을 막습니다. 하지만 다른 형태의 무기에는 쓸모가 제한적이므로 모든 믿음을 이것에 걸어서는 안 됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 요격 방어 체계는 아직 원시적이어서 개선의 여지가 많습니다. 방어 연구원들이 그 능력에 대해 더 깨우칠수록 긍정적인 변화가 나타날 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새로운 사격 패턴으로 요격 방어가 더 정확해져 용감한 승무원들의 생명을 지킬 수 있게 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>공급업체가 방어 장비 가격을 부풀릴 변명의 여지는 없습니다. 형제를 지키는 것은 모든 크린의 도덕적 의무입니다. 비밀 교단에 업체들의 시민적, 도덕적 의무를 강력히 상기시켜 달라고 요청하겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>더 작은 탄환과 레일건을 쓰는 새로운 형태의 요격 방어는 불신자들의 미사일 공격에 똑같이 효과적이면서, 함선이 다른 장비를 실을 무게를 아껴 줍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasures_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>전자 대응 장비는 미사일을 혼란시키고 사악한 목적에서 주의를 돌려, 보이지 않는 피난처를 제공합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방어 연구원들은 대응 장비 체계에 지칠 줄 모르고 매달리고 있으며, 자신들의 노력이 다른 크린의 생명을 구할 거라는 생각이 그 수고를 덜어 줍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>전자전 장비를 연구하는 연구원들이 체계의 성능을 높일 새로운 연산 의식을 개발했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방어 연구원들이 어떤 전자전 의식이 가장 효과적인지 알아냈습니다. 효과 없는 모듈을 걷어 내면 장비 비용을 줄일 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>초기 전자전 장비는 매우 비효율적으로 조립되었습니다. 노력과 유능한 일의 미덕에 관한 설교 몇 번이면 노동자들이 마음을 고쳐먹어, 이 핵심 장비의 질량이 줄어들 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSentrySystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>특별히 성유를 바른 요격 방어 장비를 단 드론은 불신자의 미사일이 우리 함선을 위협하기 훨씬 전에 요격할 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSystemMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>드론은 지성이 없는데도 크린 승무원의 생명을 지키기 위해 지칠 줄 모르고 일하는 가장 충실한 전사입니다. 방어 연구원들은 드론을 무척 아끼며, 그만큼 열정적으로 드론의 능력을 높이려 애씁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSystemMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>드론에 새로운 조준 의식을 적용하면 정확도에 영향 없이 필요한 총 연산 능력을 줄일 수 있습니다. 비용 절감 효과가 상당할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSystemMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새로운 경량 복합재와 역장 기반 봉쇄 장치로 드론 체계가 가벼워져 가장 작은 함선에도 쉽게 설치할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArreonMissileDefenseTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>에레온 드론은 우리의 가장 진보한 레일건, ECM, 채프를 이용해 함선을 지킵니다. 닫힌 마음을 가진 가장 공격적인 종족이라도 이걸 뚫기는 어려울 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseSupportSystem_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>요격 방어의 추적 체계를 다른 크린 함선이 실은 모듈로 보강할 수 있습니다. 언제나처럼 크린은 흩어져 있을 때보다 함께할 때 더 강할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>협력형 요격 방어 모듈은 이제 광역 대응 장비로 불신자의 미사일을 혼란시킬 수 있습니다. 불신자들 자신도 이렇게 쉽게 길을 잃는다면 좋을 텐데요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>함대 전체를 아우르는 드론 체계가 원래라면 취약했을 함선에도 요격 방어를 더해 줍니다. 또한 새로운 대응 장비 무력화 장치로 불신자의 요격 방어 체계가 내놓는 허술한 반론을 더 쉽게 꿰뚫을 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>장갑은 복잡한 문제에 대한 단순한 해법입니다. 길을 걷기 시작한 이가 삶의 모든 복잡한 문제를 훨씬 감당하기 쉽다고 느끼는 것과 비슷하죠.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이 은하에 적대적인 불신자가 남아 있는 한 우리 장갑은 결코 충분하지 않을 것입니다. 방어 연구원들은 자신들의 일을 개선하기 위해 힘닿는 모든 것을 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>한 방어 연구원의 기적 같은 통찰로 이전보다 더 조밀한 장갑판을 고안했습니다. 이제 모든 함선이 조금 더 안전해질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>장갑을 만드는 크린은 길을 겨우 따라가는 평범한 이들입니다. 그들의 시간이 낭비되지 않고 장갑이 최대한 싸게 만들어지도록 철저히 관리해야 할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>어떤 신앙으로도 장갑을 무겁지 않게 만들 수는 없습니다. 하지만 장갑판의 장착, 맞춤새, 배치를 개선하면 무게를 어느 정도 줄일 수 있다고 방어 연구원들은 봅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DurantiumCompositeTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>듀란티움 복합재는 축복받은 방어 연구원들이 우리에게 안겨 준 최신 발명품입니다. 이제 불신자들에게 우리 신념을 전할 때 함선과 승무원이 훨씬 강인해질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>장갑 체계가 복잡해질수록 가장 깨우치고 경건한 연구원들만이 그 과학을 따라갈 수 있습니다. 하지만 이 선별 과정 덕분에 좋은 아이디어가 위로 떠오르기 쉬워집니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>장갑을 훨씬 강인하게 만드는 새로운 적층 방식을 찾아냈습니다. 짧지만 꾸준한 길의 공부가 삶의 시련에 대비해 사람을 단단히 해 주는 것과 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린의 생명이 걸린 이상 장갑 생산에 이익을 챙길 여지는 없습니다. 비밀 교단의 연락책들에게 부정이나 기타 신성 모독으로 장갑이 하나도 빼돌려지지 않도록 해 달라고 부탁했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>한 뛰어난 젊은 연구원이 이전보다 가벼우면서도 똑같이 강인한 듀란티움 배열을 찾아냈습니다. 그의 탁월함은 크린의 생명을 구하고 구원을 조금 더 가깝게 했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KanviumLaminateTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>칸비움 적층 덕분에 우리 장갑은 불신자의 에너지와 맞닥뜨리면 유체로 바뀝니다. 학대를 흡수한 뒤 모양을 되찾는 방식은 길이 크린을 삶의 여러 시련에 적응하게 하는 방식을 떠올리게 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린 함선은 민족 전체의 신앙이 깃든 장갑으로 보호받으며, 은하의 어떤 함선 못지않게 튼튼하고 믿음직합니다. 그런데도 성실한 방어 연구원들은 이를 더 낫게 만들려 애씁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>함선 설계자들과 더 긴밀히 협력하면(우리 종족에게는 쉬운 일입니다) 장갑을 쉽게 설치할 수 있는 함선 설계를 만들어 비용을 어느 정도 줄일 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>장갑에서 덜어 낼 수 있는 질량에는 한계가 있으며, 그 이상 덜어 내면 더 이상 장갑이 아닙니다. 우리는 덜어 낼 수 있는 건 다 덜어 냈습니다. 길은 결코 멈추지 않지만, 적어도 이 분야에서는 이제 걸음이 아주 느려질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroPointArmorTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>영점 장갑은 양자 진공 자체의 에너지로 불신자의 공격을 밀어냅니다. 기묘한 과학이 작동하고 있으니, 우리의 독실한 방어 연구원들이 아닌 다른 누군가가 내놓았다면 깊이 불신했을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>경화 효과를 일으키는 역장으로 크린 함선 하나가 동료 함선 모두를 강화할 수 있습니다. 아주 크린다운 일이죠.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorEnhancement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방어 연구원들이 장갑 지원 체계가 경화 효과를 높이는 데 쓸 수 있는 새로운 강화 의식을 발견했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegrityFieldProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 장갑 강화 필드로 불신자들에게 정반대의 일을 할 수 있습니다. 그들의 장갑을 약화시켜 설득에 더 열려 있게 만드는 것이죠. 같은 탁월함으로 우리 함선도 다시 한번 강해졌습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommunicationsTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>전도</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>모든 지성체가 도를 보기 전까지 우리는 구원을 경험하지 못할 것입니다. 만능 번역기는 이 길의 첫걸음이자 가장 결정적인 걸음이며, 이웃들이 깨달음을 향한 자신만의 길에 들어서게 해 줍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 주변 불신자들의 역사와 문화를 연구하면 그들을 더 잘 이해하고, 길에 합류하도록 더 능숙하게 설득할 수 있을지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>평화로운 관계는 도를 전하기에 이상적입니다. 이웃들이 우리에게 마음을 닫기 전에 건강한 관계를 맺기 위해 할 수 있는 모든 일을 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>먼 전초 기지까지 몇 주씩 여행해야 하는 문명을 다스리는 일은 정면으로 맞서야 할 과제입니다. 은하 전체를 얻으려면 우리 국민부터 놓쳐서는 안 됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린은 역사를 통틀어 매우 다양한 정부를 경험했습니다. 지향하는 목표가 같기만 하면 어느 것이든 받아들일 만했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>연방주의 정부는 권력의 상당 부분을 지역 정부와 나눕니다. 이는 경제 발전을 장려하며, 비밀 교단 동료들의 영향력 덕분에 실질적인 통제력은 거의 잃지 않습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>포퓰리스트 정부는 무엇보다 국민을 행복하게 합니다. 고귀한 의도이지만, 우리에게는 이 세상에서의 행복보다 더 높은 목표가 있습니다. 좋은 점은, 이런 정부의 대표들이 아주 설득력 있는 외교관이 된다는 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>보편주의 정부는 두드러진 강점도 약점도 없는 균형 잡힌 통치를 합니다. 고향 행성의 서로 다른 종족들이 협력해 온 사례로 가득한 우리 역사를 생각하면 크린에게 자연스러운 형태입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>은하 공화국은 효율과 만족도를 높이고, 도를 더 멀리 전할 이상적인 발판을 제공할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>국민에게 새로운 정치 이론을 심는 건 사소한 일입니다. 성직자들에게 우리가 새로 내는 길의 분파로 신도들을 어떻게 가장 잘 이끌지 새로운 지침만 내려 주면 됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>산업주의 정부는 근면과 품질에 헌신하는 길로 국민을 이끌어, 문명 전체의 생산 잠재력을 높일 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>중상주의적 통치는 공정하든 불공정하든 무역으로 국고를 불려 줄 것입니다. 비밀 교단은 이 모든 무역이 허락해 줄 늘어난 첩보 기회에 군침을 흘립니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>크린은 본래 물질 세계 연구에 끌리지 않지만, 이 은하의 불신자들도 그러리라고 가정할 수는 없습니다. 기술주의당은 우리가 너무 뒤처지지 않도록 해 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarDemocracyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>성간 민주정은 국민이 나름의 방식으로 자기 지도자를 직접 고르게 해 줄 것입니다. 그 지도자들이 비밀 교단에 의해 미리 선별된다는 건 사소한 문제이며, 이 정부 형태에서 기대하는 이점을 해치지 않을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리의 설득력이 워낙 커서, 이제 국민의 정신을 도덕의 양극단 어느 쪽으로든 엄청나게 쉽게 이끌 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>은하의 불신자들이 우리에게 마음을 닫을 때, 힘으로 그들을 길로 개종시키는 것 외에는 선택지가 없을 것입니다. 그때가 오면 모든 크린 하나하나가 우리 뒤에 서 있도록 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>사람들이 우리를 좋아하면 우리 말이 더 멀리 퍼지며, 평화로운 관계와 사회 복지에 대한 헌신이 바로 그 일을 합니다. 평화주의당은 그 어떤 정당보다 마음을 얻는 데 뛰어납니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StarFederationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>항성 연방은 완벽합니다. 우리 민족이 발견한 모든 조직 전략을 동원해 낭비를 최소화하며 은하 문명을 다스립니다. 적어도 이 세상의 필멸자가 이룰 수 있는 한 완벽에 가깝습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomacyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이웃과 관계가 가까울수록 그들을 길로 이끌기 쉬워집니다. 대사관과 조약은 앞으로 이어질 많은 걸음 중 첫걸음입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>모든 조약은 평화로운 관계를 장려하므로 이웃의 영적 삶에 영향을 미치기에 이상적입니다. 하지만 어떤 조약에는 다른 세속적인 효과도 있으니 고려해 보는 게 좋겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>경제 조약은 우리와 이웃 사이의 경제 활동을 늘리도록 장려할 것이며, 비밀 교단의 동료들이 그 활동을 이용할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>문화 조약은 우리 목적에 이상적입니다. 우리와 이웃 사이에 경전과 사상의 흐름을 원활하게 해, 그들이 삶에 길을 받아들이도록 더 열려 있게 만듭니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>공식 연구 조약은 우리의 연구 잠재력을 높여, 우리가 이웃을 영적으로 풍요롭게 하듯 이웃이 물질 세계에 관한 지식으로 우리를 풍요롭게 하게 해 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarAlliances_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>공식 동맹은 우리를 이웃과 더 가깝게 묶어, 그들에게 우리의 방식을 보여 주고 길로 이끌 기회를 늘려 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이웃과 동맹을 맺을 때 그들이 우리에게 무엇을 줄 수 있는지 고려해야 합니다. 그들을 길로 이끄는 것이 장기 목표지만, 그 과정에는 여러 중간 목표가 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>군사 동맹은 불신자들에게 빛을 가져갈 때 우리 군대에 꼭 필요했던 우위를 줄 것입니다. 동맹을 조종해 궂은일을 시키는 것은 크린 역사에서 유서 깊은 전통입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>기술 동맹은 이웃의 과학 전문성을 최대한 활용하게 해, 도를 전하는 데 필요한 도구를 빠르게 손에 넣게 해 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리와 문화 동맹을 맺을 만큼 지혜로운 동맹은 곧 길에 들어선 모든 이에게 찾아오는 내면의 평화를 찾게 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EminenceTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>지혜롭다는 우리의 평판이 은하 전역에 퍼졌습니다. 우리가 앉는 협상 테이블은 어디든 곧 우리 쪽으로 기울기 시작합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MajestyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이제 도는 스스로를 알립니다. 우리 국민이 워낙 완벽한 영적 삶을 살기에 은하 곳곳의 사람들이 길에 합류하겠다고 아우성입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarEmigration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>모든 크린은 훈련 여부와 관계없이 다른 이들에게 길을 걷는 법을 가르치는 것이 얼마나 중요한지 압니다. 국민이 은하를 여행하며 진리를 전할 수 있도록 우리 힘이 닿는 모든 것을 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalAssimilation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>식민지에 새로 온 이들은 그저 지나가는 이들이라도 가장 잘 받아들일 방식으로 최대한 빨리 길을 소개받아야 합니다. 동화 센터는 이 핵심 업무를 맡을 크린을 훈련할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalDomination_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>길은 구원에 이르는 유일한 수단이며, 달리 주장하는 이들은 모두 이단자입니다. 이 최신 문화 건물로 길의 빛이 문명화된 우주 전체를 환히 비출 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalAffinity_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>은하 곳곳의 문명화된 이들이 길로 여정을 시작하면서, 도가 우리를 더 가까이 부릅니다. 지평선 위로 구원의 빛이 떠오릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>비밀 교단의 대표가 경제 운용 개선에 관한 '제안'을 들고 찾아왔습니다. 이쪽에서 오는 제안은 대개 전혀 제안이 아닙니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>비밀 교단이 아마 자기들이 이해관계를 가진 듯한 아주 특정한 사업들에 영향을 주는 규제를 조정해 달라고 합니다. 그래도 국고가 늘어날 거라고 약속하니, 공정한 거래인 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무역로가 늘면 국고가 더 빨리 불어나고, 비밀 교단에게는 그들 나름의 이익을 추구할 길이 하나 더 생깁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEconomics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>새 경제 건물은 민간 부문이 거래에 필요로 하는 시장을 제공하고, 간접적으로는 비밀 교단의 주인들에게 떼어 갈 거래를 더 많이 제공할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarBanking_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>광대한 문명 전역에 걸친 통신 속도의 한계 때문에 새로운 유형의 사기가 생겨날 여지가 생겼습니다. 새로운 경제 구조는 이런 사기를 없애거나 적어도 우리 통제 아래 두어 경제 수입을 높이는 데 도움이 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>비밀 교단이 우리가 추진했으면 하는 경제 계획 목록을 보내왔습니다. 목록의 모든 걸 할 필요는 없지만, 무엇을 하든 그만한 가치가 있을 거라고 약속합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>비밀 교단은 무역 활동을 늘리라고 권합니다. 국고를 불리는 동시에 그들 자신의 '무역' 활동을 가려 줄 테니까요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리가 허락하면, 비밀 교단은 이웃 행성에 일원들을 보내 무역 협상에서 우리에게 유리하게 쓸 정보를 모을 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 행성에 오는 방문객은 오락이 아니라 영적 깨달음을 위해 와야 합니다. 하지만 닫힌 마음의 이들이 눈앞의 길을 보기를 거부한다면, 그들의 방문에서 최대한 이익이라도 보는 편이 낫습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FinancialSectorsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>세속 금융 부문의 복잡함은 우리를 당황스럽게 합니다. 하지만 비밀 교단은 그것이 우리를 도로 이끌 것이며, 새 금융 구조물이 그곳에 더 빨리 닿게 해 줄 거라고 장담합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticStockMarket_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>은하 곳곳의 사업체가 자신의 일부를 우리 증권 거래소에서 거래하게 한다는 건 헷갈리는 발상입니다. 들어오는 이익은 상당하지만, 이게 정말 우리를 구원으로 이끌고 있는 걸까요?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarTrade_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무역은 우리 상품에 대한 이웃의 욕구로 우리를 풍요롭게 할 기회를 줍니다. 비밀 교단은 이런 무역으로 번성하며, 적극적으로 추진하라고 권합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무역은 깨우친 크린이 별로 관여하지 않는 세속적인 활동입니다. 하지만 비밀 교단은 무역 활동을 우리에게 유리하게, 그리고 틀림없이 그들에게도 유리하게 조정할 아이디어가 많습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticTrade_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>상설 무역 거점은 무역 능력을 높일 뿐 아니라, 더 많은 상품이 비밀 교단과 그 끈적한 손의 눈앞을 지나가게 할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>평소의 폭리에 더는 만족하지 못한 비밀 교단이 이제 특정 경제 부문을 겨냥하도록 무역 활동을 재편하라고 부추기고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticFacilitation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>무역항이 점점 커지면서 이제 이런 무역의 지혜가 보입니다. 불신자들의 손에서 낭비되었을 이 자금으로 그들의 문앞까지 길을 다시 가져갈 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeMasters_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>우리 무역 제국은 거의 완성되었으며, 이제 은하의 구석구석을 그림자의 길 일원들이 잠재적 이익을 노리며 파고들고 있습니다. 최신 무역 시설은 우리의 손길을 더 멀리 뻗게 할 뿐입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticCruseLines_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>안타깝게도 우리 행성을 찾는 방문객 다수가 기대만큼 빨리 길에 들어서지 않고 있습니다. 여기서 돈을 쓰는 건 좋습니다. 하지만 더 필요합니다. 새로운 시설이 있으면 더 오래 머물도록 설득할 수 있을지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WondersoftheGalaxy_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>방문객 무리가 늘고 있고, 크린 행성들의 자연미에 대한 소문이 퍼지고 있습니다. 그들의 태도에도 변화가 보이기 시작했고, 머지않아 길에 많은 새 순례자가 들어설 것으로 보입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PilgrimageTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>이 은하의 모든 지성체는 크린 신앙의 중요성을 이해하며, 비록 아직 길에 들어서지 않았더라도 평생 적어도 한 번은 이곳을 꼭 방문하려 할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>확장</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>은하의 모든 지성체에게 길을 전하려면 언제까지나 모행성에 머물 수는 없습니다. 확장해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_KRYNN</ListenerFaction>
+      </Requirements>
+      <Text>가장 기본적인 기술조차 외계 행성에서 작동하도록 맞추는 일은 큰 과제입니다. 하지만 내면의 힘으로 가득한 민족에게 너무 큰 과제란 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+</FlavorTextDefs>

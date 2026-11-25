@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Tutorial_IconianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Tutorial_IconianTechTree_Name</Label>
+    <String>아이코니안 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularFabricationTech_Name</Label>
+    <String>분자 제작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularFabricationTech_ShortDec</Label>
+    <String>분자 제작기를 만들 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization1_Name</Label>
+    <String>분자 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization1_ShortDec</Label>
+    <String>식민지의 생산량이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization2_Name</Label>
+    <String>분자 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization2_ShortDec</Label>
+    <String>식민지의 식량 공급이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization3_Name</Label>
+    <String>분자 컴퓨터</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization3_ShortDec</Label>
+    <String>식민지의 연구 산출량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianIndustrialReplicationTech_Name</Label>
+    <String>산업 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianIndustrialReplicationTech_ShortDec</Label>
+    <String>산업 복제기를 만들 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorLegacy_Name</Label>
+    <String>선조 종족의 유산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorLegacy_ShortDec</Label>
+    <String>선조 기록 보관소 업적을 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianRoboticFarming_Name</Label>
+    <String>로봇 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianRoboticFarming_ShortDec</Label>
+    <String>모든 농장과 인구 시설의 레벨이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianUltimateAdaptability_Name</Label>
+    <String>궁극의 적응력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianUltimateAdaptability_ShortDec</Label>
+    <String>모든 종류의 극한 행성에서 불이익이 사라지고 생산 보너스를 얻습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditions_Name</Label>
+    <String>선조 종족의 전통</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditions_ShortDec</Label>
+    <String>조선소의 산출량과 품질이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization1_Name</Label>
+    <String>치유하는 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization1_ShortDec</Label>
+    <String>함선이 전투 중에 스스로 수리합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization2_Name</Label>
+    <String>지능형 함선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization2_ShortDec</Label>
+    <String>함선의 군수 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization3_Name</Label>
+    <String>유기 소재</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization3_ShortDec</Label>
+    <String>함선의 내구도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorMysteries_Name</Label>
+    <String>선조 종족의 신비</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorMysteries_ShortDec</Label>
+    <String>선조 보호장 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianLivingShipsTech_Name</Label>
+    <String>살아 있는 함선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianLivingShipsTech_ShortDec</Label>
+    <String>함선에 더 이상 유지비가 들지 않으며, 스스로 치유합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPhotonTorpedos_Name</Label>
+    <String>광자 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianKineticOptimization1_Name</Label>
+    <String>키네틱 사거리 확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianOrbitalDefencePlatform_Name</Label>
+    <String>궤도 방어 플랫폼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianShieldOptimization1_Name</Label>
+    <String>실드 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianArreonMissileDefenseTech_Name</Label>
+    <String>아레온 미사일 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianCommunicationsTech_Name</Label>
+    <String>통신</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianInterstellarGovernance_ShortDec</Label>
+    <String>항성 제국 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianTradeOptimization1_Name</Label>
+    <String>무역로 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorSole_Name</Label>
+    <String>선조 종족의 영혼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorSole_ShortDec</Label>
+    <String>꿈의 비밀회의 업적을 건설할 수 있습니다</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

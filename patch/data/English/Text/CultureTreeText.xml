@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- CultureTreeText.xml -->
+ 
+  <StringTable>
+    <Label>BenevolentPyramid_Name</Label>
+    <String>자애</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentPyramid_Dec</Label>
+    <String>전체 설명이 여기에 들어갑니다 </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BenevolentTier1_Name</Label>
+    <String>손길</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentTier1_Dec</Label>
+    <String>자애로운 문명은 평화롭게 은하계를 탐험하고 개척할 수 있다고 믿습니다. '손길'은 그에 필요한 도구를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BenevolentTier2_Name</Label>
+    <String>유대</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentTier2_Dec</Label>
+    <String>자기 백성 및 마주치는 종족들과의 깊은 유대 덕분에, 자애로운 문명은 내부 갈등을 거의 모두 피할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BenevolentTier3_Name</Label>
+    <String>탁월함</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentTier3_Dec</Label>
+    <String>설득은 자애로운 문명이 다른 이들과의 갈등을 해결하고
+은하계 전역에 영향력을 넓히는 주된 방법 중 하나입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BenevolentTier4_Name</Label>
+    <String>계몽</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentTier4_Dec</Label>
+    <String>시민의 계몽은 자애로운 문명의 중요한 목표입니다. 이를 통해 은하계의 덜 관용적인 종족들보다 앞서 나갈 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralPyramid_Name</Label>
+    <String>실용</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralPyramid_Dec</Label>
+    <String>전체 설명이 여기에 들어갑니다 </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralTier1_Name</Label>
+    <String>경계 태세</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralTier1_Dec</Label>
+    <String>실용적인 문명은 후회하는 것보다 조심하는 편이 낫다는 것을 알기에, 은하 탐험의 가혹한 현실에 맞설 준비를 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralTier2_Name</Label>
+    <String>건설자</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralTier2_Dec</Label>
+    <String>튼튼한 기반 시설을 구축하는 것은 실용적인 문명의 방어·경제 전략의 초석이 될 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralTier3_Name</Label>
+    <String>상인</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralTier3_Dec</Label>
+    <String>실용적인 종족은 다른 종족에 대한 공격적인 교역 정책이 수익성이 좋을 뿐 아니라 굳건한 외교 관계를 쌓는 데도 도움이 된다는 것을 압니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralTier4_Name</Label>
+    <String>협상가</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralTier4_Dec</Label>
+    <String>협상은 실용적인 문명이 가진 강력한 무기입니다. 이를 통해 전쟁을 피하고, 필요할 때 다른 종족의 지원을 얻어 낼 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessPyramid_Name</Label>
+    <String>악의</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessPyramid_Dec</Label>
+    <String>전체 설명이 여기에 들어갑니다 </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessTier1_Name</Label>
+    <String>공격성</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessTier1_Dec</Label>
+    <String>악의적인 문명에게 공격성은 타고난 것입니다. 빼앗는 것은 거의 언제나 짓는 것보다 쉽고, 훨씬 재미있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessTier2_Name</Label>
+    <String>동기 부여</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessTier2_Dec</Label>
+    <String>노동력에 동기를 부여하는 것은 악의적인 문명이 일찌감치 터득하는 기술입니다. 높은 생산력은 고될 수 있지만, 그만한 가치가 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessTier3_Name</Label>
+    <String>탐욕</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessTier3_Dec</Label>
+    <String>악의적인 문명은 원하는 것을 얻는 데 재화가 큰 도움이 된다는 것을 알기에, 크레딧이 다른 데 낭비되지 않도록 철저히 관리합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessTier4_Name</Label>
+    <String>경외</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessTier4_Dec</Label>
+    <String>악의적인 문명은 존경을 기대하고, 또 요구합니다. 다른 종족들에게 자신의 힘을 확실히 알리면 협상에서 큰 보상을 얻을 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+ 
+ 
+ 
+ 
+</StringTableList>

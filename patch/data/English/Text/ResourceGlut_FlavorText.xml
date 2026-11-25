@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ResourceGlut_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>ResourceGlut_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>채굴 기술에 돌파구가 마련되었습니다. 이제 채굴 기지가 이전에는 쓸모없던 물질에서도 자원을 추출할 수 있게 되었고, 그 결과 차지할 수 있는 듀란티움, 툴리움, 프로메티온이 대략 두 배로 늘었습니다. 다른 이들이 같은 발견을 하기 전에 차지하길 권합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ResourceGlut_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다. 이 자원들은 백성을 지키고 식민지를 강화하는 데 매우 유용할 겁니다. [COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ResourceGlut_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>새 광상을 최대한 많이 차지해야 합니다. 빨리 움직이면 시장을 독점할 수 있습니다. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ResourceGlut_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 광상들을 빨리 차지하고, 그것을 잘 활용할 무기 기술도 확보해야 합니다. [COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

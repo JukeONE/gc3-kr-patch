@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Name</Label>
+    <String>알타리안의 예언</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_Name</Label>
+    <String>우연</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_Dec</Label>
+    <String>새로 창설된 테란 연합을 이끌고 알타리안 연맹과 처음으로 마주하여, 은하계의 미래를 좌우할 동맹을 맺는 첫걸음을 내디디십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_ShortDec</Label>
+    <String>새로 창설된 테란 연합을 이끌고 알타리안 연맹과 처음으로 마주하여, 은하계의 미래를 좌우할 동맹을 맺는 첫걸음을 내디디십시오.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_AP_1_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_AP_1_Altarian_Name</Label>
+    <String>알타리안 연맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_AP_1_Korx_Name</Label>
+    <String>코르크스 자치령</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_WarWithAltarians_Message</Label>
+    <String>알타리안과의 전쟁 피하기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_CaptureVol_Message</Label>
+    <String>섹터에서 코르크스 몰아내기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_Name</Label>
+    <String>동맹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_Dec</Label>
+    <String>테란 연합은 은하 강대국과 처음으로 지속적인 동맹을 맺으려 애쓰고 있습니다. 그런데 또 다른 강대국, 드렝긴 제국이 무대에 등장했습니다. 새로 진급한 D.L. 브래들리는 드렝긴이 개입하기 전에 무슨 수를 써서라도 코르크스가 알타리안을 상대로 벌인 이유 없는 전쟁을 멈추게 해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_ShortDec</Label>
+    <String>테란 연합은 은하 강대국과 처음으로 지속적인 동맹을 맺으려 애쓰고 있습니다. 그런데 또 다른 강대국, 드렝긴 제국이 무대에 등장했습니다. 새로 진급한 D.L. 브래들리는 드렝긴이 개입하기 전에 무슨 수를 써서라도 코르크스가 알타리안을 상대로 벌인 이유 없는 전쟁을 멈추게 해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_AP_2_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_AP_2_Altarian_Name</Label>
+    <String>알타리안 공화국</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_AP_2_Korx_Name</Label>
+    <String>코르크스 자치령</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_AP_2_Drengin_Name</Label>
+    <String> 드렝긴 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_FormAlliancewithAltairans_Message</Label>
+    <String>알타리안과 동맹 맺기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_WarWithAltarians_Message</Label>
+    <String>알타리안과의 전쟁 피하기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_CaptureHarbor1_Message</Label>
+    <String>하버 점령 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_ForceDrenginFromSector_Message</Label>
+    <String>드렝긴 제거 (선택)</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_ForceKorxToSurrender_Message</Label>
+    <String>코르크스-알타리안 전쟁 종식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_Name</Label>
+    <String>졸</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_Dec</Label>
+    <String>코르크스 자치령과의 처참한 전쟁이 끝났지만, 그림자 속에 숨어 있던 더 치명적인 적이 모습을 드러냈습니다.
+이제 새로 동맹을 맺은 테란과 알타리안 군대는 그토록 집요하게 둘 다 멸망시키려 했던 비밀스러운 종족에 맞서야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_ShortDec</Label>
+    <String>코르크스 자치령과의 처참한 전쟁이 끝났지만, 그림자 속에 숨어 있던 더 치명적인 적이 모습을 드러냈습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_AP_3_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_AP_3_Altarian_Name</Label>
+    <String>알타리안 연맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_AP_3_Drath_Name</Label>
+    <String>드라스 군단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_FindtheDrathHomeworld_Message</Label>
+    <String>드라스 고향 행성 찾기</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_MaintainAlliancewithAltairans_Message</Label>
+    <String>알타리안과의 동맹 유지</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_ForceDrathtoSurrender_Message</Label>
+    <String>드라스 항복시키기</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Retribution_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>텔레난스의 마지막 파편은 우리 것입니다. 요르는 모성계로 달아났습니다. 하지만 다가오는 종말을 막으려면 여전히 파편을 제1함대에 전달해야 합니다. 탈란 비상대가 가로막고 있으니 이 임무는 순탄치 않을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>요르 특이체가 테란이 텔레난스의 마지막 파편을 얻는 것을 막아 냈습니다. 그들은 곧 그 굴하지 않는 힘으로 더 높은 상태로 진화해, 무한한 은하들을 뜻대로 빚어낼 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령님, 알타리안 섹터에 도착했습니다. 하지만 너무 늦었을지도 모릅니다. 알타리아는 이미 요르에게 함락되었습니다. 
+
+알타리안은 계속 싸우고 있습니다. 알타리안 지하 저항군에게서 신호가 들어오고 있습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>요르가 아직 텔레난스의 파편을 찾지 못했기를 바라야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제1함대와도 연락을 시도하고 있습니다.  하지만 그들은 드렝긴 영역 너무 깊숙이 있어서 여기서는 닿지 않습니다.
+
+계속 시도하겠지만, 우리끼리 해야 할지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 D.L. 브래들리 없이 10년을 버텼다. 요르쯤은 우리끼리 상대할 수 있어.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>생각보다 어려울 수도 있습니다. 요르가 알라리스 성계 주위에 특수 스타베이스를 줄지어 세웠습니다. 
+
+그것들은 하이퍼드라이브 교란기 연결망 역할을 합니다. 요르가 아닌 함선이 그 반경에 들어가면 거의 기어가는 속도로 느려져 그들 함대의 손쉬운 표적이 됩니다. 
+
+유일한 희망은 침공 함대가 통과할 수 있을 만큼 교란기를 충분히 무너뜨리는 겁니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>하나씩 처리하겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>섹터를 계속 감시하며 뚫고 지나가거나 우회할 방법을 찾아보겠습니다. 
+
+그 알타리안 지하 조직과 접촉할 수 있다면 도움을 받을 수 있을지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>지하 조직과 접촉하면, 우리가 파편을 찾으러 간다고 전하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 만나서 반갑지만 요르에게 탐지되지 않으려면 통신을 짧게 해야 합니다.
+
+가장 가까운 교란기 기지의 위치를 정확히 찾아냈습니다. 지금 좌표를 전송해 드리겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어떤 정보든 도움이 될 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>교란기 기지에 요원을 침투시키려 하고 있습니다. 하지만 드렝긴과 달리 요르는 저희 종족을 노예로 쓰는 데 관심이 없는 것 같습니다. 
+
+사실 저희에겐 전혀 신경 쓰지 않는 것 같습니다. 그들의 유일한 관심사는 여러분이 파편을 손에 넣지 못하게 막는 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 텔레난스의 파편에 대해 무엇을 알려 줄 수 있습니까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>저희의 가장 오래된 보물 중 하나입니다. 다만 그 사용법의 비밀은 수천 년 전에 잊혔습니다. 
+
+요르가 침공했을 때 그것을 숨기는 게 저희가 할 수 있는 전부였습니다. 지금은 파편이 안전하지만, 그들은 날마다 숨긴 곳으로 조금씩 다가오고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>도와줘서 고맙습니다. 지금 가고 있습니다. [COLOR=BenevolentBlue](+15 자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 도착할 때까지 잘 지키고만 있으십시오. [COLOR=PragmaticGold](+15 실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>행성을 빼앗긴 것처럼 그것까지 빼앗기진 마십시오. [COLOR=WarRed](+15 악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>오랜 사촌에게서 기대한 그대로입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>여러분은 충직한 동맹입니다. 저희는 여러분을 외면하지 않겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>서둘러 주십시오. 이미 너무 많은 목숨을 잃었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그저 살아만 있으십시오. 우리가 갑니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>저희의 손실은 컸습니다. 하지만 저희가 싸우는 이 전쟁은 여러분의 전쟁이라는 걸 기억하십시오. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response3Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 해야 할 일을 하고 있습니다. 파편을 지키십시오. 곧 가겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너무 늦었다, 인간. 우리는 이미 엘리멘탈을 점령했다. 곧 파편은 우리 손에 들어온다.
+
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>왜 계속 드렝긴을 돕는 거지?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 쓸모가 있었다. 하지만 지금 우리의 가장 큰 동맹은 D.L. 브래들리다.
+
+드렝긴을 파괴하려는 그의 조급함이 은하의 파멸을 불러올 것이다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>은하의 파멸이 너희에게 어떻게 도움이 되지?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>베인이 이 우주를 갈기갈기 찢어 놓으면, 특이점에 도달하는 데 필요한 힘을 풀어놓을 수 있다. 
+
+우리가 신이 되면 다른 차원으로 건너가 새로운 우주를 마음대로 빚어낼 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>은하 전체를 쓸어버리지 않고도 진화할 수 있지 않나? [COLOR=PragmaticGold](+15 실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희가 특이점에 도달하는 건 절대 허락하지 않는다. 우리에게 맞섬으로써 너희는 파멸을 택했다. [COLOR=WarRed](+15 악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>가능하다. 하지만 기다릴 이유가 있나? 은하에서 생물학적 해충을 청소하는 지루한 일을 덜 수 있는데.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3Response1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>비키지 않겠다면 우리가 치워 주지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3esponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희의 생존 확률은 우리가 신경 쓸 만큼 높지 않다. 고통에서 빨리 벗어나고 싶다면 우리에게 와도 좋다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3esponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>두고 보면 알겠지요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 교란기 기지 하나에 잠입하는 데 성공했습니다. 
+
+시스템을 교란하려고 애쓰고 있지만, 요르가 철저히 잠가 두었습니다.
+
+요원들은 교란기 기지 DS-3을 목표로 삼으시길 권합니다. 그것을 파괴하면 남은 기지들 사이로 알타리아까지 곧장 이어지는 좁은 길이 열릴 거라고 봅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>정거장에 있는 요원들은 어떻게 됩니까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 순간까지 기지를 파괴하려 계속 애쓸 겁니다.
+
+기지에 닿을 수 있다면 주저하지 마십시오. 그들은 파편을 지키기 위해 목숨을 바칠 각오가 되어 있습니다. 하지만 그 희생이 헛되게 하지는 말아 주십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들의 희생은 헛되지 않을 겁니다. 약속합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 다가오는 테란 함선 여러 척에게서 메시지가 들어오고 있습니다.
+
+우리가 코라스와 마주쳤을 때 제1함대에서 보낸 함선들입니다. 이제야 우리를 따라잡았습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>브래들리에게서 온 소식은 있나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들도 한동안 브래들리와 연락이 닿지 않았다고 합니다.
+
+우리를 지원하고, 우리가 최대한 빨리 제1함대에 합류하도록 도우라는 명령만 받았다고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>도움이 필요하긴 했지. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그거면 충분하길 바라야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령님, 나쁜 소식입니다. 교란기 기지 DS-3에 있던 저희 요원들이 발각되었습니다. 
+
+요르도 이제 여러분이 그 기지를 노린다는 걸 알고 있다고 봐야 합니다. 대비하고 있을지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>막을 수 있으면 막아 보라지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>기지에 남아 있던 요원과 연락이 끊겼습니다. 아직 살아 있기를 바라고 있습니다. 
+
+하지만 그녀가 얼마나 더 버틸 수 있을지 모릅니다. 서둘러 주십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>희망을 잃지 마십시오. 지금 가고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>교란기 기지 DS-3이 폭발하기 직전에 그곳 요원에게서 긴급 메시지를 받았습니다. 
+
+메시지는 단 한마디였습니다. "파편을 지켜라."
+
+그녀가 어떻게 해냈는지는 모르지만, 기지는 이제 사라졌습니다.  여러분의 병력을 위한 길이 열렸습니다</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 요원과 그녀가 치른 대가는 결코 잊히지 않을 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그녀의 희생을 헛되게 하지 마십시오. 저희가 파편을 얼마나 더 숨길 수 있을지 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>버티십시오. 여러분이 결코 파편을 내주지 않으리란 걸 압니다. [COLOR=BenevolentBlue](+15 자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>실패한다면, 열 배로 복수해 드리겠다는 것만 알아 두십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>항복하지는 않겠지만, 도움 없이는 오래 버티지 못할 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1Response1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>실망시키지 않겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>저희는 여러분 전쟁의 땔감이 되기보다는 살아남아 재건하고 싶습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1Response2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>조금만 더 버텨 주십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_UncoverYorShipyard_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 이렇게 가까이 오신 걸 보니 기쁩니다. 저희는 성계 밖과의 모든 통신 제어권을 잃었습니다. 요르를 저희 행성에서 몰아낼 만큼 충분한 병력을 데려오셨기를 바랍니다.
+
+곧 알타리아에 닿지 않으시면 이것이 마지막 메시지가 될 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_UncoverYorShipyard_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>함선이 더 오고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_UncoverYorShipyardAward_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>성계 채널을 잃기 전에, 근처 성계에 숨어 있던 마지막 주력함에 귀환 명령을 보냈습니다.
+
+대령님의 명령을 따르라고 지시해 두었습니다. 
+
+최후의 희망을 잘 써 주십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_UncoverYorShipyardAward_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>다시 이야기합시다. 버티십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_DSB3Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>교란기 기지 DS-3과 연락이 끊겼으니 여러분이 파괴한 것으로 생각합니다. 그와 함께 저희는 성계 밖과 통신할 수단을 잃었습니다. 
+
+이 메시지를 받으셨다면, 서둘러 주십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 알타리아의 해방은 저희 종족에게 영원히 기억될 겁니다. 
+
+이제 텔레난스의 마지막 파편을 여러분께 드리며, 여러분이 D.L. 브래들리를 설득해 현명하게 쓰게 하리라 믿습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>지켜 주셔서 감사합니다. 여러분이 없었다면 모든 걸 잃었을 겁니다.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>D.L. 브래들리에게 이 경고를 전해 주십시오.
+
+베인은 누구도 다룰 수 없을 만큼 거대한 힘입니다. 파편으로 베인을 멈출 수 있지만, 그건 D.L. 브래들리가 이를 받아들이고 해야 할 일을 할 때만 가능합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그는 옳은 일을 할 겁니다. 우리는 이 전쟁을 끝낼 것이고, 알타리안은 다시 번영할 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>파편으로 그는 이 은하에 평화와 질서를 가져올 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria2_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그는 힘을 마다할 사람이 아닙니다. 파멸을 두려워해야 할 건 드렝긴뿐입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>여러분 말이 옳기를, 그리고 인류에 대한 저희의 믿음이 틀리지 않았기를 바랍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>저도 같은 마음입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

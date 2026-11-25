@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC6_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_Name</Label>
+    <String>지구 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_ShortName</Label>
+    <String>지구 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_LeaderName</Label>
+    <String>그레고리 매슈스</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_Dec</Label>
+    <String>테란 연합의 전신인 통합 지구 정부입니다.  은하계의 나머지로부터 순진하다는 평을 듣지만, 혁신 정신과 살아남기 위해 해야 할 일을 기꺼이 하는 의지로 곧 존중받아 마땅한 세력임을 증명할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_LeaderDec</Label>
+    <String>통합 지구의 마지막 위대한 지도자이자 테란 연합의 아버지입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_Callsign</Label>
+    <String>U.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_StartupTitle</Label>
+    <String>우리의 운명은 별들 사이에 있다!</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_StartupDescription</Label>
+    <String>테란 연합의 전신인 통합 지구 정부는 은하계에 하이퍼드라이브를 선사하고 은하계를 영원히 바꿔 놓은 '위대한 우주 경쟁'을 시작한 종족입니다. 그들의 놀라운 추진 장치는 은하계 전역으로 빠르게 퍼져, 몇 세대 뒤에나 만나게 될 문명들에까지 닿았습니다.
+
+아직 외교관으로 알려지지 않은 그들을 은하계의 나머지는 유심히 지켜보고 있습니다. 빠른 혁신 능력만으로도 이미 존중받을 만한 종족이 되었지만, 젠다르를 상대로 거둔 잔혹하고 결정적인 승리는 그들을 두려워할 만한 종족으로도 만들었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_StartupTraitsDescription</Label>
+    <String>인간은 영리하고 혁신적이며, 생산력도 매우 높습니다. 노련한 전사이며, 살아남은 전투마다 빠르게 배웁니다.</String>
+  </StringTable>
+ 
+</StringTableList>

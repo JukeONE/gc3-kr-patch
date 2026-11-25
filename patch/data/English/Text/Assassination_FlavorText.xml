@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Assassination_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>{PLAYERFACTIONLONG:3}, 너희의 배신이 드러났다. 우리 첩보 책임자들이 너희의 한심한 문명에 파견된 우리 대사의 암살 배후에 너희가 있었음을 밝혀냈다. 지금 이 순간부터 우리는 전쟁 상태다. {PLAYERFACTIONLONG:1}을(를) 배신한 것을 뼈저리게 후회하게 될 것이다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제발 믿어 주십시오. 저희는 이 만행과 아무 관련이 없습니다. 저희의 목표는 언제나 여러분과의 유대를 강화하는 것이었습니다. [COLOR=BenevolentBlue](자애 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>{PLAYERFACTION:3}이(가) 거짓말쟁이 종족이라는 건 누구나 안다. 우리는 복수할 것이다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그쪽 첩보원들이 잘못 안 겁니다. 저희는 해칠 생각이 없지만, 필요하다면 스스로를 지킬 것입니다. [COLOR=PragmaticGold](실용 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 첩보원들이 틀렸음을 증명할 때까지 우리는 전쟁 상태다. 식민지를 대비시켜 두는 게 좋을 거다. 곧 우리 것이 될 테니.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희를 배신하는 건 시간문제였지. 지금이 딱 좋은 때다. [COLOR=WarRed](악의 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Counter3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희의 배신적인 본성에 대해 경고를 받았었다. 진실을 알게 된 이상, 너희를 은하에서 영원히 쓸어버리겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination__Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>C</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

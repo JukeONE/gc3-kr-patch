@@ -1,0 +1,702 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Tutorial_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Refuge_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>테란 연합의 마지막 잔존 세력이 재건할 안전한 장소를 찾았습니다. 이제 그들은 지구의 피난처이자 감옥인 선조 방어막에서 지구를 해방시키는 데 힘을 보탤 방법을 찾아야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Refuge_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>테란 연합의 마지막 잔존 세력 중 하나가 사라졌습니다. 그들은 드렝긴이 지배하는 은하계에서 안전한 곳을 찾지 못했습니다. 
+
+테란에게 남은 마지막 희망은 아직 있습니다. 그들의 고향 행성은 선조 방어막 뒤에서 안전합니다. 하지만 그게 언제까지 갈까요?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- Greetings Note - 1) Hello we are the Iconians-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_Greetings_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>반갑습니다, 테란이여. 우리는 아이코니안 피난처입니다. 우리는 이 조용한 은하계 구석이, 지나치게 손을 뻗치는 드렝긴 제국의 눈에 띄지 않고 정착하기에 완벽한 곳이라는 걸 알게 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_Greetings_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리도 상처를 추스르고 재건할 안전한 곳을 찾고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_Greetings_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 드렝긴을 이 세상에서 완전히 쓸어버리러 갈 때를 기다리고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_Greetings_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아이코니안 겁쟁이들! 너희가 더 나은 동맹이었다면, 드렝긴이 우리 백성을 잡아먹고 있지는 않았을 것이다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- GreetingResponse1 Note - 1-1) you look tired, have a planet-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>당신들의 함대는 초췌해 보이고 백성들도 지쳐 보입니다. 근처에 우리가 아직 식민지로 삼지 않은 거주 가능한 행성이 있습니다. 기꺼이 그곳을 당신들의 새 보금자리로 드리겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>고맙습니다만, 음, 행성은 어떻게 식민지로 삼죠? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>리퓨지 행성을 식민지로 삼으려면 식민선 T.A.S. 라스트 호프를 선택하십시오. 그런 다음 리퓨지 행성을 마우스 오른쪽 버튼으로 클릭하십시오.
+
+[ICON=Bullet] 모든 함선 이동은 거리와 관계없이 목적지를 마우스 오른쪽 버튼으로 클릭해서 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>감사합니다. 그 제안을 기꺼이 받아들이겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 정도는 해 줘야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- GreetingResponse2 Note - 1-2) You want revenge, have a planet-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>복수가 목표라면 먼저 힘을 다시 길러야 합니다. 근처에 우리가 아직 식민지로 삼지 않은 거주 가능한 행성이 있습니다. 그곳을 새로운 거점으로 쓰십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>고맙습니다만, 음, 행성은 어떻게 식민지로 삼죠? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>리퓨지 행성을 식민지로 삼으려면 식민선 T.A.S. 라스트 호프를 선택하십시오. 그런 다음 리퓨지 행성을 마우스 오른쪽 버튼으로 클릭하십시오.
+
+[ICON=Bullet] 모든 함선 이동은 거리와 관계없이 목적지를 마우스 오른쪽 버튼으로 클릭해서 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>감사합니다. 그 제안을 기꺼이 받아들이겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 정도는 해 줘야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- GreetingResponse3 Note - 1-2) your kind of jerks, take that planet over there.-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>재건하는 것은 비겁한 일이 아닙니다. 당신들도 그러길 원한다면, 우리가 아직 식민지로 삼지 않은 근처 행성을 드릴 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>고맙습니다만, 음, 행성은 어떻게 식민지로 삼죠? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>리퓨지 행성을 식민지로 삼으려면 식민선 T.A.S. 라스트 호프를 선택하십시오. 그런 다음 리퓨지 행성을 마우스 오른쪽 버튼으로 클릭하십시오.
+
+[ICON=Bullet] 모든 함선 이동은 거리와 관계없이 목적지를 마우스 오른쪽 버튼으로 클릭해서 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>감사합니다. 그 제안을 기꺼이 받아들이겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 정도는 해 줘야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ColonizePlanet Note - 2) Good job, before you can prosper on that world you are going to need to build up some infrastructure.  Start by building a factory.-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizePlanet_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사령관님, 이 새 행성은 식민지로 삼기에 이상적이지만, 기반 시설을 좀 갖춰야 합니다.  
+
+공장부터 짓는 것을 추천합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizePlanet_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>공장이 있으면 좋겠군요. 어떻게 지으면 됩니까? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizePlanet_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 시설끼리 붙여서 지으면 더 강력해집니다.
+[ICON=Bullet] 시설 레벨을 더 높여 주는 행성 지형 특징도 눈여겨보십시오.
+[ICON=Bullet] 도시는 인구 한도를 늘려 주지만, 지으려면 (외계 농장이나 다른 시설에서 나오는) 식량이 필요합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizePlanet_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>조언 고맙지만, 이 행성에 대한 계획은 이미 세워 뒀네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ResearchPrompt Note - 3) Now that we have a home we should do some research-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchPrompt_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이제 새 행성이 생겼으니, 행성을 발전시킬 방법을 연구하기 시작해야 합니다. "기술" 버튼을 누르면 할 수 있습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchPrompt_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>새 기술은 어떻게 연구하나? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchPrompt_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>새 기술을 연구하려면 화면 위쪽의 기술 버튼을 누르고, 문명이 추구할 기술을 선택하십시오. 연구는 4가지 분야 중에서 고를 수 있습니다.
+  [ICON=Bullet] 식민 - 식민지 건설에 집중합니다. 
+  [ICON=Bullet] 공학 - 함선과 탐험에 집중합니다.
+  [ICON=Bullet] 전쟁 - 적대적인 은하계에서 살아남는 데 필요한 무기와 방어에 집중합니다.
+[ICON=Bullet] 통치 - 백성의 행복과 다른 종족과의 교류에 집중합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchPrompt_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연구는 이미 시작시켰네. 날 귀찮게 하지 말고 그들이나 도와주게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ResearchHelp Note - 4) Do you need help researching-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>여러 기술을 연구하면 새로운 행성 시설과 함선 종류를 해금하거나, 문명의 번영에 도움이 되는 보너스를 얻을 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연구를 더 빨리 할 방법이 있나? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>통치 창에서 연구 지출을 조정해 행성들의 연구량을 조절할 수 있습니다. 또한 행성의 연구 속도를 높여 주는 시설과 스타베이스 모듈을 지을 수도 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠네. 연구해서 뭔가 짓고, 더 크고, 더 세고, 더 똑똑해지라는 거군!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- GiveShipsOrders Note - Give your idle ships orders.-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GiveShipsOrders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이제 안전한 항구가 생겼으니, 남은 함선들이 어떻게 움직일지 명령을 기다리고 있습니다. T.A.S. 스트라이더는 주변 이상 현상을 탐사하고 싶어 하고, T.A.S. 포사이트는 위협이 있는지 주변을 정찰하고 싶어 합니다.
+T.A.S. 리벤지를 보내 새 보금자리를 지키게 하는 것도 현명할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GiveShipsOrders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>목적지는 어떻게 정하지? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GiveShipsOrders_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>함선의 목적지를 정하려면 함선을 선택하고 이동할 타일을 마우스 오른쪽 버튼으로 클릭하십시오. 한 턴 이상 걸리는 거리라면 새 명령을 받기 전까지 그 목적지를 향해 계속 이동합니다.
+행성이나 스타베이스를 목적지로 지정하면, 가능할 경우 그곳에 주둔합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GiveShipsOrders_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>즉시 새 명령을 내리겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- GoSurvey Note - Set Survey ship to survey anomalies-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GoSurvey_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>T.A.S. 스트라이더의 함장이 이 지역을 탐사하게 해 달라고 요청했습니다. 은하계의 이 외딴 지역에서 흥미로운 이상 현상이 보고되고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GoSurvey_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아. 이상 현상은 어떻게 탐사하지? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GoSurvey_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탐사선은 온갖 기이한 이상 현상을 조사할 수 있습니다. 먼저 탐사선 T.A.S. 스트라이더를 선택한 뒤, 가까운 이상 현상을 마우스 오른쪽 버튼으로 클릭해 목적지로 지정하십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GoSurvey_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>내 명령을 기다리라고 전하게. 곧 처리하겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- AutoSurvey Note - When anomaly is hit
+You can also Auto Survey-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurvey_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>무엇을 찾아야 하는지 알게 된 T.A.S. 스트라이더가 이제 스스로 주변을 둘러보고 싶어 합니다. 조심하겠다고 장담하는군요. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurvey_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>괜찮을 것 같군. 그 명령은 어떻게 내리지? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurvey_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>모든 함선은 명령을 받을 수 있습니다. 함선을 선택한 뒤 함선 정보 영역의 명령 버튼을 누르십시오. 함선마다 고유한 선택지가 있습니다. 예를 들어:
+  [ICON=Bullet] 탐사선은 자동 탐사를 할 수 있습니다
+  [ICON=Bullet] 정찰선은 자동 탐험을 할 수 있습니다
+  [ICON=Bullet] 군함은 경비나 보초로 설정할 수 있습니다</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurvey_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>근처에 머물면서 내 직접 명령을 기다리라고 하게. 가까이 두는 게 좋아.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- GovernHelp Note - How do I use the govern window and the production wheel-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GovernHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>새 보금자리는 유망하지만 자원이 한정되어 있습니다. 백성들의 힘을 최대한 끌어내려면, 문명을 유지하는 데 중요한 일에 생산을 집중해야 합니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GovernHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>동감이네. 어떻게 하는 게 가장 좋겠나? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GovernHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>인구 1마다 기본 생산력 1단위를 얻습니다. 생산 휠로 집중 분야를 정해 백성의 생산을 조절할 수 있습니다. 
+재화, 연구, 생산 중 어디에 집중할지 조정할 수 있습니다. 
+생산은 다시 군사(조선소)나 사회(행성)에 집중시킬 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GovernHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋은 조언이군. 새 보금자리를 원활하게 굴릴 계획은 이미 세워 뒀네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- BuildShipyard Note - Now that you have a planet you need a shipyard-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildShipyard_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이제 이곳 '피난처'에 합류하셨으니, 이곳을 지키는 데 도움을 주시면 감사하겠습니다. 함대를 키우려면 새 조선소가 필요할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildShipyard_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>기꺼이 돕겠습니다. 최우선 과제로 삼겠습니다. [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildShipyard_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>조선소는 온갖 함선을 만드는 데 쓰입니다. 조선소는 식민지가 된 어느 행성에서든 지을 수 있습니다. 시설 목록에서 조선소를 선택해 생산 대기열에 추가하기만 하면 됩니다. 완공되면 행성 궤도에 나타납니다.
+
+  [ICON=Bullet] 조선소 하나를 최대 5개 행성이 후원할 수 있습니다.
+  [ICON=Bullet] 후원 행성이 멀리 떨어져 있으면 조선소에 페널티가 생깁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildShipyard_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>지금은 새 보금자리를 짓느라 바쁘지만, 조선소도 곧 짓겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ShipyardComplete Note - You built a shipyard, now build a starbase-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardComplete_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이제 조선소가 생겼으니 식민선과 건설선부터 군함까지 온갖 함선을 만들 수 있습니다. 고문들은 무엇을 먼저 지을지에 대해 우선순위가 저마다 다릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardComplete_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제안이라면 언제든 환영이네.  [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardComplete_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>백성들은 상황이 나빠질 경우 이곳에 갇히지 않도록 새 식민선을 만들어 달라고 요청하고 있습니다.
+ 기술자들은 기반 시설 구축을 돕고 근처 자원 채굴을 시작할 수 있도록 건설선을 만들고 싶어 합니다. 
+군사 고문들은 새 행성을 더 잘 지키기 위해 방어용 함선부터 만들고 싶어 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardComplete_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우선순위는 내가 정하네. 조선소에 즉시 명령을 보내겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- HelpWithPirates Note - Pirates are causing problems, we would be in your debt if you would kill them-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>당신들 근처에서 우리 정찰선 한 척이 해적에게 파괴되었습니다. 연락이 끊기기 전에 해적 기지의 위치를 보고해 왔습니다. 당신들에게 무장이 잘된 프리깃이 있는 것도 보았습니다. 이 지역에서 이 위협을 없애 주신다면 감사하겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>당신들은 우리에게 너그러웠습니다. 이 해충들을 기꺼이 찾아내 쓸어버리겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>감사합니다. 그들이 사라지면 우리가 당신들을 믿을 수 있다는 걸 알게 될 것이고, 기꺼이 나눌 만한 귀중한 기술도 있을지 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>얼마나 감사한데? 우리는 공짜로 목숨을 걸 생각은 없소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>해적을 없애 신뢰를 증명해 주신다면, 기술 몇 가지를 나눌 의향이 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- PirateBaseDestroyed Note - You killed the pirate base-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PirateBaseDestroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>해적의 위협을 없애 주셔서 감사합니다. 그들의 장난질 때문에 정찰선과 초병을 많이 잃었습니다. 
+
+감사의 표시로 우리의 첨단 테라포밍 기술의 비밀을 드리고 싶습니다. 이 기술로 새 보금자리의 등급을 크게 높일 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PirateBaseDestroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>감사합니다. 도움이 될 수 있어 기쁩니다. 함께라면 이곳을 진정 안전한 은하계의 한 구석으로 만들 수 있을 겁니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PirateBaseDestroyed_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>조심하십시오. 아직 숨어 있는 해적 잔당이 분명 있을 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- OpenBorders Note - We need open borders since we are so close to each other.-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이제 우리는 진정한 이웃이 되었으니, 서로의 영토를 자유롭게 오갈 수 있는 정식 조약을 맺어야겠습니다.
+
+불필요한 사고를 피할 수 있도록 국경 개방 조약을 맺을 것을 제안합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>기꺼이 동의하겠습니다. 오랜 우정의 시작이 되길 바랍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아이코니안과 국경 개방 조약이 유지되는 동안에는 그들을 자극하지 않고 그들의 영토를 지나갈 수 있습니다.
+
+  [ICON=Bullet] 조약은 언젠가 만료되며, 다시 협상해야 할 수도 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>불쾌하게 들릴지 모르지만, 우리가 좀 더 안전하다고 느낄 때까지는 우리 영토에 들어오지 않으셨으면 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아이코니안과 국경 개방 조약이 없으면, 그들을 자극하지 않고는 그들의 영토를 지나갈 수 없습니다.
+
+  [ICON=Bullet] 조약은 언젠가 만료되며, 다시 협상해야 할 수도 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- DiplomacyHelp Note - Open diplomacy window-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DiplomacyHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 외교 시뮬레이션으로 누가 우리 친구이고 누가 적인지 파악할 수 있습니다. 보시다시피 은하계의 이 구석에는 둘 다 드뭅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DiplomacyHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>흥미롭군. 더 자세히 알려 주겠나? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DiplomacyHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>회색 원판에 있는 종족은 우리에게 중립이거나 우호적입니다. 빨간 원판에 있는 종족은 적입니다.
+
+ [ICON=Bullet] 각 종족을 클릭하면 다른 종족과의 관계와 은하계에서의 위상 등 더 자세한 정보를 볼 수 있습니다. 
+ [ICON=Bullet] 보고서 버튼을 누르면 선택한 종족의 자세한 정보를 볼 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DiplomacyHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>고맙지만, 내가 알아야 할 건 누굴 정복하고 누굴 피해야 하는지뿐이네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- DesignerHelp Note - open the design window-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DesignerHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 현재 보유한 모든 함선 설계를 상세한 목록으로 관리하고 있습니다. 기술자들이 설계를 끊임없이 개선하고 있습니다. 하지만 생각해 두신 것이 있다면 언제든 새 설계 작업도 기꺼이 할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DesignerHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>내가 직접 우주선을 설계할 수 있다고? 어떻게? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DesignerHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>새 함선을 설계하려면 새 설계 버튼을 누른 뒤, 다음 단계를 따르십시오.
+  [ICON=Bullet] 선체를 고르십시오. 선체가 새 설계의 크기와 내구도를 결정합니다.
+  [ICON=Bullet] 함선을 장비하십시오. 무기, 방어 장비, 기타 부품을 추가할 수 있습니다. 유일한 제한은 선체의 적재 용량입니다.
+  [ICON=Bullet] 디자인 탭에서 장식 부품도 추가할 수 있으며, 장식 부품은 적재 용량을 전혀 차지하지 않습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DesignerHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>고맙네. 설계는 기술자들에게 맡기고, 나는 문명을 구하는 데 집중하겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ShipyardHelp Note - Open shipyard for first time.-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 함선은 모두 조선소에서 건조합니다. 여기서 건조 가능한 모든 함선 설계를 볼 수 있습니다. 적절한 자원을 확보하면 지을 수 있는 함선도 볼 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>조선소에 함선 건조는 어떻게 지시하지? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>함선 건조를 지시하려면 함선을 더블 클릭하거나, 건조 가능한 함선 목록에서 선택한 뒤 생산 대기열에서 건조를 선택하십시오.
+ [ICON=Bullet] 지시는 언제든 취소하거나 순서를 바꿀 수 있습니다.
+ [ICON=Bullet] 확보하지 못한 자원이 필요한 함선은 목록에서 회색으로 표시됩니다.
+ [ICON=Bullet] 자금이 있다면 함선을 구매해 다음 턴에 받을 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>짓고 싶은 함선은 알고 있네. 직접 처리하겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- InteractionWnd Note - OpInteraction Window-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_InteractionWnd_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>다른 종족과의 교역은 수익성이 좋을 수 있고, 기술 발전에도 도움이 됩니다. 하지만 외교관들은 다른 종족과 거래할 때 신중하라고 당부합니다. 아무리 후한 제안이라도 숨은 속셈이 있는 경우가 많습니다.
+
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_InteractionWnd_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>교역에 관해 조언을 좀 듣고 싶군. [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_InteractionWnd_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>다른 종족과 거래하려면 화면 오른쪽 그들의 목록에서 원하는 항목을 요청하고, 왼쪽 당신의 목록에서 내줄 항목을 제시하십시오.
+ [ICON=Bullet] 많이 요구할수록 상대가 받아들일 가능성은 낮아집니다.
+ [ICON=Bullet] 종족마다 자산의 가치를 다르게 매기므로, 한 종족에게서 사서 다른 종족에게 팔 수 있는 경우가 많습니다.
+ [ICON=Bullet] 조약 같은 일부 거래에는 기간이 있습니다. 받아들이기 전에 그만한 약속을 할 의향이 있는지 확인하십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_InteractionWnd_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>조심하겠지만, 협상쯤은 혼자서도 할 수 있을 것 같네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- PrecipiceNotification Note - A planet on the precipice-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PrecipiceNotification_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>정찰대가 피난처 가장자리에서 높은 등급의 거주 가능 행성을 찾아냈습니다. 안타깝게도 소규모 드렝긴 식민지와 가깝습니다. 우리는 그곳을 식민지로 삼아 주목을 끄는 것을 꺼리고 있습니다. 하지만 관심이 있으시다면 위치를 알려 드릴 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PrecipiceNotification_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>관심 있습니다. 위치를 알려 주십시오. 드렝긴은 우리가 알아서 처리하겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PrecipiceNotification_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>고맙지만, 우리는 새 보금자리에 만족하고 있으며 안전을 걸 준비가 되어 있지 않습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- EliminateDrenginThreat Note - Eliminate the Drengin Threat-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_EliminateDrenginThreat_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>근처에 드렝긴 행성이 하나뿐이었던 건 다행이었습니다. 이제 함께 일할 수 있게 되었으니, 드렝긴 식민지가 우리 안전에 더 큰 위협이 되기 전에 제거할 때가 된 듯합니다. 이 일에 당신들의 도움이 필요합니다. 보답으로 우리의 침공 기술을 나눌 의향이 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_EliminateDrenginThreat_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>관심 있습니다. 이 침공 기술에 대해 더 알려 주시겠습니까? [COLOR=White] [ICON=Video_Icon] 보여 줘[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_EliminateDrenginThreat_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>침공 기술이 있으면 수송선을 건조할 수 있습니다. 행성을 침공하려면 수송선을 만들어 방어가 없는 적 행성으로 보내십시오.
+ [ICON=Bullet] 수송선에 병력을 많이 태울수록 성공 확률이 높아집니다.
+ [ICON=Bullet] 수송선을 함대로 묶어 인구가 더 많은 행성을 공격할 수 있습니다.
+ [ICON=Bullet] 다양한 행성 방어에 더 효과적인 새로운 침공 방식을 해금할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_EliminateDrenginThreat_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 우리가 때가 되면 처리하겠소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- KilledTheIconians Note - You killed the Iconians, dude that was not necessary.-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_KilledTheIconians_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>당신들은 정말 구제불능이군요. 재건을 그렇게 도와줬는데 우리에게 등을 돌리다니. 유일한 위안은 당신들이 곧 드렝긴 제국의 뱃속에서 먹이가 되리라는 것입니다.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_KilledTheIconians_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>테란 연합은 더 이상 어떤 외계인도 우리 일에 간섭하는 것을 용납하지 않겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- WipeOutDrengin Note - Destroy Drengin-->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WipeOutDrengin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>실례합니다. 드렝긴에 대한 승리를 축하하는 자리에 끼어들고 싶지는 않지만, 아르케아 근처에서 메시지가 들어오고 있습니다. 제1함대가 돌아와 드렝긴 점령 지역으로 향하고 있는 것 같습니다.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WipeOutDrengin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어서 연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WipeOutDrengin_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제1함대의 D.L. 브래들리가 남은 모든 테란 병력에게 알린다. 아르케아 성계에서 집결하라. 우리는 주머니 우주에서 돌아왔으며, 드렝긴을 위한 깜짝 선물도 가져왔다. 지구를 되찾을 것이다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

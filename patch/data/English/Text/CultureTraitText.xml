@@ -1,0 +1,789 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- CultureTraitText.xml -->
+ 
+  <StringTable>
+    <Label>OutreachTrait1_Name</Label>
+    <String>개척 정신</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait1_Dec</Label>
+    <String>완전 무장한 식민선을 무료로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait1_ShortDec</Label>
+    <String>당신의 백성은 별을 탐험하기를 열망하며, 무엇보다 그 비용을 기꺼이 내놓을 의향이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachTrait2_Name</Label>
+    <String>탐험가</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait2_Dec</Label>
+    <String>고향 성계 근처에서 그동안 눈에 띄지 않던 10등급 행성이 발견됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait2_ShortDec</Label>
+    <String>측량사들이 불모지로 여겼던 행성이 식민지로 삼을 수 있는 곳임을 알아냈습니다. 무엇보다 좋은 점은 꽤 가까이 있다는 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachTrait3_Name</Label>
+    <String>풍부</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait3_Dec</Label>
+    <String>모든 새 식민지가 인구 2를 추가로 갖고 시작합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait3_ShortDec</Label>
+    <String>최근의 인구 급증에, 새로운 행성을 경험하고 싶어 하는 사람들까지 더해졌습니다. 덕분에 앞으로의 식민지 개척이 기분 좋게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachTrait4_Name</Label>
+    <String>숙련</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait4_Dec</Label>
+    <String>기존 식민지마다 타일 1개를 추가로 얻습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait4_ShortDec</Label>
+    <String>탐험과 식민지 개척에 대한 우리의 전문성이 다시 한번 빛을 발해, 식민지마다 쓸 수 있는 타일을 1개씩 더 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachTrait5_Name</Label>
+    <String>등대</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait5_Dec</Label>
+    <String>16등급 행성을 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait5_ShortDec</Label>
+    <String>은하계의 나머지와 오랫동안 단절되어 숨어 지내던 행성 하나가, 우리 문명이 계몽의 등불이며 함께할 가치가 있다고 판단했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait1_Name</Label>
+    <String>고양</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait1_Dec</Label>
+    <String>고양 재단 업적을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait1_ShortDec</Label>
+    <String>고양 재단은 당신의 문명을 찾는 방문객들이 당신 종족의 문화에 더 완전히 동화되도록 장려해, 식민지 사기를 100% 높이고 10턴마다 자애 이념 점수를 1점 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait2_Name</Label>
+    <String>품위</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait2_Dec</Label>
+    <String>고향 행성 지지율이 50% 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait2_ShortDec</Label>
+    <String>고향 행성의 주민들은 그 유산을 무척 자랑스러워해서, 그곳이 문명에서 가장 붐비는 행성 중 하나라는 것도 개의치 않는 듯합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait3_Name</Label>
+    <String>감사</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait3_Dec</Label>
+    <String>처음 5개 행성이 지지율 보너스를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait3_ShortDec</Label>
+    <String>최초 식민지 주민의 후손들은 당신의 문명에 대해 남다른 자부심과 믿음을 지니고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait4_Name</Label>
+    <String>충성</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait4_Dec</Label>
+    <String>모든 식민지가 저항력 보너스 10%를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait4_ShortDec</Label>
+    <String>우리 시민들은 우리 행성을 사랑하게 되었고, 행성을 지키기 위해 들고일어날 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait5_Name</Label>
+    <String>고결</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait5_Dec</Label>
+    <String>모든 식민지가 지지율 보너스 50%를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait5_ShortDec</Label>
+    <String>정부는 시민의 힘을 노예로 삼고 정신을 지배할 수는 있어도, 마음은 오직 얻어 낼 수만 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait1_Name</Label>
+    <String>탁월</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait1_Dec</Label>
+    <String>선교 센터를 건설할 수 있습니다. 선교 센터는 10턴마다 자애 이념 점수를 1점 만들어 냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait1_ShortDec</Label>
+    <String>선교 센터는 은하계를 여행하며 당신 문명의 위대함을 전파하는 선교사들을 길러 냅니다. 이 시설은 영향력에 강력한 보너스를 주고 자애로운 종족이라는 평판을 쌓아 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait2_Name</Label>
+    <String>존경</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait2_Dec</Label>
+    <String>고향 행성의 턴당 영향력이 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait2_ShortDec</Label>
+    <String>고향 행성 문명의 문화와 생활 수준은 은하계 전역에서 존경과 부러움을 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait3_Name</Label>
+    <String>매혹</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait3_Dec</Label>
+    <String>우리 영향권 안의 모든 행성과 스타베이스가 우리 문명에 합류합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait3_ShortDec</Label>
+    <String>우리의 명성이 너무 높아져서, 영향권 안의 모든 행성이 우리 문명에 합류하게 해 달라고 간청합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait4_Name</Label>
+    <String>매력</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait4_Dec</Label>
+    <String>모든 스타베이스가 종류에 관계없이 영향력을 만들어 냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait4_ShortDec</Label>
+    <String>우리 스타베이스는 유리와 티타늄으로 빚은 별처럼 깊은 우주의 밤 속에서 반짝입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait5_Name</Label>
+    <String>찬란함</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait5_Dec</Label>
+    <String>모든 행성의 턴당 영향력이 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait5_ShortDec</Label>
+    <String>우리 행성들은 너무나 번영하고 발전해서 하나하나가 은하계 나머지의 우상이 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait1_Name</Label>
+    <String>교양</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait1_Dec</Label>
+    <String>연구 점수 150을 무료로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait1_ShortDec</Label>
+    <String>열린 마음으로 받아들이는 당신의 문화는 위대한 사상가들의 탄생을 꾸준히 북돋웁니다. 그런 인재 하나가 나서서 우주에 대한 이해를 크게 발전시켰습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait2_Name</Label>
+    <String>능숙</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait2_Dec</Label>
+    <String>모든 행성이 연구 보너스 10%를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait2_ShortDec</Label>
+    <String>우리 스타베이스는 제국의 고동치는 심장이며, 이를 통해 피가 각 부분으로 흘러갑니다. 물자와 함선을 실어 나를 뿐 아니라, 무엇보다 행성 간 통신을 이어 주어 최고의 인재들이 쉽게 머리를 맞댈 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait3_Name</Label>
+    <String>풍요</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait3_Dec</Label>
+    <String>계몽의 신전 업적을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait3_ShortDec</Label>
+    <String>계몽의 신전을 건설할 수 있습니다. 계몽의 신전은 식민지 연구에 200% 보너스를 주고 5턴마다 자애 이념 점수를 1점 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait4_Name</Label>
+    <String>돌파구</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait4_Dec</Label>
+    <String>연구 점수 300을 무료로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait4_ShortDec</Label>
+    <String>우리 문명이 워낙 매력적이 되어서, 은하계 곳곳의 위대한 인재들이 우리 행성으로 이주하기 시작했고, 과학 발전의 새로운 황금기가 열렸습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait5_Name</Label>
+    <String>퀀텀 리프</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait5_Dec</Label>
+    <String>연구 점수 600을 무료로 제공하고, 모든 식민지가 턴당 연구 5를 얻습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait5_ShortDec</Label>
+    <String>그 발전은 너무나 대단해서 우리가 무엇이 될지 상상할 수 없었고, 일단 변하고 나자 예전에 무엇이었는지 기억할 수 없었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait1_Name</Label>
+    <String>대비</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait1_Dec</Label>
+    <String>대비 센터를 건설할 수 있습니다. 대비 센터는 10턴마다 실용 이념 점수를 만들어 냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait1_ShortDec</Label>
+    <String>실용적인 민족은 최악에 대비하는 편이 낫다는 것을 압니다.  이 센터들은 우리 행성들이 은하계의 가혹한 현실에 더 잘 대처하도록 해 줍니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait2_Name</Label>
+    <String>설계됨</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait2_Dec</Label>
+    <String>우리와 전쟁 중인 모든 상대는 지지율에 25% 페널티를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait2_ShortDec</Label>
+    <String>우리 문명은 은하계에서 워낙 높이 평가받아서, 우리에게 전쟁을 선포한 종족은 곧 자국민의 반발에 시달리게 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait3_Name</Label>
+    <String>신중</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait3_Dec</Label>
+    <String>우리 통제 구역 안의 적 함선은 센서 범위와 함선 사거리에 25% 페널티를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait3_ShortDec</Label>
+    <String>우리 백성은 적대 종족이 우리 영토를 돌아다니기는커녕 길을 찾기조차 어렵게 만드는 데 익숙해졌습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait4_Name</Label>
+    <String>조심성</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait4_Dec</Label>
+    <String>모든 행성이 방어 함선 3척을 무료로 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait4_ShortDec</Label>
+    <String>은하계가 점점 위험해지자 시민들은 스스로 행성을 지키는 능력을 키웠고, 그럴 수단도 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait5_Name</Label>
+    <String>경계</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait5_Dec</Label>
+    <String>우리 통제 구역 안에서는 모든 함선이 호위 전투기를 무료로 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait5_ShortDec</Label>
+    <String>시민들은 우리 기반 시설을 무척 아끼게 되어, 영토를 순찰하며 함대를 공격으로부터 지키는 자원봉사 단체를 여럿 결성했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait1_Name</Label>
+    <String>건설적</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait1_Dec</Label>
+    <String>건설선 3척을 무료로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait1_ShortDec</Label>
+    <String>민관 협력을 맺어 기반 시설 구축을 도울 건설선 제작을 장려했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait2_Name</Label>
+    <String>조직적</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait2_Dec</Label>
+    <String>조선소가 식민지에서 두 배 떨어진 거리에서도 100% 효율로 가동됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait2_ShortDec</Label>
+    <String>계획이 개선되면서 조선소의 효율이 크게 높아져, 경제·군사 기반 시설의 효과가 극적으로 향상되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait3_Name</Label>
+    <String>창의적</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait3_Dec</Label>
+    <String>모든 스타베이스의 효과 범위가 2 늘어납니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait3_ShortDec</Label>
+    <String>알뜰한 스타베이스 기술자들의 효율이 워낙 높아져, 이제 우주의 더 먼 곳에 있는 자원과 행성까지 닿을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait4_Name</Label>
+    <String>수완</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait4_Dec</Label>
+    <String>채굴하는 모든 자원의 산출량이 턴당 0.1 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait4_ShortDec</Label>
+    <String>광부들이 추가 기반 시설 없이도 스타베이스의 산출량을 늘리는 데 성공했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait5_Name</Label>
+    <String>효율적</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait5_Dec</Label>
+    <String>스타베이스가 더 이상 유지비를 내지 않습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait5_ShortDec</Label>
+    <String>기술자들이 스타베이스 건설에 워낙 능숙해져서, 이제 스타베이스가 주변 우주의 자원으로 스스로를 유지할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait1_Name</Label>
+    <String>수출업자</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait1_Dec</Label>
+    <String>화물선과 무역 허가를 무료로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait1_ShortDec</Label>
+    <String>적절한 기반 시설을 갖추면 성간 여행의 가능성을 훨씬 더 잘 활용할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait2_Name</Label>
+    <String>상인</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait2_Dec</Label>
+    <String>모든 교역 수입이 25% 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait2_ShortDec</Label>
+    <String>우리 문명의 상인들은 은하계에서 가장 깐깐한 협상가로 통합니다. 어디를 가든 최고의 가격을 받아 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait3_Name</Label>
+    <String>사치</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait3_Dec</Label>
+    <String>사치품 교역로를 열 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait3_ShortDec</Label>
+    <String>사치품 교역로는 수익성이 더 높을 뿐 아니라, 연결된 행성의 영향력 &amp; 지지율도 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait4_Name</Label>
+    <String>필수 불가결</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait4_Dec</Label>
+    <String>교역로를 맺은 문명과의 관계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait4_ShortDec</Label>
+    <String>우리 교역로가 워낙 굳건히 자리 잡아서, 우리와 교역하는 문명들은 이를 유지하려고 거의 무엇이든 할 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait5_Name</Label>
+    <String>기민</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait5_Dec</Label>
+    <String>크레딧을 받는 외교 거래에서 25%를 더 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait5_ShortDec</Label>
+    <String>우리의 협상 기술은 워낙 뛰어나서, 어떤 거래에서든 늘 우리 문명이 이득을 보게 만듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait1_Name</Label>
+    <String>중립</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait1_Dec</Label>
+    <String>앞으로 50턴 동안 아무도 우리에게 전쟁을 선포하지 않습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait1_ShortDec</Label>
+    <String>우리 문명은 말이 통하는 상대라는 평판을 얻었고, 당분간은 모든 분쟁을 말로 풀어낼 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait2_Name</Label>
+    <String>친근함</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait2_Dec</Label>
+    <String>모든 종족과의 관계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait2_ShortDec</Label>
+    <String>이웃과 대화할 때 신중하면서도 합리적인 우리의 태도는 모든 외교 관계에서 도움이 될 평판을 쌓았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait3_Name</Label>
+    <String>중재자</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait3_Dec</Label>
+    <String>중재 센터 업적을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait3_ShortDec</Label>
+    <String>공정하고 균형 잡힌 문명이라는 우리의 평판이 자신들의 분쟁 해결을 도와 달라는 이들의 관심을 끌었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait4_Name</Label>
+    <String>인기</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait4_Dec</Label>
+    <String>우리에게 전쟁을 선포한 문명은 은하계의 다른 모든 종족을 분노하게 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait4_ShortDec</Label>
+    <String>협상가로서 우리의 명성이 너무 높아져서, 적들조차 우리에게 전쟁을 선포하는 자를 의심의 눈초리로 봅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait5_Name</Label>
+    <String>유서 깊음</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait5_Dec</Label>
+    <String>우리 고향 행성을 침공한 문명에게는 그와 동맹하지 않은 다른 모든 종족이 즉시 전쟁을 선포합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait5_ShortDec</Label>
+    <String>우리 고향 행성은 은하계 전역에서 중립 지대로 알려지게 되었습니다. 이를 침해하면 은하계 대부분 종족의 분노를 사게 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait1_Name</Label>
+    <String>군국주의</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait1_Dec</Label>
+    <String>프리깃급 군함을 무료로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait1_ShortDec</Label>
+    <String>군사 연구 개발에 대한 우리 문명의 집중적인 관심이 진정 시대를 앞선 시제 함선을 만들어 냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait2_Name</Label>
+    <String>열망</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait2_Dec</Label>
+    <String>정복한 행성마다 백성의 지지율이 영구적으로 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait2_ShortDec</Label>
+    <String>승리할 때마다 우리 군은 대의를 더욱 확신하게 되고, 그것을 이루기 위해 필요한 일을 하겠다는 결의도 굳어집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait3_Name</Label>
+    <String>위협적</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait3_Dec</Label>
+    <String>수송선 3척을 무료로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait3_ShortDec</Label>
+    <String>정복에 굶주린 우리 백성은 사비를 들여 침공 함대 전체를 꾸리고 인원까지 채웠습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait4_Name</Label>
+    <String>위험함</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait4_Dec</Label>
+    <String>호위 전투기가 딸린 고급 수송 모듈이 해금됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait4_ShortDec</Label>
+    <String>우리 수송 모듈은 이제 효율이 워낙 좋아져서, 공격받을 때를 대비해 호위 전투기까지 실을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait5_Name</Label>
+    <String>피에 굶주림</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait5_Dec</Label>
+    <String>모든 행성이 완전 무장한 오버로드급 함선을 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait5_ShortDec</Label>
+    <String>우리 문명은 폭력에 워낙 굶주려 있어서, 행성마다 대형 방어 함선을 만들어 낼 자원을 끌어모을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait1_Name</Label>
+    <String>위압</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait1_Dec</Label>
+    <String>위압 센터 시설이 해금됩니다. 위압 센터는 10턴마다 악의 이념 점수를 1점 만들어 냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait1_ShortDec</Label>
+    <String>위압 센터는 무력으로 지지율을 끌어올릴 수 있습니다. 골치 아픈 행성에 세워 두면 불평꾼들의 입을 다물게 하고, 누구에게도 개... 개소리를... 듣고 넘어가지 않는 종족이라는 평판을 다시금 확인시켜 줄 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait2_Name</Label>
+    <String>가차 없음</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait2_Dec</Label>
+    <String>고향 행성에 생산력을 무료로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait2_ShortDec</Label>
+    <String>노동자는 일하라고 있는 존재입니다.  생각이 다른 몇몇을 본보기로 처참하게 처리하고 나면, 고향 행성의 생산력이 꽤 오를 것이라 기대할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait3_Name</Label>
+    <String>무자비</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait3_Dec</Label>
+    <String>고향 행성의 군사 생산이 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait3_ShortDec</Label>
+    <String>우리 고향 행성은 영향력을 넓히려는 의욕이 워낙 강해서, 조선소가 은하계의 거의 어떤 행성보다도 빠르게 함선을 만들어 낼 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait4_Name</Label>
+    <String>냉혹함</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait4_Dec</Label>
+    <String>죽음의 용광로 업적을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait4_ShortDec</Label>
+    <String>이 끔찍한 죽음의 용광로는 행성의 생산력을 크게 높이지만, 보기에는 꽤 불쾌해집니다. 또한 5턴마다 악의 이념 점수를 1점 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait5_Name</Label>
+    <String>용서 없음</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait5_Dec</Label>
+    <String>모든 식민지가 기본 생산력 보너스 20%를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait5_ShortDec</Label>
+    <String>가장 웃기고 고통스러운 '게으름 처벌'을 문명 전역에 방송하기 시작한 뒤로, 어디서나 노동자들은 110%를 쏟아붓지 않으면 어쩌나 공포에 떨며 삽니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait1_Name</Label>
+    <String>인색함</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait1_Dec</Label>
+    <String>행성 수입이 10% 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait1_ShortDec</Label>
+    <String>우리 행성 행정관들은 행성 경제에서 수익을 조금씩 떼어 가는 데 도가 텄습니다. 사실 간단한 일입니다. 불평하는 자는 곧 어둡고 시끄러운 곳에서 일하게 될 테니까요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait2_Name</Label>
+    <String>공리주의</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait2_Dec</Label>
+    <String>처음 5개 행성의 등급이 1씩 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait2_ShortDec</Label>
+    <String>우리 핵심 행성들은 땅이란 개발하라고 있는 것이며, 우리 종족이 생산력을 극대화하려면 가장 척박한 지형까지도 써먹어야 한다는 것을 압니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait3_Name</Label>
+    <String>구두쇠</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait3_Dec</Label>
+    <String>수익의 성채 업적을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait3_ShortDec</Label>
+    <String>수익의 성채는 은하계 전역에서 쉬쉬하며 이야기되지만, 행성에서 마지막 한 크레딧까지 쥐어짜는 그 기법을 아는 이는 드뭅니다. 소유하기만 해도 10턴마다 악의 이념 점수를 1점 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait4_Name</Label>
+    <String>노예 주인</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait4_Dec</Label>
+    <String>모든 교역로가 크레딧과 함께 노예도 들여옵니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait4_ShortDec</Label>
+    <String>약간의 창의적인 관리 덕분에, 우리 상인들은 다른 행성에서 노예를 들여오기 시작했습니다. 대개 교역 상대는 눈치채지도 못합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait5_Name</Label>
+    <String>무자비함</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait5_Dec</Label>
+    <String>행성마다 쓸 수 있는 땅이 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait5_ShortDec</Label>
+    <String>우리 문명은 노동자들의 처지에 워낙 관심이 없어서, 한때 위험해서 쓸 수 없다고 여겼던 지형까지 활용할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait1_Name</Label>
+    <String>공포</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait1_Dec</Label>
+    <String>다른 문명과 국경을 맞대도 페널티가 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait1_ShortDec</Label>
+    <String>우리와 국경을 맞댄 종족들은 그걸 문제 삼지 않는 게 좋다는 것을 압니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait2_Name</Label>
+    <String>공포의 대상</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait2_Dec</Label>
+    <String>다른 종족들이 우리와 더 유리한 조건으로 거래합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait2_ShortDec</Label>
+    <String>우리의 평판 때문에 이제 약한 종족들은 우리 발밑에 굽실거리며, 터무니없이 후한 거래 조건으로 환심을 사려 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait3_Name</Label>
+    <String>불안 유발</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait3_Dec</Label>
+    <String>우리 통제 구역 안의 적 함선은 내구도에 25% 페널티를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait3_ShortDec</Label>
+    <String>우리 영토에 들어온 적 함선들은 워낙 겁에 질려서, 말 그대로 두려움에 떨다 스스로 부서지는 것처럼 보입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait4_Name</Label>
+    <String>숭고함</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait4_Dec</Label>
+    <String>국경 근처의 16등급 식민지가 당신의 문명으로 귀순합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait4_ShortDec</Label>
+    <String>지도자가 뭐라 하든, 우리의 위엄에 저항하지 않을 만큼 현명한 행성들도 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait5_Name</Label>
+    <String>불굴의 의지</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait5_Dec</Label>
+    <String>우리 행성과 스타베이스는 문화 전향에 면역입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait5_ShortDec</Label>
+    <String>우리 백성은 자부심이 워낙 강해서 외국 문화에 굴복한다는 개념 자체를 떠올릴 수 없습니다. 그들은 최후까지 충성할 것입니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

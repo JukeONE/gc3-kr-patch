@@ -1,0 +1,3289 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ImprovementText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ <!--
+  <StringTable>
+    <Label>ColonyCapital_Name</Label>
+    <String>식민지 수도</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonyCapital_ShortDec</Label>
+    <String>식민지의 기본적인 필요를 충족합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonyCapital_Dec</Label>
+    <String>식민선의 잔해로 만든 식민지 수도는 무엇이든 조금씩 해내며, 더 큰 것으로 나아가는 디딤돌이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CivilizationCapital_Name</Label>
+    <String>수도</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CivilizationCapital_ShortDec</Label>
+    <String>우리 문명의 심장입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CivilizationCapital_Dec</Label>
+    <String>문명의 심장이자 정부의 소재지입니다. 흔히 말하는 언덕 위의 빛나는 도시로, 수도는 고향 행성의 모든 분야 효율을 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BasicFactory_Name</Label>
+    <String>기본 공장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BasicFactory_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BasicFactory_Dec</Label>
+    <String>공장은 인구의 생산성을 높여 추가 개발을 앞당깁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFactory_Name</Label>
+    <String>외계 공장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFactory_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFactory_Dec</Label>
+    <String>공장을 외계 환경에 최적화하면 식민지 주민들의 생산성이 크게 높아질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaFactory_Name</Label>
+    <String>초대형 공장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaFactory_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaFactory_Dec</Label>
+    <String>고급 공장은 최신 자동화 제조 기법으로 효율을 극대화합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCenter_Name</Label>
+    <String>생산 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCenter_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCenter_Dec</Label>
+    <String>관련 제조 공장들을 생산 센터로 한데 모으면 여러 가지 규모의 효율을 얻을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialSector_Name</Label>
+    <String>산업 지구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialSector_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialSector_Dec</Label>
+    <String>산업 지구는 최신 적응형 제조 기법으로 생산 라인을 즉석에서 바꿔, 제조 능력을 크게 높입니다.</String>
+  </StringTable>
+
+-->
+ 
+  
+  
+  <StringTable>
+    <Label>SolarPowerPlant_Name</Label>
+    <String>태양광 발전소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarPowerPlant_ShortDec</Label>
+    <String>공장의 효율을 높이고 생산을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarPowerPlant_Dec</Label>
+    <String>전용 동력원을 제공해 인접한 공장과 식민지 전체의 생산을 높입니다.</String>
+  </StringTable>
+
+  <!--
+  <StringTable>
+    <Label>FusionPowerPlant_Name</Label>
+    <String>핵융합 발전소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionPowerPlant_ShortDec</Label>
+    <String>공장의 효율을 높이고 생산을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionPowerPlant_Dec</Label>
+    <String>연쇄 핵융합 발전소는 인접 공장의 산출을 크게 높이고, 식민지 전체의 생산성도 끌어올립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumPowerPlant_Name</Label>
+    <String>양자 발전소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumPowerPlant_ShortDec</Label>
+    <String>공장의 효율을 높이고 생산을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumPowerPlant_Dec</Label>
+    <String>현실의 경계를 아슬아슬하게 건드리는 양자 발전소는 엄청나게 강력한 동력원을 제공해 공장의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityPowerPlant_Name</Label>
+    <String>특이점 발전소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityPowerPlant_ShortDec</Label>
+    <String>문명의 모든 행성에 생산 보너스를 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityPowerPlant_Dec</Label>
+    <String>문명에서 필요한 곳 어디든 동력을 공급해, 모든 곳의 생산을 극적으로 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCapital_Name</Label>
+    <String>생산 수도</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCapital_ShortDec</Label>
+    <String>생산과 영향력을 크게 높이는 고유 시설입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCapital_Dec</Label>
+    <String>문명의 생산 중심지로, 이 행성의 개발을 크게 높이고 영향력도 늘려 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchLaboratory_Name</Label>
+    <String>연구소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchLaboratory_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchLaboratory_Dec</Label>
+    <String>알맞은 도구가 있으면 과학자들이 식민지 번영의 열쇠인 신기술을 계속 추구하도록 북돋울 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoResearchLaboratory_Name</Label>
+    <String>외계 연구소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoResearchLaboratory_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoResearchLaboratory_Dec</Label>
+    <String>외계 환경에서도 효과적으로 쓸 수 있는 도구를 과학자들에게 주면 연구 목표에 도달하는 속도가 크게 빨라집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchInstitute_Name</Label>
+    <String>연구 학회</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchInstitute_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchInstitute_Dec</Label>
+    <String>놀랍게도, 같은 공간에 과학자를 더 많이 넣는다고 연구가 더 밀도 있고 효율적이 되지는 않습니다. 그냥 엄청 덥고 땀 냄새만 납니다. 그래서 더 넓은 공간을 줬습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCenter_Name</Label>
+    <String>연구 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCenter_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCenter_Dec</Label>
+    <String>연구 센터는 다양한 과학 분야를 조사할 공간과 장비를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAcademy_Name</Label>
+    <String>연구 아카데미</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAcademy_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAcademy_Dec</Label>
+    <String>연구 아카데미는 젊고 값싼 연구원을 그 어느 때보다 빠르게 길러 낼 것입니다. 다행입니다. 그들에게 시킬 정말 지루한 연구 과제가 많거든요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiscoverySphere_Name</Label>
+    <String>발견의 구체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiscoverySphere_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiscoverySphere_Dec</Label>
+    <String>이 안에서 정확히 무슨 일이 벌어지는지 아무도 말해 주지 않고, 나오는 사람은 평생 혀가 꼬인 채 말합니다. 하지만 꽤 놀라운 것들을 발견해 내고 있습니다.</String>
+  </StringTable>
+  -->
+  <StringTable>
+    <Label>ResearchCoordinationCenter_Name</Label>
+    <String>조정 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCoordinationCenter_ShortDec</Label>
+    <String>연구소의 효율을 높이고 연구를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCoordinationCenter_Dec</Label>
+    <String>최고의 인재들이 협력하도록 도와, 학제 간 돌파구가 나올 가능성을 높이고 근처 연구 시설의 효율도 높입니다.</String>
+  </StringTable>
+ 
+  <!-- 
+  <StringTable>
+    <Label>InnovationComplex_Name</Label>
+    <String>혁신 단지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InnovationComplex_ShortDec</Label>
+    <String>연구소의 효율을 높이고 연구를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InnovationComplex_Dec</Label>
+    <String>과학자, 예술가, 심지어 회계사까지 한곳에 모으면 수많은 훌륭한 아이디어가 나와 연구 활동이 크게 효율화됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaResearchCenter_Name</Label>
+    <String>오메가 연구 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaResearchCenter_ShortDec</Label>
+    <String>연구소의 효율을 높이고 연구를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaResearchCenter_Dec</Label>
+    <String>오메가 연구 센터는 연구 조정의 정점입니다. 행성 전체의 연구 활동을 대대적으로 도울 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologicalCapital_Name</Label>
+    <String>기술 수도</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologicalCapital_ShortDec</Label>
+    <String>연구와 영향력을 크게 높이는 고유 시설입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologicalCapital_Dec</Label>
+    <String>문명의 연구 중심지로, 이 행성의 연구를 크게 높이고 영향력도 늘려 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCloisters_Name</Label>
+    <String>연구 수도원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCloisters_ShortDec</Label>
+    <String>연구를 높이며, 지상 승천 관문의 토대가 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCloisters_Dec</Label>
+    <String>연구를 높이며, 지상 승천 관문의 토대가 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumResearchFoundation_Name</Label>
+    <String>양자 연구 재단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumResearchFoundation_ShortDec</Label>
+    <String>연구를 높이며, 지상 승천 관문 건설을 가능하게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumResearchFoundation_Dec</Label>
+    <String>연구를 높이며, 지상 승천 관문 건설을 가능하게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AscensionGate_Name</Label>
+    <String>승천 관문</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AscensionGate_ShortDec</Label>
+    <String>완성되면 종족이 다음 존재 단계에 도달할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AscensionGate_Dec</Label>
+    <String>완성되면 종족이 다음 존재 단계에 도달할 수 있습니다.</String>
+  </StringTable>
+ -->
+ 
+  <StringTable>
+    <Label>XenoFarm_Name</Label>
+    <String>외계 농장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFarm_ShortDec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFarm_Dec</Label>
+    <String>모두를 먹여 살리는 것은 식민지를 키우는 첫째이자 가장 중요한 단계입니다. 이 농장들은 새 식민지가 자리 잡도록 돕기 위해 특별히 설계되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdaptiveFarm_Name</Label>
+    <String>적응형 농장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdaptiveFarm_ShortDec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdaptiveFarm_Dec</Label>
+    <String>외계 환경을 견디는 데 그치지 않고 그곳에서 번성하도록 설계된 적응형 농장은 식민지의 식량 산출을 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntensiveFarm_Name</Label>
+    <String>집약 농장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntensiveFarm_ShortDec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntensiveFarm_Dec</Label>
+    <String>집약 농장은 농업 과학의 최신 성과로 영양분 공급과 태양 에너지 활용을 극대화해, 식민지의 식량 산출을 대폭 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LosslessFarm_Name</Label>
+    <String>무손실 농장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LosslessFarm_ShortDec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LosslessFarm_Dec</Label>
+    <String>무손실 농장은 거의 완벽한 영양분 추출 효율을 달성해, 거의 모든 폐기물을 영양분과 생물 자원으로 쓸 수 있습니다.</String>
+  </StringTable>
+ <!-- 
+  <StringTable>
+    <Label>FoodDistribution_Name</Label>
+    <String>식량 분배</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FoodDistribution_ShortDec</Label>
+    <String>농장의 효율을 높이고 인구 한도를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FoodDistribution_Dec</Label>
+    <String>식량 분배 센터는 근처 농장의 생산성을 높일 뿐 아니라 식량이 낭비되지 않게 해, 인구가 늘어나고 번성하는 데 크게 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoIrrigation_Name</Label>
+    <String>외계 관개</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoIrrigation_ShortDec</Label>
+    <String>농장의 효율을 높이고 인구 한도를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoIrrigation_Dec</Label>
+    <String>관개는 규모를 키울수록 효과가 좋아서, 통합된 행성 급수 체계는 행성의 모든 농장에 이로울 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiomassResequencer_Name</Label>
+    <String>생체 물질 재배열기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiomassResequencer_ShortDec</Label>
+    <String>농장의 효율을 높이고 인구 한도를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiomassResequencer_Dec</Label>
+    <String>생체 물질 재배열기를 쓰면 폐탄소와 영양원에서 직접 식량을 만들 수 있습니다. 행성 곳곳 농장의 식량 생산이 대폭 늘어날 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialHospital_Name</Label>
+    <String>식민지 병원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialHospital_ShortDec</Label>
+    <String>행성의 인구 증가율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialHospital_Dec</Label>
+    <String>외계 환경은 위험한 곳입니다. 병원은 생명을 구하고, 나아가 식민지의 인구 증가율을 높여 줍니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoMedicalCenter_Name</Label>
+    <String>외계 의료 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoMedicalCenter_ShortDec</Label>
+    <String>행성의 인구 증가율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoMedicalCenter_Dec</Label>
+    <String>외계 행성의 위험과 질병에 대한 이해가 깊어지면서, 그런 문제에 더 잘 대처하는 새로운 세대의 의료 시설이 나왔습니다. 식민지의 인구 증가율을 더욱 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertilityCenter_Name</Label>
+    <String>출산 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertilityCenter_ShortDec</Label>
+    <String>행성의 인구 증가율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertilityCenter_Dec</Label>
+    <String>불임 치료, 유전자 검사, 인공 자궁으로 식민지의 출생률을 높이면 행성 인구가 더 빠르게 늘어날 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ReplicationCenter_Name</Label>
+    <String>복제 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ReplicationCenter_ShortDec</Label>
+    <String>행성의 인구 증가율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ReplicationCenter_Dec</Label>
+    <String>사람을 복제할 때는 고려할 윤리적 문제가 엄청나게 많은데, 그중 절반은 아직 뭔지도 모릅니다. 당분간은 그들을 클론이라고 부르는 게 꽤 무례하다는 것만 알아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryUpgrade_Name</Label>
+    <String>행성 토양 개량</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryUpgrade_ShortDec</Label>
+    <String>회복 가능한 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryUpgrade_Dec</Label>
+    <String>모든 행성에는 조금만 손보면 농사나 일반 건설에 쓸 수 있는 척박한 땅이 있습니다. 토양 개량이 바로 그 일을 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SoilEngineering_Name</Label>
+    <String>토양 공학</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SoilEngineering_ShortDec</Label>
+    <String>회복 가능한 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SoilEngineering_Dec</Label>
+    <String>모든 행성에는 조금만 손보면 농사나 일반 건설에 쓸 수 있는 척박한 땅이 있습니다. 토양 개량이 바로 그 일을 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerraformingPlant_Name</Label>
+    <String>테라포밍 플랜트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerraformingPlant_ShortDec</Label>
+    <String>품질이 괜찮은 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerraformingPlant_Dec</Label>
+    <String>테라포밍 플랜트에는 한계가 있지만, 식민지 개발에 쓸 수 있는 땅을 더 늘릴 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HabitatImprovementPlant_Name</Label>
+    <String>거주지 개선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HabitatImprovementPlant_ShortDec</Label>
+    <String>품질이 낮은 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HabitatImprovementPlant_Dec</Label>
+    <String>거주지 개선은 최신 지구 공학 기법으로 한때 위험해서 쓸 수 없다고 여겼던 지형을 개발할 수 있게 만듭니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResequencingStation_Name</Label>
+    <String>재배열 기지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResequencingStation_ShortDec</Label>
+    <String>거의 쓸모없는 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResequencingStation_Dec</Label>
+    <String>재배열 기지는 이 행성을 만들 때 자연이 저지른 실수를 바로잡아, 거의 아무것도 없는 곳에서 쓸 만한 지형을 만들어 낼 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Biospheres_Name</Label>
+    <String>생물권</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Biospheres_ShortDec</Label>
+    <String>남은 회복 가능한 타일을 모두 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Biospheres_Dec</Label>
+    <String>원하는 환경을 정해 거대한 거품으로 감싸기만 하면, 행성 어디에든 그 환경을 만들 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSensorSystem_Name</Label>
+    <String>히페리온 센서 체계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSensorSystem_ShortDec</Label>
+    <String>이 행성 조선소에서 만든 함선의 센서 범위를 넓힙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSensorSystem_Dec</Label>
+    <String>히페리온 센서 기술자들은 이 분야의 달인으로, 그들이 손본 함선은 무엇이든 더 멀리 봅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionLogisticsSystem_Name</Label>
+    <String>히페리온 군수 체계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionLogisticsSystem_ShortDec</Label>
+    <String>이 행성 조선소에서 만든 함선의 군수 비용을 줄입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionLogisticsSystem_Dec</Label>
+    <String>이 행성 조선소에서 만든 모든 함선은 다른 함선보다 훨씬 효율적이어서, 문명이 배치를 고려할 수 있는 함대 규모가 커집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShrinker_Name</Label>
+    <String>히페리온 축소기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShrinker_ShortDec</Label>
+    <String>함선의 선체 용량을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShrinker_Dec</Label>
+    <String>히페리온 축소 기술은 여러 함선 부품의 부피를 조금 줄여, 함선 설계자들이 원하는 다른 것을 넣을 공간을 더 남깁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSupplySystem_Name</Label>
+    <String>히페리온 보급 체계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSupplySystem_ShortDec</Label>
+    <String>이 행성 조선소에서 만든 함선의 사거리를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSupplySystem_Dec</Label>
+    <String>이 행성의 조선소에서 건조된 함선은 연료와 생명 유지 자원을 매우 효율적으로 사용하며, 더 먼 거리까지 작전할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShipyard_Name</Label>
+    <String>히페리온 조선소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShipyard_ShortDec</Label>
+    <String>이 행성 조선소에서 만든 함선의 내구도를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShipyard_Dec</Label>
+    <String>이 행성의 조선소에서 건조된 모든 함선은 다른 함선보다 훨씬 튼튼하여 훨씬 많은 피해를 견딜 수 있습니다.</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>PlanetaryDefenseSystem_Name</Label>
+    <String>행성 방어 체계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryDefenseSystem_ShortDec</Label>
+    <String>행성 침공을 방어하는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryDefenseSystem_Dec</Label>
+    <String>기본적인 행성 방어 체계만 갖춰도 유사시 주민을 유능한 방위 민병대로 조직하는 데 큰 도움이 됩니다.</String>
+  </StringTable>
+ <!-- 
+  <StringTable>
+    <Label>PlanetaryDome_Name</Label>
+    <String>행성 방어 돔</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryDome_ShortDec</Label>
+    <String>행성을 기존 방식의 침공에 거의 무적으로 만듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryDome_Dec</Label>
+    <String>행성을 기존 방식의 침공에 거의 무적으로 만듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryAcadamyTech_Name</Label>
+    <String>사관학교</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryAcadamyTech_ShortDec</Label>
+    <String>행성 침공을 방어하는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryAcadamyTech_Dec</Label>
+    <String>전문 사관학교는 기본 민병대보다 훨씬 유능한 직업 군인을 길러 침공 시 이 행성을 지켜 낼 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalDefensePlatform_Name</Label>
+    <String>궤도 방어 플랫폼</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalDefensePlatform_ShortDec</Label>
+    <String>강습 전투기로 이루어진 방어 병력을 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalDefensePlatform_Dec</Label>
+    <String>궤도 방어 플랫폼은 방어 전투기 부대를 제공하여 침공 함대가 착륙하기도 전에 맞서 싸울 수 있게 합니다.</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>OmegaDefenseSystem_Name</Label>
+    <String>오메가 방어 체계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaDefenseSystem_ShortDec</Label>
+    <String>행성을 방어하는 모든 함선의 내구도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaDefenseSystem_Dec</Label>
+    <String>오메가 방어 체계는 최신 경화장 기술로 이 행성 궤도에 있는 모든 아군 함선의 구조 강도를 높입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>BureauofLabor_Name</Label>
+    <String>노동청</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BureauofLabor_ShortDec</Label>
+    <String>식민지 생산 배분을 직접 조정할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BureauofLabor_Dec</Label>
+    <String>노동국은 지방 정부가 귀중한 생산 자원을 더 잘 배분할 수 있게 해 줍니다.</String>
+  </StringTable>
+  <!-- 
+  <StringTable>
+    <Label>Embassy_Name</Label>
+    <String>대사관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Embassy_ShortDec</Label>
+    <String>다른 종족과의 관계를 원활하게 하고 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Embassy_Dec</Label>
+    <String>대사관은 이웃 종족과의 관계를 정상화하는 첫걸음이며, 이 우주 영역에 우리의 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticDistrict_Name</Label>
+    <String>외교 지구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticDistrict_ShortDec</Label>
+    <String>다른 종족과의 관계를 원활하게 하고 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticDistrict_Dec</Label>
+    <String>외교관과 외계 관계 전문가를 한데 모으면 이웃을 더 잘 상대할 수 있어 영향력을 더욱 넓힐 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticMinistry_Name</Label>
+    <String>외교부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticMinistry_ShortDec</Label>
+    <String>다른 종족과의 관계를 원활하게 하고 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticMinistry_Dec</Label>
+    <String>외교부는 외계 귀빈을 우리 행성으로 끌어들여 우호 관계의 가능성을 높이고 영향력을 퍼뜨립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Consulate_Name</Label>
+    <String>영사관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Consulate_ShortDec</Label>
+    <String>행성의 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Consulate_Dec</Label>
+    <String>영사관은 외계 방문객이 이 행성에서 환영받는다고 느끼게 하는 데 꼭 필요하며, 그들이 다른 곳에 우리 사상을 퍼뜨리도록 이끕니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalCenter_Name</Label>
+    <String>문화 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalCenter_ShortDec</Label>
+    <String>행성의 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalCenter_Dec</Label>
+    <String>가장 인상적인 문화 작품을 한곳에 모으면 외계 방문객을 더 쉽게 끌어들이고 감탄하게 할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachCenter_Name</Label>
+    <String>교류 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachCenter_ShortDec</Label>
+    <String>행성의 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachCenter_Dec</Label>
+    <String>문화 작품을 외계 방문객의 취향에 맞게 다듬으면 그들이 우리 사회에 더 깊이 관여하게 되어 영향력을 더욱 멀리 퍼뜨릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmigrationCenter_Name</Label>
+    <String>이민 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmigrationCenter_ShortDec</Label>
+    <String>행성의 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmigrationCenter_Dec</Label>
+    <String>이 행성 주민이 우리 문화와 가치관을 품고 다른 곳에 쉽게 정착할 수 있게 하면, 은하의 이 영역에서 우리의 영향력을 크게 늘릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AssimilationFoundation_Name</Label>
+    <String>동화 재단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AssimilationFoundation_ShortDec</Label>
+    <String>문명 내 모든 행성의 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AssimilationFoundation_Dec</Label>
+    <String>사람들이 이 행성의 문화에 적응하고 동화되는 방식을 연구하면 영향력을 더 잘 퍼뜨릴 수 있습니다. 또한 여기서 이룬 성과는 우리 문명 모든 행성의 영향력을 높이는 데 쓰일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalBeacon_Name</Label>
+    <String>문화 등대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalBeacon_ShortDec</Label>
+    <String>문명의 총 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalBeacon_Dec</Label>
+    <String>문화 등대는 너무나 중요하고 가치 있는 작품이어서 은하 전역에 명성을 떨치며, 우리 문명을 위대하게 만드는 모든 것의 상징이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MarketCenter_Name</Label>
+    <String>시장 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MarketCenter_ShortDec</Label>
+    <String>행성의 총수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MarketCenter_Dec</Label>
+    <String>외계 상품을 쉽게 구할 수 있게 하고 정착민이 자기 물건을 팔 곳을 마련해 주면 이 식민지의 경제와 수입을 크게 끌어올릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShoppingCenter_Name</Label>
+    <String>쇼핑 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShoppingCenter_ShortDec</Label>
+    <String>행성의 총수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShoppingCenter_Dec</Label>
+    <String>쇼핑 센터는 정착민의 생활 수준을 크게 높이고 식민지 전체의 경제를 활성화합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Bank_Name</Label>
+    <String>식민지 은행</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Bank_ShortDec</Label>
+    <String>경제 건물의 효율을 높이고 총수입을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Bank_Dec</Label>
+    <String>저축, 투자 등 금융 거래를 위한 안전하고 규제된 장소를 마련하면 인근 상업 시설과 식민지 전체의 경제가 활성화됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BankingSector_Name</Label>
+    <String>은행 지구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BankingSector_ShortDec</Label>
+    <String>경제 건물의 효율을 높이고 총수입을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BankingSector_Dec</Label>
+    <String>안정된 금융 부문은 기업가에게 사업을 키울 자본을, 투자자에게는 수익을 낼 곳을 제공합니다. 이는 식민지 전체, 특히 인근 시설의 경제에 이롭습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialSector_Name</Label>
+    <String>금융 지구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialSector_ShortDec</Label>
+    <String>경제 건물의 효율을 높이고 총수입을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialSector_Dec</Label>
+    <String>이 식민지의 투자자와 사업가에게 외계 자본 시장을 열어 주면 새로운 규모의 개발과 그에 따른 경제 성장이 가능해집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticStockExchange_Name</Label>
+    <String>은하 증권 거래소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticStockExchange_ShortDec</Label>
+    <String>모든 행성의 총수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticStockExchange_Dec</Label>
+    <String>은하 증권 거래소는 자본이 가장 유익한 곳으로 쉽게 흘러가게 하여 문명 전체의 경제 발전을 촉진합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialCapital_Name</Label>
+    <String>금융 수도</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialCapital_ShortDec</Label>
+    <String>수입과 영향력을 크게 높이는 고유 시설입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialCapital_Dec</Label>
+    <String>금융 수도는 우리 문명 모든 식민지의 수입을 늘리고, 더 넓은 은하 공동체에 대한 영향력도 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradePost_Name</Label>
+    <String>교역소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradePost_ShortDec</Label>
+    <String>교역로의 교역 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradePost_Dec</Label>
+    <String>교역소는 외계 구매자와 판매자의 거래를 쉽게 하여, 이 행성이 관련된 모든 교역로의 교역 수입을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCenter_Name</Label>
+    <String>교역 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCenter_ShortDec</Label>
+    <String>교역로의 교역 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCenter_Dec</Label>
+    <String>상인들이 상품을 보관할 장소를 마련해 주면 이 행성에서 출발하는 교역로를 더 많이 이용하게 되어 교역 수입이 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CustomsOffice_Name</Label>
+    <String>세관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CustomsOffice_ShortDec</Label>
+    <String>교역로의 교역 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CustomsOffice_Dec</Label>
+    <String>상인들에게 더 단호한 태도를 취하고 이 행성을 지나는 상품의 관세와 수수료를 빠짐없이 걷으면 교역 수입을 크게 늘릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticBazar_Name</Label>
+    <String>은하 바자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticBazar_ShortDec</Label>
+    <String>문명 전체 교역로의 교역 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticBazar_Dec</Label>
+    <String>은하 바자는 우리 문명을 교역의 달인으로 자리매김하게 합니다. 은하 전역의 상인들이 우리와 더 기꺼이 거래하려 하여 모든 행성의 교역 수입이 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCapital_Name</Label>
+    <String>교역 수도</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCapital_ShortDec</Label>
+    <String>교역 수입과 영향력을 크게 높이는 고유 시설입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCapital_Dec</Label>
+    <String>교역 수도는 교역 상대들이 이곳에 본사를 두도록 이끌어 이 행성의 교역 수입을 크게 늘리고 영향력 확대에도 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCenter_Name</Label>
+    <String>오락 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCenter_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCenter_Dec</Label>
+    <String>시민을 행복하게 하는 건 그 자체로 전업이 될 수도 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentNetwork_Name</Label>
+    <String>오락 네트워크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentNetwork_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentNetwork_Dec</Label>
+    <String>엔터테인먼트 네트워크는 백성을 행복하게, 아니면 최소한 딴 데 정신 팔리게 하는 데 필요한 오락 프로그램을 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Stadium_Name</Label>
+    <String>경기장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Stadium_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Stadium_Dec</Label>
+    <String>경기장은 신나는 프로 스포츠의 세계를 여러분의 행성으로 가져와 백성이 자기 삶에 더욱 만족하게 합니다.</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>AmusementPark_Name</Label>
+    <String>놀이공원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AmusementPark_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AmusementPark_Dec</Label>
+    <String>놀이공원은 백성을 순하게 만드는 데 필요한 달콤한 간식과 속이 뒤집히는 놀이기구를 제공합니다.</String>
+  </StringTable>
+ <!--
+  <StringTable>
+    <Label>MegaResort_Name</Label>
+    <String>초대형 리조트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaResort_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaResort_Dec</Label>
+    <String>메가 리조트는 휴식 기술의 정점입니다. 사람들은 방문하지 않을 때조차 이곳을 꿈꾸기에, 만족감을 퍼뜨리는 데 더욱 효과적입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VirtualWorld_Name</Label>
+    <String>가상 세계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VirtualWorld_ShortDec</Label>
+    <String>모든 행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VirtualWorld_Dec</Label>
+    <String>우리 통치 방식에 불만인 자는 이제 자신이 무능한 폭군이 되는 가상 세계로 도피할 수 있습니다. 이런 선택지가 있다는 것만으로도 문명 전체의 사람들이 더 행복해질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCapital_Name</Label>
+    <String>오락 수도</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCapital_ShortDec</Label>
+    <String>지지율과 영향력을 크게 높이는 고유 시설입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCapital_Dec</Label>
+    <String>엔터테인먼트 수도는 우리 문명을 은하에서 가장 웃기고 정신을 쏙 빼놓는 종족으로 자리매김하게 하여 지역 지지율을 크게 높이고 영향력을 더욱 넓힙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PortofCall_Name</Label>
+    <String>기항지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PortofCall_ShortDec</Label>
+    <String>행성의 관광 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PortofCall_Dec</Label>
+    <String>기항지를 세우면 이곳을 찾는 이들이 멋진 추억은 가져가고 돈은 두고 가게 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristHaven_Name</Label>
+    <String>관광 천국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristHaven_ShortDec</Label>
+    <String>행성의 관광 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristHaven_Dec</Label>
+    <String>외계 방문객의 특수한 요구에 맞춘 구역을 식민지에 만들면, 그들은 더 오래 머물고 고향에 돌아가 친구들에게 더 즐거운 이야기를 들려줄 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristDestination_Name</Label>
+    <String>관광 명소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristDestination_ShortDec</Label>
+    <String>행성의 관광 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristDestination_Dec</Label>
+    <String>관광 명소는 우리 행성과 문화를 희화화한 모습을 만들어, 냄새나고 위험한 실제보다 외계 방문객이 편하게 즐길 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RestaurantEternity_Name</Label>
+    <String>영원의 레스토랑</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RestaurantEternity_ShortDec</Label>
+    <String>문명 전체의 관광 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RestaurantEternity_Dec</Label>
+    <String>영원의 레스토랑은 은하 전역의 방문객을 끌어들이고 우리 종족의 환대에 대한 명성을 크게 높여 문명 전체의 관광을 활성화합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WorkCamp_Name</Label>
+    <String>노동 수용소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WorkCamp_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WorkCamp_Dec</Label>
+    <String>정착민이 싸우기 싫다면, 일하면 된다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForcedLaborCamp_Name</Label>
+    <String>강제 노동 수용소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForcedLaborCamp_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForcedLaborCamp_Dec</Label>
+    <String>정착민이 일하기 싫다면, 일하게 만들면 된다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveCamp_Name</Label>
+    <String>노예 수용소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveCamp_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveCamp_Dec</Label>
+    <String>정착민이라고 불러 줬더니 착각한 모양이다. 노예놈들아, 일해라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveWorks_Name</Label>
+    <String>노예 작업장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveWorks_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveWorks_Dec</Label>
+    <String>크고 위험한 도구를 든 노예는 일을 더 많이 한다. 다치기도 더 많이 다치지만, 노예야 또 구하면 그만이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DevilsForge_Name</Label>
+    <String>악마의 대장간</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DevilsForge_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DevilsForge_Dec</Label>
+    <String>궁극의 노동 착취 체계인 악마의 용광로는 쓸모없는 노예들을 달래 전례 없는 속도로 물건을 만들게 합니다. 그리고 비명도요. 비명을 훨씬 더 많이 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlavePit_Name</Label>
+    <String>노예 구덩이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlavePit_ShortDec</Label>
+    <String>생산과 연구, 식량 공급을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlavePit_Dec</Label>
+    <String>값싸고 믿을 만한 대체 노예 공급원인 노예 구덩이는 인근 시설과 행성 전체의 연구 및 생산 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveMill_Name</Label>
+    <String>노예 방앗간</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveMill_ShortDec</Label>
+    <String>생산과 연구, 식량 공급을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveMill_Dec</Label>
+    <String>아직 노예를 만들어 내는 방법은 찾지 못했지만, 같은 공간에 더 많이 쑤셔 넣기만 해도 번식이 조금 빨라집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveFactory_Name</Label>
+    <String>노예 공장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveFactory_ShortDec</Label>
+    <String>생산과 연구, 식량 공급을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveFactory_Dec</Label>
+    <String>노예의 민감한 부위를 채찍질하면 번식이 빨라진다는 사실이 밝혀졌습니다. 너무 세게만 치지 않으면 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchChamber_Name</Label>
+    <String>연구실</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchChamber_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchChamber_Dec</Label>
+    <String>가장 약한 정착민은 보통 식량이 됩니다. 모두에게 이득이죠. 하지만 가끔 약한 정착민이 자기가 똑똑하다고 주장합니다. 식량으로 만들지 않으면 우리를 위해 무언가를 발명하겠다고 약속하죠.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchStockade_Name</Label>
+    <String>연구 감옥</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchStockade_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchStockade_Dec</Label>
+    <String>똑똑한 정착민들을 사슬로 함께 묶어 두면 연구가 더 잘되는 것 같습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMotivator_Name</Label>
+    <String>연구 독려소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMotivator_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMotivator_Dec</Label>
+    <String>연구 노예는 채찍질에 너무 쉽게 죽어서 의욕을 유지시키기 어렵습니다. 그들에게서 최대한을 뽑아내려면 더 부드러운 채찍을 든 특별 감독관이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchExtractor_Name</Label>
+    <String>연구 추출기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchExtractor_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchExtractor_Dec</Label>
+    <String>연구 노예들이 때때로 연구를 충분히 빨리 하지 못해서, 뇌에서 지능을 직접 뽑아내는 방법을 발명했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAmplifier_Name</Label>
+    <String>연구 증폭기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAmplifier_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAmplifier_Dec</Label>
+    <String>연구 노예를 더 튼튼하게 만들면 더 많은 동기 부여 기법을 견딜 수 있어 식민지의 연구 산출량이 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveRecycler_Name</Label>
+    <String>노예 재활용기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveRecycler_ShortDec</Label>
+    <String>농장의 효율을 높이고 식량을 더 많이 제공합니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveRecycler_Dec</Label>
+    <String>노예의 살은 귀중하고 영양이 풍부합니다. 수명을 다한 노예를 반죽으로 만들면 모든 노예가 그 맛과 영양을 누릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProteinResequencer_Name</Label>
+    <String>단백질 재배열기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProteinResequencer_ShortDec</Label>
+    <String>농장의 효율을 높이고 식량을 더 많이 제공합니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProteinResequencer_Dec</Label>
+    <String>단백질 재배열기는 거의 무엇이든 식량으로 바꿀 수 있습니다. 그 식량이 고통을 알지 못한다는 건 아쉽지만, 크게 늘어난 식량 생산량은 무시할 수 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Garrison_Name</Label>
+    <String>수비대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Garrison_ShortDec</Label>
+    <String>군사 생산을 높이고 행성 방어를 돕습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Garrison_Dec</Label>
+    <String>군사 생산을 높이고 행성 방어를 돕습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BlackMarket_Name</Label>
+    <String>암시장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BlackMarket_ShortDec</Label>
+    <String>행성의 총수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BlackMarket_Dec</Label>
+    <String>삶의 소소한 사치품을 쉽게 누릴 수 있으면 열심히 일하는 식민지가 번성하며, 경제에도 분명 나쁘지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FightingPit_Name</Label>
+    <String>투기장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FightingPit_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FightingPit_Dec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arena_Name</Label>
+    <String>원형 경기장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arena_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arena_Dec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Slaughtertorium_Name</Label>
+    <String>도살장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Slaughtertorium_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Slaughtertorium_Dec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HuntingGrounds_Name</Label>
+    <String>사냥터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HuntingGrounds_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HuntingGrounds_Dec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SocialMatrix_Name</Label>
+    <String>사회 매트릭스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SocialMatrix_ShortDec</Label>
+    <String>행성의 생산과 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SocialMatrix_Dec</Label>
+    <String>행성의 생산과 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DarkEnergyLab_Name</Label>
+    <String>암흑 에너지 연구소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DarkEnergyLab_ShortDec</Label>
+    <String>행성의 생산과 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DarkEnergyLab_Dec</Label>
+    <String>행성의 생산과 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiosphereManipulator_Name</Label>
+    <String>생물권 조작기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiosphereManipulator_ShortDec</Label>
+    <String>품질이 낮은 타일을 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiosphereManipulator_Dec</Label>
+    <String>행성의 질 낮은 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ChampionsTemple_Name</Label>
+    <String>챔피언의 신전</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ChampionsTemple_ShortDec</Label>
+    <String>행성의 군사 대비 태세를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ChampionsTemple_Dec</Label>
+    <String>행성의 군사 대비 태세를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingPools_Name</Label>
+    <String>치유의 연못</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingPools_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingPools_Dec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeditationCenter_Name</Label>
+    <String>명상 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeditationCenter_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeditationCenter_Dec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionShrine_Name</Label>
+    <String>교감의 성소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionShrine_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionShrine_Dec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathianTemple_Name</Label>
+    <String>드라스 신전</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathianTemple_ShortDec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathianTemple_Dec</Label>
+    <String>행성의 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineoftheMithrilar_Name</Label>
+    <String>미스릴라의 성소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineoftheMithrilar_ShortDec</Label>
+    <String>행성의 지지율과 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineoftheMithrilar_Dec</Label>
+    <String>행성의 지지율과 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineofTandis_Name</Label>
+    <String>탄디스의 성소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineofTandis_ShortDec</Label>
+    <String>모든 행성의 지지율과 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineofTandis_Dec</Label>
+    <String>모든 행성의 지지율과 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSouvenirs_Name</Label>
+    <String>선조 기념품 가게</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSouvenirs_ShortDec</Label>
+    <String>행성의 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSouvenirs_Dec</Label>
+    <String>삶의 소소한 사치품을 쉽게 누릴 수 있으면 열심히 일하는 식민지가 번성하며, 경제에도 분명 나쁘지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeMarket_Name</Label>
+    <String>자유 시장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeMarket_ShortDec</Label>
+    <String>행성의 재화와 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeMarket_Dec</Label>
+    <String>행성의 재화와 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumStore_Name</Label>
+    <String>이리디움 상점</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumStore_ShortDec</Label>
+    <String>행성의 재화와 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumStore_Dec</Label>
+    <String>행성의 재화와 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumCenter_Name</Label>
+    <String>이리디움 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumCenter_ShortDec</Label>
+    <String>행성의 재화와 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumCenter_Dec</Label>
+    <String>행성의 재화와 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumWorld_Name</Label>
+    <String>이리디움 월드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumWorld_ShortDec</Label>
+    <String>행성의 재화와 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumWorld_Dec</Label>
+    <String>행성의 재화와 영향력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticShowcase_Name</Label>
+    <String>은하 전시장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticShowcase_ShortDec</Label>
+    <String>행성의 총수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticShowcase_Dec</Label>
+    <String>삶의 소소한 사치품을 쉽게 누릴 수 있으면 열심히 일하는 식민지가 번성하며, 경제에도 분명 나쁘지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CoordinationTemple_Name</Label>
+    <String>조정의 신전</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CoordinationTemple_ShortDec</Label>
+    <String>인접한 모든 시설에 인접 보너스를 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CoordinationTemple_Dec</Label>
+    <String>인접한 모든 시설에 인접 보너스를 주지만, 그 자체로는 아무 효과가 없고 유지비가 듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborMission_Name</Label>
+    <String>노동 사절단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborMission_ShortDec</Label>
+    <String>인접한 모든 시설에 인접 보너스를 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborMission_Dec</Label>
+    <String>인접한 모든 시설에 인접 보너스를 주지만, 그 자체로는 아무 효과가 없고 유지비가 듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborOracle_Name</Label>
+    <String>노동 신탁소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborOracle_ShortDec</Label>
+    <String>인접한 모든 시설에 인접 보너스를 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborOracle_Dec</Label>
+    <String>인접한 모든 시설에 인접 보너스를 주지만, 그 자체로는 아무 효과가 없고 유지비가 듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnforcementTemple_Name</Label>
+    <String>집행의 신전</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnforcementTemple_ShortDec</Label>
+    <String>행성의 재화를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnforcementTemple_Dec</Label>
+    <String>행성의 재화를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShadowTemple_Name</Label>
+    <String>그림자 신전</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShadowTemple_ShortDec</Label>
+    <String>다른 행성과의 외교 관계를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShadowTemple_Dec</Label>
+    <String>다른 행성과의 외교 관계를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnConsulate_Name</Label>
+    <String>크린 영사관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnConsulate_ShortDec</Label>
+    <String>행성의 영향력 &amp; 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnConsulate_Dec</Label>
+    <String>행성의 영향력 &amp; 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacTemple_Name</Label>
+    <String>크린 신전</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacTemple_ShortDec</Label>
+    <String>행성의 영향력 &amp; 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacTemple_Dec</Label>
+    <String>행성의 영향력 &amp; 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMission_Name</Label>
+    <String>크린 선교회</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMission_ShortDec</Label>
+    <String>행성의 영향력 &amp; 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMission_Dec</Label>
+    <String>행성의 영향력 &amp; 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOrder_Name</Label>
+    <String>크린 교단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOrder_ShortDec</Label>
+    <String>행성의 영향력 &amp; 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOrder_Dec</Label>
+    <String>행성의 영향력 &amp; 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOracle_Name</Label>
+    <String>크린 신탁소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOracle_ShortDec</Label>
+    <String>행성의 영향력, 지지율,  &amp; 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOracle_Dec</Label>
+    <String>행성의 영향력 &amp; 지지율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMinistry_Name</Label>
+    <String>크린 교무부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMinistry_ShortDec</Label>
+    <String>행성의 영향력, 지지율,  &amp; 관광을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMinistry_Dec</Label>
+    <String>행성의 영향력, 지지율,  &amp; 관광을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacSanctuary_Name</Label>
+    <String>크린 성역</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacSanctuary_ShortDec</Label>
+    <String>행성의 영향력, 지지율,  &amp; 관광을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacSanctuary_Dec</Label>
+    <String>행성의 영향력, 지지율,  &amp; 관광을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingYor_Name</Label>
+    <String>생산 요르</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingYor_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingYor_Dec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCollective_Name</Label>
+    <String>생산 집합체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCollective_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCollective_Dec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialCollective_Name</Label>
+    <String>산업 집합체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialCollective_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialCollective_Dec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MechanizedCollective_Name</Label>
+    <String>기계화 집합체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MechanizedCollective_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MechanizedCollective_Dec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingMatrix_Name</Label>
+    <String>생산 매트릭스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingMatrix_ShortDec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingMatrix_Dec</Label>
+    <String>식민지의 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerMatrix_Name</Label>
+    <String>동력 매트릭스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerMatrix_ShortDec</Label>
+    <String>요르를 더 많이 조립할 수 있게 해 모든 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerMatrix_Dec</Label>
+    <String>새 요르의 조립 속도를 높여 모든 생산을 향상합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionMatrix_Name</Label>
+    <String>핵융합 매트릭스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionMatrix_ShortDec</Label>
+    <String>요르를 더 많이 조립할 수 있게 해 모든 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionMatrix_Dec</Label>
+    <String>새 요르의 조립 속도를 높여 모든 생산을 향상합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterMatrix_Name</Label>
+    <String>반물질 매트릭스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterMatrix_ShortDec</Label>
+    <String>요르를 더 많이 조립할 수 있게 해 모든 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterMatrix_Dec</Label>
+    <String>새 요르의 조립 속도를 높여 모든 생산을 향상합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumMatrix_Name</Label>
+    <String>양자 매트릭스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumMatrix_ShortDec</Label>
+    <String>요르를 더 많이 조립할 수 있게 해 모든 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumMatrix_Dec</Label>
+    <String>새 요르의 조립 속도를 높여 모든 생산을 향상합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchYor_Name</Label>
+    <String>연구 요르</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchYor_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchYor_Dec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCollective_Name</Label>
+    <String>연구 집합체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCollective_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCollective_Dec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchArray_Name</Label>
+    <String>연구 배열</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchArray_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchArray_Dec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMind_Name</Label>
+    <String>연구 정신체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMind_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMind_Dec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMatrix_Name</Label>
+    <String>연구 매트릭스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMatrix_ShortDec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMatrix_Dec</Label>
+    <String>식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Assembly_Name</Label>
+    <String>어셈블리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Assembly_ShortDec</Label>
+    <String>인구 +2.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Assembly_Dec</Label>
+    <String>인구 +2.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FastAssembly_Name</Label>
+    <String>고속 조립</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FastAssembly_ShortDec</Label>
+    <String>인구를 4 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FastAssembly_Dec</Label>
+    <String>인구를 4 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HighCapacityAssembly_Name</Label>
+    <String>대용량 조립</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HighCapacityAssembly_ShortDec</Label>
+    <String>인구를 6 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HighCapacityAssembly_Dec</Label>
+    <String>인구를 6 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltimateAssembly_Name</Label>
+    <String>궁극의 조립</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltimateAssembly_ShortDec</Label>
+    <String>인구를 8 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltimateAssembly_Dec</Label>
+    <String>인구를 8 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hive_Name</Label>
+    <String>군락</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hive_ShortDec</Label>
+    <String>행성의 전체 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hive_Dec</Label>
+    <String>행성의 전체 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotherHive_Name</Label>
+    <String>모체 군락</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotherHive_ShortDec</Label>
+    <String>행성의 전체 생산을 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotherHive_Dec</Label>
+    <String>행성의 전체 생산을 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GaiaVortex_Name</Label>
+    <String>가이아 소용돌이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GaiaVortex_ShortDec</Label>
+    <String>모든 행성의 전체 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GaiaVortex_Dec</Label>
+    <String>모든 행성의 전체 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionMatrix_Name</Label>
+    <String>히페리온 매트릭스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionMatrix_ShortDec</Label>
+    <String>모든 식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionMatrix_Dec</Label>
+    <String>모든 식민지의 연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalSoilAdapter_Name</Label>
+    <String>만능 토양 적응기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalSoilAdapter_ShortDec</Label>
+    <String>품질에 상관없이 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalSoilAdapter_Dec</Label>
+    <String>품질에 상관없이 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoAnthropology_Name</Label>
+    <String>외계 인류학 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoAnthropology_ShortDec</Label>
+    <String>다른 종족과의 관계를 높이고 우리 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoAnthropology_Dec</Label>
+    <String>다른 종족과의 관계를 높이고 우리 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalOutreach_Name</Label>
+    <String>만능 교류 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalOutreach_ShortDec</Label>
+    <String>다른 종족과의 관계를 높이고 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalOutreach_Dec</Label>
+    <String>다른 종족과의 관계를 높이고 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FutureStudies_Name</Label>
+    <String>미래학 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FutureStudies_ShortDec</Label>
+    <String>다른 종족과의 관계를 높이고 우리 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FutureStudies_Dec</Label>
+    <String>다른 종족과의 관계를 높이고 우리 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MolecularFabricatorc_Name</Label>
+    <String>분자 제작기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MolecularFabricatorc_ShortDec</Label>
+    <String>식민지의 생산, 연구, 식량 공급을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MolecularFabricatorc_Dec</Label>
+    <String>식민지의 생산, 연구, 식량 공급을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialReplicator_Name</Label>
+    <String>산업 복제기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialReplicator_ShortDec</Label>
+    <String>식민지의 생산, 연구, 식량 공급을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialReplicator_Dec</Label>
+    <String>식민지의 생산, 연구, 식량 공급을 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArchive_Name</Label>
+    <String>선조 기록 보관소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArchive_ShortDec</Label>
+    <String>식민지의 연구를 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArchive_Dec</Label>
+    <String>식민지의 연구를 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreamConclave_Name</Label>
+    <String>꿈의 비밀회의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreamConclave_ShortDec</Label>
+    <String>모든 식민지의 사기를 높이고, 이 시설이 있는 행성의 영향력과 연구 속도도 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreamConclave_Dec</Label>
+    <String>모든 식민지의 사기를 높이고, 이 시설이 있는 행성의 영향력과 연구 속도도 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CentralMine_Name</Label>
+    <String>중앙 광산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CentralMine_ShortDec</Label>
+    <String>식민지의 생산성을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CentralMine_Dec</Label>
+    <String>식민지의 생산성을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LearningCenter_Name</Label>
+    <String>학습 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LearningCenter_ShortDec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LearningCenter_Dec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>School_Name</Label>
+    <String>학교</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>School_ShortDec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>School_Dec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>University_Name</Label>
+    <String>대학교</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>University_ShortDec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>University_Dec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CityofLearning_Name</Label>
+    <String>학문의 도시</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CityofLearning_ShortDec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CityofLearning_Dec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCommune_Name</Label>
+    <String>연구 공동체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCommune_ShortDec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCommune_Dec</Label>
+    <String>식민지의 연구 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicFarm_Name</Label>
+    <String>수경 농장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicFarm_ShortDec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicFarm_Dec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicAccelerator_Name</Label>
+    <String>수경 가속기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicAccelerator_ShortDec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicAccelerator_Dec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TiredHydroponicFarm_Name</Label>
+    <String>계단식 수경 농장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TiredHydroponicFarm_ShortDec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TiredHydroponicFarm_Dec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AutomatedHydroponicFarm_Name</Label>
+    <String>자동화 수경 농장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AutomatedHydroponicFarm_ShortDec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AutomatedHydroponicFarm_Dec</Label>
+    <String>행성의 인구 한도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BirthingPools_Name</Label>
+    <String>탄생의 연못</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BirthingPools_ShortDec</Label>
+    <String>행성의 인구 증가율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BirthingPools_Dec</Label>
+    <String>행성의 인구 증가율을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hotsprings_Name</Label>
+    <String>온천</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hotsprings_ShortDec</Label>
+    <String>행성의 사기를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hotsprings_Dec</Label>
+    <String>행성의 사기를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingWater_Name</Label>
+    <String>치유의 물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingWater_ShortDec</Label>
+    <String>행성의 사기를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingWater_Dec</Label>
+    <String>행성의 사기를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealnessFalls_Name</Label>
+    <String>건강의 폭포</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealnessFalls_ShortDec</Label>
+    <String>행성의 사기를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealnessFalls_Dec</Label>
+    <String>행성의 사기를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CleansingTide_Name</Label>
+    <String>정화의 조류</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CleansingTide_ShortDec</Label>
+    <String>행성의 사기를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CleansingTide_Dec</Label>
+    <String>행성의 사기를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NavigationCenter_Name</Label>
+    <String>항법 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NavigationCenter_ShortDec</Label>
+    <String>모든 함선의 이동력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NavigationCenter_Dec</Label>
+    <String>모든 함선의 이동력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigationNetwork_Name</Label>
+    <String>은하 항법 네트워크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigationNetwork_ShortDec</Label>
+    <String>모든 함선의 이동력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigationNetwork_Dec</Label>
+    <String>모든 함선의 이동력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigatorsGuild_Name</Label>
+    <String>은하 항해사 길드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigatorsGuild_ShortDec</Label>
+    <String>모든 함선의 이동력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigatorsGuild_Dec</Label>
+    <String>모든 함선의 이동력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlCenter_Name</Label>
+    <String>기상 조절 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlCenter_ShortDec</Label>
+    <String>사기를 높이고, 유지비를 낮추고, 생산을 늘려 행성을 전반적으로 향상시킵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlCenter_Dec</Label>
+    <String>사기를 높이고, 유지비를 낮추고, 생산을 늘려 행성을 전반적으로 향상시킵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlZenith_Name</Label>
+    <String>기상 조절 정점</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlZenith_ShortDec</Label>
+    <String>사기를 높이고, 유지비를 낮추고, 생산을 늘려 행성을 전반적으로 향상시킵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlZenith_Dec</Label>
+    <String>사기를 높이고, 유지비를 낮추고, 생산을 늘려 행성을 전반적으로 향상시킵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofValor_Name</Label>
+    <String>용맹의 신전</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofValor_ShortDec</Label>
+    <String>식민지의 침공 저항 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofValor_Dec</Label>
+    <String>식민지의 침공 저항 능력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarForge_Name</Label>
+    <String>항성 용광로</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarForge_ShortDec</Label>
+    <String>후원 조선소에서 만든 모든 함선의 내구도를 높이고 유지비를 낮춥니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarForge_Dec</Label>
+    <String>후원 조선소에서 만든 모든 함선의 내구도를 높이고 유지비를 낮춥니다.</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>DurantiumRefinery_Name</Label>
+    <String>듀란티움 정제소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumRefinery_ShortDec</Label>
+    <String>턴마다 생산 점수를 만들어 내지만, 지으려면 듀란티움이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumRefinery_Dec</Label>
+    <String>매 턴 생산 점수를 만들어 내지만, 건설하려면 듀란티움이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumDataArchive_Name</Label>
+    <String>툴륨 데이터 보관소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumDataArchive_ShortDec</Label>
+    <String>턴마다 연구 점수를 만들어 내지만, 지으려면 툴륨이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumDataArchive_Dec</Label>
+    <String>매 턴 연구 점수 5를 만들어 내지만, 건설하려면 툴리움이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionReserve_Name</Label>
+    <String>프로메시온 비축소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionReserve_ShortDec</Label>
+    <String>턴마다 크레딧을 만들어 내지만, 지으려면 프로메시온이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionReserve_Dec</Label>
+    <String>식민지의 사기를 크게 높이지만, 지으려면 프로메시온이 필요합니다.</String>
+  </StringTable>
+
+  <!-- 
+  <StringTable>
+    <Label>AntimatterPowerPlant_Name</Label>
+    <String>반물질 발전소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterPowerPlant_ShortDec</Label>
+    <String>인접한 모든 시설의 능력을 크게 높이지만, 지으려면 반물질이 필요합니다.</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>AntimatterPowerPlant_Dec</Label>
+    <String>인접한 모든 시설의 능력을 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EleriumDefenseShield_Name</Label>
+    <String>엘레리움 방어막</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EleriumDefenseShield_ShortDec</Label>
+    <String>기존 침공 방식으로는 행성을 거의 함락할 수 없게 하지만, 건설하려면 엘레리움이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EleriumDefenseShield_Dec</Label>
+    <String>기존 침공 방식으로는 행성을 거의 함락할 수 없게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionPleasurePark_Name</Label>
+    <String>프로메시온 유원지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionPleasurePark_ShortDec</Label>
+    <String>식민지의 사기를 크게 높이지만, 지으려면 프로메시온이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionPleasurePark_Dec</Label>
+    <String>식민지의 사기를 크게 높이지만, 지으려면 프로메시온이 필요합니다.</String>
+  </StringTable>
+ <!--
+  <StringTable>
+    <Label>MissionaryCenter_Name</Label>
+    <String>선교 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissionaryCenter_ShortDec</Label>
+    <String>행성의 영향력을 높이고 5턴마다 자애 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissionaryCenter_Dec</Label>
+    <String>행성의 영향력을 높이고 10턴마다 자애 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElevationFoundation_Name</Label>
+    <String>고양 재단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElevationFoundation_ShortDec</Label>
+    <String>행성 하나의 사기를 100%% 높이고, 2턴마다 자애 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElevationFoundation_Dec</Label>
+    <String>행성 하나의 사기를 100%% 높이고, 5턴마다 자애 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofEnlightenment_Name</Label>
+    <String>계몽의 신전</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofEnlightenment_ShortDec</Label>
+    <String>행성 하나의 연구 산출량을 200%% 높이고, 매 턴 자애 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofEnlightenment_Dec</Label>
+    <String>행성 하나의 연구 산출량을 200%% 높이고, 매 턴 자애 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreparednessCenter_Name</Label>
+    <String>대비 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreparednessCenter_ShortDec</Label>
+    <String>행성 방어력을 높이고 5턴마다 실용 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreparednessCenter_Dec</Label>
+    <String>행성 방어력을 높이고 5턴마다 실용 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArbitrationCenter_Name</Label>
+    <String>중재 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArbitrationCenter_ShortDec</Label>
+    <String>행성의 영향력과 관광을 두 배로 늘리고, 매 턴 실용 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArbitrationCenter_Dec</Label>
+    <String>행성의 영향력과 관광을 두 배로 늘리고, 매 턴 실용 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntimidationCenter_Name</Label>
+    <String>위압 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntimidationCenter_ShortDec</Label>
+    <String>불만 세력을 억누르고, 5턴마다 악의 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntimidationCenter_Dec</Label>
+    <String>불만 세력을 억누르고, 5턴마다 악의 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CitadelofRevenue_Name</Label>
+    <String>수익의 성채</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CitadelofRevenue_ShortDec</Label>
+    <String>행성의 수입을 크게 높이고, 2턴마다 악의 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CitadelofRevenue_Dec</Label>
+    <String>행성의 수입을 크게 높이고, 2턴마다 악의 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeathFurnace_Name</Label>
+    <String>죽음의 용광로</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeathFurnace_ShortDec</Label>
+    <String>행성의 전체 생산량을 높이고, 5턴마다 악의 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeathFurnace_Dec</Label>
+    <String>행성의 전체 생산량을 높이고, 5턴마다 악의 이념 점수 1을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres1_Name</Label>
+    <String>수중 생물권</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres1_ShortDec</Label>
+    <String>남은 회복 가능한 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres1_Dec</Label>
+    <String>남은 회복 가능한 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres2_Name</Label>
+    <String>고급 수중 생물권</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres2_ShortDec</Label>
+    <String>남은 회복 가능한 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres2_Dec</Label>
+    <String>남은 회복 가능한 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres3_Name</Label>
+    <String>초고급 수중 생물권</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres3_ShortDec</Label>
+    <String>모든 식민지에서 남은 회복 가능한 타일 하나씩을 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres3_Dec</Label>
+    <String>모든 식민지에서 남은 회복 가능한 타일 하나씩을 테라포밍합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystals_Name</Label>
+    <String>조화의 수정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystals_ShortDec</Label>
+    <String>희귀하고 아름다운 이 수정들은 은은하게 웅웅거리며 공명합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystals_Dec</Label>
+    <String>희귀하고 아름다운 이 수정들은 은은하게 웅웅거리며 공명하는데, 그 소리는 대부분의 지성체에게 안락감을 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColony_Name</Label>
+    <String>스너글러 군락</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColony_ShortDec</Label>
+    <String>이 털복숭이 생물들은 은하계 아이들이 꿈꾸는 애완동물입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColony_Dec</Label>
+    <String>믿을 수 없을 만큼 복슬복슬하고 부드러운 이 생물은 은하 모든 아이들의 꿈의 애완동물입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpice_Name</Label>
+    <String>울트라 향신료</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpice_ShortDec</Label>
+    <String>울트라 향신료를 넣으면 무엇이든 더 맛있어집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpice_Dec</Label>
+    <String>울트라 향신료만 있으면 뭐든 더 맛있어집니다. "울트라 향신료로 맛이 두 배!" 이 귀한 향신료로 행성 전체가 큰돈을 번 일도 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollen_Name</Label>
+    <String>에피메테우스 꽃가루</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollen_ShortDec</Label>
+    <String>이 희귀한 꽃의 꽃가루는 프로메시온 가스를 정제하는 데 쓸 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollen_Dec</Label>
+    <String>이 희귀한 꽃의 꽃가루는 프로메티온 가스 여과 장치를 정제하는 데 쓰여, 생명 유지 장치에서 귀한 가스를 훨씬 오래 쓸 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOre_Name</Label>
+    <String>헬리오스 광석</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOre_ShortDec</Label>
+    <String>이 광석을 합금하면 금속을 더 가볍게 만들 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOre_Dec</Label>
+    <String>이 희귀 광석은 대부분의 금속과 합금할 수 있으며, 분자 배열을 정렬해 구조적 강도는 유지하면서 더 가볍게 만듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalyst_Name</Label>
+    <String>툴륨 촉매</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalyst_ShortDec</Label>
+    <String>이 금속은 센서에 쓰이는 툴륨의 감도를 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalyst_Dec</Label>
+    <String>수은과 비슷한 이 금속은 센서 장치에 쓰일 때 툴리움의 감도를 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHive_Name</Label>
+    <String>테카포드 둥지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHive_ShortDec</Label>
+    <String>이 작은 생물들은 우주선에서 허드렛일을 하도록 훈련시킬 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHive_Dec</Label>
+    <String>다리가 여섯 달린 이 작은 반지능 생물들은 거의 완벽한 흉내쟁이로, 간단한 일을 하도록 훈련시킬 수 있어 비좁은 우주선 안에서 허드렛일을 맡기는 경우가 많습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusViriles_Name</Label>
+    <String>아르토카르푸스 비릴레스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusViriles_ShortDec</Label>
+    <String>이 과일은 맛이 좋고 대부분의 종족의 번식력을 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusViriles_Dec</Label>
+    <String>이 놀라운 과일은 가장 메마른 행성에서도 안정적인 식량원이 될 수 있습니다. 다만 은하계에 알려진 대부분의 종족을 다산하게 만드는 부작용이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDeposit_Name</Label>
+    <String>몬사티움 매장지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDeposit_ShortDec</Label>
+    <String>이 광물을 비료로 쓰면 농장의 수확량이 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDeposit_Dec</Label>
+    <String>영양이 풍부한 이 광물 매장층을 비료로 쓰면 농장 수확량이 엄청나게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedElerium_Name</Label>
+    <String>결정화 엘레리움</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedElerium_ShortDec</Label>
+    <String>이 결정 구조는 에너지를 전달할 때 효율을 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedElerium_Dec</Label>
+    <String>젊은 행성에서 가끔 결정화된 엘레리움의 희귀 광상이 발견됩니다. 이 광상의 결정 구조는 정제된 엘레리움을 집속하는 데 쓰여, 에너지를 전달할 때 성능을 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDeposit_Name</Label>
+    <String>크산티움 매장지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDeposit_ShortDec</Label>
+    <String>크시나시움 장갑에 쓰이는 것으로 유명하며, 장갑판을 강화합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDeposit_Dec</Label>
+    <String>이 희귀 금속은 지나티움 장갑으로 유명하지만, 소량만으로도 일반 장갑판이 훨씬 많은 피해를 흡수하게 해 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretum_Name</Label>
+    <String>오로러스 수목원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretum_ShortDec</Label>
+    <String>이 생물 발광 나무들은 은하계의 자연 경관 중 하나입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretum_Dec</Label>
+    <String>높이가 1킬로미터에 달하는 이 어마어마하게 아름다운 생물 발광 나무들은 은하계의 자연 경관 중 하나로 꼽힙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStone_Name</Label>
+    <String>프로메테우스 석</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStone_ShortDec</Label>
+    <String>고체 프로메시온 가스 매장층은 추진 장치를 개선할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStone_Dec</Label>
+    <String>고체 프로메티온 가스의 이 희귀 광상은 묘하게 매혹적인 모습입니다. 영겁의 세월 동안 품어 온 에너지로 은은한 금빛을 냅니다. 제대로 쓰면 거의 모든 종류의 추진 장치 성능을 높일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicates_Name</Label>
+    <String>하이퍼 규산염</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicates_ShortDec</Label>
+    <String>이 초전도 규산염으로 거의 무한한 저장 장치를 만들 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicates_Dec</Label>
+    <String>이 초전도 규산염 광상은 주로 선조 유적 주변에서 발견됩니다. 이것이 만들어진 것인지, 아니면 원래 이 행성에 있어서 고대인들을 끌어들인 것인지는 알 수 없습니다. 알려진 것은 거의 무한한 데이터 저장 장치를 만드는 데 쓸 수 있다는 것뿐입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanites_Name</Label>
+    <String>선조 나노봇</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanites_ShortDec</Label>
+    <String>이 유물은 어떤 종류의 기계 장치든 정비하는 데 쓸 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanites_Dec</Label>
+    <String>은하의 여러 행성에서 휴면 상태로 발견되는 이 과거의 유물은 일종의 선조 테라포밍 장치의 잔해로 여겨지며, 거의 모든 종류의 기계 장치를 유지하는 데 쓸 수 있습니다.</String>
+  </StringTable>
+  -->
+ 
+</StringTableList>

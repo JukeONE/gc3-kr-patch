@@ -1,0 +1,858 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FACTION_DLC_SNATHI_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>스나시 기술 트리</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>외계 노예제</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>이 끔찍한 외계 행성에서 노예 놈들을 건강하게 살려 두는 건 쓸데없는 일 같다. 하지만 아니다! 물건을 만들려면 노예가 필요하니, 죽이는 건 미적인 이유로만 해야 한다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedConstruction_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>기계화 노예제</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 놈들에게 강력하고 위험한 도구를 쥐여 주면, 그 어느 때보다 빠른 속도로 물건을 만들고 노예를 갈아 넣을 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노동 관리</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 놈들을 조금만 덜 낭비해도 더 빠르게, 더 싸게 만들 수 있다. 걱정 마라. 여전히 노예 놈들은 잔뜩 낭비할 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>최적화된 사슬 노역대</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 놈들을 서로 싸우게 해서 먹이나 더 좋은 채찍을 두고 경쟁시키면, 작업 속도와 생산 능력을 높일 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 수명 연장</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>채찍질 기법을 고친 덕분에(쉽게 말해 머리를 겨냥하지 않기로 했다) 노예 놈들의 생존율이 극적으로 높아지고 생산 비용이 줄었다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예제 집중</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 놈들을 가장 잘하는 일에 쓰거나, 아예 그렇게 번식시키면 모든 걸 더 효율적으로 만들 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>군수 산업</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>좀 이상한 노예 놈들 몇몇은 무기 체계 작업에 타고난 소질이 있다. 이런 괴짜 외톨이들을 찾아내 올바른 방향으로 채찍질하면 무기 생산 능력을 높일 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>사회 산업</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>가장 약하고 못생긴 노예 놈들을 계속 가장 위험한 일에 투입하면 그 수를 솎아 낼 수 있고, 결과적으로 훨씬 보기 좋고 생산에 효과적인 노예 집단이 남는다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>경쟁적 생산</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>먹이를 달라는 노예 놈들을 골라서 채찍질했더니 결국 모두가 달라는 소리를 멈췄고, 그 덕분에 생산 센터가 더 싸졌다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 감독관</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 생산 기술의 정점.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>우리 생산 능력은 절대적인 정점에 이르렀다. 노예 놈들에게서 짜낼 수 있는 건 다 짜내고 있다. 가끔은 말 그대로.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>설득식 연구</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 놈들 중 일부는 부드럽게 격려하면 훌륭한 연구원이 된다. 가혹하게 채찍질하면 더 똑똑해질 거라는 이론을 세웠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>연구원 동기 부여</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>똑똑한 노예 놈들을 더 똑똑하게 만든다. 아니면 더 싸게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>똑똑한 노예 놈들에게서 머리를 더 짜내기는 까다롭다. 워낙 연약하니까.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>창의적 동기 부여</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>가장 똑똑한 노예 놈들은 고통을 싫어하는 것 같다. 그걸 써먹을 아주 좋은 방법을 찾아냈다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>창의적 주거</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>연구원들의 우리를 더 촘촘하게 붙여 놓으니 아이디어를 더 잘 나눈다는 걸 알게 됐다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>창의적 자원</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>가장 쓸모없는 연구 노예 놈들을 실험 대상으로 삼으면 연구도 더 잘되고, 실험 대상 비용도 엄청나게 아낄 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>연구 추출</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>연구 노예 놈들 몇몇이 우리 몰래 뭔가 숨기고 있었다! 가장 똑똑한 생각은 탈출 계획과 먹을 궁리에 아껴 둔 거다! 그래서 놈들 뇌에서 아이디어를 그냥 빨아내는 방법을 찾아냈다. 가끔은 살아남기도 한다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>추출 집중</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>연구 노예 놈들에게서 최대한 뽑아내는 건 일종의 예술이다. 다만 그놈들이 별로 좋아하는 예술은 아니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>집중 연구</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>순수 연구에 노력을 집중한 결과, 새로운 발견의 속도가 크게 향상되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>연구 생산 집중</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>연구 기반 시설에 노력을 집중한 결과, 새 시설을 짓는 비용을 줄일 수 있었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>연구 경제학</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>연구원들의 작업 방식을 다듬고 낭비가 심한 실험 일부를 없앤 결과, 연구 시설의 유지비를 크게 줄일 수 있었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>지능 증폭</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예의 지능을 높입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 놈들 머리에 강한 전류를 흘리는 건 처음엔 그냥 재미있는 취미였다. 그런데 아주 특정한 방식으로 하면 노예 놈들을 훨씬 똑똑하게 만들 수 있는 모양이다. 다행히 여전히 엄청나게 고통스럽다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>신비로운 지식</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>고문을 줄인 연구 시설을 건설할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>가장 현명하고 약한 노예 놈들이 고문을 덜 하면 연구가 더 빨라질 거라고 예측한다. 위험한 발상이니 아주 신중하게 추진하겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>고통 없는 이해</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>고문 없는 연구 시설을 건설할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>고문받지 않은 연구 노예 놈들이 우주의 신비를 푸는 데 놀라운 진전을 이뤘다. 그동안 놈들을 고문한 게 잘못이었을까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeyondMortality_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 놈들 고문을 멈춘 게 잘못이었다! 더 세게 고문해 봤더니 이런 걸 내놨다! 승천으로 비참함을 퍼뜨릴 새로운 차원이 열릴 것이다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 조율</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예들끼리 말하게 두는 건 위험하지만 필요하다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>노예 놈들이 서로 떠드는 건 싫다. 그래서 채찍질을 많이 한다. 하지만 연구 노예 놈들은 떠들 때 연구를 더 잘하기도 한다. 곤란한 일이지만, 당분간은 떠드는 걸 더 허용하겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>우리가 없는 사이에 은하에 새로운 종족이 잔뜩 생겨난 것 같아. 그놈들의 한심한 언어를 배워 두면 그놈들이 가진 것 중 뭐가 빼앗을 가치가 있는지 알 수 있어서 쓸모 있더라고.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomacyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>가끔은 은하의 한심하게 약한 종족들과 협력해야 할 때가 있어. 그놈들의 존재를 참아 주면(그리고 한동안 같이 일하면) 그놈들을 죽일 새로운 방법을 찾을 수 있지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEntertainment_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>투기장</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEntertainment_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>투기장을 만들 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEntertainment_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>다른 생물 둘이 죽을 때까지, 아니면 그냥 '아주 심하게 다칠' 때까지 싸우는 걸 구경하는 것만큼 편안한 일은 별로 없다. 새 투기장은 세워지는 곳마다 지지율을 높여 줄 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PopulationDiversion_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>토너먼트</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PopulationDiversion_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>원형 경기장을 만들 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PopulationDiversion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>지역 투기장들을 토너먼트 대진표로 조직하고 근처 행성에서 가장 뛰어나고 타락한 투사들을 초대하면, 원형 경기장을 온 가족이 즐기는 곳으로 만들 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>지지율 집중</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>여러 행성을 더 행복하게 만든다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>정기적인 '격려의 매질' 사업으로는 더 이상 필요한 만큼 지지율을 끌어올릴 수 없다. 격려를 좀 더 신중하게 겨냥하기 시작해야 한다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>쉽게 만족함</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus1_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>식민지의 사기가 증가합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>사람들이 더 자신감 있고 행복하게 느끼게 만들 수 있다는 것을 발견했습니다. 적절한 홍보만 있으면 비싼 기반 시설 없이도 시민을 행복하게 유지할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>쉽게 한눈팖</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus2_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>오락 시설의 건설 비용이 크게 줄어듭니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>국민의 관심을 다른 데로 돌리려던 노력이 결실을 맺었습니다. 이제 무엇을 지어도 사람들은 그게 재미있다고 생각할 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>기꺼이 만족함</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus3_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>오락 시설의 유지비가 크게 줄어듭니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>우리 국민은 더 쉽게 만족할 뿐 아니라, 이제 스스로 즐거워지는 데 필요한 일 대부분을 공짜로 알아서 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SuperiorRecreation_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>도살장</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SuperiorRecreation_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>도살장을 만들 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SuperiorRecreation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>도살장은 지역 주민을 즐겁게 하는 수단일 뿐 아니라, 여러 생물의 속이 어떻게 생겼는지 궁금한 은하 곳곳의 관광객도 끌어들일 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ContentmentTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>사냥터</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ContentmentTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>사냥터를 만들 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ContentmentTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>사냥터는 특히 부유한 자들에게 은하 곳곳에서 온 가장 아름답고 연약한 동물들을 사냥해 죽일 기회를 줄 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XeonMysticism_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>알타리안은 '사회 매트릭스'를 동료들과 교류하고 서로를 평가하는 곳으로 써. 우리도 똑같이 하는데, 우린 그걸 욕하기랑 난투극이라고 불러. 그래도 스트레스를 풀고 더 강하고 생산적으로 만들어 주는 효과가 있지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorHistory2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>드레드 로드가 지녔던 강인한 의지를 기리면 우리 문명의 모든 행성이 군수 생산 능력에 힘을 얻습니다.  이 영감은 모든 병사를 더 효과적으로 만듭니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>굴 파기</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+</FlavorTextDefs>

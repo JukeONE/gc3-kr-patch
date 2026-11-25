@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_LeaderName</Label>
+    <String>D.L. 브래들리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_Dec</Label>
+    <String>테란은 하이퍼드라이브를 발명한 종족이자 은하 무대에서 가장 젊은 종족입니다. 헌신적인 외교관이지만, 테란에게는 많은 이들을 놀라게 한 호전적인 기질이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_HomeworldName</Label>
+    <String>SolSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_StartupTitle</Label>
+    <String>적대적인 우주의 탐험가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_StartupDescription</Label>
+    <String>은하계에서 가장 젊은 종족이지만, 테란은 어쩌면 가장 위험한 종족일지도 모릅니다. 무엇보다 그들이 하이퍼드라이브를 발명하고 이를 이웃에게 퍼뜨리기로 결정한 것이 지금 은하계가 처한 군비 경쟁으로 이어졌습니다. 
+
+테란은 스스로를 평화롭고 외교적인 민족으로 내세우지만, 일단 전쟁에 휘말리면 폭력에 대한 직관적인 재능과 이를 행사하려는 극단적인 의지를 드러냅니다. 테란은 이 이중성을 전혀 이상하게 여기지 않지만, 은하계의 많은 동료들은 이를 불안하게, 심지어 표리부동하게 여깁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>테란은 타고난 모험가이며, 빠르고 항속 거리가 긴 함선을 지녔습니다. 생산 능력과 외교 능력은 높이 평가받습니다. 대규모 함대를 운용하는 능력은 조금 더 경계의 눈길을 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_HomeworldName</Label>
+    <String>DrengiSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_StartupTitle</Label>
+    <String>정복할 은하계 전체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_StartupDescription</Label>
+    <String>드렝긴은 은하계에서 오래된 종족 중 하나로, 정복과 유혈로 점철된 역사를 지니고 고향 행성의 열등한 종들을 지배해 왔습니다. 
+
+잔인하지만 창의적인 그들에게 당한 많은 희생자들은, 드렝긴이 생각 없는 멍청이가 아니며 악행을 저지르는 데 있어서는 꽤 창의적일 수도 있다는 사실을 깨달았습니다. 드렝긴이 생각해 내지 못한 노예 잡아먹는 방법은 거의 없지만, 대부분은 그냥 두들겨 패는 편이 보통 경제적으로 더 현명하다고 인정합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_Name</Label>
+    <String>토리안 정권</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_ShortName</Label>
+    <String>토리안</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_LeaderName</Label>
+    <String>틀라스 크지엔타</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_Dec</Label>
+    <String>두 번이나 드렝긴 제국의 노예가 되었던 토리안은 이제 한때 위대했던 문명을 재건하려 애쓰고 있습니다. 여전히 다른 종족을 믿지 못하지만, 미래를 지키기 위해서라면 가장 달갑지 않은 세력과도 기꺼이 손잡습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_LeaderDec</Label>
+    <String>10년 가까운 드렝긴의 투옥과 고문에도 굴복하지 않아, 이제 백성들에게 '꺾이지 않는 자'라 불립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_HomeworldName</Label>
+    <String>TorusSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_StartupTitle</Label>
+    <String>토리아의 혁명</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_StartupDescription</Label>
+    <String>테란 제1함대가 주머니 우주에서 돌아와 지구를 향해 길을 뚫고 있습니다. 10년 만에 처음으로 강대한 드렝긴 제국에 두려워할 만한 적이 나타났고, 드렝긴은 너무 늦기 전에 테란을 막으려고 가장 강력한 함선들을 불러들이기 시작했습니다.
+
+토리안 민족은 이 기회를 붙잡아, 약해진 드렝긴 점령군을 다시 한번 고향 행성에서 몰아내고 그들의 함대를 빼앗았습니다. 토리아에는 압제자가 단 한 명도 살아남지 못했습니다.
+
+아르케안 제국과 테란 연합의 사절이 토리안 영역에 도착했습니다. 그들은 토리아가 영원히 자유를 지키는 데 필요한 동맹이 되어 줄까요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_StartupTraitsDescription</Label>
+    <String>새로 태어난 토리안 정권은 노획한 드렝긴 함선으로 이루어진 소규모 함대와, 거의 누구와도 손잡으려는 의지 말고는 가진 것이 거의 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_Name</Label>
+    <String>아르케안 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_ShortName</Label>
+    <String>아르케안</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_LeaderName</Label>
+    <String>베르가 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_Dec</Label>
+    <String>아르케안 제국은 오랜 중립의 역사를 지닌 고귀한 종족입니다. 테란 연합에 의해 해방된 그들은 이제 제국을 재건하려 애쓰고 있습니다. 다시는 굴복하지 않겠다고 맹세한 그들은 이제 무엇보다도 전사를 존중합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_LeaderDec</Label>
+    <String>베르가 경은 지난 10년 동안 지하 저항군을 이끌었으며, 이제 아르케안 역사상 가장 위대한 전사 중 한 명으로 여겨집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_HomeworldName</Label>
+    <String>ArceaSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_StartupTitle</Label>
+    <String>결코 꺾이지 않고, 언제나 경계한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_StartupDescription</Label>
+    <String>아르케안 종족은 드렝긴에 의해 멸망 직전까지 내몰렸습니다.   하지만 테란 연합의 도움으로 고향 행성을 되찾았고, 한때 강대했던 제국을 재건할 기회를 얻었습니다.
+
+ 드렝긴 점령기 내내 아르케안 저항군은 싸움을 멈추지 않았습니다. 그들의 지도자 베르가 경은 가장 잔혹한 드렝긴 병사들조차 그 이름만 들어도 두려워하는 전설이 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_StartupTraitsDescription</Label>
+    <String>아르케안 제국에 남은 것은 많지 않습니다. 고향 행성과 드렝긴에게서 되찾은 몇 안 되는 귀중한 자원뿐입니다. 그들은 벼랑 끝에서 돌아왔으며, 그 어느 때보다 강인하고 끈질겨졌습니다. 
+
+아르케안 민족은 고귀함과 중립의 오랜 역사를 지니고 있지만, 점령을 겪으며 모욕을 용서하거나 자유에 대한 위협을 참는 데 훨씬 인색해졌습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

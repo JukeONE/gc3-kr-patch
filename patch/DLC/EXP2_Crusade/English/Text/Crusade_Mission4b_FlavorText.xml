@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Crusade_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>인류가 승리했습니다. 드렝긴은 힘이 크게 약해진 채 모행성으로 쫓겨났습니다. 새로운 은하 질서가 탄생했고, 이번에는 인류가 상석에 앉았습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>압도적인 힘에도 불구하고 테란 함대는 드렝긴을 물리치지 못했습니다. 인류 앞에 암흑의 시대가 다가옵니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>인간. 너희는 여전히 복수의 길을 걷는구나. 아무것도 배우지 못했나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 우리에게 끔찍한 짓을 저질렀다, 탈란. 다시는 그러지 못하게 막아야 한다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>복수가 아니다. 자기방어다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>위험한 땅을 걷고 있구나, 인간. 하지만 적어도 베인의 유혹은 뿌리쳤다. D.L. 브래들리가 어둠 속에서 홀로 무슨 짓을 할지는 여전히 두렵다. 하지만 지금으로선 인류가 새롭고 더 안전한 길에 들어선 건 부인할 수 없다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 우리 길을 막지 않겠다는 건가?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>막지 않는다. 우리는 눈이 멀지 않았다. 드렝긴이 얼마나 위험한지 안다. 너희에게 다시 그들에게 굴복하라고 하지는 않겠다.
+
+우리는 너희 곁에서 이성의 목소리가 되어 주겠다. 드렝긴과 맞설 때 모든 걸 걸어서는 안 되니까. 이 새로운 미래를 이제 와서 내던지기엔 우리가 너무 치열하게 싸워 왔다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 시작하지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 방금 저 방사능 폭풍에서 빠져나온 드렝긴 정찰선을 탐지했습니다. 그게 드렝기에 연락하면 드렝긴이 우리 공격에 대비할 시간을 벌지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>교전할 수 있는 거리에 있는 함선이 있나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>가깝긴 한데 충분하지 않습니다. 어차피 이미 늦었을 겁니다. 당장이라도 드렝기로 송신할 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 어쩔 수 없지. 사정거리에 함선이 들어가면 교전하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 젠장. 이러면 그들이 주력함을 서둘러 더 생산할 시간을 벌지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>만나면 그것들도 날려 버리면 되네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 뭔가... 끔찍한 것이 있는 드렝긴 식민지를 탐지했습니다. 스캔 결과로 보아 드렝긴이 최근 포자 연구의 대부분을 진행한 행성인 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그것 때문에 많은 사람이 죽었지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 없애 버리자고.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>행성을 침공하는 건 어려울 수 있습니다, 대령님. 우리 병력이 그곳에 착륙하면 거의 틀림없이 감염될 겁니다. 탈란도 마찬가지일 거고요. 포자의 이종 심리 능력에 대한 보고를 생각하면, 재래식 궤도 폭격조차 위험할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 놈들이 무적이란 건가?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>놈들을 막을 방법이 있을 거야.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>만만치 않은 상대일 겁니다. 당분간은 그 행성 주위를 봉쇄하길 권합니다. 행성을 빠져나가려는 박멸자 함선을 격추할 만큼의 함선으로요.
+
+잠깐만요. 지금 탈란에게서 통신이 들어오고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>인간. 우리도 그 드렝긴 행성에서 같은 움직임을 감지했다. 포자 바이러스는 역겹다. 구역질 나는 발명품이지. 
+
+너희가 그걸 없애려고 그만큼 구역질 나는 짓을 계획하고 있지 않기를 바란다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사실 그럴 생각은 없었는데, 그렇게 봐 줘서 고맙군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사과하겠다. 나쁜 버릇이다. 우리는 인간과 불쾌하게 얽힌 긴 역사가... 아니, 긴 미래가 있다고 해야겠군.
+
+그래도 너희는 새로운 길을 개척하고 있으니, 좀 더 너그럽게 대하도록 노력하겠다. 이 행성 주위를 봉쇄하는 걸 돕도록 함선 몇 척을 너희 함대에 보내겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>고맙다, 탈란.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyConquered_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님! 왜 그 수송선을 그곳에 착륙시키라고 명령하셨습니까!? 지상에 발을 디딘 인간은 모두 병에 걸렸습니다! 더 나쁜 건 이 포자 바이러스 변종 깊숙이 모종의 이종 심리 효과가 새겨져 있는 것 같다는 겁니다. 궤도에 있는 인간은 물론 섹터 전역의 인간이 병에 걸리기 시작했습니다. 
+
+우리가 무슨 짓을 한 거죠?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyConquered_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이런....</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostA_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령님, 드렝긴 전초 기지를 여럿 찾았습니다. 이 행성들은 수천 년 전 드렝긴이 제국을 세울 때 처음 정복한 곳들인 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostA_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 여기가 드렝긴 영역의 경계로군?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostB_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령님, 드렝긴 전초 기지를 여럿 찾았습니다. 이 행성들은 수천 년 전 드렝긴이 제국을 세울 때 처음 정복한 곳들인 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostB_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 여기가 드렝긴 영역의 경계로군?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostC_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령님, 드렝긴 전초 기지를 여럿 찾았습니다. 이 행성들은 수천 년 전 드렝긴이 제국을 세울 때 처음 정복한 곳들인 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostC_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 여기가 드렝긴 영역의 경계로군?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpost2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사실상 그렇습니다. 
+
+드렝긴은 궁지에 몰렸습니다, 대령님. 이 식민지 세 곳을 점령하면 그들을 처음 시작한 곳까지 밀어낸 셈이 됩니다. 적어도 다시 무고한 지성체를 공격하기 전에 두 번은 생각하게 될 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpost2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 그렇게 하자고.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpost2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>생각하는 건 놈들 특기가 아니지만, 아무튼 그렇게 하자고.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_1First2Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 드렝긴 전초 기지까지 점령했습니다, 대령님.
+
+잠깐만요. 드렝긴이 지금 우리에게 채널을 열려고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_1First2Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_1First3Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 드렝긴 전초 기지까지 점령했습니다, 대령님.
+
+잠깐만요. 드렝긴이 지금 우리에게 채널을 열려고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_1First3Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_2First1Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 드렝긴 전초 기지까지 점령했습니다, 대령님.
+
+잠깐만요. 드렝긴이 지금 우리에게 채널을 열려고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_2First1Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_2First3Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 드렝긴 전초 기지까지 점령했습니다, 대령님.
+
+잠깐만요. 드렝긴이 지금 우리에게 채널을 열려고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_2First3Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_3First1Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 드렝긴 전초 기지까지 점령했습니다, 대령님.
+
+잠깐만요. 드렝긴이 지금 우리에게 채널을 열려고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_3First1Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_3First2Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 드렝긴 전초 기지까지 점령했습니다, 대령님.
+
+잠깐만요. 드렝긴이 지금 우리에게 채널을 열려고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_3First2Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리를 박멸하러 왔나, 인간? 좋다. 은하 전체가 너희가 얼마나 괴물인지 보게 해라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 너희를 박멸해 주길 바라나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리를 박멸하러 왔나, 인간? 좋다. 은하 전체가 너희가 얼마나 괴물인지 보게 해라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 너희를 박멸해 주길 바라나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리를 가지고 노는 건가? 그러면서 우리더러 잔인하다고 하다니.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 너희를 박멸하지 않는다, 드렝긴. 여기서 멈추겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>잔인한 건 너희다. 살려 두겠다, 코나 경. 기억해 둬라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>거짓말! 너희의 기만은 끝이 없구나!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>거짓말이 아니다. 너희를 있어야 할 곳으로 돌려보냈을 뿐이다. 이제 거기 가만히 있어라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>브래들리 제독에게서 연락이 왔습니다, 대령님. 지금 연결하겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>말씀하십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat5_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아, 좋군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat6_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>케이시 대령? 드렝긴을 막아 내다니 잘했네. 결국 그들을 파괴하기로 하든 우리에 가둬 두기로 하든, 원하는 곳에 몰아넣었군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat6_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>임무는 어떻게 되셨습니까? 요르는 잡으셨습니까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat6_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들을 파괴해서는 안 됩니다, 제독님.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat7_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>거의. 탈란 벌레 몇 마리의 도움을 더 받아서 이 섹터에 놈들을 묶어 놨네. 드디어 파편이 우리 것이 될 걸세. 곧 인류가 이 은하의 궁극적인 힘이 될 거야.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat7_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그거... 잘됐군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat7A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그건 애초에 자네가 결정할 일이 아니었네, 대령.
+
+좋은 소식은, 탈란 벌레 몇 마리의 도움을 더 받아서 이 섹터에 요르를 묶어 놨다는 거지. 드디어 파편이 우리 것이 될 걸세. 곧 인류가 이 은하의 궁극적인 힘이 될 거야.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat7A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그거... 잘됐군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat8_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>보게! 우리가 승리하는 순간의 영상을 보내 주지.
+
+아... 안 돼! 그럴 리가! 특이...</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat8_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>뭔가?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

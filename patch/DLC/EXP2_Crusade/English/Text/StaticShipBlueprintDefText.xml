@@ -1,0 +1,1810 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.xsd">
+
+
+  <StringTable>
+    <Label>Unit Transport</Label>
+    <String>병력 수송선</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Mission Ship</Label>
+    <String>임무 함선</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commander</Label>
+    <String>지휘관</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Admiral</Label>
+    <String>제독</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Navigator</Label>
+    <String>내비게이터</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Martyr</Label>
+    <String>순교자</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Intimidator</Label>
+    <String>위압선</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Sovereign</Label>
+    <String>소버린</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Exterminator</Label>
+    <String>박멸자</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Campaign Spore Transport (Drengin)</Label>
+    <String>캠페인 포자 수송선 (드렝긴)</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DrenginSporeTransport_Class_Name</Label>
+    <String>포자선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginSporeTransport_Dec</Label>
+    <String>포자 바이러스 살포 모듈을 실은 특수 수송선입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Hyperspace Destabilizer</Label>
+    <String>초공간 교란기</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>The Suspicious Falcon</Label>
+    <String>수상한 팔콘호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Disease Resistant Slyne Transport</Label>
+    <String>질병 내성 슬라인 수송선</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrusadeSlyneTransport_Class_Name</Label>
+    <String>질병 내성 슬라인 수송선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeSlyneTransport_Dec</Label>
+    <String>포자 바이러스에 면역인 슬라인 병력을 실은 특수 수송선입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrusadeThalanCorvette_Class_Name</Label>
+    <String>탈란 코르벳</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeThalanCorvette_Dec</Label>
+    <String>드렝긴 포자 식민지 봉쇄를 돕기 위해 탈란이 제공한 코르벳입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Crusade Corvette (Thalan)</Label>
+    <String>크루세이드 코르벳 (탈란)</String>
+  </StringTable>
+  
+
+  
+  <StringTable>
+    <Label>Yor Singularity Ship</Label>
+    <String>요르 특이점 함선</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrusadeYorSingularityShip_Class_Name</Label>
+    <String>요르 특이점 함선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeYorSingularityShip_Dec</Label>
+    <String>요르가 특이점으로의 전환을 마무리하려는 거대한 함선입니다.</String>
+  </StringTable>
+  
+  
+  <StringTable>
+    <Label>Starting Survey (All Races)</Label>
+    <String>시작 탐사선 (모든 종족)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Colony  (All Races)</Label>
+    <String>시작 식민선 (모든 종족)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Scout (All Races)</Label>
+    <String>시작 정찰선 (모든 종족)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Survey (Aquatic Races)</Label>
+    <String>시작 탐사선 (수생 종족)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Colony  (Aquatic Races)</Label>
+    <String>시작 식민선 (수생 종족)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Scout (Aquatic Races)</Label>
+    <String>시작 정찰선 (수생 종족)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Survey (Terran)</Label>
+    <String>튜토리얼 탐사선 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Colony (Terran)</Label>
+    <String>튜토리얼 식민선 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Cargo (Iconian)</Label>
+    <String>튜토리얼 화물선 (아이코니안)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Scout (Terran)</Label>
+    <String>튜토리얼 정찰선 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Cutter (Terran)</Label>
+    <String>튜토리얼 커터 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Bomber (Terran)</Label>
+    <String>튜토리얼 폭격선 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Gaurdian (Terran)</Label>
+    <String>튜토리얼 가디언 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Sniper (Terran)</Label>
+    <String>튜토리얼 저격선 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Frigate (Terran)</Label>
+    <String>튜토리얼 프리깃 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Overloard (Terran, Iconian)</Label>
+    <String>튜토리얼 오버로드 (테란, 아이코니안)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Starter Sniper (Pirate)</Label>
+    <String>튜토리얼 초기 저격선 (해적)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Starter Bomber (Pirate)</Label>
+    <String>튜토리얼 초기 폭격선 (해적)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Crusader (Terran)</Label>
+    <String>캠페인 크루세이더 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Overlord (Terran)</Label>
+    <String>캠페인 오버로드 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Overlord 2 (Terran)</Label>
+    <String>캠페인 오버로드 2 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Paladin (Terran)</Label>
+    <String>캠페인 팔라딘 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Paladin 2 (Terran)</Label>
+    <String>캠페인 팔라딘 2 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Fury (Terran)</Label>
+    <String>캠페인 퓨리 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Fury 2 (Terran)</Label>
+    <String>캠페인 퓨리 2 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Interceptor (Terran)</Label>
+    <String>캠페인 요격기 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Guardian (Terran)</Label>
+    <String>캠페인 가디언 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Transport (Terran)</Label>
+    <String>캠페인 수송선 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignConstructor  (Terran)</Label>
+    <String>캠페인 건설선 (테란)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Dreadnought  (Drengin)</Label>
+    <String>캠페인 드레드노트 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Battleship (Drengin)</Label>
+    <String>캠페인 전함 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Battleship (Drengin)</Label>
+    <String>캠페인 방어 전함 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign  Frigate (Drengin)</Label>
+    <String>캠페인 프리깃 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Frigate (Drengin)</Label>
+    <String>캠페인 방어 프리깃 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Gunboat (Drengin)</Label>
+    <String>캠페인 포함 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Gunboat (Drengin)</Label>
+    <String>캠페인 방어 포함 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Interceptor (Drengin)</Label>
+    <String>캠페인 요격기 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Guardian (Drengin)</Label>
+    <String>캠페인 가디언 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Guardian (Drengin)</Label>
+    <String>캠페인 방어 가디언 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Constructor (Drengin)</Label>
+    <String>캠페인 건설선 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Carrier (Drengin)</Label>
+    <String>캠페인 항공모함 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Drone Carrier (Drengin)</Label>
+    <String>캠페인 드론 항공모함 (드렝긴)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Sniper</Label>
+    <String>캠페인 저격선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Sniper</Label>
+    <String>캠페인 방어 저격선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Cutter</Label>
+    <String>캠페인 커터</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Cutter</Label>
+    <String>캠페인 방어 커터</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Corvette</Label>
+    <String>캠페인 코르벳</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Corvette</Label>
+    <String>캠페인 방어 코르벳</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Cruiser</Label>
+    <String>캠페인 순양함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Cruiser</Label>
+    <String>캠페인 방어 순양함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Avatar</Label>
+    <String>캠페인 아바타</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Avatar</Label>
+    <String>캠페인 방어 아바타</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Constructor </Label>
+    <String>캠페인 건설선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Bomber </Label>
+    <String>캠페인 폭격선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Bomber </Label>
+    <String>캠페인 방어 폭격선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Denender </Label>
+    <String>캠페인 방어선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Denender </Label>
+    <String>캠페인 방어형 방어선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Ranger </Label>
+    <String>캠페인 레인저</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Ranger </Label>
+    <String>캠페인 방어 레인저</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Destroyer</Label>
+    <String>캠페인 구축함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Destroyer</Label>
+    <String>캠페인 방어 구축함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Fortress</Label>
+    <String>캠페인 요새함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Fortress</Label>
+    <String>캠페인 방어 요새함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Guardian</Label>
+    <String>캠페인 가디언</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Guardian</Label>
+    <String>캠페인 방어 가디언</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Gunboat</Label>
+    <String>캠페인 포함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Gunboat</Label>
+    <String>캠페인 방어 포함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Frigate</Label>
+    <String>캠페인 프리깃</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Frigate</Label>
+    <String>캠페인 방어 프리깃</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Battleship</Label>
+    <String>캠페인 전함</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Campaign Defense Battleship</Label>
+    <String>캠페인 방어 전함</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Campaign Dreadnought</Label>
+    <String>캠페인 드레드노트</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Campaign Defense Dreadnought</Label>
+    <String>캠페인 방어 드레드노트</String>
+  </StringTable>
+    
+  <StringTable>
+    <Label>Campaign Sniper (Thalan)</Label>
+    <String>캠페인 저격선 (탈란)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Sniper (Thalan)</Label>
+    <String>캠페인 방어 저격선 (탈란)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Cutter (Thalan)</Label>
+    <String>캠페인 커터 (탈란)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Cutter (Thalan)</Label>
+    <String>캠페인 방어 커터 (탈란)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Corvette (Thalan)</Label>
+    <String>캠페인 코르벳 (탈란)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Corvette (Thalan)</Label>
+    <String>캠페인 방어 코르벳 (탈란)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Cruiser (Thalan)</Label>
+    <String>캠페인 순양함 (탈란)</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>Campaign Defense Cruiser (Thalan)</Label>
+    <String>캠페인 방어 순양함 (탈란)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Avatar (Thalan)</Label>
+    <String>캠페인 아바타 (탈란)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Avatar (Thalan)</Label>
+    <String>캠페인 방어 아바타 (탈란)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Constructor (Thalan)</Label>
+    <String>캠페인 건설선 (탈란)</String>
+  </StringTable>     
+
+  <StringTable>
+    <Label>Campaign Sniper (Yor)</Label>
+    <String>캠페인 저격선 (요르)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Sniper (Yor)</Label>
+    <String>캠페인 방어 저격선 (요르)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Cutter (Yor)</Label>
+    <String>캠페인 커터 (요르)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Cutter (Yor)</Label>
+    <String>캠페인 방어 커터 (요르)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Corvette (Yor)</Label>
+    <String>캠페인 코르벳 (요르)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Corvette (Yor)</Label>
+    <String>캠페인 방어 코르벳 (요르)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Cruiser (Yor)</Label>
+    <String>캠페인 순양함 (요르)</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>Campaign Defense Cruiser (Yor)</Label>
+    <String>캠페인 방어 순양함 (요르)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Avatar (Yor)</Label>
+    <String>캠페인 아바타 (요르)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Avatar (Yor)</Label>
+    <String>캠페인 방어 아바타 (요르)</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>Peacekeeper Tiny</Label>
+    <String>평화유지군 초소형</String>
+  </StringTable>
+  <StringTable>
+    <Label>Peacekeeper Small</Label>
+    <String>평화유지군 소형</String>
+  </StringTable>
+  <StringTable>
+    <Label>Peacekeeper Medium</Label>
+    <String>평화유지군 중형</String>
+  </StringTable>
+  <StringTable>
+    <Label>Peacekeeper Large</Label>
+    <String>평화유지군 대형</String>
+  </StringTable>
+  <StringTable>
+    <Label>Peacekeeper Huge</Label>
+    <String>평화유지군 초대형</String>
+  </StringTable>
+  <StringTable>
+    <Label>Juvenile SpaceMonster</Label>
+    <String>어린 우주 괴물</String>
+  </StringTable>
+  <StringTable>
+    <Label>DreadLord Tiny</Label>
+    <String>드레드로드 초소형</String>
+  </StringTable>
+  <StringTable>
+    <Label>DreadLord Small</Label>
+    <String>드레드로드 소형</String>
+  </StringTable>
+  <StringTable>
+    <Label>Warden Small (Wardens)</Label>
+    <String>감시자 소형 (감시자)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Warden Medium (Wardens)</Label>
+    <String>감시자 중형 (감시자)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Warden Large (Wardens)</Label>
+    <String>감시자 대형 (감시자)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi Terran Overlord (Snathi)</Label>
+    <String>스나시 테란 오버로드 (스나시)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Sniper</Label>
+    <String>젠다르 캠페인 저격선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Cutter</Label>
+    <String>젠다르 캠페인 커터</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Corvette</Label>
+    <String>젠다르 캠페인 코르벳</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Guardian</Label>
+    <String>젠다르 캠페인 가디언</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Defense Guardian</Label>
+    <String>젠다르 캠페인 방어 가디언</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Gunboat</Label>
+    <String>젠다르 캠페인 포함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Defense Gunboat</Label>
+    <String>젠다르 캠페인 방어 포함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Frigate</Label>
+    <String>젠다르 캠페인 프리깃</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Defense Frigate</Label>
+    <String>젠다르 캠페인 방어 프리깃</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Transport</Label>
+    <String>젠다르 캠페인 수송선</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Sniper</Label>
+    <String>AF 캠페인 저격선</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF2 Campaign Sniper</Label>
+    <String>AF2 캠페인 저격선</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Sniper</Label>
+    <String>AF-D 캠페인 저격선</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Cutter</Label>
+    <String>AF 캠페인 커터</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Cutter</Label>
+    <String>AF-D 캠페인 커터</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF2 Campaign Cutter</Label>
+    <String>AF2 캠페인 커터</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Corvette</Label>
+    <String>AF 캠페인 코르벳</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF2 Campaign Corvette</Label>
+    <String>AF2 캠페인 코르벳</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Corvette</Label>
+    <String>AF-D 캠페인 코르벳</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Cruiser</Label>
+    <String>AF 캠페인 순양함</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Cruiser</Label>
+    <String>AF-D 캠페인 순양함</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Avatar</Label>
+    <String>AF 캠페인 아바타</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Avatar</Label>
+    <String>AF-D 캠페인 아바타</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>The Prospector</Label>
+	<String>탐광자호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Facade</Label>
+	<String>파사드호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Path of Rhuin</Label>
+	<String>루인의 길호</String>
+    </StringTable>
+ 
+  <StringTable>
+    <Label>The Ysengard</Label>
+	<String>이센가드호</String>
+  </StringTable>
+ 
+  <StringTable>  
+    <Label>The Sable</Label>
+	<String>세이블호</String>
+  </StringTable>
+ 
+  <StringTable>  
+    <Label>The H12-Super</Label>
+	<String>H12-슈퍼호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Scoper</Label>
+	<String>스코퍼호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Xorbert</Label>
+	<String>조버트호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Fencer</Label>
+	<String>펜서호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Whisper</Label>
+	<String>속삭임호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Pollen</Label>
+	<String>폴렌호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Perseverance</Label>
+	<String>인내호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Anvil</Label>
+	<String>앤빌호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Legend</Label>
+	<String>전설호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RG-278</Label>
+	<String>RG-278</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Txlrp</Label>
+	<String>트슬르프호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Starlab</Label>
+	<String>스타랩호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Bacchanal</Label>
+	<String>바카날호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Friendly Mike's Traveling Emporium</Label>
+	<String>친절한 마이크의 떠돌이 상점</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Raptor</Label>
+	<String>랩터호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Nail</Label>
+	<String>네일호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Sabre</Label>
+	<String>세이버호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Bludgeon</Label>
+	<String>블러전호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Scion</Label>
+	<String>사이언호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Fist of the Setting Suns</Label>
+	<String>지는 태양들의 주먹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Elembrial</Label>
+	<String>엘렘브리얼호</String>
+  </StringTable>
+ 
+  <StringTable>  
+    <Label>The Zindellit</Label>
+	<String>진델릿호</String>
+  </StringTable>
+	
+  <StringTable>
+    <Label>The Tecton</Label>
+	<String>텍톤호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Orgot</Label>
+	<String>오르곳호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Crux</Label>
+	<String>크럭스호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Trireme</Label>
+	<String>트라이림호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Coronado</Label>
+	<String>코로나도호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Tone Of Respect</Label>
+	<String>존중의 어조호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Sussinkt</Label>
+	<String>서싱크트호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Elsa</Label>
+	<String>엘사호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Phonz</Label>
+	<String>폰즈호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Auspicious Start</Label>
+	<String>상서로운 출발호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Praxis</Label>
+	<String>프락시스호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Retribution</Label>
+	<String>응징호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Gaze</Label>
+	<String>응시호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hivebase One</Label> 
+	<String>하이브베이스 원</String> 
+  </StringTable>
+ 
+  <StringTable> 
+    <Label>The Pursuit</Label>
+	<String>퍼슈트호</String>
+  </StringTable>
+ 
+  <StringTable> 
+    <Label>The Viper</Label>
+	<String>바이퍼호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Bitte</Label>
+	<String>비테호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Safety In Numbers</Label>  
+	<String>머릿수가 안전이다호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Heptium</Label>
+	<String>헵튬호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Gestalt</Label>
+	<String>게슈탈트호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Erragis</Label>
+	<String>에라기스호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Miccim</Label>
+	<String>믹심호</String>
+  </StringTable>
+ 
+  <StringTable>  
+    <Label>The Scow</Label>
+	<String>스카우호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Gesture</Label>
+	<String>제스처호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Final Breath</Label>
+	<String>마지막 숨결호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Swayer-11</Label>
+	<String>스웨이어-11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Apex</Label>
+	<String>에이펙스</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>The Sidrat</Label>  
+	<String>시드랫호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Compact</Label>
+	<String>협정호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Straisor</Label>  
+	<String>스트레이저호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Lutitia</Label>
+	<String>루티티아호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Linked Aerie</Label>  
+	<String>링크드 에어리호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Excruciator</Label>
+	<String>엑스크루시에이터호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Fissure</Label>
+	<String>피셔호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Sickle</Label>
+	<String>시클호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Collective</Label>
+	<String>컬렉티브호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Helmder</Label>
+	<String>헬름더호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Shaout</Label>
+	<String>샤우트호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Hermitage</Label>
+	<String>은둔처호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Willow</Label>
+	<String>윌로호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Cixma</Label>  
+	<String>식스마호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Caravan</Label>
+	<String>캐러밴호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Derr</Label>  
+	<String>데르호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Wraith</Label>
+	<String>레이스호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Pewpewpewpew</Label>
+	<String>퓨퓨퓨퓨호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TerranStartingConstructor_Class_Name</Label>
+	<String>건설선</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignTerranCrusader_Class_Name</Label>
+	<String>크루세이더</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignTerranOverlord_Class_Name</Label>
+	<String>오버로드</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignTerranPaladin_Class_Name</Label>
+	<String>팔라딘</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignTerranFury_Class_Name</Label>
+	<String>퓨리</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignTerranInterceptor_Class_Name</Label>
+	<String>요격기</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignTerranGuardian_Class_Name</Label>
+	<String>가디언</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignTerranTransport_Class_Name</Label>
+	<String>수송</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignTerranCruiser_Class_Name</Label>
+	<String>순양함</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignTerranRanger_Class_Name</Label>
+	<String>레인저</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignTerranCutter_Class_Name</Label>
+	<String>커터</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDrenginDreadnought_Class_Name</Label>
+	<String>드레드노트</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDefenseDrenginDreadnought_Class_Name</Label>
+	<String>방어 드레드노트</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDrenginBattleship_Class_Name</Label>
+	<String>전함</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseDrenginBattleship_Class_Name</Label>
+	<String>방어 전함</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrenginFrigate_Class_Name</Label>
+	<String>프리깃</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDefenseDrenginFrigate_Class_Name</Label>
+	<String>방어 프리깃</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrenginGunboat_Class_Name</Label>
+	<String>포함</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDefenseDrenginGunboat_Class_Name</Label>
+	<String>방어 포함</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrenginBomber_Class_Name</Label>
+	<String>폭격선</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrengin_Class_Name</Label>
+	<String>가디언</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDefenseDrenginGuardian_Class_Name</Label>
+	<String>방어 가디언</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrenginConstructor_Class_Name</Label>
+	<String>건설선</String>
+  </StringTable>  
+  
+  <!--<StringTable>
+    <Label>CampaignThalanSniper_Name</Label>
+    <String>T.C.S. 불꽃</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanSniper_Dec</Label>
+    <String>단거리용이며 빔 전투에 맞게 무장했습니다. 고약한 꼬마 칼잡이입니다.</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignDefenseThalanSniper_Name</Label>
+    <String>T.C.S. 불꽃 D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanSniper_Dec</Label>
+    <String>단거리용이며 빔 전투에 맞게 무장했습니다. 고약한 꼬마 칼잡이입니다.</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignThalanCutter_Name</Label>
+    <String>T.C.S. 전망</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanCutter_Dec</Label>
+    <String>빔 무기와 실드를 갖춘 중거리 함선입니다. 그 이름값을 합니다.</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignDefenseThalanCutter_Name</Label>
+    <String>T.C.S. 전망 D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanCutter_Dec</Label>
+    <String>빔 무기와 실드를 갖춘 중거리 함선입니다. 그 이름값을 합니다.</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignThalanCorvette_Name</Label>
+    <String>T.C.S. 신뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanCorvette_Dec</Label>
+    <String>중형 빔 전투함입니다. 많은 것을 아주 빨리 태워야 한다면 이 함선이 제격입니다.</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignDefenseThalanCorvette_Name</Label>
+    <String>T.C.S. 신뢰 D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanCorvette_Dec</Label>
+    <String>중형 빔 전투함입니다. 많은 것을 아주 빨리 태워야 한다면 이 함선이 제격입니다.</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignThalanCruiser_Name</Label>
+    <String>T.C.S. 계시</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanCruiser_Dec</Label>
+    <String>우주를 치명적이고 반짝이는 색으로 가득 채울 수 있는 대형 빔 전투 플랫폼입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseThalanCruiser_Name</Label>
+    <String>T.C.S. 계시 D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanCruiser_Dec</Label>
+    <String>우주를 치명적이고 반짝이는 색으로 가득 채울 수 있는 대형 빔 전투 플랫폼입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignThalanAvatar_Name</Label>
+    <String>T.C.S. 재난</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanAvatar_Dec</Label>
+    <String>빔 전투용으로 설계된 거대한 함선입니다. 남들과 사이좋게 지내지 않습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseThalanAvatar_Name</Label>
+    <String>T.C.S. 재난 D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanAvatar_Dec</Label>
+    <String>빔 전투용으로 설계된 거대한 함선입니다. 남들과 사이좋게 지내지 않습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignThalanConstructor_Name</Label>
+    <String>T.C.S. 설계자</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanConstructor_Dec</Label>
+    <String>스타베이스를 건설할 수 있는 크지만 연약한 함선입니다.</String>
+  </StringTable>-->
+  
+  
+  <StringTable>
+    <Label>CampaignThalanSniper_Class_Name</Label>
+	<String>저격선</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDefenseThalanSniper_Class_Name</Label>
+	<String>방어 저격선</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanCutter_Class_Name</Label>
+	<String>커터</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseThalanCutter_Class_Name</Label>
+	<String>방어 커터</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanCorvette_Class_Name</Label>
+	<String>코르벳</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseThalanCorvette_Class_Name</Label>
+	<String>방어 코르벳</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanCruiser_Class_Name</Label>
+	<String>순양함</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseThalanCruiser_Class_Name</Label>
+	<String>방어 순양함</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanAvatar_Class_Name</Label>
+	<String>아바타</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseThalanAvatar_Class_Name</Label>
+	<String>방어 아바타</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanConstructor_Class_Name</Label>
+	<String>건설선</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorSniper_Class_Name</Label>
+	<String>저격선</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDefenseYorSniper_Class_Name</Label>
+	<String>방어 저격선</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorCutter_Class_Name</Label>
+	<String>커터</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseYorCutter_Class_Name</Label>
+	<String>방어 커터</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorCorvette_Class_Name</Label>
+	<String>코르벳</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseYorCorvette_Class_Name</Label>
+	<String>방어 코르벳</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorCruiser_Class_Name</Label>
+	<String>순양함</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseYorCruiser_Class_Name</Label>
+	<String>방어 순양함</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorAvatar_Class_Name</Label>
+	<String>아바타</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseYorAvatar_Class_Name</Label>
+	<String>방어 아바타</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorConstructor_Class_Name</Label>
+	<String>건설선</String>
+  </StringTable>    
+
+  <!--<StringTable>
+    <Label>CampaignYorConstructor_Class_Name</Label>
+	<String>건설선</String>
+  </StringTable>-->
+  
+  <!--<StringTable>
+    <Label>CampaignYorSniper_Name</Label>
+    <String>Y.S.S. APU-BM</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorSniper_Dec</Label>
+    <String>단거리용이며 빔 전투에 맞게 무장했습니다. 고약한 꼬마 칼잡이입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorSniper_Name</Label>
+    <String>Y.S.S. APU-BM D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorSniper_Dec</Label>
+    <String>단거리용이며 빔 전투에 맞게 무장했습니다. 고약한 꼬마 칼잡이입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignYorCutter_Name</Label>
+    <String>Y.S.S. BPU-BM</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorCutter_Dec</Label>
+    <String>빔 무기와 실드를 갖춘 중거리 함선입니다. 그 이름값을 합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorCutter_Name</Label>
+    <String>Y.S.S. BPU-BM D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorCutter_Dec</Label>
+    <String>빔 무기와 실드를 갖춘 중거리 함선입니다. 그 이름값을 합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignYorCorvette_Name</Label>
+    <String>Y.S.S. CPU-BM</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorCorvette_Dec</Label>
+    <String>중형 빔 전투함입니다. 많은 것을 아주 빨리 태워야 한다면 이 함선이 제격입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorCorvette_Name</Label>
+    <String>Y.S.S. CPU-BM D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorCorvette_Dec</Label>
+    <String>중형 빔 전투함입니다. 많은 것을 아주 빨리 태워야 한다면 이 함선이 제격입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignYorCruiser_Name</Label>
+    <String>Y.S.S. DPU-BM</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorCruiser_Dec</Label>
+    <String>우주를 치명적이고 반짝이는 색으로 가득 채울 수 있는 대형 빔 전투 플랫폼입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorCruiser_Name</Label>
+    <String>Y.S.S. DPU-BM D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorCruiser_Dec</Label>
+    <String>우주를 치명적이고 반짝이는 색으로 가득 채울 수 있는 대형 빔 전투 플랫폼입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignYorAvatar_Name</Label>
+    <String>Y.S.S. 프로세서</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorAvatar_Dec</Label>
+    <String>빔 전투용으로 설계된 거대한 함선입니다. 남들과 사이좋게 지내지 않습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorAvatar_Name</Label>
+    <String>Y.S.S. 프로세서 D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorAvatar_Dec</Label>
+    <String>빔 전투용으로 설계된 거대한 함선입니다. 남들과 사이좋게 지내지 않습니다.</String>
+  </StringTable>-->
+
+  <StringTable>
+    <Label>Tier1MercenaryShip01_Class_Name</Label>
+    <String>탐광자호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip02_Class_Name</Label>
+    <String>파사드호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip03_Class_Name</Label>
+    <String>루인의 길호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip04_Class_Name</Label>
+    <String>이센가드호</String>
+  </StringTable>
+
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip05_Class_Name</Label>
+    <String>세이블호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip06_Class_Name</Label>
+    <String>H12-슈퍼호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip07_Class_Name</Label>
+    <String>스코퍼호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip08_Class_Name</Label>
+    <String>조버트호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip09_Class_Name</Label>
+    <String>펜서호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip10_Class_Name</Label>
+    <String>속삭임호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip11_Class_Name</Label>
+    <String>폴렌호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip12_Class_Name</Label>
+    <String>인내호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip13_Class_Name</Label>
+    <String>앤빌호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip14_Class_Name</Label>
+    <String>전설호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip15_Class_Name</Label>
+    <String>RG-278</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip16_Class_Name</Label>
+    <String>트슬르프호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip17_Class_Name</Label>
+    <String>스타랩호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip18_Class_Name</Label>
+    <String>바카날호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip19_Class_Name</Label>
+    <String>친절한 마이크의 떠돌이 상점</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip20_Class_Name</Label>
+    <String>랩터호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip21_Class_Name</Label>
+    <String>네일호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip22_Class_Name</Label>
+    <String>세이버호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip23_Class_Name</Label>
+    <String>블러전호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip24_Class_Name</Label>
+    <String>사이언호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip25_Class_Name</Label>
+    <String>태양의 주먹호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip26_Class_Name</Label>
+    <String>엘렘브리얼호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier2MercenaryShip01_Class_Name</Label>
+    <String>진델릿호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip02_Class_Name</Label>
+    <String>텍톤호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip03_Class_Name</Label>
+    <String>오르곳호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip04_Class_Name</Label>
+    <String>크럭스호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip05_Class_Name</Label>
+    <String>트라이림호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip06_Class_Name</Label>
+    <String>코로나도호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip07_Class_Name</Label>
+    <String>존중의 어조호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier2MercenaryShip08_Class_Name</Label>
+    <String>서싱크트호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip09_Class_Name</Label>
+    <String>엘사호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip10_Class_Name</Label>
+    <String>폰즈호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip11_Class_Name</Label>
+    <String>상서로운 출발호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip12_Class_Name</Label>
+    <String>프락시스호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip13_Class_Name</Label>
+    <String>응징호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip14_Class_Name</Label>
+    <String>응시호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier2MercenaryShip15_Class_Name</Label>
+    <String>하이브베이스 원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip16_Class_Name</Label>
+    <String>퍼슈트호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip17_Class_Name</Label>
+    <String>바이퍼호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip18_Class_Name</Label>
+    <String>비테호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip19_Class_Name</Label>
+    <String>머릿수가 안전이다호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip20_Class_Name</Label>
+    <String>헵튬호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip21_Class_Name</Label>
+    <String>게슈탈트호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip22_Class_Name</Label>
+    <String>에라기스호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip23_Class_Name</Label>
+    <String>믹심호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip24_Class_Name</Label>
+    <String>스카우호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip01_Class_Name</Label>
+    <String>제스처호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip02_Class_Name</Label>
+    <String>마지막 숨결호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip03_Class_Name</Label>
+    <String>스웨이어-11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip04_Class_Name</Label>
+    <String>에이펙스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier3MercenaryShip05_Class_Name</Label>
+    <String>시드랫호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip06_Class_Name</Label>
+    <String>협정호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip07_Class_Name</Label>
+    <String>스트레이저호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip08_Class_Name</Label>
+    <String>루티티아호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip09_Class_Name</Label>
+    <String>링크드 에어리호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip10_Class_Name</Label>
+    <String>엑스크루시에이터호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip11_Class_Name</Label>
+    <String>피셔호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip12_Class_Name</Label>
+    <String>시클호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip13_Class_Name</Label>
+    <String>컬렉티브호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip14_Class_Name</Label>
+    <String>헬름더호</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Tier3MercenaryShip15_Class_Name</Label>
+    <String>샤우트호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip16_Class_Name</Label>
+    <String>은둔처호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier3MercenaryShip17_Class_Name</Label>
+    <String>윌로호</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Tier3MercenaryShip18_Class_Name</Label>
+    <String>식스마호</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Tier3MercenaryShip19_Class_Name</Label>
+    <String>캐러밴호</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier3MercenaryShip20_Class_Name</Label>
+    <String>데르호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip21_Class_Name</Label>
+    <String>레이스호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip22_Class_Name</Label>
+    <String>퓨퓨퓨퓨호</String>
+  </StringTable>
+  
+  
+</StringTableList>

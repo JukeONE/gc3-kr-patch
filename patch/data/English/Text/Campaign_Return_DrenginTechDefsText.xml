@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_DrenginTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_DrenginTechTree_Name</Label>
+    <String>귀환 드렝긴 트리</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>Return_DrenginIndustrialSpecialization_Name</Label>
+    <String>착취 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginIndustrialSpecialization_ShortDec</Label>
+    <String>노동 착취 능력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginIndustrialSpecialization_Dec</Label>
+    <String>주민에게 원하는 일을 억지로 시키는 게 늘 최선은 아닐지 몰라도, 거의 언제나 가장 빠릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginConstructionOptimization_Name</Label>
+    <String>노동 관리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginConstructionOptimization_ShortDec</Label>
+    <String>노예 낭비를 멈춘다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginConstructionOptimization_Dec</Label>
+    <String>노예 놈들을 조금만 덜 낭비해도 더 빠르게, 더 싸게 만들 수 있다. 걱정 마라. 여전히 노예 놈들은 잔뜩 낭비할 거다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginManufacturingFocus_Name</Label>
+    <String>노예제 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginManufacturingFocus_ShortDec</Label>
+    <String>노예 놈들을 가장 잘하는 일에 쓰기 시작한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginManufacturingFocus_Dec</Label>
+    <String>노예 놈들을 가장 잘하는 일에 쓰거나, 아예 그렇게 번식시키면 모든 걸 더 효율적으로 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginResearchOptimization_Name</Label>
+    <String>연구원 동기 부여</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginResearchOptimization_ShortDec</Label>
+    <String>똑똑한 노예 놈들을 더 똑똑하게 만든다. 아니면 더 싸게.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginResearchOptimization_Dec</Label>
+    <String>똑똑한 노예 놈들에게서 머리를 더 짜내기는 까다롭다. 워낙 연약하니까.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTechnologicalFocus_Name</Label>
+    <String>추출 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTechnologicalFocus_ShortDec</Label>
+    <String>똑똑한 노예 놈들을 훨씬 더 똑똑하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTechnologicalFocus_Dec</Label>
+    <String>연구 노예 놈들에게서 최대한 뽑아내는 건 일종의 예술이다. 다만 그놈들이 별로 좋아하는 예술은 아니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPlanetarySpecialization_ShortDec</Label>
+    <String>행성을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPlanetarySpecialization_Dec</Label>
+    <String>행성을 더 좋고 생산적으로 만드는 건 정복하는 것보다 훨씬 재미없지만, 꽤 중요하기도 하다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAgriculturalOptimization_ShortDec</Label>
+    <String>행성이 식량을 더 만들게 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAgriculturalOptimization_Dec</Label>
+    <String>고기 작물과 식물 작물이 외계 행성에서 더 잘 자라면 일할 노예 놈들도 늘어난다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginFarmingFocus_ShortDec</Label>
+    <String>행성이 식량을 더 효율적으로 만들게 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginFarmingFocus_Dec</Label>
+    <String>고기 작물 농사는 냄새나고 불쾌한 일이다. 하지만 그렇다고 자부심을 갖지 못할 이유는 없다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAgriculturalMastery_ShortDec</Label>
+    <String>행성이 식량 생산을 극대화하게 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAgriculturalMastery_Dec</Label>
+    <String>이제 식량을 워낙 효율적으로 만들어서 우리 행성마다 남아도는 드렝긴과 노예 놈들이 넘쳐난다. 마침내 그 악취가 고기 작물 냄새를 압도한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnvironmentOptimization_Name</Label>
+    <String>환경 두들기기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnvironmentOptimization_ShortDec</Label>
+    <String>행성을 여러 용도에 더 알맞게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnvironmentOptimization_Dec</Label>
+    <String>연구 노예 놈들이 땅을 두들겨 원하는 모양으로 만드는 영리한 새 방법을 찾아냈다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginColonizationFocus_ShortDec</Label>
+    <String>노예 놈들이 극한 행성에 완전히 적응하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginColonizationFocus_Dec</Label>
+    <String>연구 노예 놈들이 극한 행성에 사는 자들의 삶을 쾌적하게 만드는 방법을 찾아냈다. 뭔가를 쾌적하게 만든다는 건 우리답지 않은데, 어쩌다 이런 실수가 생겼는지 모르겠다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBiospherePerfection_ShortDec</Label>
+    <String>노예 놈들이 가장 가혹한 극한 행성에도 완전히 적응하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBiospherePerfection_Dec</Label>
+    <String>이제 가장 가혹한 행성에 사는 자들도 거기 살려고 고통받을 필요가 없다. 지금부터 모든 고통은 의도적인 것이어야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginInterstellarSpecialization_ShortDec</Label>
+    <String>함선을 여러 면에서 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginInterstellarSpecialization_Dec</Label>
+    <String>우주로 전함을 보내는 건 정말 재미있고, 연구 노예 놈들이 그걸 더 잘할 방법을 몇 가지 생각해 냈다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginIonOptimization_ShortDec</Label>
+    <String>이온 드라이브를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginIonOptimization_Dec</Label>
+    <String>이온 드라이브를 최대한 활용하려면 까다로운 노예 놈들이 까다로운 작업을 잔뜩 해야 한다. 그것들(엔진)을 조금만 더 효율적으로 만들면, 그것들(노예 놈들)이 덜 필요해진다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWarpFieldFocus_ShortDec</Label>
+    <String>워프 엔진을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWarpFieldFocus_Dec</Label>
+    <String>뭔가 새로 만들 때마다 노예 놈들은 꼭 나중에 개선할 방법을 찾아낸다. 왜 처음부터 제대로 못 하는지는 큰 혼란과 매질의 원인이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHyperwarpMastery_ShortDec</Label>
+    <String>하이퍼워프 드라이브를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHyperwarpMastery_Dec</Label>
+    <String>연구 노예 놈들이 우리 엔진은 이미 아주 강력하다고 낑낑대며, 그걸로 만족하지 않느냐고 물었다. 그래서 확인해 봤다. 만족 안 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSensorOptimization_ShortDec</Label>
+    <String>센서를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSensorOptimization_Dec</Label>
+    <String>연구 노예 놈들 몇몇이 센서 연구에 유독 관심을 보인다. 그 일이 더 안전하다고 생각하나 보다. 동기 부여를 위해 안전하지 않게 만들어 주겠다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnergyFieldFocus_ShortDec</Label>
+    <String>센서를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnergyFieldFocus_Dec</Label>
+    <String>센서 체계에 연구 노예 놈들을 더 던져 넣으면 효율이 분명 좀 나아질 거다. 진짜로 던지는 게 아니라, 사실은... 그래, 진짜로 던져 보자.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSensorMastery_ShortDec</Label>
+    <String>센서를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSensorMastery_Dec</Label>
+    <String>연구 노예 놈들이 이 우주의 본성 때문에 더 멀리 볼 수 없다고 투덜댄다. 우주를 채찍질하라고 명령했고, 그동안 적용할 수 있는 효율 몇 가지를 더 찾아냈다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPrecursorRelicFocus_ShortDec</Label>
+    <String>선조 종족 유물을 더 쓸모 있게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPrecursorRelicFocus_Dec</Label>
+    <String>이 선조 종족 유물들은 우리 사회에 알쏭달쏭한 이점을 여럿 준다. 어떻게 그러는지는 잘 모르겠지만, 더 잘하도록 강제해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLifeSupportOptimization_ShortDec</Label>
+    <String>생명 유지 장치를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLifeSupportOptimization_Dec</Label>
+    <String>생명 유지 장치를 개선하는 건 필요 없어 보이지만 사실은 그렇지 않은 일 중 하나다. 생명 감소 장치를 목적지까지 실어 나르려면 생명 유지 장치가 필요하다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSupportFieldFocus_ShortDec</Label>
+    <String>생명 유지 장치를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSupportFieldFocus_Dec</Label>
+    <String>연구소에 도끼를 든 거대한 드렝긴 한 명을 세워 뒀다. 말 한마디 없이 서 있기만 했다. 그러자 거의 즉시 연구원들이 센서를 개선할 곳을 여럿 찾아냈다. 이런 운 좋은 우연이 있나.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLifeSupportMastery_ShortDec</Label>
+    <String>생명 유지 장치를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLifeSupportMastery_Dec</Label>
+    <String>생명 유지 장치를 개선하면 함선이 좋아지지만, 더 중요한 건 함선 승무원들을 굴욕스럽게 만드는 데도 도움이 된다는 거다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginOrbitalSpecialization_ShortDec</Label>
+    <String>노예 놈들이 궤도에서 일을 더 잘하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginOrbitalSpecialization_Dec</Label>
+    <String>알고 보니 궤도 노예 놈들을 뭔가에 묶어 두면 쉽게 둥둥 떠내려가지 않는다. 이 목줄 기술이 여러 개선의 문을 열어 줄 거다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginZeroGravityOptimization_ShortDec</Label>
+    <String>함선을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginZeroGravityOptimization_Dec</Label>
+    <String>이제 우주에서 뭘 만들 때 노예 놈들을 덜 소모하게 되자, 나이 들고 현명한 놈들 중에 좋은 아이디어가 가득한 놈들이 있다는 걸 알게 됐다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginOrbitalConstructionFocus_ShortDec</Label>
+    <String>함선을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginOrbitalConstructionFocus_Dec</Label>
+    <String>초대형 함선을 만드는 건 엄청 재미있고 흥분된다. 생각하면 할수록 영리한 아이디어가 더 떠오르고, 그게 우리를 더 흥분시킨다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHullMastery_ShortDec</Label>
+    <String>함선을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHullMastery_Dec</Label>
+    <String>함선이 이만큼 커지자, 가장 큰 건조 과제는 노예 놈들이 길을 잃지 않게 하는 것이 됐다. 새로운 '짝꿍 제도'로 건조 효율이 더 좋아질 거다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCarrierFocus_ShortDec</Label>
+    <String>항공모함을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCarrierFocus_Dec</Label>
+    <String>문제에 드렝긴을 더 던져 넣는 건 그 문제를 해결하거나, 적어도 박살 내는 좋은 방법이다. 바로 그렇게 하도록 항공모함을 더 낫게 만들어야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLogisticalOptimization_ShortDec</Label>
+    <String>각종 군수 작업을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLogisticalOptimization_Dec</Label>
+    <String>우주에서 뭔가를 쏘는 건 최고다. 하지만 그러려면 먼저 많은 걸 옮겨야 한다. 정말 많이. 지루하다. 하지만 잘하지 못하면 쏠 수가 없다. 그러니 꼼짝없이 해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWeaponsSpecialization_ShortDec</Label>
+    <String>무기를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWeaponsSpecialization_Dec</Label>
+    <String>우주에서 비참함과 파괴를 퍼뜨리는 특정 방식에 연구를 집중하면, 아마 더 빨리 퍼뜨릴 수 있을 거다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBeamWeaponOptimization_ShortDec</Label>
+    <String>빔 무기를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBeamWeaponOptimization_Dec</Label>
+    <String>연구 노예 놈들은 최신 세대 소재를 쓰면 빔 무기를 더 빔답게 만들 수 있다고 꽤 확신하는 것 같다. 좀 더 전문적인 말을 쓰긴 했지만.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHighEnergyFocus_ShortDec</Label>
+    <String>빔 무기를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHighEnergyFocus_Dec</Label>
+    <String>빔 무기를 더 낫게, 아니면 적어도 더 밝게 만드는 건 드렝긴의 창의성이라는 기쁜 소식을 은하의 다른 종족들에게 퍼뜨리는 좋은 방법이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBeamWeaponMastery_ShortDec</Label>
+    <String>빔 무기를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBeamWeaponMastery_Dec</Label>
+    <String>하찮은 연구 노예 놈들이 물리 법칙 때문에 빔 무기를 더 효율적으로 만들 수 없다고 한다. '그럼 새 물리 법칙을 발명해!'라고 소리쳤다. 지금 작업 중이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginMissileOptimization_ShortDec</Label>
+    <String>미사일 체계를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginMissileOptimization_Dec</Label>
+    <String>수천 개의 소행성, 표적 드론, 그리고 실수로 사격장 노예 놈들까지 박살 낸 끝에, 미사일을 개선할 방안을 여럿 찾아냈다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWarheadFocus_ShortDec</Label>
+    <String>미사일 체계를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWarheadFocus_Dec</Label>
+    <String>연구 노예 놈들은 미사일 체계의 탄두에 신경 쓰면 더 좋은 '쾅'을 얻을 거라고 생각하는 것 같다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPayloadMastery_ShortDec</Label>
+    <String>미사일 체계를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPayloadMastery_Dec</Label>
+    <String>미사일을 좀 더 싸고 가볍게 만들 수 있을 것 같다. 연구 노예 놈들의 시간이 꽤 들겠지만, 그놈들에겐 취미가 없도록 확실히 해 뒀으니 바로 시작할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticOptimization_ShortDec</Label>
+    <String>키네틱 무기를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticOptimization_Dec</Label>
+    <String>키네틱 무기를 개선하면 먹잇감 종족을 더 빨리 먹이로 만들 수 있다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticAccelerationFocus_ShortDec</Label>
+    <String>키네틱 무기를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticAccelerationFocus_Dec</Label>
+    <String>연구 노예 놈들이 최신 초전도체에 무척 흥분해 있다. 원래 잘 흥분하는 놈들이다. 그러더니 초전도체가 키네틱 무기를 더 좋게 만들 거라고 했다. 이제 모두가 흥분했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticMastery_ShortDec</Label>
+    <String>키네틱 무기를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticMastery_Dec</Label>
+    <String>연구 노예 놈들을 제정신의 끝자락까지 채찍질했더니, 키네틱 무기가 이제 거의 최고 수준이라고 보고한다. 확실히 하려고 아주 조금만 더 채찍질하겠다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginMilitarySpecialization_ShortDec</Label>
+    <String>군대를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginMilitarySpecialization_Dec</Label>
+    <String>병사와 총은 좋은 것이고 우린 그걸 좋아한다. 더 많이 가져야 한다. 그리고 더 좋은 걸로! 그리고 또 더 많이!</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginInvasionOptimization_ShortDec</Label>
+    <String>창의적인 침공 전술을 쓸 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginInvasionOptimization_Dec</Label>
+    <String>겁쟁이 먹잇감 종족을 우주에서 쫓아내더라도 여전히 땅까지 쫓아가야 한다. 그리고 쫓아가게 만든 그놈들에게 화를 내야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginGravitationalFocus_ShortDec</Label>
+    <String>위험할 만큼 창의적인 침공 전술을 쓸 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginGravitationalFocus_Dec</Label>
+    <String>비윤리적 행위 분야의 발전 덕분에, 어떤 먹잇감 종족의 지상군이든 부드럽게 다질 새로운 선택지가 몇 가지 생겼다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDefensiveFocus_ShortDec</Label>
+    <String>방어를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDefensiveFocus_Dec</Label>
+    <String>먹잇감 종족이 감히 우리 집을 공격하려 들면, 그놈들과 그놈들의 온갖 얄팍한 수작에 대비가 되어 있어야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDefensiveSpecialization_ShortDec</Label>
+    <String>함선이 덜 빨리 죽게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDefensiveSpecialization_Dec</Label>
+    <String>함선에 총이 아닌 뭔가를 준다는 건 헷갈리는 발상이다. 하지만 그 덕분에 총을 더 많이 쏠 수 있다면, 뭐 괜찮겠지.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginShieldOptimization_ShortDec</Label>
+    <String>실드를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginShieldOptimization_Dec</Label>
+    <String>연구 노예 놈들이 전투에서 실드 체계가 보인 모습에 관한 보고서를 검토하고, 적용할 수 있는 개선안을 여럿 내놓았다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBarrierSystemFocus_ShortDec</Label>
+    <String>실드를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBarrierSystemFocus_Dec</Label>
+    <String>새 연구 노예 놈들을 데려왔더니 자기들이 이전 놈들보다 실드를 더 잘 다룰 수 있고, 이전 놈들은 두들겨 맞아야 한다고 한다. 노예 놈들 사이에 정이라곤 없다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginShieldMastery_ShortDec</Label>
+    <String>실드를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginShieldMastery_Dec</Label>
+    <String>이전 연구 노예 놈들을 다시 데려왔다. 후임들을 충분히 채찍질하면 실드를 더 개선할 방법을 찾을 수 있다고 주장해서다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPointDefenseOptimization_ShortDec</Label>
+    <String>요격 방어를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPointDefenseOptimization_Dec</Label>
+    <String>요격 방어 체계를 최적화할 방법은 아직 여럿 남아 있다. 겁쟁이 같은 방어 기술에 노력을 쓸 마음이 있다면 말이지만.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCounterMeasureFocus_ShortDec</Label>
+    <String>요격 방어를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCounterMeasureFocus_Dec</Label>
+    <String>강력한 송신기와 함께 며칠 동안 방에 가둬 뒀더니, 연구 노예 놈들 모두 두통과 함께 전자전 체계를 개선할 영리한 방법을 여럿 얻었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDroneSystemMastery_ShortDec</Label>
+    <String>요격 방어를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDroneSystemMastery_Dec</Label>
+    <String>드론 체계를 조금만 더 효율적으로 만들면 비용이나 무게를 상당히 줄일 수 있을 거다. 새 총을 연구하는 것만큼은 아니어도 거의 그만큼 좋겠지.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorOptimization_ShortDec</Label>
+    <String>장갑을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorOptimization_Dec</Label>
+    <String>장갑은 좋고 정직하며 우린 그걸 좋아한다. 더 좋게 만들어야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorFocus_ShortDec</Label>
+    <String>장갑을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorFocus_Dec</Label>
+    <String>장갑이 점점 복잡해지고 있다. 헷갈리고 나쁜 일이지만, 우리를 더 오래 살려 두니 여전히 좋은 일이다. 더 좋게 만들기는 더 어렵지만, 그래도 해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorMastery_ShortDec</Label>
+    <String>장갑을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorMastery_Dec</Label>
+    <String>우리 장갑은 가장 사나운 먹잇감 종족을 빼면 누구도 우리를 해칠 수 없을 만큼 두껍다. 그래도 아마 조금 더 가볍거나 싸게 만들 수 있을 거다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDiplomaticSpecialization_ShortDec</Label>
+    <String>우리 말을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDiplomaticSpecialization_Dec</Label>
+    <String>자기가 하는 말에 신경 쓰는 건 세상에서 제일 지루하고 쓸데없는 짓이다. 하지만 잘하게 되면 먹잇감 종족이 스스로 부드러워지도록 설득할 수 있을지도 모른다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalSpecialization_ShortDec</Label>
+    <String>정치인을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalSpecialization_Dec</Label>
+    <String>모든 드렝긴과 노예 놈들을 효과적인 정복군으로 조직하는 방법은 아주, 아주 중요하다. 좀 지루한 방식으로.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalFocus_ShortDec</Label>
+    <String>정치인을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalFocus_Dec</Label>
+    <String>가장 약하고 창백한 노예 놈들이 우리 백성을 조직할 새 방법을 몇 가지 내놓았다. 먹잇감 종족을 잡아먹는 데 더 능숙해질지도 모른다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalMastery_Name</Label>
+    <String>드렝긴화 - 정치의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalMastery_ShortDec</Label>
+    <String>정치인을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalMastery_Dec</Label>
+    <String>제대로 된 기술만 있으면 이제 정치 체제를 사람들 얼굴에 직접 주입하기 시작할 수 있다. 정치라는 게 훨씬 쉬워지고, 솔직히 더 재미있어진다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDiplomaticOptimization_ShortDec</Label>
+    <String>조약을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDiplomaticOptimization_Dec</Label>
+    <String>외교 조약은 먹잇감 종족이 우리에게 뭔가를 바치게 만드는 좋은 방법이다. 그렇게 받은 걸로 먹잇감 종족을 잡아먹으러 갈 함선을 만들 수 있다. 외교도 결국 재미있을 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAllianceFocus_ShortDec</Label>
+    <String>동맹을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAllianceFocus_Dec</Label>
+    <String>동맹이란 이상한 개념이지만, 본질적으로 가장 나중에 먹을, 아니면 아예 안 먹을 먹잇감 종족이라는 뜻이다. 거슬리는 발상이지만, 질긴 먹잇감 종족이라면 말이 될지도 모른다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCulturalOptimization_ShortDec</Label>
+    <String>문화를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCulturalOptimization_Dec</Label>
+    <String>예술 나부랭이를 만드는 데 시간과 힘을 쓰는 건 불쾌한 일이니, 최소한 예술 나부랭이를 더 효율적으로 만들기라도 해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCulturalFocus_ShortDec</Label>
+    <String>문화를 더 집중되게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCulturalFocus_Dec</Label>
+    <String>예술 나부랭이를 특정 사람들 취향에 맞추면 그 사람들이 우리를 더 좋아하게 될 거다. 그들에게 선택권은 없다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCommerceSpecialization_ShortDec</Label>
+    <String>경제를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCommerceSpecialization_Dec</Label>
+    <String>'표적' 경제 정책이라고 하면 정말 신나고 군사적으로 들린다. 하지만 아니다. 여전히 지루한 장부 쓰레기일 뿐이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEconomicFocus_ShortDec</Label>
+    <String>경제를 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEconomicFocus_Dec</Label>
+    <String>돈 버는 일을 맡은 드렝긴과 노예 놈들은 돈을 더 벌 영리한 방법으로 가득하다. 좀 꼴사나울 정도다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTradeOptimization_ShortDec</Label>
+    <String>상인들이 특정 시장을 노리게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTradeOptimization_Dec</Label>
+    <String>상인들을 설득해 특정 시장을 '할인'과 '대박 가치'라는 협박으로 위협하게 하면 수입을 늘릴 수 있을 거다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTradeFocus_ShortDec</Label>
+    <String>상인들이 특정 시장을 노리게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTradeFocus_Dec</Label>
+    <String>드렝긴 상인이라는 재앙을 우리가 짓밟고 싶은 특정 경제 부문에 계속 퍼부어야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginApprovalFocus_ShortDec</Label>
+    <String>여러 행성을 더 행복하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginApprovalFocus_Dec</Label>
+    <String>정기적인 '격려의 매질' 사업으로는 더 이상 필요한 만큼 지지율을 끌어올릴 수 없다. 격려를 좀 더 신중하게 겨냥하기 시작해야 한다.</String>
+  </StringTable>
+ 
+</StringTableList>

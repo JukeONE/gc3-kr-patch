@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>TheArtifact_TheArtifact_Name</Label>
+    <String>아티팩트 (이벤트)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheArtifact_TheArtifact_Dec</Label>
+    <String>알려진 은하계에서 가장 약한 종족의 수도 행성 근처에서, 시공간의 틈으로부터 기이한 선조 아티팩트가 나타났습니다. 이 아티팩트는 그들의 힘을 크게 높여 주는 것으로 보이는 에너지장을 내뿜기 시작했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheArtifact_TheArtifact_ShortDec</Label>
+    <String>알려진 은하계에서 가장 약한 종족의 수도 행성 근처에서, 시공간의 틈으로부터 기이한 선조 아티팩트가 나타났습니다. 이 아티팩트는 그들의 힘을 크게 높여 주는 것으로 보이는 에너지장을 내뿜기 시작했습니다</String>
+  </StringTable>
+ 
+</StringTableList>

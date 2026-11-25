@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_FACTION_KORATH_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
+      </Requirements>
+      <Text>코라스 기술 트리</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
+      </Requirements>
+      <Text>고대 언어</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
+      </Requirements>
+      <Text>하등한 외계인과 소통할 수 있게 해, 그들을 짓밟을 때 애원하는 소리를 더 잘 즐길 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MinistryOfAliensAffairs_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
+      </Requirements>
+      <Text>순수로 가는 길</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MinistryOfAliensAffairs_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
+      </Requirements>
+      <Text>외계 종족과의 접촉, 그리고 궁극적인 박멸을 위한 틀을 마련합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Immigration_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
+      </Requirements>
+      <Text>자유 여행</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Immigration_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
+      </Requirements>
+      <Text>외계 종족이 우리 행성을 방문하게 허락하면 성장이 빨라지겠지만, 가장 호전적인 시민들이 분노할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OpenImmigration_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
+      </Requirements>
+      <Text>외계인 수용소</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OpenImmigration_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
+      </Requirements>
+      <Text>우리 행성에 외계인 수용소를 만들면 더 빨리 성장할 수 있습니다. 하지만 그들의 존재로 인한 폭력과 갈등을 각오해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+</FlavorTextDefs>

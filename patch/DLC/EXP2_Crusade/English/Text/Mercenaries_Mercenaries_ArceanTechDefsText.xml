@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Mercenaries_ArceanTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Mercenaries_ArceanTechTree_Name</Label>
+    <String>용병 아르케안 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanResearchCoordination_Name</Label>
+    <String>강제 연구 조정</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNeroLinkingTech_Name</Label>
+    <String>고착된 신경 연결</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanXenoGeology_Name</Label>
+    <String>외계 지질학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanXenoGeology_ShortDec</Label>
+    <String>모든 식민지의 유지비를 낮추고 사기를 높여 식민지의 질을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanWeatherControl_Name</Label>
+    <String>기상 조절</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanWeatherControl_ShortDec</Label>
+    <String>아르케안 기상 조절 시설을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanWeatherControlZenith_Name</Label>
+    <String>기상 조절 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanWeatherControlZenith_ShortDec</Label>
+    <String>아르케안 기상 조절 정점을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanPlanetaryImprovement_Name</Label>
+    <String>민간 사전 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanBioReplication_Name</Label>
+    <String>전사 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanEnvironmentalEngineering_Name</Label>
+    <String>환경 수복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanInterstellarNavigation_Name</Label>
+    <String>성간 항법</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanInterstellarNavigation_ShortDec</Label>
+    <String>항법 센터 업적을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNavagation Network_Name</Label>
+    <String>항법 네트워크</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNavagation Network_ShortDec</Label>
+    <String>은하 항법 네트워크를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNavigationalExpertise_Name</Label>
+    <String>항법 전문성</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNavigationalExpertise_ShortDec</Label>
+    <String>은하 항해사 길드를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellarForge_Name</Label>
+    <String>항성 용광로</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellarForge_ShortDec</Label>
+    <String>항성 용광로 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellerOptimization1_Name</Label>
+    <String>항성 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellerOptimization1_ShortDec</Label>
+    <String>모든 함선의 내구도가 약간 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellerOptimization2_Name</Label>
+    <String>항성 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellerOptimization2_ShortDec</Label>
+    <String>모든 함선의 유지비가 크게 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanRobustHullConstruction_Name</Label>
+    <String>견고한 선체 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanRobustHullConstruction_ShortDec</Label>
+    <String>고유한 선체 강화 부품을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanCarrierFocus2_ShortDec</Label>
+    <String>저렴하고 가벼운 수호 드론을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanMilitarizationTech_Name</Label>
+    <String>은하 수복 준비</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanUnavailable_Name</Label>
+    <String>용맹의 대성당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanUnavailable_ShortDec</Label>
+    <String>용맹의 대성당을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanPlanetaryInvasion_Name</Label>
+    <String>행성 수복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanOrbitalDefencePlatform_Name</Label>
+    <String>궤도 방어 플랫폼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanTerritorialReinforcement_Name</Label>
+    <String>영토 증원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanTerritorialReinforcement_ShortDec</Label>
+    <String>어떤 스타베이스에든 건설할 수 있는 특수 군사 스타베이스 모듈을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanReinforcementOptimization1_Name</Label>
+    <String>스타베이스 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanReinforcementOptimization1_ShortDec</Label>
+    <String>모든 스타베이스의 내구도가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanReinforcementOptimization2_Name</Label>
+    <String>스타베이스 수호자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanReinforcementOptimization2_ShortDec</Label>
+    <String>모든 스타베이스가 기존 방어를 보강할 요격 드론 2기를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortification_Name</Label>
+    <String>스타베이스 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortification_ShortDec</Label>
+    <String>어떤 스타베이스에든 성간 방어 모듈을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortificationFocus1_Name</Label>
+    <String>스타베이스 전투 조율</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortificationFocus1_ShortDec</Label>
+    <String>스타베이스에 있는 모든 무기의 위력이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortificationFocus2_Name</Label>
+    <String>스타베이스 방어 조율</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortificationFocus2_ShortDec</Label>
+    <String>모든 스타베이스의 방어력이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanZalonDefenseSystemTech_Name</Label>
+    <String>잘론 방어 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanZalonDefenseSystemTech_ShortDec</Label>
+    <String>스타베이스나 함선에 잘론 방어 체계를 건설합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanCulturalInfluence_Name</Label>
+    <String>문화 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanXenoCommerce_Name</Label>
+    <String>경제 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanTradeOptimization1_Name</Label>
+    <String>무역로 최적화</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

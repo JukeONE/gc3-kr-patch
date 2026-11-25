@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Tutorial_Name</Label>
+    <String>예비 계획 (튜토리얼)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_Name</Label>
+    <String>예비 계획 (튜토리얼)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_Dec</Label>
+    <String>당신은 외딴 행성에 파견되었습니다. 식민지를 키우고 적군에 맞설 준비를 하는 것이 목표입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_ShortDec</Label>
+    <String>당신은 외딴 행성에 파견되었습니다. 식민지를 키우고 적군에 맞설 준비를 하는 것이 목표입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_EXP2_TUTORIAL_FACTION_RESISTANCE_Name</Label>
+    <String>테란 저항군</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_EXP2_TUTORIAL_FACTION_SYLNE_Name</Label>
+    <String>슬라인 군체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_EXP2_TUTORIAL_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_EXP2_TUTORIAL_FACTION_PIRATES_Name</Label>
+    <String>해적</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_BuildOutColony_Message</Label>
+    <String>새 시설 건설</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_ReseachNewTechs_Message</Label>
+    <String>새 기술 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_SurveyAnomolies_Message</Label>
+    <String>주변 우주 탐사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_TrainCitizen_Message</Label>
+    <String>시민 훈련</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_IncounterNewRace_Message</Label>
+    <String>새 종족과 조우</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_KillDrengin_Message</Label>
+    <String>드렝긴 식민지 제거</String>
+  </StringTable>
+ 
+</StringTableList>

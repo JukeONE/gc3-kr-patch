@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	  <FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_ARCEAN</SpeakerFaction>
+		  </Requirements>
+		  <Text>안녕하십니까, {PLAYERFACTION:2}.  아르케안 종족을 대표하여 평화로이 인사드립니다. 우리가 이를 후회하게 만들지는 마십시오. </Text>
+		  <PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption>
+		
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_ARCEAN</SpeakerFaction>
+			<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+		  </Requirements>
+		  <Text>우리를 보니 놀랐나, 드렝긴? 우리는 살아남았다. 우리는 언제나 살아남을 것이다. 너희가 가진 모든 걸 쏟아부었지만 우리는 살아남았다. 너희는 그러지 못할 것 같군. </Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+   
+   	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
+			<ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+		  </Requirements>
+		  <Text>오, 이거 반갑군, 아르케안이잖아! 예전에 네놈들 뼈에서 체액을 빨아 먹는 게 참 즐거웠던 기억이 나는군. 다시 즐겨 볼까. </Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+   
+	</FlavorTextDef>
+
+	
+	<!-- Peaceful-->
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_PEACEFUL</InternalName>
+		
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_ARCEAN</SpeakerFaction>
+		  </Requirements>
+		  <Text>저희도 같은 마음으로 인사드립니다.</Text>
+		  <PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+		
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_ARCEAN</SpeakerFaction>
+			<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+		  </Requirements>
+		  <Text>그 일로 꽤 앙금이 남은 것 같군요, 아르케안. 제발요. 저희는 해칠 생각이 없습니다.</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+		
+	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
+			<ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+		  </Requirements>
+		  <Text>우리를 보니 놀랐나, 드렝긴? 우리는 살아남았다. 우리는 언제나 살아남을 것이다. 너희가 가진 모든 걸 쏟아부었지만 우리는 살아남았다. 너희는 그러지 못할 것 같군.</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+		
+	</FlavorTextDef>
+
+		<!-- Neutral -->
+	  <FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_NEUTRAL</InternalName>
+				<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
+			<ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+		  </Requirements>
+		  <Text>다시는 아르케안의 살맛을 보지 못할 거다, 괴물.</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+	
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_ARCEAN</SpeakerFaction>
+			<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+		  </Requirements>
+		  <Text>그 실수는 곧 바로잡아 주지, 아르케안. 뼈를 촉촉하게 유지해 둬라. 네 날이 다가오고 있으니.</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+	</FlavorTextDef>
+	
+
+	<FlavorTextDef>
+    <InternalName>GENERIC_GREETING</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>FACTION_ARCEAN</SpeakerFaction>
+      </Requirements>
+      <Text>안녕하십니까, {PLAYERFACTION:2}. 오늘은 아르케안 종족에게 무엇을 가져오셨습니까?</Text>
+      <PreferenceWeight>23</PreferenceWeight>
+    </FlavorTextOption>
+	
+	  <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>FACTION_ARCEAN</SpeakerFaction>
+		<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+      </Requirements>
+      <Text>무슨 일이지, {LEADERNAME:1}? 오늘은 또 무슨 거짓말과 속임수를 가져왔나?</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	  <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>FACTION_ARCEANN</SpeakerFaction>
+		<ListenerFaction>FACTION_DRENGI</ListenerFaction>
+      </Requirements>
+      <Text>사랑스러운 아르케안 {LEADERNAME:2}께서 오늘은 뭘 가져오셨나? 설마 빨아 먹으라고 뼈를 가져온 건 아니겠지?</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	</FlavorTextDef>
+	
+
+		
+	
+</FlavorTextDefs>

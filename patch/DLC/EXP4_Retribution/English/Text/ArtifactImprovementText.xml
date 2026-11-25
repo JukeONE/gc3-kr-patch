@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- ArtifactImprovementText.xml -->
+ 
+  <StringTable>
+    <Label>PrecursorLibraryArtifact_Name</Label>
+    <String>선조 기록 보관소</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorLibraryArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 현재 연구를 즉시 완료하는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLibraryArtifact01_Name</Label>
+    <String>선조 기록 보관소 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorLibraryArtifact01_ShortDec</Label>
+    <String>현재 연구를 즉시 완료하는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLibraryArtifact02_Name</Label>
+    <String>선조 기록 보관소 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorLibraryArtifact02_ShortDec</Label>
+    <String>현재 연구를 즉시 완료하는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLibraryArtifact03_Name</Label>
+    <String>선조 기록 보관소 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorLibraryArtifact03_ShortDec</Label>
+    <String>현재 연구를 즉시 완료하는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NanoFabricatorArtifact_Name</Label>
+    <String>나노 제작기</String>
+  </StringTable>
+  <StringTable>
+    <Label>NanoFabricatorArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 행성의 건설을 높여 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NanoFabricatorArtifact01_Name</Label>
+    <String>나노 제작기 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>NanoFabricatorArtifact01_ShortDec</Label>
+    <String>선택한 행성의 건설을 높여 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NanoFabricatorArtifact02_Name</Label>
+    <String>나노 제작기 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>NanoFabricatorArtifact02_ShortDec</Label>
+    <String>선택한 행성의 건설을 높여 주는 충전을 1회 추가로 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NanoFabricatorArtifact03_Name</Label>
+    <String>나노 제작기 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>NanoFabricatorArtifact03_ShortDec</Label>
+    <String>선택한 행성의 건설을 높여 주는 충전을 1회 추가로 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AcientShipyardArtifact_Name</Label>
+    <String>동기 부여 나선</String>
+  </StringTable>
+  <StringTable>
+    <Label>AcientShipyardArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 조선소의 군사 건설을 높여 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AcientShipyardArtifact01_Name</Label>
+    <String>동기 부여 나선 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>AcientShipyardArtifact01_ShortDec</Label>
+    <String>선택한 조선소의 군사 건설을 높여 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AcientShipyardArtifact02_Name</Label>
+    <String>동기 부여 나선 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>AcientShipyardArtifact02_ShortDec</Label>
+    <String>선택한 조선소의 군사 건설을 높여 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AcientShipyardArtifact03_Name</Label>
+    <String>동기 부여 나선 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>AcientShipyardArtifact03_ShortDec</Label>
+    <String>선택한 조선소의 군사 건설을 높여 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTempleArtifact_Name</Label>
+    <String>메아리치는 심장석</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTempleArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 행성의 영향력을 높여 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTempleArtifact01_Name</Label>
+    <String>메아리치는 심장석 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTempleArtifact01_ShortDec</Label>
+    <String>선택한 행성의 영향력을 높여 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTempleArtifact02_Name</Label>
+    <String>메아리치는 심장석 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTempleArtifact02_ShortDec</Label>
+    <String>선택한 행성의 영향력을 높여 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTempleArtifact03_Name</Label>
+    <String>메아리치는 심장석 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTempleArtifact03_ShortDec</Label>
+    <String>선택한 행성의 영향력을 높여 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact_Name</Label>
+    <String>키메라 생체 물질</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 행성의 타일 하나를 테라포밍하는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact01_Name</Label>
+    <String>키메라 생체 물질 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact01_ShortDec</Label>
+    <String>선택한 행성의 타일 하나를 테라포밍하는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact02_Name</Label>
+    <String>키메라 생체 물질 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact02_ShortDec</Label>
+    <String>선택한 행성의 타일을 테라포밍하는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact03_Name</Label>
+    <String>키메라 생체 물질 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact03_ShortDec</Label>
+    <String>선택한 행성의 타일을 테라포밍하는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetMovesArtifact_Name</Label>
+    <String>무한 천체 나침반</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetMovesArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 함대의 이동력을 높여 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetMovesArtifact01_Name</Label>
+    <String>무한 천체 나침반 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetMovesArtifact01_ShortDec</Label>
+    <String>선택한 함대의 이동력을 높여 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetMovesArtifact02_Name</Label>
+    <String>무한 천체 나침반 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetMovesArtifact02_ShortDec</Label>
+    <String>선택한 함대의 이동력을 높여 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetMovesArtifact03_Name</Label>
+    <String>무한 천체 나침반 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetMovesArtifact03_ShortDec</Label>
+    <String>선택한 함대의 이동력을 높여 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetAttackArtifact_Name</Label>
+    <String>아르노르의 불씨</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetAttackArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 함대의 공격력을 높여 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetAttackArtifact01_Name</Label>
+    <String>아르노르의 불씨 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetAttackArtifact01_ShortDec</Label>
+    <String>선택한 함대의 공격력을 높여 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetAttackArtifact02_Name</Label>
+    <String>아르노르의 불씨 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetAttackArtifact02_ShortDec</Label>
+    <String>선택한 함대의 공격력을 높여 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetAttackArtifact03_Name</Label>
+    <String>아르노르의 불씨 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetAttackArtifact03_ShortDec</Label>
+    <String>선택한 함대의 공격력을 높여 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDefenseArtifact_Name</Label>
+    <String>마트료시카 용광로</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDefenseArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 함대의 방어력을 높여 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDefenseArtifact01_Name</Label>
+    <String>마트료시카 용광로 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDefenseArtifact01_ShortDec</Label>
+    <String>선택한 함대의 방어력을 높여 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDefenseArtifact02_Name</Label>
+    <String>마트료시카 용광로 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDefenseArtifact02_ShortDec</Label>
+    <String>선택한 함대의 방어력을 높여 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDefenseArtifact03_Name</Label>
+    <String>마트료시카 용광로 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDefenseArtifact03_ShortDec</Label>
+    <String>선택한 함대의 방어력을 높여 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HitPointArtifact_Name</Label>
+    <String>아르노르의 후광</String>
+  </StringTable>
+  <StringTable>
+    <Label>HitPointArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 함대의 내구도를 높여 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HitPointArtifact01_Name</Label>
+    <String>아르노르의 후광 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>HitPointArtifact01_ShortDec</Label>
+    <String>선택한 함대의 내구도를 높여 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HitPointArtifact02_Name</Label>
+    <String>아르노르의 후광 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>HitPointArtifact02_ShortDec</Label>
+    <String>선택한 함대의 내구도를 높여 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HitPointArtifact03_Name</Label>
+    <String>아르노르의 후광 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>HitPointArtifact03_ShortDec</Label>
+    <String>선택한 함대의 내구도를 높여 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeArtifact_Name</Label>
+    <String>웜홀 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>WormholeArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 함대를 은하계의 무작위 지점으로 보내는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeArtifact01_Name</Label>
+    <String>웜홀 생성기 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>WormholeArtifact01_ShortDec</Label>
+    <String>아티팩트에 함대를 은하계의 무작위 지점으로 보내는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeArtifact02_Name</Label>
+    <String>웜홀 생성기 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>WormholeArtifact02_ShortDec</Label>
+    <String>아티팩트를 충전해 함대를 은하계의 무작위 지점으로 보내는 사용 횟수를 1회 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeArtifact03_Name</Label>
+    <String>웜홀 생성기 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>WormholeArtifact03_ShortDec</Label>
+    <String>함대를 은하계의 무작위 지점으로 보내는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DimensionalMirrorArtifact_Name</Label>
+    <String>차원 거울</String>
+  </StringTable>
+  <StringTable>
+    <Label>DimensionalMirrorArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 은하계의 일부를 드러내는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DimensionalMirrorArtifact01_Name</Label>
+    <String>차원 거울 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>DimensionalMirrorArtifact01_ShortDec</Label>
+    <String>은하계의 일부를 드러내는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DimensionalMirrorArtifact02_Name</Label>
+    <String>차원 거울 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>DimensionalMirrorArtifact02_ShortDec</Label>
+    <String>은하계의 일부를 드러내는 충전 3회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DimensionalMirrorArtifact03_Name</Label>
+    <String>거울 단지 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>DimensionalMirrorArtifact03_ShortDec</Label>
+    <String>거울 단지 아티팩트를 충전해 사용 횟수를 1회 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BetatronColliderArtifact_Name</Label>
+    <String>베타트론 충돌기</String>
+  </StringTable>
+  <StringTable>
+    <Label>BetatronColliderArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 적 함대에 피해를 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BetatronColliderArtifact01_Name</Label>
+    <String>베타트론 충돌기 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>BetatronColliderArtifact01_ShortDec</Label>
+    <String>적 함대에 피해를 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BetatronColliderArtifact02_Name</Label>
+    <String>베타트론 충돌기 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>BetatronColliderArtifact02_ShortDec</Label>
+    <String>적 함대에 피해를 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BetatronColliderArtifact03_Name</Label>
+    <String>베타트론 충돌기 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>BetatronColliderArtifact03_ShortDec</Label>
+    <String>적 함대에 피해를 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteTransmitterArtifact_Name</Label>
+    <String>나노봇 송신기</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteTransmitterArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 군함을 만들어 내는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteTransmitterArtifact01_Name</Label>
+    <String>나노봇 송신기 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteTransmitterArtifact01_ShortDec</Label>
+    <String>군함을 만들어 내는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteTransmitterArtifact02_Name</Label>
+    <String>나노봇 송신기 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteTransmitterArtifact02_ShortDec</Label>
+    <String>군함을 만들어 내는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteTransmitterArtifact03_Name</Label>
+    <String>나노봇 송신기 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteTransmitterArtifact03_ShortDec</Label>
+    <String>군함을 만들어 내는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsterArtifact_Name</Label>
+    <String>전암흑 신호기</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceMonsterArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 우주에서 생물을 불러오는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsterArtifact01_Name</Label>
+    <String>전암흑 신호기 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceMonsterArtifact01_ShortDec</Label>
+    <String>우주에서 생물을 불러오는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsterArtifact02_Name</Label>
+    <String>전암흑 신호기 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceMonsterArtifact02_ShortDec</Label>
+    <String>우주에서 생물을 불러오는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsterArtifact03_Name</Label>
+    <String>전암흑 신호기 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceMonsterArtifact03_ShortDec</Label>
+    <String>우주에서 생물을 불러오는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetPopulationArtifact_Name</Label>
+    <String>버널 구체</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetPopulationArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 행성의 인구 수용량을 늘려 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetPopulationArtifact01_Name</Label>
+    <String>버널 구체 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetPopulationArtifact01_ShortDec</Label>
+    <String>선택한 행성의 인구 수용량을 늘려 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetPopulationArtifact02_Name</Label>
+    <String>버널 구체 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetPopulationArtifact02_ShortDec</Label>
+    <String>선택한 행성의 인구 수용량을 늘려 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetPopulationArtifact03_Name</Label>
+    <String>버널 구체 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetPopulationArtifact03_ShortDec</Label>
+    <String>선택한 행성의 인구 수용량을 늘려 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GlobalApprovalArtifact_Name</Label>
+    <String>공감 엔진</String>
+  </StringTable>
+  <StringTable>
+    <Label>GlobalApprovalArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 세력의 사기를 일시적으로 높여 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GlobalApprovalArtifact01_Name</Label>
+    <String>공감 엔진 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>GlobalApprovalArtifact01_ShortDec</Label>
+    <String>세력의 사기를 일시적으로 높여 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GlobalApprovalArtifact02_Name</Label>
+    <String>공감 엔진 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>GlobalApprovalArtifact02_ShortDec</Label>
+    <String>세력의 사기를 일시적으로 높여 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GlobalApprovalArtifact03_Name</Label>
+    <String>공감 엔진 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>GlobalApprovalArtifact03_ShortDec</Label>
+    <String>세력의 사기를 일시적으로 높여 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetResistanceArtifact_Name</Label>
+    <String>예지 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetResistanceArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 선택한 행성의 저항력을 높여 주는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetResistanceArtifact01_Name</Label>
+    <String>예지 센서 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetResistanceArtifact01_ShortDec</Label>
+    <String>선택한 행성의 저항력을 높여 주는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetResistanceArtifact02_Name</Label>
+    <String>예지 센서 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetResistanceArtifact02_ShortDec</Label>
+    <String>선택한 행성의 저항력을 높여 주는 충전 2회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetResistanceArtifact03_Name</Label>
+    <String>예지 센서 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetResistanceArtifact03_ShortDec</Label>
+    <String>선택한 행성의 저항력을 높여 주는 충전 4회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact_Name</Label>
+    <String>세계의 가마</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact_ShortDec</Label>
+    <String>이 아티팩트를 업그레이드하면 죽은 행성에 생명을 불어넣는 충전이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact01_Name</Label>
+    <String>세계의 가마 연구실</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact01_ShortDec</Label>
+    <String>죽은 행성에 생명을 불어넣는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact02_Name</Label>
+    <String>세계의 가마 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact02_ShortDec</Label>
+    <String>죽은 행성에 생명을 불어넣는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact03_Name</Label>
+    <String>세계의 가마 단지</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact03_ShortDec</Label>
+    <String>죽은 행성에 생명을 불어넣는 충전 1회를 제공합니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

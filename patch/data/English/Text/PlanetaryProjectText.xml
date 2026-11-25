@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../Project/GalCiv3/Game/Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the GalCiv editor -->
+<!-- PlanetaryProjectText.xml -->
+ 
+  <StringTable>
+    <Label>ProjectEconomicStimulus_Name</Label>
+    <String>경기 부양책</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectEconomicStimulus_ShortDec</Label>
+    <String>공장에서 소비재를 쏟아내면 경제 활동이 활발해지고, 그만큼 국고가 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectResearchProject_Name</Label>
+    <String>연구 프로젝트</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectResearchProject_ShortDec</Label>
+    <String>모든 생산 시설을 특히 중요한 연구 프로젝트에 투입하면 과학자들의 효율이 크게 높아집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectCulturalFestival_Name</Label>
+    <String>문화 축제</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectCulturalFestival_ShortDec</Label>
+    <String>은하 전역에 우리의 영향력을 퍼뜨리기 위한, 행성 전체가 함께하는 문화 축제입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectBirthingSubsidies_Name</Label>
+    <String>출산 보조금</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectBirthingSubsidies_ShortDec</Label>
+    <String>새 식민지는 성장에 도움이 필요한 경우가 많습니다. 생산 자원을 돌려 가정이 생활 환경을 갖추도록 도우면, 식민지가 성장하고 번영할 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectMoral_Name</Label>
+    <String>사기 진작 수당</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectMoral_ShortDec</Label>
+    <String>식민지의 사회 생산을 무료 또는 값싼 재화와 서비스로 돌려 주민 사기를 높일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectMilitary_Name</Label>
+    <String>군사 보조금</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectMilitary_ShortDec</Label>
+    <String>더 이상 짓거나 업그레이드할 행성 시설이 없을 때, 식민지의 남는 사회 생산을 모두 조선소로 돌릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectCulling_Name</Label>
+    <String>도태</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectCulling_ShortDec</Label>
+    <String>기여하지 못하는 자들에게 쓸모를 증명하거나 죽을 기회를 줍니다. 약자가 사회에 짐이 되는 것을 용납하지 않음으로써 우리의 악의적인 본성을 재확인합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectSanctuary_Name</Label>
+    <String>성역</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectSanctuary_ShortDec</Label>
+    <String>행성 전체의 노력을 도움이 필요한 이들을 찾아 사회의 소중한 일원이 되도록 돕는 데 바친다면, 자애로운 문명이라는 우리의 평판이 틀림없이 높아질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectSummit_Name</Label>
+    <String>정상 회담</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectSummit_ShortDec</Label>
+    <String>더 큰 진리를 찾아 어떤 생각이든 자유롭게 나눌 수 있는 모임을 열면, 어느 행성이든 공정함과 실용주의의 등불로 알려지게 됩니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- BRAINY'AKTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>BRAINY'AKTechTree_Name</Label>
+    <String>브레이니악 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>BRAINY'AKResearchMatrixTech_Name</Label>
+    <String>연구 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>BRAINY'AKResearchMatrixTech_ShortDec</Label>
+    <String>궁극의 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>BRAINY'AKResearchMatrixTech_Dec</Label>
+    <String>연구 지성들의 궁극적 매트릭스는 우주에 남은 모든 비밀을 여는 열쇠입니다. 궁극의 특이점이 곧 우리에게 다가올 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>BRAINY'AKTargetingSupport_Dec</Label>
+    <String>요르 함대 전체의 명중률과 회피력을 높여 줄 조준 및 회피 모듈을 만들었습니다. 고깃덩어리 지성체들이 공포에 질려 체액을 흘릴 것입니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

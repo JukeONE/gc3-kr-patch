@@ -1,0 +1,2792 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Mercenaries_TerranTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Mercenaries_TerranTechTree_Name</Label>
+    <String>용병 테란 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationTech_Name</Label>
+    <String>식민지화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationTech_ShortDec</Label>
+    <String>식민 모듈과 기본 식민지 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoIndustrializationTech_Name</Label>
+    <String>외계 산업화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoIndustrializationTech_ShortDec</Label>
+    <String>개선된 식민지 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization1_Name</Label>
+    <String>생산 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization1_ShortDec</Label>
+    <String>생산력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization2_Name</Label>
+    <String>연구 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization2_ShortDec</Label>
+    <String>연구력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization3_Name</Label>
+    <String>산업 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization3_ShortDec</Label>
+    <String>생산 및 연구 센터의 건설 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedConstruction_Name</Label>
+    <String>고급 건설</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedConstruction_ShortDec</Label>
+    <String>고급 생산 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization1_Name</Label>
+    <String>최적화된 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization1_ShortDec</Label>
+    <String>생산력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization2_Name</Label>
+    <String>효율적인 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization2_ShortDec</Label>
+    <String>생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization3_Name</Label>
+    <String>지속 가능한 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization3_ShortDec</Label>
+    <String>생산 공장의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoManufacturingMethods_Name</Label>
+    <String>정밀 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoManufacturingMethods_ShortDec</Label>
+    <String>특수 생산 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus1_Name</Label>
+    <String>군수 산업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus1_ShortDec</Label>
+    <String>군사 생산력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus2_Name</Label>
+    <String>사회 산업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus2_ShortDec</Label>
+    <String>민간 생산력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus3_Name</Label>
+    <String>경쟁적 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus3_ShortDec</Label>
+    <String>생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialExpertise_Name</Label>
+    <String>산업 전문성</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialExpertise_ShortDec</Label>
+    <String>궁극의 생산 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialMastery1_Name</Label>
+    <String>군수 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialMastery1_ShortDec</Label>
+    <String>군사 생산력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialMastery2_Name</Label>
+    <String>사회 건설의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialMastery2_ShortDec</Label>
+    <String>사회 생산력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPracticalFusion_Name</Label>
+    <String>실용 핵융합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPracticalFusion_ShortDec</Label>
+    <String>개선된 발전소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumPower_Name</Label>
+    <String>양자 동력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumPower_ShortDec</Label>
+    <String>특수 발전소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInstitutionalResearch_Name</Label>
+    <String>제도적 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInstitutionalResearch_ShortDec</Label>
+    <String>개선된 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization1_Name</Label>
+    <String>최적화된 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization1_ShortDec</Label>
+    <String>연구력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization2_Name</Label>
+    <String>연구 비용 절감</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization2_ShortDec</Label>
+    <String>연구 시설의 생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization3_Name</Label>
+    <String>지속 가능한 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization3_ShortDec</Label>
+    <String>연구 시설의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchCenters_Name</Label>
+    <String>연구 센터</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchCenters_ShortDec</Label>
+    <String>고급 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus1_Name</Label>
+    <String>집중 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus1_ShortDec</Label>
+    <String>연구력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus2_Name</Label>
+    <String>연구 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus2_ShortDec</Label>
+    <String>연구 시설의 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus3_Name</Label>
+    <String>연구 경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus3_ShortDec</Label>
+    <String>연구 시설의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntegratedResearch_Name</Label>
+    <String>통합 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntegratedResearch_ShortDec</Label>
+    <String>특수 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchMatrixTech_Name</Label>
+    <String>연구 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchMatrixTech_ShortDec</Label>
+    <String>궁극의 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDeeperKnowledge_Name</Label>
+    <String>더 깊은 지식</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDeeperKnowledge_ShortDec</Label>
+    <String>심층 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumUnderstanding_Name</Label>
+    <String>양자적 이해</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumUnderstanding_ShortDec</Label>
+    <String>개선된 심층 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeyondMortality_Name</Label>
+    <String>필멸을 넘어서</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeyondMortality_ShortDec</Label>
+    <String>고급 심층 연구 시설을 건설할 수 있습니다. 문명이 승천을 준비합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchCoordination_Name</Label>
+    <String>연구 조정</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchCoordination_ShortDec</Label>
+    <String>연구 지원 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranNeroLinking_Name</Label>
+    <String>신경 연결</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranNeroLinking_ShortDec</Label>
+    <String>개선된 연구 지원 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryImprovement_Name</Label>
+    <String>행성 개선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryImprovement_ShortDec</Label>
+    <String>민간 건물을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization1_Name</Label>
+    <String>토양 개량</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization1_ShortDec</Label>
+    <String>식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization2_Name</Label>
+    <String>가속 성장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization2_ShortDec</Label>
+    <String>인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization3_Name</Label>
+    <String>생산 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization3_ShortDec</Label>
+    <String>생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoAgriculturalAdaptation_Name</Label>
+    <String>농업 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoAgriculturalAdaptation_ShortDec</Label>
+    <String>개선된 농장을 건설할 수 있습니다. 식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization1_Name</Label>
+    <String>가속 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization1_ShortDec</Label>
+    <String>식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization2_Name</Label>
+    <String>효율적인 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization2_ShortDec</Label>
+    <String>농장 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization3_Name</Label>
+    <String>지속 가능한 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization3_ShortDec</Label>
+    <String>농장의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntensiveFarming_Name</Label>
+    <String>집약 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntensiveFarming_ShortDec</Label>
+    <String>고급 농장을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus1_Name</Label>
+    <String>영양 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus1_ShortDec</Label>
+    <String>식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus2_Name</Label>
+    <String>농장 적응성 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus2_ShortDec</Label>
+    <String>농장 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus3_Name</Label>
+    <String>농장 관리 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus3_ShortDec</Label>
+    <String>농장의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessFarming_Name</Label>
+    <String>무손실 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessFarming_ShortDec</Label>
+    <String>특수 농장을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalMastery1_Name</Label>
+    <String>농업의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalMastery1_ShortDec</Label>
+    <String>식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalMastery2_Name</Label>
+    <String>풍요</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalMastery2_ShortDec</Label>
+    <String>농장이 인구 증가율을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFoodDistributionTech_Name</Label>
+    <String>식량 분배</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFoodDistributionTech_ShortDec</Label>
+    <String>농업 지원 건물을 건설할 수 있습니다. 식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoIrrigation_Name</Label>
+    <String>외계 관개</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoIrrigation_ShortDec</Label>
+    <String>개선된 농업 지원 건물을 건설할 수 있습니다. 식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiomassResequencing_Name</Label>
+    <String>바이오매스 재배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiomassResequencing_ShortDec</Label>
+    <String>고급 농업 지원 건물을 건설할 수 있습니다. 식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoBiology_Name</Label>
+    <String>외계 생물학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoBiology_ShortDec</Label>
+    <String>개선된 의료 시설을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPopulationEnhancement_Name</Label>
+    <String>인구 증진</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPopulationEnhancement_ShortDec</Label>
+    <String>고급 의료 시설을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBioReplication_Name</Label>
+    <String>생체 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBioReplication_ShortDec</Label>
+    <String>특수 의료 시설을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnvironmentalEngineering_Name</Label>
+    <String>환경 공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnvironmentalEngineering_ShortDec</Label>
+    <String>토양 개량이 가능해지고 인접 지형 효과가 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranExtremeWorldColonization_Name</Label>
+    <String>극한 식민지화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranExtremeWorldColonization_ShortDec</Label>
+    <String>극한 행성에 정착할 수 있지만, 생산 잠재력이 낮아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus1_Name</Label>
+    <String>해양 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus1_ShortDec</Label>
+    <String>해양 행성의 생산량을 정상화하고, 재화와 관광 수입을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus2_Name</Label>
+    <String>빙결 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus2_ShortDec</Label>
+    <String>빙결 행성의 생산량을 정상화하고, 연구와 영향력을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus3_Name</Label>
+    <String>불모 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus3_ShortDec</Label>
+    <String>불모 행성의 생산량을 정상화하고, 생산과 군사력을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAtmosphericCleansing_Name</Label>
+    <String>대기 정화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAtmosphericCleansing_ShortDec</Label>
+    <String>방사능 행성과 유독 행성에 정착할 수 있지만, 생산 잠재력이 낮아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiospherePerfection1_Name</Label>
+    <String>방사능 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiospherePerfection1_ShortDec</Label>
+    <String>방사능 행성의 생산량을 정상화하고, 생산 산출량을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiospherePerfection2_Name</Label>
+    <String>유독 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiospherePerfection2_ShortDec</Label>
+    <String>유독 행성의 생산량을 정상화하고, 연구 산출량을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTerraformingTech_Name</Label>
+    <String>테라포밍</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTerraformingTech_ShortDec</Label>
+    <String>테라포밍 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHabitatImprovement_Name</Label>
+    <String>거주지 개선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHabitatImprovement_ShortDec</Label>
+    <String>고급 테라포밍 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSoilReclamation_Name</Label>
+    <String>토양 개간</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSoilReclamation_ShortDec</Label>
+    <String>거의 쓸모없는 지형을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnvironmentalResequencing_Name</Label>
+    <String>환경 재배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnvironmentalResequencing_ShortDec</Label>
+    <String>모든 식민 행성의 사용 가능한 토지가 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEngineeringTech_Name</Label>
+    <String>공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEngineeringTech_ShortDec</Label>
+    <String>하이퍼드라이브와 극소형 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTravel_Name</Label>
+    <String>성간 여행</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTravel_ShortDec</Label>
+    <String>모든 함선의 센서, 생명 유지 장치, 속도가 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization1_Name</Label>
+    <String>하이퍼드라이브 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization1_ShortDec</Label>
+    <String>모든 함선의 속도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization2_Name</Label>
+    <String>수송 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization2_ShortDec</Label>
+    <String>식민 &amp; 건설 모듈의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization3_Name</Label>
+    <String>고급 순환 장치</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization3_ShortDec</Label>
+    <String>모든 함선의 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonDriveTech_Name</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonDriveTech_ShortDec</Label>
+    <String>개선된 하이퍼드라이브를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization1_Name</Label>
+    <String>고출력 드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization1_ShortDec</Label>
+    <String>모든 함선의 속도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization2_Name</Label>
+    <String>드라이브 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization2_ShortDec</Label>
+    <String>드라이브 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization3_Name</Label>
+    <String>드라이브 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization3_ShortDec</Label>
+    <String>드라이브 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldTheory_Name</Label>
+    <String>워프 필드 이론</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldTheory_ShortDec</Label>
+    <String>고급 하이퍼드라이브를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus1_Name</Label>
+    <String>워프 필드 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus1_ShortDec</Label>
+    <String>모든 함선의 속도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus2_Name</Label>
+    <String>필드 발생기 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus2_ShortDec</Label>
+    <String>드라이브 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus3_Name</Label>
+    <String>필드 발생기 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus3_ShortDec</Label>
+    <String>드라이브 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpWaves_Name</Label>
+    <String>하이퍼워프 파동</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpWaves_ShortDec</Label>
+    <String>특수 하이퍼드라이브를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpMastery1_Name</Label>
+    <String>드라이브 생산의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpMastery1_ShortDec</Label>
+    <String>드라이브 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpMastery2_Name</Label>
+    <String>드라이브 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpMastery2_ShortDec</Label>
+    <String>드라이브 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarFoldingTech_Name</Label>
+    <String>항성 접기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarFoldingTech_ShortDec</Label>
+    <String>궁극의 하이퍼드라이브를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperfieldProjection_Name</Label>
+    <String>하이퍼필드 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperfieldProjection_ShortDec</Label>
+    <String>속도 증강 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravityFieldManipulation_Name</Label>
+    <String>중력장 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravityFieldManipulation_ShortDec</Label>
+    <String>고급 속도 증강 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperfieldDisruption_Name</Label>
+    <String>하이퍼필드 교란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperfieldDisruption_ShortDec</Label>
+    <String>적 속도 감소 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarFieldProjection_Name</Label>
+    <String>항성 필드 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarFieldProjection_ShortDec</Label>
+    <String>고급 속도 증강 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSurvey_Name</Label>
+    <String>성간 탐사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSurvey_ShortDec</Label>
+    <String>개선된 센서와 탐사 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization1_Name</Label>
+    <String>센서 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization1_ShortDec</Label>
+    <String>센서 범위가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization2_Name</Label>
+    <String>센서 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization2_ShortDec</Label>
+    <String>센서 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization3_Name</Label>
+    <String>센서 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization3_ShortDec</Label>
+    <String>센서 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldSensors_Name</Label>
+    <String>에너지장 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldSensors_ShortDec</Label>
+    <String>고급 센서를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus1_Name</Label>
+    <String>센서 필드 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus1_ShortDec</Label>
+    <String>센서 범위가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus2_Name</Label>
+    <String>센서 효율 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus2_ShortDec</Label>
+    <String>센서 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus3_Name</Label>
+    <String>고밀도 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus3_ShortDec</Label>
+    <String>센서 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSubspaceSensors_Name</Label>
+    <String>아공간 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSubspaceSensors_ShortDec</Label>
+    <String>특수 센서를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorMastery1_Name</Label>
+    <String>센서 단순화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorMastery1_ShortDec</Label>
+    <String>센서 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorMastery2_Name</Label>
+    <String>센서 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorMastery2_ShortDec</Label>
+    <String>센서 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTargetingAssistTech_Name</Label>
+    <String>조준 보조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTargetingAssistTech_ShortDec</Label>
+    <String>조준 및 은폐 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTargetingSupport_Name</Label>
+    <String>조준 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTargetingSupport_ShortDec</Label>
+    <String>조준 및 전파 방해 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoArcheology_Name</Label>
+    <String>외계 고고학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoArcheology_ShortDec</Label>
+    <String>선조 종족 연구가 증가하고, 승천으로 가는 길이 열립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorStudies_Name</Label>
+    <String>선조 종족 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorStudies_ShortDec</Label>
+    <String>선조 종족 연구와 승천 수정 채굴량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus1_Name</Label>
+    <String>선조 종족 기술자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus1_ShortDec</Label>
+    <String>선조 종족 유물의 연구 혜택이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus2_Name</Label>
+    <String>선조 종족 문화 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus2_ShortDec</Label>
+    <String>선조 종족 유물의 문화적 혜택이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus3_Name</Label>
+    <String>선조 종족 상업화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus3_ShortDec</Label>
+    <String>선조 종족 유물의 경제적 혜택이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorExploitation_Name</Label>
+    <String>선조 종족 활용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorExploitation_ShortDec</Label>
+    <String>선조 종족 연구와 승천 수정 채굴량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorEngineering_Name</Label>
+    <String>선조 종족 공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorEngineering_ShortDec</Label>
+    <String>선조 종족 연구와 승천 수정 채굴량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorUnderstanding_Name</Label>
+    <String>선조 종족 이해</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorUnderstanding_ShortDec</Label>
+    <String>선조 종족 연구가 증가합니다. 문명이 승천을 준비합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupport_Name</Label>
+    <String>생명 유지</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupport_ShortDec</Label>
+    <String>개선된 생명 유지 장치를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization1_Name</Label>
+    <String>개선된 생명 유지</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization1_ShortDec</Label>
+    <String>함선 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization2_Name</Label>
+    <String>생명 유지 장치 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization2_ShortDec</Label>
+    <String>생명 유지 장치 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization3_Name</Label>
+    <String>생명 유지 장치 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization3_ShortDec</Label>
+    <String>생명 유지 장치 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldGeneration_Name</Label>
+    <String>지원 필드 생성</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldGeneration_ShortDec</Label>
+    <String>고급 생명 유지 장치를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus1_Name</Label>
+    <String>지원 범위 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus1_ShortDec</Label>
+    <String>함선 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus2_Name</Label>
+    <String>지원 장치 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus2_ShortDec</Label>
+    <String>생명 유지 장치 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus3_Name</Label>
+    <String>저질량 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus3_ShortDec</Label>
+    <String>생명 유지 장치 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPromethionSupportSystems_Name</Label>
+    <String>프로메시온 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPromethionSupportSystems_ShortDec</Label>
+    <String>특수 생명 유지 장치를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportMastery1_Name</Label>
+    <String>지원 체계 조립</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportMastery1_ShortDec</Label>
+    <String>생명 유지 장치 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportMastery2_Name</Label>
+    <String>지원 장치 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportMastery2_ShortDec</Label>
+    <String>생명 유지 장치 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessSupportSystems_Name</Label>
+    <String>무손실 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessSupportSystems_ShortDec</Label>
+    <String>궁극의 생명 유지 장치를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldMastery_Name</Label>
+    <String>지원 필드 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldMastery_ShortDec</Label>
+    <String>함대 생명 유지 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranExplorationExtention_Name</Label>
+    <String>탐사 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranExplorationExtention_ShortDec</Label>
+    <String>고급 함대 생명 유지 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalManufacturing_Name</Label>
+    <String>궤도 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalManufacturing_ShortDec</Label>
+    <String>개선된 생산 건물과 소형 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization1_Name</Label>
+    <String>숙련된 우주선 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization1_ShortDec</Label>
+    <String>조선소 생산력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization3_Name</Label>
+    <String>개선된 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization3_ShortDec</Label>
+    <String>군수가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization2_Name</Label>
+    <String>적재 공간 극대화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization2_ShortDec</Label>
+    <String>선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityConstruction_Name</Label>
+    <String>무중력 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityConstruction_ShortDec</Label>
+    <String>중형 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization1_Name</Label>
+    <String>선체 보강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization1_ShortDec</Label>
+    <String>선체 내구도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization3_Name</Label>
+    <String>조선소 효율</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization3_ShortDec</Label>
+    <String>선체 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization2_Name</Label>
+    <String>고용량 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization2_ShortDec</Label>
+    <String>선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLargeScaleConstruction_Name</Label>
+    <String>대규모 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLargeScaleConstruction_ShortDec</Label>
+    <String>대형 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus1_Name</Label>
+    <String>강화 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus1_ShortDec</Label>
+    <String>선체 내구도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus3_Name</Label>
+    <String>우주선 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus3_ShortDec</Label>
+    <String>선체 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus2_Name</Label>
+    <String>선체 용량 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus2_ShortDec</Label>
+    <String>선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMassiveScaleConstruction_Name</Label>
+    <String>초대형 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMassiveScaleConstruction_ShortDec</Label>
+    <String>초대형 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullMastery2_Name</Label>
+    <String>조선의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullMastery2_ShortDec</Label>
+    <String>선체 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullMastery1_Name</Label>
+    <String>선체 극대화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullMastery1_ShortDec</Label>
+    <String>선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullStrengthening_Name</Label>
+    <String>선체 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullStrengthening_ShortDec</Label>
+    <String>더 튼튼한 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullRepairSystems_Name</Label>
+    <String>선체 수리 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullRepairSystems_ShortDec</Label>
+    <String>선체 지원 및 수리 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSelfHealingHulls_Name</Label>
+    <String>자가 치유 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSelfHealingHulls_ShortDec</Label>
+    <String>전술 수리 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierTech_Name</Label>
+    <String>항공모함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierTech_ShortDec</Label>
+    <String>항공모함 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierFocus1_Name</Label>
+    <String>요격 드론</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierFocus1_ShortDec</Label>
+    <String>저렴하고 가벼운 요격 드론을 건조할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierFocus2_Name</Label>
+    <String>수호 드론</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierFocus2_ShortDec</Label>
+    <String> 저렴하고 가벼운 수호 드론을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighCapacityCarriers_Name</Label>
+    <String>고용량 항공모함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighCapacityCarriers_ShortDec</Label>
+    <String>고용량 항공모함 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarLogistics_Name</Label>
+    <String>성간 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarLogistics_ShortDec</Label>
+    <String>채굴 시설을 건설할 수 있습니다. 군수가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization1_Name</Label>
+    <String>고급 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization1_ShortDec</Label>
+    <String>군수가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization2_Name</Label>
+    <String>고출력 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization2_ShortDec</Label>
+    <String>채굴 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization3_Name</Label>
+    <String>지속 가능한 조선소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization3_ShortDec</Label>
+    <String>조선소 노후화 속도가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFleetLogisticsTech_Name</Label>
+    <String>함대 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFleetLogisticsTech_ShortDec</Label>
+    <String>군수가 크게 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDeepSpaceLogistics_Name</Label>
+    <String>심우주 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDeepSpaceLogistics_ShortDec</Label>
+    <String>군수가 크게 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticLogistics_Name</Label>
+    <String>은하 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticLogistics_ShortDec</Label>
+    <String>군수가 크게 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarMining_Name</Label>
+    <String>성간 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarMining_ShortDec</Label>
+    <String>채굴 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEfficiencyMining_Name</Label>
+    <String>고효율 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEfficiencyMining_ShortDec</Label>
+    <String>개선된 채굴 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResourceExtraction_Name</Label>
+    <String>자원 추출</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResourceExtraction_ShortDec</Label>
+    <String>고급 채굴 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessMining_Name</Label>
+    <String>무손실 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessMining_ShortDec</Label>
+    <String>표적 자원 추출 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarfareTech_Name</Label>
+    <String>전쟁</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarfareTech_ShortDec</Label>
+    <String>무기 기술을 연구할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSystemsTech_Name</Label>
+    <String>무기 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSystemsTech_ShortDec</Label>
+    <String>기본 무기 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech1_Name</Label>
+    <String>조준 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech1_ShortDec</Label>
+    <String>모든 무기 체계의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech2_Name</Label>
+    <String>소형화 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech2_ShortDec</Label>
+    <String>모든 무기 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech3_Name</Label>
+    <String>생산 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech3_ShortDec</Label>
+    <String>모든 무기 체계의 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeapons_Name</Label>
+    <String>빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeapons_ShortDec</Label>
+    <String>개선된 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization1_Name</Label>
+    <String>집속 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization1_ShortDec</Label>
+    <String>빔 무기의 피해가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization2_Name</Label>
+    <String>저비용 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization2_ShortDec</Label>
+    <String>빔 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization3_Name</Label>
+    <String>빔 무기 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization3_ShortDec</Label>
+    <String>빔 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMatterDisruption_Name</Label>
+    <String>물질 붕괴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMatterDisruption_ShortDec</Label>
+    <String>고급 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus1_Name</Label>
+    <String>빔 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus1_ShortDec</Label>
+    <String>빔 무기의 피해가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus2_Name</Label>
+    <String>빔 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus2_ShortDec</Label>
+    <String>빔 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus3_Name</Label>
+    <String>저질량 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus3_ShortDec</Label>
+    <String>빔 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlasmaProjection_Name</Label>
+    <String>플라스마 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlasmaProjection_ShortDec</Label>
+    <String>특수 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponMastery1_Name</Label>
+    <String>빔 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponMastery1_ShortDec</Label>
+    <String>빔 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponMastery2_Name</Label>
+    <String>고밀도 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponMastery2_ShortDec</Label>
+    <String>빔 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyPhasing_Name</Label>
+    <String>에너지 위상</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyPhasing_ShortDec</Label>
+    <String>파괴적인 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDoomRayTech_Name</Label>
+    <String>파멸 광선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDoomRayTech_ShortDec</Label>
+    <String>궁극의 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponAugmentation_Name</Label>
+    <String>빔 무기 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponAugmentation_ShortDec</Label>
+    <String>빔 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyTransfer_Name</Label>
+    <String>고에너지 전달</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyTransfer_ShortDec</Label>
+    <String>개선된 빔 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyMagnification_Name</Label>
+    <String>고에너지 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyMagnification_ShortDec</Label>
+    <String>고급 빔 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileWeapons_Name</Label>
+    <String>미사일 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileWeapons_ShortDec</Label>
+    <String>개선된 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization1_Name</Label>
+    <String>속사 미사일</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization1_ShortDec</Label>
+    <String>미사일 무기의 발사 속도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization2_Name</Label>
+    <String>저비용 미사일</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization2_ShortDec</Label>
+    <String>미사일 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization3_Name</Label>
+    <String>미사일 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization3_ShortDec</Label>
+    <String>미사일 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHarpoonTech_Name</Label>
+    <String>하푼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHarpoonTech_ShortDec</Label>
+    <String>고급 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus1_Name</Label>
+    <String>탄두 가속</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus1_ShortDec</Label>
+    <String>미사일 무기의 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus2_Name</Label>
+    <String>탄두 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus2_ShortDec</Label>
+    <String>미사일 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus3_Name</Label>
+    <String>저질량 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus3_ShortDec</Label>
+    <String>미사일 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPhotonicWarheads_Name</Label>
+    <String>광자 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPhotonicWarheads_ShortDec</Label>
+    <String>특수 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPayloadMastery1_Name</Label>
+    <String>미사일 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPayloadMastery1_ShortDec</Label>
+    <String>미사일 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPayloadMastery2_Name</Label>
+    <String>고밀도 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPayloadMastery2_ShortDec</Label>
+    <String>미사일 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPhotonTorpedos_Name</Label>
+    <String>광자 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPhotonTorpedos_ShortDec</Label>
+    <String>파괴적인 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranNightmareTorpedoTech_Name</Label>
+    <String>악몽 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranNightmareTorpedoTech_ShortDec</Label>
+    <String>궁극의 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileAugmentation_Name</Label>
+    <String>미사일 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileAugmentation_ShortDec</Label>
+    <String>미사일 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedMissileGuidance_Name</Label>
+    <String>고급 미사일 유도</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedMissileGuidance_ShortDec</Label>
+    <String>개선된 미사일 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntelligentWarheads_Name</Label>
+    <String>지능형 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntelligentWarheads_ShortDec</Label>
+    <String>고급 미사일 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticWeapons_Name</Label>
+    <String>키네틱 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticWeapons_ShortDec</Label>
+    <String>개선된 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization1_Name</Label>
+    <String>키네틱 사거리 확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization1_ShortDec</Label>
+    <String>키네틱 무기의 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization2_Name</Label>
+    <String>키네틱 무기 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization2_ShortDec</Label>
+    <String>키네틱 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization3_Name</Label>
+    <String>키네틱 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization3_ShortDec</Label>
+    <String>키네틱 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPulseCannonTech_Name</Label>
+    <String>펄스 캐논</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPulseCannonTech_ShortDec</Label>
+    <String>고급 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus1_Name</Label>
+    <String>무마찰 가속</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus1_ShortDec</Label>
+    <String>키네틱 무기의 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus2_Name</Label>
+    <String>저비용 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus2_ShortDec</Label>
+    <String>키네틱 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus3_Name</Label>
+    <String>저질량 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus3_ShortDec</Label>
+    <String>키네틱 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitonThrower_Name</Label>
+    <String>중력자 투척기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitonThrower_ShortDec</Label>
+    <String>특수 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticMastery1_Name</Label>
+    <String>가속기 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticMastery1_ShortDec</Label>
+    <String>키네틱 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticMastery2_Name</Label>
+    <String>고밀도 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticMastery2_ShortDec</Label>
+    <String>키네틱 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumDrivers_Name</Label>
+    <String>양자 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumDrivers_ShortDec</Label>
+    <String>파괴적인 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSingularityDrivers_Name</Label>
+    <String>특이점 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSingularityDrivers_ShortDec</Label>
+    <String>궁극의 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAugmentation_Name</Label>
+    <String>키네틱 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAugmentation_ShortDec</Label>
+    <String>키네틱 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMassManipulation_Name</Label>
+    <String>질량 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMassManipulation_ShortDec</Label>
+    <String>개선된 키네틱 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInertialMagnification_Name</Label>
+    <String>관성 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInertialMagnification_ShortDec</Label>
+    <String>고급 키네틱 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarizationTech_Name</Label>
+    <String>군사화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarizationTech_ShortDec</Label>
+    <String>군용 조선소와 방어 플랫폼을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization1_Name</Label>
+    <String>강화 훈련</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization1_ShortDec</Label>
+    <String>병사의 전투력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization2_Name</Label>
+    <String>방어 요새</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization2_ShortDec</Label>
+    <String>행성 방어력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization3_Name</Label>
+    <String>저항군</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization3_ShortDec</Label>
+    <String>식민지의 침략자 저항 능력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryInvasion_Name</Label>
+    <String>행성 침공</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryInvasion_ShortDec</Label>
+    <String>수송 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization1_Name</Label>
+    <String>행성 폭격</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization1_ShortDec</Label>
+    <String>침공 중 행성 폭격을 실행할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization2_Name</Label>
+    <String>정보전</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization2_ShortDec</Label>
+    <String>침공 중 정보전 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization3_Name</Label>
+    <String>생물학전</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization3_ShortDec</Label>
+    <String>침공 중 생물학전 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStallerMarines_Name</Label>
+    <String>항성 해병대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStallerMarines_ShortDec</Label>
+    <String>병사의 전투력과 수송 용량이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitationalFocus1_Name</Label>
+    <String>조석 교란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitationalFocus1_ShortDec</Label>
+    <String>침공 중 조석 교란 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitationalFocus2_Name</Label>
+    <String>행성 핵 폭파</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitationalFocus2_ShortDec</Label>
+    <String>침공 중 행성 핵 폭파 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSoldiers_Name</Label>
+    <String>드론 병사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSoldiers_ShortDec</Label>
+    <String>병사의 전투력과 수송 용량이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedInvasionTactics_Name</Label>
+    <String>고급 침공 전술</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedInvasionTactics_ShortDec</Label>
+    <String>병사의 전투력이 향상되고 고급 수송선을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFortification_Name</Label>
+    <String>행성 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFortification_ShortDec</Label>
+    <String>방어 요새를 건설할 수 있고, 행성 방어력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus1_Name</Label>
+    <String>폭격 대피소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus1_ShortDec</Label>
+    <String>모든 식민지가 행성 폭격에 면역이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus2_Name</Label>
+    <String>정보 체계 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus2_ShortDec</Label>
+    <String>모든 식민지가 정보전에 면역이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus3_Name</Label>
+    <String>적응형 백신</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus3_ShortDec</Label>
+    <String>모든 식민지가 생물학전에 면역이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalDefencePlatform_Name</Label>
+    <String>궤도 방어 플랫폼 </String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalDefencePlatform_ShortDec</Label>
+    <String>궤도에 방어 전투기를 배치하고, 행성 방어력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryDefenseDome_Name</Label>
+    <String>행성 방어 돔</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryDefenseDome_ShortDec</Label>
+    <String>행성 방어 돔을 건설할 수 있고, 행성 방어력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefenseSystemTech_Name</Label>
+    <String>방어 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefenseSystemTech_ShortDec</Label>
+    <String>기본 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization1_Name</Label>
+    <String>실드 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization1_ShortDec</Label>
+    <String>실드 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization2_Name</Label>
+    <String>요격 방어 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization2_ShortDec</Label>
+    <String>요격 방어 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization3_Name</Label>
+    <String>장갑 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization3_ShortDec</Label>
+    <String>장갑 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldSystems_Name</Label>
+    <String>실드 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldSystems_ShortDec</Label>
+    <String>개선된 실드 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization1_Name</Label>
+    <String>실드 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization1_ShortDec</Label>
+    <String>실드 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization2_Name</Label>
+    <String>저비용 실드 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization2_ShortDec</Label>
+    <String>실드 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization3_Name</Label>
+    <String>실드 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization3_ShortDec</Label>
+    <String>실드 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierFieldGeneration_Name</Label>
+    <String>방벽장 생성</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierFieldGeneration_ShortDec</Label>
+    <String>고급 실드 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus1_Name</Label>
+    <String>고출력 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus1_ShortDec</Label>
+    <String>실드 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus2_Name</Label>
+    <String>저비용 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus2_ShortDec</Label>
+    <String>실드 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus3_Name</Label>
+    <String>저질량 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus3_ShortDec</Label>
+    <String>실드 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranForceFieldTech_Name</Label>
+    <String>역장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranForceFieldTech_ShortDec</Label>
+    <String>특수 실드 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldMastery1_Name</Label>
+    <String>실드 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldMastery1_ShortDec</Label>
+    <String>실드 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldMastery2_Name</Label>
+    <String>고밀도 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldMastery2_ShortDec</Label>
+    <String>실드 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvulnerabilityTech_Name</Label>
+    <String>무적</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvulnerabilityTech_ShortDec</Label>
+    <String>궁극의 실드 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldSupportSystems_Name</Label>
+    <String>실드 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldSupportSystems_ShortDec</Label>
+    <String>실드 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldAugmentation_Name</Label>
+    <String>실드 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldAugmentation_ShortDec</Label>
+    <String>개선된 실드 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldManipulation_Name</Label>
+    <String>에너지장 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldManipulation_ShortDec</Label>
+    <String>고급 실드 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenses_Name</Label>
+    <String>요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenses_ShortDec</Label>
+    <String>요격 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization1_Name</Label>
+    <String>지능형 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization1_ShortDec</Label>
+    <String>요격 방어 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization2_Name</Label>
+    <String>저비용 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization2_ShortDec</Label>
+    <String>요격 방어 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization3_Name</Label>
+    <String>요격 방어 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization3_ShortDec</Label>
+    <String>요격 방어 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasures_Name</Label>
+    <String>대응 장비</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasures_ShortDec</Label>
+    <String>고급 요격 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus1_Name</Label>
+    <String>적응형 대응 장비</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus1_ShortDec</Label>
+    <String>요격 방어 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus2_Name</Label>
+    <String>대응 장비 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus2_ShortDec</Label>
+    <String>요격 방어 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus3_Name</Label>
+    <String>저질량 대응 장비</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus3_ShortDec</Label>
+    <String>요격 방어 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSentrySystems_Name</Label>
+    <String>드론 감시 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSentrySystems_ShortDec</Label>
+    <String>특수 요격 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSystemMastery1_Name</Label>
+    <String>요격 방어 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSystemMastery1_ShortDec</Label>
+    <String>요격 방어 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSystemMastery2_Name</Label>
+    <String>고밀도 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSystemMastery2_ShortDec</Label>
+    <String>요격 방어 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArreonMissileDefenseTech_Name</Label>
+    <String>에레온 미사일 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArreonMissileDefenseTech_ShortDec</Label>
+    <String>궁극의 요격 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseSupportSystem_Name</Label>
+    <String>요격 방어 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseSupportSystem_ShortDec</Label>
+    <String>요격 방어 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseAugmentation_Name</Label>
+    <String>요격 방어 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseAugmentation_ShortDec</Label>
+    <String>개선된 요격 방어 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseManipulation_Name</Label>
+    <String>요격 방어 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseManipulation_ShortDec</Label>
+    <String>고급 요격 방어 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorSystems_Name</Label>
+    <String>장갑 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorSystems_ShortDec</Label>
+    <String>개선된 장갑 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization1_Name</Label>
+    <String>강화 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization1_ShortDec</Label>
+    <String>장갑 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization2_Name</Label>
+    <String>저비용 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization2_ShortDec</Label>
+    <String>장갑 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization3_Name</Label>
+    <String>장갑 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization3_ShortDec</Label>
+    <String>장갑 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDurantiumCompositeTech_Name</Label>
+    <String>듀란티움 복합재</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDurantiumCompositeTech_ShortDec</Label>
+    <String>고급 장갑 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus1_Name</Label>
+    <String>장갑 적층</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus1_ShortDec</Label>
+    <String>장갑 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus2_Name</Label>
+    <String>장갑 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus2_ShortDec</Label>
+    <String>장갑 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus3_Name</Label>
+    <String>장갑 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus3_ShortDec</Label>
+    <String>장갑 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKanviumLaminateTech_Name</Label>
+    <String>칸비움 적층재</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKanviumLaminateTech_ShortDec</Label>
+    <String>특수 장갑 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorMastery1_Name</Label>
+    <String>장갑의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorMastery1_ShortDec</Label>
+    <String>장갑 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorMastery2_Name</Label>
+    <String>고밀도 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorMastery2_ShortDec</Label>
+    <String>장갑 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroPointArmorTech_Name</Label>
+    <String>영점 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroPointArmorTech_ShortDec</Label>
+    <String>궁극의 장갑 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorSupportSystems_Name</Label>
+    <String>장갑 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorSupportSystems_ShortDec</Label>
+    <String>장갑 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorEnhancement_Name</Label>
+    <String>장갑 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorEnhancement_ShortDec</Label>
+    <String>개선된 장갑 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntegrityFieldProjection_Name</Label>
+    <String>구조 보전 필드 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntegrityFieldProjection_ShortDec</Label>
+    <String>고급 장갑 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommunicationsTech_Name</Label>
+    <String>통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommunicationsTech_ShortDec</Label>
+    <String>통신 기술을 연구할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTranslatorTech_Name</Label>
+    <String>만능 번역기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTranslatorTech_ShortDec</Label>
+    <String>외계 종족과 소통할 수 있습니다. 외교가 강화됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization1_Name</Label>
+    <String>외교적 추론</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization1_ShortDec</Label>
+    <String>외교가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization2_Name</Label>
+    <String>영향력 있는 목소리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization2_ShortDec</Label>
+    <String>영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization3_Name</Label>
+    <String>열정적인 소통가</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization3_ShortDec</Label>
+    <String>다른 종족과 거래할 때 더 좋은 조건을 얻습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarGovernance_Name</Label>
+    <String>성간 통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarGovernance_ShortDec</Label>
+    <String>항성 제국 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization1_Name</Label>
+    <String>연방주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization1_ShortDec</Label>
+    <String>연방주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization2_Name</Label>
+    <String>포퓰리스트당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization2_ShortDec</Label>
+    <String>포퓰리스트당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization3_Name</Label>
+    <String>보편주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization3_ShortDec</Label>
+    <String>보편주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticGovernance_Name</Label>
+    <String>은하 통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticGovernance_ShortDec</Label>
+    <String>은하 공화국 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus1_Name</Label>
+    <String>산업주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus1_ShortDec</Label>
+    <String>산업주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus2_Name</Label>
+    <String>중상주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus2_ShortDec</Label>
+    <String>중상주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus3_Name</Label>
+    <String>기술주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus3_ShortDec</Label>
+    <String>기술주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarDemocracyTech_Name</Label>
+    <String>성간 민주정</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarDemocracyTech_ShortDec</Label>
+    <String>성간 민주정 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalMastery1_Name</Label>
+    <String>전쟁 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalMastery1_ShortDec</Label>
+    <String>전쟁당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalMastery2_Name</Label>
+    <String>평화주의당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalMastery2_ShortDec</Label>
+    <String>평화주의당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStarFederationTech_Name</Label>
+    <String>항성 연방</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStarFederationTech_ShortDec</Label>
+    <String>항성 연방 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomacyTech_Name</Label>
+    <String>외교</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomacyTech_ShortDec</Label>
+    <String>대사관을 건설하고 기본 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization1_Name</Label>
+    <String>경제 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization1_ShortDec</Label>
+    <String>경제 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization2_Name</Label>
+    <String>문화 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization2_ShortDec</Label>
+    <String>문화 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization3_Name</Label>
+    <String>연구 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization3_ShortDec</Label>
+    <String>연구 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarAlliances_Name</Label>
+    <String>성간 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarAlliances_ShortDec</Label>
+    <String>개선된 외교 건물을 건설할 수 있습니다. 외교가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus1_Name</Label>
+    <String>군사 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus1_ShortDec</Label>
+    <String>군사 동맹을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus2_Name</Label>
+    <String>기술 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus2_ShortDec</Label>
+    <String>기술 동맹을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus3_Name</Label>
+    <String>문화 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus3_ShortDec</Label>
+    <String>문화 동맹을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEminenceTech_Name</Label>
+    <String>탁월</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEminenceTech_ShortDec</Label>
+    <String>고급 외교 건물을 건설할 수 있습니다. 외교가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMajestyTech_Name</Label>
+    <String>위엄</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMajestyTech_ShortDec</Label>
+    <String>동화 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranUnitedPlanetsLobbyist_Name</Label>
+    <String>행성 연합 로비스트</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranUnitedPlanetsLobbyist_ShortDec</Label>
+    <String>추가 결의안을 발의할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranUnitedPlanetsClout_Name</Label>
+    <String>행성 연합 영향력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranUnitedPlanetsClout_ShortDec</Label>
+    <String>더 강력한 결의안을 발의할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalInfluence_Name</Label>
+    <String>문화적 영향력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalInfluence_ShortDec</Label>
+    <String>기본 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization1_Name</Label>
+    <String>열정적인 대변</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization1_ShortDec</Label>
+    <String>영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization2_Name</Label>
+    <String>효율적인 대변</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization2_ShortDec</Label>
+    <String>문화 건물 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization3_Name</Label>
+    <String>자급자족형 대변</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization3_ShortDec</Label>
+    <String>문화 건물의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOutreach_Name</Label>
+    <String>문화 확산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOutreach_ShortDec</Label>
+    <String>개선된 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus1_Name</Label>
+    <String>연구 중심 문화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus1_ShortDec</Label>
+    <String>연구 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus2_Name</Label>
+    <String>지지율 중심 문화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus2_ShortDec</Label>
+    <String>지지율이 높은 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus3_Name</Label>
+    <String>재화 중심 문화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus3_ShortDec</Label>
+    <String>부유한 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarEmigration_Name</Label>
+    <String>항성 이주</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarEmigration_ShortDec</Label>
+    <String>고급 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalAssimilation_Name</Label>
+    <String>문화 동화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalAssimilation_ShortDec</Label>
+    <String>특수 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalDomination_Name</Label>
+    <String>문화 지배</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalDomination_ShortDec</Label>
+    <String>궁극의 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalAffinity_Name</Label>
+    <String>문화적 친화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalAffinity_ShortDec</Label>
+    <String>문명이 승천을 준비합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoCommerce_Name</Label>
+    <String>외계 상업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoCommerce_ShortDec</Label>
+    <String>기본 경제 건물과 화물선을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization1_Name</Label>
+    <String>부유한 인구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization1_ShortDec</Label>
+    <String>재화가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization2_Name</Label>
+    <String>지지하는 인구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization2_ShortDec</Label>
+    <String>지지율을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization3_Name</Label>
+    <String>지정 교역 상대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization3_ShortDec</Label>
+    <String>무역로가 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoEconomics_Name</Label>
+    <String>외계 경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoEconomics_ShortDec</Label>
+    <String>개선된 경제 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarBanking_Name</Label>
+    <String>성간 은행업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarBanking_ShortDec</Label>
+    <String>고급 경제 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus1_Name</Label>
+    <String>무역 경제</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus1_ShortDec</Label>
+    <String>무역로 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus2_Name</Label>
+    <String>정교한 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus2_ShortDec</Label>
+    <String>외교 무역 수입이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus3_Name</Label>
+    <String>관광청</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus3_ShortDec</Label>
+    <String>관광 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFinancialSectorsTech_Name</Label>
+    <String>금융 부문</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFinancialSectorsTech_ShortDec</Label>
+    <String>특수 경제 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticStockMarket_Name</Label>
+    <String>은하 증권 거래소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticStockMarket_ShortDec</Label>
+    <String>궁극의 경제 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTrade_Name</Label>
+    <String>성간 무역</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTrade_ShortDec</Label>
+    <String>기본 무역 건물을 건설할 수 있습니다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeOptimization1_Name</Label>
+    <String>무역로 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeOptimization1_ShortDec</Label>
+    <String>무역로의 전체 가치가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeOptimization2_Name</Label>
+    <String>무역 확대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeOptimization2_ShortDec</Label>
+    <String>무역로를 하나 더 개설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticTrade_Name</Label>
+    <String>은하 무역</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticTrade_ShortDec</Label>
+    <String>개선된 무역 건물을 건설할 수 있습니다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeFocus1_Name</Label>
+    <String>관세 정거장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeFocus1_ShortDec</Label>
+    <String>이제 모든 스타베이스가 영향 범위 안 식민지의 무역 수입을 크게 높여 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeFocus2_Name</Label>
+    <String>무역로 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeFocus2_ShortDec</Label>
+    <String>무역로를 하나 더 개설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticFacilitation_Name</Label>
+    <String>은하 무역 촉진</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticFacilitation_ShortDec</Label>
+    <String>고급 무역 건물을 건설할 수 있습니다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeMasters_Name</Label>
+    <String>무역의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeMasters_ShortDec</Label>
+    <String>특수 무역 건물을 건설할 수 있습니다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoEntertainment_Name</Label>
+    <String>외계 오락</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoEntertainment_ShortDec</Label>
+    <String>기본 오락 건물을 건설할 수 있습니다. 지지율이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTourism_Name</Label>
+    <String>성간 관광</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTourism_ShortDec</Label>
+    <String>개선된 오락 건물을 건설할 수 있습니다. 관광 수입을 거두기 시작합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPopulationDiversion_Name</Label>
+    <String>인구 오락화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPopulationDiversion_ShortDec</Label>
+    <String>고급 오락 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus1_Name</Label>
+    <String>쉽게 만족함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus1_ShortDec</Label>
+    <String>식민지의 사기가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus2_Name</Label>
+    <String>쉽게 한눈팖</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus2_ShortDec</Label>
+    <String>오락 시설의 건설 비용이 크게 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus3_Name</Label>
+    <String>기꺼이 만족함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus3_ShortDec</Label>
+    <String>오락 시설의 유지비가 크게 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSuperiorRecreation_Name</Label>
+    <String>최상급 여가</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSuperiorRecreation_ShortDec</Label>
+    <String>특수 오락 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranContentmentTech_Name</Label>
+    <String>만족</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranContentmentTech_ShortDec</Label>
+    <String>궁극의 오락 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticCruseLines_Name</Label>
+    <String>은하 크루즈 노선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticCruseLines_ShortDec</Label>
+    <String>관광 시설을 건설할 수 있습니다. 관광 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWondersoftheGalaxy_Name</Label>
+    <String>은하의 경이</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWondersoftheGalaxy_ShortDec</Label>
+    <String>고급 관광 시설을 건설할 수 있습니다. 관광 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPilgrimageTech_Name</Label>
+    <String>순례</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPilgrimageTech_ShortDec</Label>
+    <String>특수 관광 시설을 건설할 수 있습니다. 관광 수입이 증가합니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

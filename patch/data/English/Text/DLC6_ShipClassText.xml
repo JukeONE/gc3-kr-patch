@@ -1,0 +1,1190 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ShipClassText.xml -->
+ 
+<!-- Ship Name -->
+ 
+  <StringTable>
+    <Label>XendarScout_Class_Name</Label>
+    <String>정찰선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarScout_Dec</Label>
+    <String>무장은 없지만 빠르고 센서 범위가 뛰어납니다. 싸우면 무조건 지니, 싸움에 끌어들이지 마십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarScout_Class_Name</Label>
+    <String>시제 정찰선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarScout_Dec</Label>
+    <String>프로메시온으로 강화한 하이퍼드라이브 덕분에, 이 정찰선은 지금까지 우리가 만든 그 무엇보다도 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarSniper_Class_Name</Label>
+    <String>저격선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarSniper_Dec</Label>
+    <String>단거리용이며 빔 전투에 맞게 무장했습니다. 고약한 꼬마 칼잡이입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarSniper_Class_Name</Label>
+    <String>시제 암살선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarSniper_Dec</Label>
+    <String>이 치명적인 단거리 함선은 엘레리움 동력 시제 무기를 써서 훨씬 큰 함선 못지않은 화력을 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarSniper_Class_Name</Label>
+    <String>저격선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarSniper_Dec</Label>
+    <String>단거리용이며 빔 전투에 맞게 무장했습니다. 고약한 꼬마 칼잡이입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBomber_Class_Name</Label>
+    <String>폭격선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBomber_Dec</Label>
+    <String>단거리용이며 미사일 전투에 맞게 무장했습니다. 성깔 있는 꼬마 어뢰정입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarBomber_Class_Name</Label>
+    <String>시제 폭격선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarBomber_Dec</Label>
+    <String>단거리용이지만 강력한 시제 반물질 미사일을 갖췄습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarBomber_Class_Name</Label>
+    <String>폭격선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarBomber_Dec</Label>
+    <String>단거리용이며 미사일 전투에 맞게 무장했습니다. 성깔 있는 꼬마 어뢰정입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGuardian_Class_Name</Label>
+    <String>가디언</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGuardian_Dec</Label>
+    <String>단거리용이며 키네틱 전투에 최적화되었습니다. 심술궂은 꼬마 돌팔매꾼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarGuardian_Class_Name</Label>
+    <String>시제 가디언</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarGuardian_Dec</Label>
+    <String>단거리용이지만 시제 듀란티움 드라이버를 갖췄습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarGuardian_Class_Name</Label>
+    <String>가디언</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarGuardian_Dec</Label>
+    <String>단거리용이며 키네틱 전투에 최적화되었습니다. 심술궂은 꼬마 돌팔매꾼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarKnight_Class_Name</Label>
+    <String>나이트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarKnight_Dec</Label>
+    <String>단거리용이지만 다재다능합니다. 툴륨 선체 보강 덕분에 공격을 잘 버팁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarKnight_Class_Name</Label>
+    <String>나이트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarKnight_Dec</Label>
+    <String>단거리용이지만 다재다능합니다. 툴륨 선체 보강 덕분에 공격을 잘 버팁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAssaultFighter_Class_Name</Label>
+    <String>강습 전투기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAssaultFighter_Dec</Label>
+    <String>빠르고 치명적입니다. 적에게 빠르게 접근해 가치 높은 목표를 제거하도록 설계되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDroneInterceptor_Class_Name</Label>
+    <String>드론 요격기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDroneInterceptor_Dec</Label>
+    <String>원격 조종되며 근접 전투용으로 설계되었습니다. 적 지원함을 찾아내 파괴합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGuardianFighter_Class_Name</Label>
+    <String>수호 드론</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGuardianFighter_Dec</Label>
+    <String>작지만 튼튼한 이 드론들은 끝까지 지원함을 지킵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarSurvey_Class_Name</Label>
+    <String>시제 탐사선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarSurvey_Dec</Label>
+    <String>시제 탐사 모듈 덕분에 이상 현상을 탐사할 수 있는 작고 가벼운 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarExplorer_Class_Name</Label>
+    <String>탐험선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarExplorer_Dec</Label>
+    <String>무장은 없지만 빠르고, 탐험 말고는 별로 하는 게 없습니다. 싸우는 게 아니라 달리는 배입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCutter_Class_Name</Label>
+    <String>배틀 액스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCutter_Dec</Label>
+    <String>빔 무기와 실드를 갖춘 중거리 함선입니다. 그 이름값을 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCutter_Class_Name</Label>
+    <String>액스-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCutter_Dec</Label>
+    <String>빔 무기와 실드를 갖춘 중거리 함선입니다. 그 이름값을 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCutterL_Class_Name</Label>
+    <String>배틀 액스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCutterL_Dec</Label>
+    <String>빔 고속 재충전기를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarCutter_Class_Name</Label>
+    <String>배틀 액스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarCutter_Dec</Label>
+    <String>빔 무기와 실드를 갖춘 중거리 함선입니다. 그 이름값을 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDefender_Class_Name</Label>
+    <String>방어선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDefender_Dec</Label>
+    <String>요격 방어를 갖춘 중거리 미사일정입니다. 한 방이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDefender_Class_Name</Label>
+    <String>방어선-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDefender_Dec</Label>
+    <String>요격 방어를 갖춘 중거리 미사일정입니다. 한 방이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarDefender_Class_Name</Label>
+    <String>방어선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarDefender_Dec</Label>
+    <String>요격 방어를 갖춘 중거리 미사일정입니다. 한 방이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDefenderL_Class_Name</Label>
+    <String>방어선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDefenderL_Dec</Label>
+    <String>미사일 무기 보조 장치를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIXendarDefenderL_Class_Name</Label>
+    <String>방어선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIXendarDefenderL_Dec</Label>
+    <String>미사일 무기 보조 장치를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGunboat_Class_Name</Label>
+    <String>포함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGunboat_Dec</Label>
+    <String>키네틱 무기와 장갑으로 무장한 중거리 사수입니다. 아주, 아주 사나운 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarGunboat_Class_Name</Label>
+    <String>시제 포함-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarGunboat_Dec</Label>
+    <String>키네틱 무기와 장갑으로 무장한 중거리 사수입니다. 아주, 아주 사나운 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGunboatL_Class_Name</Label>
+    <String>포함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGunboatL_Dec</Label>
+    <String>고속 재장전 장치를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarGunboat_Class_Name</Label>
+    <String>포함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarGunboat_Dec</Label>
+    <String>키네틱 무기와 장갑으로 무장한 중거리 사수입니다. 아주, 아주 사나운 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFury_Class_Name</Label>
+    <String>퓨리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFury_Dec</Label>
+    <String>모든 형태의 전투가 가능하지만 어느 하나에 뛰어나지는 않은 중거리 함선입니다. 그래도 꽤 튼튼합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarFury_Class_Name</Label>
+    <String>퓨리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarFury_Dec</Label>
+    <String>모든 형태의 전투가 가능하지만 어느 하나에 뛰어나지는 않은 중거리 함선입니다. 그래도 꽤 튼튼합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarSurvey_Class_Name</Label>
+    <String>탐사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarSurvey_Dec</Label>
+    <String>별을 지도로 만들고 무언가로부터 도망치는 데 알맞은 장거리 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeavyXendarSurvey_Class_Name</Label>
+    <String>중무장 탐사선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeavyXendarSurvey_Dec</Label>
+    <String>탐험이 위험해질 때를 위해 무장과 장갑을 강화한 탐사선입니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvette_Class_Name</Label>
+    <String>코르벳</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvette_Dec</Label>
+    <String>중형 빔 전투함입니다. 많은 것을 아주 빨리 태워야 한다면 이 함선이 제격입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCorvette_Class_Name</Label>
+    <String>코르벳-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCorvette_Dec</Label>
+    <String>중형 빔 전투함입니다. 많은 것을 아주 빨리 태워야 한다면 이 함선이 제격입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvetteL_Class_Name</Label>
+    <String>코르벳</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvetteL_Dec</Label>
+    <String>빔 고속 재충전기를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvetteP_Class_Name</Label>
+    <String>코르벳</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvetteP_Dec</Label>
+    <String>에너지 가속기를 갖춰 함선의 모든 빔 무기 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarCorvette_Class_Name</Label>
+    <String>코르벳</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarCorvette_Dec</Label>
+    <String>중형 빔 전투함입니다. 많은 것을 아주 빨리 태워야 한다면 이 함선이 제격입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRanger_Class_Name</Label>
+    <String>레인저</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRanger_Dec</Label>
+    <String>중형 미사일 전투함입니다. 엄청난 양의 미사일을 순식간에 우주에 뿌릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarRanger_Class_Name</Label>
+    <String>레인저-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarRanger_Dec</Label>
+    <String>중형 미사일 전투함입니다. 엄청난 양의 미사일을 순식간에 우주에 뿌릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRangerL_Class_Name</Label>
+    <String>레인저</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRangerL_Dec</Label>
+    <String>미사일 무기 보조 장치를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRangerP_Class_Name</Label>
+    <String>레인저</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRangerP_Dec</Label>
+    <String>슬링샷 부스터를 갖춰 함선의 미사일 무기 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarRanger_Class_Name</Label>
+    <String>레인저</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarRanger_Dec</Label>
+    <String>중형 미사일 전투함입니다. 엄청난 양의 미사일을 순식간에 우주에 뿌릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigate_Class_Name</Label>
+    <String>프리깃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigate_Dec</Label>
+    <String>중형 키네틱 전투함입니다. 포가 클수록 탄도 큽니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarFrigate_Class_Name</Label>
+    <String>프리깃-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarFrigate_Dec</Label>
+    <String>중형 키네틱 전투함입니다. 포가 클수록 탄도 큽니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigateL_Class_Name</Label>
+    <String>프리깃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigateL_Dec</Label>
+    <String>고속 재장전 장치를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigateP_Class_Name</Label>
+    <String>프리깃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigateP_Dec</Label>
+    <String>키네틱 가속기를 갖춰 함선의 모든 키네틱 무기 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarFrigate_Class_Name</Label>
+    <String>프리깃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarFrigate_Dec</Label>
+    <String>중형 키네틱 전투함입니다. 포가 클수록 탄도 큽니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarPaladin_Class_Name</Label>
+    <String>배틀 해머</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarPaladin_Dec</Label>
+    <String>균형 잡힌 능력을 지닌 중형 전투함입니다. 어느 함대에서든 중추가 될 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarPaladin_Class_Name</Label>
+    <String>배틀 해머</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarPaladin_Dec</Label>
+    <String>균형 잡힌 능력을 지닌 중형 전투함입니다. 어느 함대에서든 중추가 될 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiser_Class_Name</Label>
+    <String>순양함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiser_Dec</Label>
+    <String>우주를 치명적이고 반짝이는 색으로 가득 채울 수 있는 대형 빔 전투 플랫폼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCruiser_Class_Name</Label>
+    <String>순양함-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCruiser_Dec</Label>
+    <String>우주를 치명적이고 반짝이는 색으로 가득 채울 수 있는 대형 빔 전투 플랫폼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserL_Class_Name</Label>
+    <String>순양함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserL_Dec</Label>
+    <String>빔 고속 재충전기를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserP_Class_Name</Label>
+    <String>순양함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserP_Dec</Label>
+    <String>에너지 가속기를 갖춰 함선의 모든 빔 무기 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserD_Class_Name</Label>
+    <String>순양함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserD_Dec</Label>
+    <String>에너지 교란 부품을 갖춰 실드 방어를 더 효율적으로 뚫을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyer_Class_Name</Label>
+    <String>구축함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyer_Dec</Label>
+    <String>치명적인 미사일 구름을 쏟아 낼 수 있는 대형 미사일 전투 플랫폼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDestroyer_Class_Name</Label>
+    <String>구축함-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDestroyer_Dec</Label>
+    <String>치명적인 미사일 구름을 쏟아 낼 수 있는 대형 미사일 전투 플랫폼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerL_Class_Name</Label>
+    <String>구축함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerL_Dec</Label>
+    <String>미사일 무기 보조 장치를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerP_Class_Name</Label>
+    <String>구축함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerP_Dec</Label>
+    <String>슬링샷 부스터를 갖춰 함선의 미사일 무기 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerD_Class_Name</Label>
+    <String>구축함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerD_Dec</Label>
+    <String>집속 탄두를 갖춰 미사일 무기가 요격 방어 체계를 100% 효율로 무력화합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleship_Class_Name</Label>
+    <String>전함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleship_Dec</Label>
+    <String>마음에 들지 않는 것에 막대한 운동 에너지를 쏟아부을 수 있는 대형 키네틱 전투 플랫폼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarBattleship_Class_Name</Label>
+    <String>전함-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarBattleship_Dec</Label>
+    <String>마음에 들지 않는 것에 막대한 운동 에너지를 쏟아부을 수 있는 대형 키네틱 전투 플랫폼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipL_Class_Name</Label>
+    <String>전함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipL_Dec</Label>
+    <String>고속 재장전 장치를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipP_Class_Name</Label>
+    <String>전함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipP_Dec</Label>
+    <String>키네틱 가속기를 갖춰 함선의 모든 키네틱 무기 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipD_Class_Name</Label>
+    <String>전함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipD_Dec</Label>
+    <String>철갑탄을 갖춰 장갑 등급을 100% 효율로 깎아 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarOverlord_Class_Name</Label>
+    <String>오버로드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarOverlord_Dec</Label>
+    <String>다재다능한 대형 전투함입니다. 결정은 못 하겠지만 크고 멋진 몽둥이는 갖고 싶은 분께.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCarrier_Class_Name</Label>
+    <String>항공모함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCarrier_Dec</Label>
+    <String>가치 높은 적 목표를 노리는 빠르고 치명적인 강습 전투기를 싣고 다닙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatar_Class_Name</Label>
+    <String>아바타</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatar_Dec</Label>
+    <String>빔 전투용으로 설계된 거대한 함선입니다. 남들과 사이좋게 지내지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarAvatar_Class_Name</Label>
+    <String>아바타-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarAvatar_Dec</Label>
+    <String>빔 전투용으로 설계된 거대한 함선입니다. 남들과 사이좋게 지내지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarL_Class_Name</Label>
+    <String>아바타</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarL_Dec</Label>
+    <String>빔 고속 재충전기를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarP_Class_Name</Label>
+    <String>아바타</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarP_Dec</Label>
+    <String>에너지 가속기를 갖춰 함선의 모든 빔 무기 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarD_Class_Name</Label>
+    <String>아바타</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarD_Dec</Label>
+    <String>에너지 교란 부품을 갖춰 실드 방어를 더 효율적으로 뚫을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortress_Class_Name</Label>
+    <String>요새함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortress_Dec</Label>
+    <String>미사일 전투용으로 설계된 거대한 함선입니다. 미사일이 정말, 정말 많습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarFortress_Class_Name</Label>
+    <String>요새함-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarFortress_Dec</Label>
+    <String>미사일 전투용으로 설계된 거대한 함선입니다. 미사일이 정말, 정말 많습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressL_Class_Name</Label>
+    <String>요새함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressL_Dec</Label>
+    <String>미사일 무기 보조 장치를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressP_Class_Name</Label>
+    <String>요새함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressP_Dec</Label>
+    <String>슬링샷 부스터를 갖춰 함선의 미사일 무기 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressD_Class_Name</Label>
+    <String>요새함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressD_Dec</Label>
+    <String>집속 탄두를 갖춰 미사일 무기가 요격 방어 체계를 100% 효율로 무력화합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnought_Class_Name</Label>
+    <String>드레드노트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnought_Dec</Label>
+    <String>키네틱 전쟁용으로 설계된 초거대 함선입니다. 나타나는 곳마다 집값이 떨어질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDreadnought_Class_Name</Label>
+    <String>시제형 </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDreadnought_Dec</Label>
+    <String>키네틱 전쟁용으로 설계된 초거대 함선입니다. 나타나는 곳마다 집값이 떨어질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtL_Class_Name</Label>
+    <String>드레드노트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtL_Dec</Label>
+    <String>고속 재장전 장치를 갖춰 발사 속도가 더 빠릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtP_Class_Name</Label>
+    <String>드레드노트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtP_Dec</Label>
+    <String>키네틱 가속기를 갖춰 함선의 모든 키네틱 무기 사거리가 크게 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtD_Class_Name</Label>
+    <String>드레드노트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtD_Dec</Label>
+    <String>철갑탄을 갖춰 장갑 등급을 100% 효율로 깎아 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTitan_Class_Name</Label>
+    <String>타이탄</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTitan_Dec</Label>
+    <String>모든 형태의 전쟁을 위해 설계된 초거대 함선입니다. 당신을 아주, 아주 다양한 방법으로 죽일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAssaultCarrier_Class_Name</Label>
+    <String>강습 항공모함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAssaultCarrier_Dec</Label>
+    <String>가치 높은 적 목표를 노리는 빠르고 치명적인 강습 전투기를 싣고 다닙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarColony_Class_Name</Label>
+    <String>식민선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarColony_Dec</Label>
+    <String>먼 행성을 식민지로 삼을 수 있도록 장비한 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarConstructor_Class_Name</Label>
+    <String>건설선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarConstructor_Dec</Label>
+    <String>스타베이스를 건설할 수 있는 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBasicConstructor_Class_Name</Label>
+    <String>기본 건설선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBasicConstructor_Dec</Label>
+    <String>스타베이스를 건설할 수 있는 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarEarthUnitTransport_Class_Name</Label>
+    <String>병력 수송선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarEarthUnitTransport_Dec</Label>
+    <String>중요한 시민을 행성 사이로 실어 나르는 비무장 수송선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTransport_Class_Name</Label>
+    <String>수송</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTransport_Dec</Label>
+    <String>병력과 차량을 가득 싣고 적대적인 행성을 침공하도록 만든 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFreighter_Class_Name</Label>
+    <String>화물선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFreighter_Dec</Label>
+    <String>먼 행성과 교역로를 개설하는 데 쓰이는 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDroneCarrier_Class_Name</Label>
+    <String>드론 항공모함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDroneCarrier_Dec</Label>
+    <String>적 지원 함정을 찾아내 파괴하는 빠르고 치명적인 드론 요격기를 싣고 다닙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBeamSupport_Class_Name</Label>
+    <String>빔 지원함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBeamSupport_Dec</Label>
+    <String>함대 전체의 빔 무기와 장갑을 강화해 어떤 역경도 이겨 내도록 돕습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarMissileSupport_Class_Name</Label>
+    <String>미사일 지원함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarMissileSupport_Dec</Label>
+    <String>함대 전체의 미사일 무기와 장갑을 강화해 어떤 역경도 이겨 내도록 돕습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarKineticSupport_Class_Name</Label>
+    <String>키네틱 지원함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarKineticSupport_Dec</Label>
+    <String>함대 전체의 키네틱 무기와 장갑을 강화해 어떤 역경도 이겨 내도록 돕습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTacticalSupport_Class_Name</Label>
+    <String>전술 지원함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTacticalSupport_Dec</Label>
+    <String>조준부터 수리까지 모든 것을 도와줍니다. 큰 함대라면 언제나 갖춰 둘 가치가 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingScout_Class_Name</Label>
+    <String>정찰선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingScout_Dec</Label>
+    <String>무장은 없지만 빠르고 센서 범위가 뛰어납니다. 싸우면 무조건 지니, 싸움에 끌어들이지 마십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingSurvey_Class_Name</Label>
+    <String>탐사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingSurvey_Dec</Label>
+    <String>별을 지도로 만들고 무언가로부터 도망치는 데 알맞은 장거리 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingColony_Class_Name</Label>
+    <String>식민선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingColony_Dec</Label>
+    <String>먼 행성을 식민지로 삼을 수 있도록 장비한 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarScout_Class_Name</Label>
+    <String>정찰선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarScout_Dec</Label>
+    <String>무장은 없지만 빠르고 센서 범위가 뛰어납니다. 싸우면 무조건 지니, 싸움에 끌어들이지 마십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarCutter_Class_Name</Label>
+    <String>배틀 액스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarCutter_Dec</Label>
+    <String>빔 무기와 실드를 갖춘 중거리 함선입니다. 그 이름값을 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarDefender_Class_Name</Label>
+    <String>방어선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarDefender_Dec</Label>
+    <String>요격 방어를 갖춘 중거리 미사일정입니다. 한 방이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarGunboat_Class_Name</Label>
+    <String>포함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarGunboat_Dec</Label>
+    <String>키네틱 무기와 장갑으로 무장한 중거리 사수입니다. 아주, 아주 사나운 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarSurvey_Class_Name</Label>
+    <String>탐사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarSurvey_Dec</Label>
+    <String>별을 지도로 만들고 무언가로부터 도망치는 데 알맞은 장거리 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarFrigate_Class_Name</Label>
+    <String>프리깃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarFrigate_Dec</Label>
+    <String>중형 키네틱 전투함입니다. 포가 클수록 탄도 큽니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarOverlord_Class_Name</Label>
+    <String>오버로드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarOverlord_Dec</Label>
+    <String>다재다능한 대형 전투함입니다. 결정은 못 하겠지만 크고 멋진 몽둥이는 갖고 싶은 분께.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarColony_Class_Name</Label>
+    <String>식민선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarColony_Dec</Label>
+    <String>먼 행성을 식민지로 삼을 수 있도록 장비한 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarConstructor_Class_Name</Label>
+    <String>건설선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarConstructor_Dec</Label>
+    <String>스타베이스를 건설할 수 있는 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarFreighter_Class_Name</Label>
+    <String>화물선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarFreighter_Dec</Label>
+    <String>먼 행성과 교역로를 개설하는 데 쓰이는 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarTransport_Class_Name</Label>
+    <String>수송</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarTransport_Dec</Label>
+    <String>병력과 차량을 가득 싣고 적대적인 행성을 침공하도록 만든 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarGuardian_Class_Name</Label>
+    <String>가디언</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarGuardian_Dec</Label>
+    <String>단거리용이며 키네틱 전투에 최적화되었습니다. 심술궂은 꼬마 돌팔매꾼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarGuardian_Class_Name</Label>
+    <String>가디언</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarGuardian_Dec</Label>
+    <String>단거리용이며 키네틱 전투에 최적화되었습니다. 심술궂은 꼬마 돌팔매꾼입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarGunboat_Class_Name</Label>
+    <String>포함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarGunboat_Dec</Label>
+    <String>키네틱 무기와 장갑으로 무장한 중거리 사수입니다. 아주, 아주 사나운 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarGunboat_Class_Name</Label>
+    <String>포함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarGunboat_Dec</Label>
+    <String>키네틱 무기와 장갑으로 무장한 중거리 사수입니다. 아주, 아주 사나운 함선입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarFrigate_Class_Name</Label>
+    <String>프리깃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarFrigate_Dec</Label>
+    <String>중형 키네틱 전투함입니다. 포가 클수록 탄도 큽니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarFrigate_Class_Name</Label>
+    <String>프리깃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarFrigate_Dec</Label>
+    <String>중형 키네틱 전투함입니다. 포가 클수록 탄도 큽니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignTransport_Class_Name</Label>
+    <String>화물선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignTransport_Dec</Label>
+    <String>병력과 차량을 가득 싣고 적대적인 행성을 침공하도록 만든 크지만 연약한 함선입니다.</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/FlavorText.xsd">
+
+  <FlavorTextDef>
+		<InternalName>ELECTION_WARNING_LOSE</InternalName>
+		<FlavorTextOption>
+			<Text>5주 뒤에 선거가 예정되어 있습니다. 여론 조사에 따르면 우리가 [COLOR=UIDefaultHighlight]압도적인 차이로 질[/COLOR] 가능성이 높습니다.
+
+			선거가 있으니 지지율을 면밀히 살펴야 합니다. 유권자들은 단기적인 조치에 쉽게 흔들리지 않고 오랜 기간에 걸친 사기를 고려합니다. 세율을 낮추거나 지지율 시설을 짓는 등 지지율을 높이는 모든 일이 선거 승리에 도움이 됩니다. 아니면 선거가 없는 정부 형태를 고려할 수도 있습니다. 선거에서 지면 우리 권한을 제한하는 [COLOR=UIDefaultHighlight]연립 정부[/COLOR]로 전락하게 되며, 선전포고할 수 없게 되는 것도 포함됩니다.</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_LOW</InternalName>
+		<FlavorTextOption>
+			<Text>5주 뒤에 선거가 예정되어 있습니다. 여론 조사에 따르면 우리가 [COLOR=UIDefaultHighlight]근소한 차이로 질[/COLOR] 가능성이 높습니다. 사기를 높이는 데 집중해야 합니다.
+
+			선거가 있으니 지지율을 면밀히 살펴야 합니다. 유권자들은 단기적인 조치에 쉽게 흔들리지 않고 오랜 기간에 걸친 사기를 고려합니다. 세율을 낮추거나 지지율 시설을 짓는 등 지지율을 높이는 모든 일이 선거 승리에 도움이 됩니다. 아니면 선거가 없는 정부 형태를 고려할 수도 있습니다. 선거에서 지면 우리 권한을 제한하는 [COLOR=UIDefaultHighlight]연립 정부[/COLOR]로 전락하게 되며, 선전포고할 수 없게 되는 것도 포함됩니다.</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_HIGH</InternalName>
+		<FlavorTextOption>
+			<Text>5주 뒤에 선거가 예정되어 있습니다. 여론 조사에 따르면 우리가 [COLOR=UIDefaultHighlight]근소한 차이로 이길[/COLOR] 가능성이 높습니다. 사기가 떨어지게 둬서는 안 됩니다.
+
+			선거가 있으니 지지율을 면밀히 살펴야 합니다. 유권자들은 단기적인 조치에 쉽게 흔들리지 않고 오랜 기간에 걸친 사기를 고려합니다. 세율을 낮추거나 지지율 시설을 짓는 등 지지율을 높이는 모든 일이 선거 승리에 도움이 됩니다. 아니면 선거가 없는 정부 형태를 고려할 수도 있습니다. 선거에서 지면 우리 권한을 제한하는 [COLOR=UIDefaultHighlight]연립 정부[/COLOR]로 전락하게 되며, 선전포고할 수 없게 되는 것도 포함됩니다.</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_WIN</InternalName>
+		<FlavorTextOption>
+			<Text>5주 뒤에 선거가 예정되어 있습니다. 여론 조사에 따르면 우리가 [COLOR=UIDefaultHighlight]압도적인 차이로 이길[/COLOR] 가능성이 높습니다.
+
+			선거가 있으니 지지율을 면밀히 살펴야 합니다. 유권자들은 단기적인 조치에 쉽게 흔들리지 않고 오랜 기간에 걸친 사기를 고려합니다. 세율을 낮추거나 지지율 시설을 짓는 등 지지율을 높이는 모든 일이 선거 승리에 도움이 됩니다. 아니면 선거가 없는 정부 형태를 고려할 수도 있습니다. 선거에서 지면 우리 권한을 제한하는 [COLOR=UIDefaultHighlight]연립 정부[/COLOR]로 전락하게 되며, 선전포고할 수 없게 되는 것도 포함됩니다.</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_RESPONSE_ECONOMY</InternalName>
+		<FlavorTextOption>
+			<Text>경제 선택지를 검토합시다. [COLOR=UIDefaultHighlight](경제 화면 열기)[/COLOR]</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_RESPONSE_GOVERNMENT</InternalName>
+		<FlavorTextOption>
+			<Text>정부 선택지를 검토합시다. [COLOR=UIDefaultHighlight](정부 화면 열기)[/COLOR]</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_RESPONSE_WAIT</InternalName>
+		<FlavorTextOption>
+			<Text>잠시만요.</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>COLONY_LIMIT_WARNING</InternalName>
+		<FlavorTextOption>
+			<Text>우리 정부는 성장하는 문명의 요구를 감당하기에 부족합니다. 새 식민지들은 정부가 모행성만 챙긴다고 불평하고, 행성 전반의 결정은 점점 깊어지는 관료주의 탓에 갈수록 지연되고 있습니다.
+
+        정부는 일정한 수의 행성만 효과적으로 관리할 수 있습니다. 이 [COLOR=UIDefaultHighlight]식민지 한도[/COLOR]를 넘으면 초과한 식민지마다 사기 페널티를 받습니다. [COLOR=UIDefaultHighlight]연방[/COLOR]을 결성해 직접 관리해야 하는 식민지 수를 줄일 수도 있습니다.</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>COLONY_LIMIT_WARNING_RESPONSE_GOVERNMENT</InternalName>
+		<FlavorTextOption>
+			<Text>정부 선택지를 검토합시다. [COLOR=UIDefaultHighlight](정부 화면 열기)[/COLOR]</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_RESPONSE_COMMONWEALTH</InternalName>
+    <FlavorTextOption>
+      <Text>연방을 결성합시다. [COLOR=UIDefaultHighlight](연방 화면 열기)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+		<InternalName>COLONY_LIMIT_WARNING_RESPONSE_WAIT</InternalName>
+		<FlavorTextOption>
+			<Text>잠시만요.</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_TECH</InternalName>
+    <FlavorTextOption>
+      <Text>우리 정부는 성장하는 문명의 요구를 감당하기에 부족합니다. 새 식민지들은 정부가 모행성만 챙긴다고 불평하고, 행성 전반의 결정은 관료주의 탓에 갈수록 지연되고 있습니다.
+
+        정부는 일정한 수의 행성만 효과적으로 관리할 수 있습니다. 이 [COLOR=UIDefaultHighlight]식민지 한도[/COLOR]를 넘으면 초과한 식민지마다 사기 페널티를 받습니다. 안타깝게도 아직 식민지 한도를 늘려 주는 정부 형태를 발견하지 못했습니다. 연구하거나 다른 문명과 교역해서 더 발전된 정부 형태를 가능하게 하는 기술을 찾아야 합니다. [COLOR=UIDefaultHighlight]연방[/COLOR]을 결성해 직접 관리해야 하는 식민지 수를 줄일 수도 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_TECH_RESPONSE_TECH</InternalName>
+    <FlavorTextOption>
+      <Text>연구 선택지를 검토합시다. [COLOR=UIDefaultHighlight](연구 화면 열기)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_TECH_RESPONSE_COMMONWEALTH</InternalName>
+    <FlavorTextOption>
+      <Text>연방을 결성합시다. [COLOR=UIDefaultHighlight](연방 화면 열기)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_TECH_RESPONSE_WAIT</InternalName>
+    <FlavorTextOption>
+      <Text>잠시만요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+		<InternalName>CHOOSE_FIRST_GOVERNMENT</InternalName>
+		<FlavorTextOption>
+			<Text>모행성 너머로 확장한 지금, 정착민들이 체계를 갈구하고 있습니다. 은하 문명을 다룰 준비가 된 정부 형태를 선택할 때입니다.</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>CHOOSEFIRSTGOVERNMENT_RESPONSE_GO_NOW</InternalName>
+		<FlavorTextOption>
+			<Text>좋아요, 시작합시다! [COLOR=UIDefaultHighlight](정부 화면 열기)[/COLOR]</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>CHOOSEFIRSTGOVERNMENT_RESPONSE_WAIT</InternalName>
+		<FlavorTextOption>
+			<Text>잠시만요.</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+  
+</FlavorTextDefs>

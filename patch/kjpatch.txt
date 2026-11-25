@@ -1,0 +1,29 @@
+# 갤럭틱 시빌라이제이션 3 한글패치 — 설치기 명령 파일 (형식은 installer/Patcher.cs 맨 위 설명)
+
+# 1) 실행 파일: 한글 글자 범위 추가 + 글자판(아틀라스) 2048 → 8192
+PATTERN|GalCiv3.exe|글자판 크기 8192 (1)|24504c897c2460c744246800080000c744246c00080000b900004000e8e950ebff488bf033d241b8|24504c897c2460c744246800200000c744246c00200000b900000004e8e950ebff488bf033d241b8
+PATTERN|GalCiv3.exe|글자판 메모리 크기|50ebff488bf033d241b800004000488bc8e84e720f004c6915cb|50ebff488bf033d241b800000004488bc8e84e720f004c6915cb
+PATTERN|GalCiv3.exe|글자판 크기 8192 (2)|1f840000000000c744242800080000c744242000080000448bcb4c8bc7488bd648|1f840000000000c744242800200000c744242000200000448bcb4c8bc7488bd648
+PATTERN|GalCiv3.exe|글자판 크기 8192 (3)|c00f843b01000048c7401400080000488930488d05bc940700|c00f843b01000048c7401400200000488930488d05bc940700
+PATTERN|GalCiv3.exe|글자판 크기 8192 (4)|0000c744242094000000ba0008000041b901000000448bc2e8|0000c744242094000000ba0020000041b901000000448bc2e8
+PATTERN|GalCiv3.exe|글자판 크기 8192 (5)|39014885c07538c744243000080000c744242800080000488d0503c65800488944|39014885c07538c744243000200000c744242800200000488d0503c65800488944
+PATTERN|GalCiv3.exe|글자판 줄 계산|0000448b43144503c241c1e00b4503c144034310438d141949|0000448b43144503c241c1e00d4503c144034310438d141949
+PATTERN|GalCiv3.exe|글자판 좌표 비율 1/8192|35acc5273717b7d1380000003a6f12033a3ad1213a6f12833a|35acc5273717b7d138000000396f12033a3ad1213a6f12833a
+PATTERN|GalCiv3.exe|한글 글자 범위(가~힣)|00000080000000ff00000000040000ff04000078db0b410100000038c6|00000080000000ff00000000ac0000a3d7000078db0b410100000038c6
+
+# 2) 글꼴 설정: BankGothic / Segoe UI → Juke Sans (Pretendard 수정본) (글꼴 파일은 Fonts\ 폴더로 복사됨)
+REGEX|data\English\Fonts\FontDefs.xml|글꼴 설정 (한글 글꼴)|<FaceName>BankGothic Md BT</FaceName>|<FaceName>Juke Sans SemiBold</FaceName>
+REGEX|data\English\Fonts\FontDefs.xml|글꼴 설정 (한글 글꼴)|<FontFile>BankGthd\.ttf</FontFile>|<FontFile>JukeSans-SemiBold.ttf</FontFile>
+REGEX|data\English\Fonts\FontDefs.xml|글꼴 설정 (한글 글꼴)|<FaceName>Segoe UI</FaceName>|<FaceName>Juke Sans</FaceName>
+REGEX|data\English\Fonts\FontDefs.xml|글꼴 설정 (한글 글꼴)|<FontFile>segoeui\.ttf</FontFile>|<FontFile>JukeSans-Regular.ttf</FontFile>
+REGEX|data\English\Fonts\FontDefs.xml|글꼴 설정 (한글 글꼴)|<FontBoldFile>segoeuib\.ttf</FontBoldFile>|<FontBoldFile>JukeSans-Bold.ttf</FontBoldFile>
+REGEX|data\English\Fonts\FontDefs.xml|글꼴 설정 (한글 글꼴)|[ \t]*<Font(Bold)?ItalicFile>[^<]*</Font(Bold)?ItalicFile>\r?\n|
+
+# 3) 문구 캐시(English\Core.bin): 게임이 XML로 다시 만들도록 삭제 (설치·복원 모두)
+CACHE|data\English\Core.bin|문구 캐시, 다음 실행 때 다시 만들어짐
+CACHE|DLC\EXP2_Crusade\English\Core.bin|문구 캐시
+CACHE|DLC\EXP3_Intrigue\English\Core.bin|문구 캐시
+CACHE|DLC\EXP4_Retribution\English\Core.bin|문구 캐시
+
+# 4) 글자 캐시(게임 폴더 밖): 새 글꼴로 다시 만들도록 삭제 (설치·복원 모두)
+CLEAN|%ProgramData%\Stardock|Galactic Civilizations III*|K2Font*|글자 캐시 삭제

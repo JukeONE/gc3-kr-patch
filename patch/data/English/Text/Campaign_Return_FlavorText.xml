@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Campaign_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Return_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>테란 제1함대가 고향으로 돌아왔습니다. D.L. 브래들리는 T.A.S. 크루세이더의 동력원인 강력한 선조 유물을 이용해 지구를 감싸 가두고 있던 선조 방어막을 무너뜨렸습니다. 
+
+지구는 오랜 감금 기간 동안 손 놓고 있지 않았습니다.
+
+성전이 시작되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Return_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>기적에 가까웠던 테란 제1함대의 귀환은 비극으로 끝났습니다. T.A.S. 크루세이더의 압도적인 힘에도 불구하고, 함대는 끝없이 팽창하는 드렝긴 제국의 발밑에 짓밟혔습니다.
+
+이제 인류에게 남은 것은 선조 방어막 뒤에 갇힌 지구뿐입니다. 어쩌면 영원히.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_NewOrders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>지구로 진격할 때가 왔네. 
+
+자네 임무는 간단하네. 지구 근처의 드렝긴 병력을 섬멸하게. 일대를 확보하면 T.A.S. 크루세이더를 지구로 가져가게. 내가 방어막을 내릴 수 있도록.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_NewOrders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 지역에 남아 있는 다른 종족에 대해서는 어떻게 하라는 명령입니까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 대의가 정당하다고 그들을 설득해 보게. 그들 역시 드렝긴의 지배 아래 고통받았네. 가능하다면 도와 달라고 설득하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들이 자유를 위해 싸우도록 설득해서 함께 드렝긴에게 정의의 심판을 내리겠습니다. [COLOR=BenevolentBlue](자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>자네의 관용에 감탄했네. 자네 같은 일을 겪고도 늘 우리 편에 서 주지는 않았던 종족들과 기꺼이 협상하려는 이는 많지 않지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들을 설득해 보겠지만, 우리 길을 막는다면 후회하게 될 겁니다. [COLOR=PragmaticGold](실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>필요한 일을 하게. 정말 중요한 건 드렝긴 함대를 제거하고 지구를 해방하는 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>은하의 찌꺼기들 도움은 필요 없습니다. [COLOR=WarRed](악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Counter3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>길게 보면 그들도 드렝긴처럼 처리해야 할지 모르지만, 지금은 조심하게. 제1함대가 전능한 건 아니야. 모든 전선에서 싸워야 한다면 우리는 실패할 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- CreysFlolly Note - Go get creys folly-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CreysFlolly_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아, 사령관, 이제 시작이네. 지구로 가는 길목에 드렝긴 식민지가 줄지어 있네. 진격하면서 그곳들을 확보하길 권하네.
+
+완벽한 징검다리가 될 거고, 모두 확보하면 이 섹터의 드렝긴 병력을 반으로 끊어 놓을 수 있을 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CreysFlolly_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 큰 도움이 되겠군요. 보급선이 끊기지 않게 해 줄 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CreysFlolly_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아직 전력이 온전할 때 함대를 곧장 지구로 보내는 게 최선이라고 생각합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- SteppingStones Note - Steping stones-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>잘했네, 사령관. 안타깝게도 크레이의 바보짓은 이 지역에서 가장 약한 드렝긴 식민지였네. 그들은 거의 10년 동안 그곳에 뿌리박고 있었지. 앞으로 마주칠 행성은 갈수록 방비가 탄탄해질 걸세. 
+
+새 식민지에서 최대한 빨리 증원 병력을 생산하게 하길 권하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 드디어 고향으로 향한다니 솔직히 기쁩니다. [COLOR=PragmaticGold](실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>참모들이 진로상의 드렝긴 식민지 좌표를 자네에게 보낼 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 드디어 드렝긴에게 똑같이 갚아 주니 정말 기분이 좋군요. [COLOR=WarRed](악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 드디어 드렝긴에게 똑같이 갚아 주니 정말 기분이 좋군요. [COLOR=WarRed](악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- AltarianGreeting Note - Hello form Altarians-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_AltarianGreeting_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어서 오십시오, 사촌들이여. 저희는 여러분이 돌아오리라는 희망을 버렸었습니다. 드렝긴과의 전쟁은 잘 풀리지 않고 있습니다. 
+
+하지만 이제 그들의 마음속 두려움이 느껴집니다. 여러분이 자기들을 치러 온다는 걸 아는 거지요. 함께라면 드렝긴이라는 재앙을 영원히 끝낼 수 있을지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_AltarianGreeting_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>함께 우주에 평화를 되찾아 줍시다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_AltarianGreeting_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>당신들 도움은 필요 없다. 현명하다면 우리 길에서 비켜라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- IridiumGreeting Note - Hellow from Iridium-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_IridiumGreeting_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>안녕하신가. 여러분이 고향으로 돌아오는 걸 보니 반갑군. 듣자 하니 귀한 물건을 잔뜩 가지고 돌아왔다지. 
+
+서로에게 이득이 되는 거래를 해 보는 건 어떤가? 어쩌면 드렝긴과의 전쟁을 도와줄 의향도 있다네. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_IridiumGreeting_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>누구와도 나누지 않을 것도 있지만, 거래는 해 볼 수 있겠군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_IridiumGreeting_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>당신들의 쩨쩨한 흥정과 돈벌이에 쓸 시간은 없다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- KrynnGreeting Note - Hello from Krynn-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_KrynnGreeting_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>글쎄, 당신들의 귀환이 반갑지 않다고는 하지 않겠다. 당신들이 없는 동안 드렝긴 제국은 특히 다루기 어려워졌으니까. 하지만 우리는 억압적인 제국 하나를 다른 제국으로 바꾸고 싶지는 않다. 
+
+당분간은 당신들을 건드리지 않는 걸 고려해 보지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_KrynnGreeting_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리의 목표는 지구 해방, 그 이상은 없다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_KrynnGreeting_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리를 위협하지 않는 게 현명할 거다. 괴롭힘당하는 것도 이젠 지쳤으니까.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- YouTookCreysFolly Note - You took our world-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_YouTookCreysFolly_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이런, 이런. 우리의 가장 약한 식민지 하나를 차지했군. 아주 자랑스럽겠어. 
+
+그 길을 계속 간다면 너희의 한심한 제1함대는 한 척씩 박살 날 거다.
+기대하고 있지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_YouTookCreysFolly_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 너희를 치러 간다! 현명하다면 기회가 있을 때 드렝기로 도망쳐라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- CaptureBond Note - You captured Bond-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CaptureBond_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 이 행성을 자원 채굴 활동 대부분의 기지로 써 온 것 같습니다. 
+
+근처 블랙홀 반대편에 특히 자원이 풍부한 지역이 있으니 조사해 보는 게 좋겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CaptureBond_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋은 조언이야. 이 자원들은 분명 쓸모가 있을 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CaptureBond_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>"채굴" 따위 할 시간은 없다. 지구를 되찾은 뒤에 이 성계로 돌아오겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TookGateway Note - You captured Gateway-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookGateway_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>살덩이들아, 너희는 파멸에 점점 다가가고 있다.
+
+너희 기함을 과소평가했을지는 모르지만, 같은 실수는 두 번 하지 않는다. 우리의 가장 강력한 함대들이 집결하고 있으니 곧 너희를 사냥할 것이다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookGateway_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>T.A.S. 크루세이더는 너희가 본 어떤 함선과도 다르다. 얼마든지 덤벼라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookGateway_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>T.A.S. 크루세이더 혼자 싸우지 않는다. 우리 행성들이 매일 새로운 함대를 전선으로 보내고 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TookProximaAquarii Note - You captured Proxima Aquarii, now go kill Andromedae-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookProximaAquarii_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사령관, 드렝긴이 지구 근처에서 작전 기지로 쓰고 있는 성계를 찾아냈네. 그들은 프록시마 안드로메다이를 점령해 병력 집결지로 쓰고 있어. 
+
+안드로메다이를 빨리 점령해서 이 지역의 지휘 체계를 제거하는 게 유리할 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookProximaAquarii_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>훌륭한 계획입니다. 드렝긴이라는 짐승의 머리를 베어 버리겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookProximaAquarii_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 섹터의 드렝긴 행성을 모두 점령한 뒤에야 지구로 돌아갈 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TookMars Note - You captured Mars, even now the rest of the drengin empire is perparing to hunt you down-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookMars_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 하찮은 흙덩이 행성은 되찾았을지 몰라도, 너희 고향은 여전히 손이 닿지 않는 곳에 있고 지금도 드렝기는 병력을 모으고 있다.
+
+방어막을 내린다 해도 너희는 끝장이다. 드렝긴 제국 전체가 너희를 치러 간다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookMars_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>맞을 준비는 되어 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookMars_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>치러 가는 건 우리다. 우리가 끝낼 때쯤이면 드렝긴 제국은 먼지가 되어 있을 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- Keyhole Note - Took mars go to key hole-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_Keyhole_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>훌륭하네, 사령관. 이제 T.A.S. 크루세이더를 지구 가까이 가져가게. 저 저주받은 방어막을 영원히 내릴 수 있도록.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_Keyhole_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다! 지금 갑니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_Keyhole_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>먼저 남은 드렝긴을 섹터에서 소탕하는 게 좋겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TookAndromedae Note - You took Andromedae Drengin on the run-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookAndromedae_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>잘했네, 사령관. 드렝긴이 도망치고 있지만, 드렝긴 병력을 모두 제거하기 전까지는 방어막을 내리는 게 안전하지 않네. 
+
+놈들을 추적하게!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookAndromedae_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>기꺼이요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_DrenginDestroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>축하하네, 사령관! 드렝긴을 물리쳤어!
+
+이제 T.A.S. 크루세이더를 지구 가까이 가져가게. 저 저주받은 방어막을 영원히 내릴 수 있도록.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_DrenginDestroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다! 지금 갑니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

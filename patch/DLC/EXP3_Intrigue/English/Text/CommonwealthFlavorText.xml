@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+  <FlavorTextDef>
+    <InternalName>COMMONWEALTH_GREETING</InternalName>
+
+    <FlavorTextOption>
+      <ResponseTag>DEFAULT_COMMONWEALTH_GREETING</ResponseTag>
+      <Requirements>
+        <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
+      </Requirements>
+      <Text>오늘은 역사에 길이 남을 날입니다.  {PLAYERFACTIONLONG:1}은(는) {PLAYERFACTIONLONG:2}와(과)의 동반자 관계를 고대합니다</Text>
+      <PreferenceWeight>1</PreferenceWeight>
+    </FlavorTextOption>
+    
+  </FlavorTextDef>
+  
+  <FlavorTextDef>
+    <InternalName>COMMONWEALTH_RESPONSE_PEACEFUL</InternalName>
+
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
+      </Requirements>
+      <Text>우리 백성의 이익을 위해 함께 노력합시다.</Text>
+      <PreferenceWeight>1</PreferenceWeight>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COMMONWEALTH_RESPONSE_MILITARISTIC</InternalName>
+
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
+      </Requirements>
+      <Text>정말 영광스러운 날이다. 함께 적들을 짓밟자!</Text>
+      <PreferenceWeight>1</PreferenceWeight>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  
+</FlavorTextDefs>

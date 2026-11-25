@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Retribution_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>탈란의 예언이 사실로 드러났습니다. 내버려 두면 인류는 정말로 은하를 파멸시킬 것입니다. 하지만 고대 드레드 로드 조란의 등장으로 종말을 막을 실낱같은 희망이 생겼습니다.
+
+우리는 고대 행성 엘리멘탈(지금은 알타리아라고 불리는 곳)로 가서 텔레난스의 마지막 파편을 손에 넣어야 합니다. 안타깝게도 그곳은 적진 깊숙이 있고 요르가 철통같이 요새화해 두었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>작지만 더없이 용감했던 테란 기동대는 복수심에 불타는 코라스에게 압도당했고, 코라스는 곧 이븐 III의 고대 비밀을 밝혀내 자신들의 어두운 목적에 쓸 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령, 태양계를 확보하는 동안 탈란 대사가 전해 온 불안한 정보를 조사해 주게. 
+
+그들은 드렝긴과의 전쟁이 은하의 파멸로 이어질 거라고 주장하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>불안한 얘기군요.  그들이 그걸 어떻게 알 수 있습니까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 증거가 이븐 III라는 선조 감옥 행성에 있다고 하네.
+
+자기들이 우리보다 30년 뒤의 미래에서 왔다고도 하지. 그러니 나는 아무리 좋게 봐도 회의적이네.
+
+어쨌든 자네가 이븐 III를 조사해서 그들 이야기에 진실이 있는지 알아봐 주게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 지역에서 저항을 예상해야 합니까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이븐 섹터에 정체불명의 종족 몇이 숨어 지내는 흔적이 있지만, 자네를 방해하지는 않을 걸세.
+
+방해한다면 어떻게 처리할지는 자네 재량에 맡기겠네. 
+
+하지만 초점을 잃지 말게. 우리의 궁극적인 목표는 이븐 III에 무엇이 있는지 찾아내고 알아낼 수 있는 걸 알아내는 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 이븐 III를 점령하되, 그 과정에서 새로운 적은 만들지 않도록 하겠습니다.  [COLOR=BenevolentBlue](+15 자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>곧 이븐 III를 손에 넣으실 겁니다. 무슨 수를 써서라도 하겠습니다. [COLOR=PragmaticGold](+15 실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 누구든 길을 막으면 후회하게 될 겁니다. [COLOR=WarRed](+15 악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그저 확실히 끝내 주게.  내가 드렝긴을 처리하고 나면 누구도 우리 적이 되고 싶어 하지 않을 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아, 대령. 끝나면 알려 주게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3Response3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>바로 그 정신이야, 대령. 그저 확실히 끝내 주게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_SignalDetected_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 근처 행성에서 생명 신호를 감지했습니다. 신호가 낯익습니다. 드라스일지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_SignalDetected_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴에게 전멸당했다고 들었는데. 조사해 봐야겠군.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>반갑소, 인간. 여러분이 드레드 로드의 도래에서 살아남은 건 기쁘지만, 우리의 새 보금자리를 찾아내지는 않았으면 좋았을 거요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>정보에 따르면 당신들 종족은 전쟁에서 사라졌다고 했소. 그게 틀렸다니 기쁘군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 소문이 퍼지도록 일부러 애썼소. 손실에서 회복하려면 여러 세대가 걸릴 거요. 은하의 이 조용한 구석에서 평화롭게 회복할 수 있기를 바랐지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>	이해하오. 우리는 긴급한 임무로 왔지만, 회복을 도울 수 있다면 알려 주시오.
+[COLOR=BenevolentBlue](+15 자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>남에게 대신 싸우게 하고 싶은 유혹은 늘 있는 법이지. [COLOR=WarRed](+15 악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제안은 고맙소. 하지만 우리가 바라는 건 그저 내버려 두는 것뿐이오.
+
+그래도 여러분이 우리 섹터에서 더 빨리 떠날 수 있다면 도움을 줄 수 있을지도 모르겠소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2Response1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어떤 도움이든 환영이오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 인간이 땅 위로 기어 나오기 전부터 우리의 전쟁을 치러 왔소.
+ 
+그래도 여러분이 우리 섹터에서 더 빨리 떠날 수 있다면 도움을 줄 수 있을지도 모르겠소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2Response2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>말씀해 보시지요...</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이븐 III에서 나오는 신호를 조사하러 온 거겠지요?
+
+
+우리가 꽤 오래전부터 그 선조 행성을 지켜봐 왔다는 걸 알아 두시오. 하지만 우리 말고 다른 종족들도 그곳에 주목하고 있다는 것도 알아야 하오. 그중엔 의도가 그리 고결하지 않은 자들도 있소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>무슨 뜻이오?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리의 오랜 적 코라스도 드레드 로드 전쟁에서 살아남았소. 불행히도 그들은 이븐 III 근처 행성에 식민지를 세웠소. 우리는 그들이 드렝긴 제국의 지도권을 되찾게 해 줄 유물을 이븐 III에서 찾고 있다고 보고 있소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>잘됐군. 옛 친구들이 다 이 섹터에 숨어 있었던 모양이오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇소. 우리도 그들이 가까이 있는 게 달갑지 않소. 
+
+이븐 III를 장악하고 싶다면 그들을 쫓아내야 할 거요. 
+
+우리 섹터에서 이 골칫거리를 없애 준다면 우리가 가진 자원을 기꺼이 나눠 드리겠소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>코라스는 우리 친구가 아니오. 기꺼이 돕겠소. [COLOR=BenevolentBlue](+15 자애)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 목표는 이븐 III 점령이오. 그게 섹터에서 코라스를 몰아내는 거라면 더 좋지. [COLOR=PragmaticGold](+15 실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>코라스가 우리 길을 막으면 죽을 거요. 당신들 자원을 원했다면 당신들도 죽였을 거고. [COLOR=WarRed](+15 악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋소. 진행 상황을 지켜보겠소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋소. 진행 상황을 지켜보겠소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3Response3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리를 파괴하는 게 생각보다 어려울 수도 있을 거요. 걱정 마시오, 당신들 길을 막지는 않겠지만 진행 상황은 지켜보겠소. 너무 빨리 죽지나 마시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>거기 있는 거 다 보인다, 살덩이들.
+
+너무 늦게 왔다. 우리 병력은 이미 이븐 III에 상륙했다. 연구팀이 배치되어 벌써 행성을 샅샅이 뒤지고 있지. 곧 유물은 우리 것이 된다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아, 코라스. 드렝긴이 제대로 일 좀 해서 너희를 박멸해 줬길 바란 건 지나친 기대였군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들도 시도는 했지. 하지만 코라스는 언제나 제국의 심장이었다. 우리는 아랫것들의 먹잇감이 되기엔 너무 많은 걸 알고 있었지.
+
+이븐 III에서 발견할 경이로운 것들로, 곧 그 건방진 코나를 제자리로 돌려놓을 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 드렝기를 처리하고 나면 거기 뭐라도 남아 있기를 바라야 할 거다. 물론 너희가 그걸 볼 때까지 살아 있진 못하겠지만.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>마지막 경고다, 살덩이. 더 성가신 존재가 되어 즉시 제거해야 할 지경이 되기 전에 이 섹터에서 병력을 빼서 D.L. 브래들리에게 돌아가라. 
+
+이븐 III는 우리 것이고, 이 섹터의 나머지도 마찬가지다. 브래들리와 코나 전하께 전해라. 다음은 그들 차례라고.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>나도 똑같이 돌려주지. 이게 너희에 대한 마지막 경고다. 우리는 이븐 III로 간다. 우리가 도착할 때 거기 있지 마라. [COLOR=PragmaticGold](+15 실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴이 너무 약해서 끝내지 못한 박멸을 마무리할 날이 기대되는군. [COLOR=WarRed](+15 악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 보잘것없는 함대를 꽤 대단하게 여기는군. 네 뼈로 이쑤시개를 만들 날이 기대된다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 보잘것없는 함대를 꽤 대단하게 여기는군. 네 뼈로 이쑤시개를 만들 날이 기대된다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathBase_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>코라스와 나눈 대화를 감청했소. 우리에겐 공동의 적이 있는 것 같군. 
+
+재건하려고 물자를 비축해 왔는데, 우리보다는 여러분에게 더 쓸모가 있을 것 같소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathBase_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋소. 물자에 감사드리오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>보급선을 보내겠소.  우리 물자를 현명하게 쓰시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>헛되이 쓰지 않겠소. 고맙소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>코라스와 싸워 주는 데 늘 감사하고 있소. 보급선을 한 척 더 꾸려 보냈소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋소. 계속 지원해 줘서 고맙소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>물자가 부족해지기 시작했고, 우리 주민들도 더는 오래 참지 않을 거요. 그래도 여러분의 싸움을 위해 보급선을 한 척 더 꾸렸소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋소. 현명하게 쓰겠소.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>경제를 더 이상 쥐어짤 수는 없지만, 마지막 보급선 한 척을 꾸리도록 주민들을 설득했소. 이제 우리가 할 수 있는 건 행운을 비는 것뿐이오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>희생에 감사하오. 헛되지 않을 거요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyard_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>여러분이 코라스 영역으로 계속 진격하는 걸 보고 우리 주민들이 감명받았소. 물자가 바닥나기 시작했지만, 나눠 줄 수 있는 자원이 조금 비축되어 있소. 전쟁 수행에 더 필요한 게 있소?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyard_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>함대를 증강하고 스타베이스를 요새화하려면 듀란티움이 필요하오. [COLOR=PragmaticGold](+50 듀란티움)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyard_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>무기 성능을 높여야 하니 나눠 줄 수 있는 반물질이라면 뭐든 좋소. [COLOR=PragmaticGold](+50 반물질)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyard_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>필요한 대량의 툴리움을 구하기가 어렵소. [COLOR=PragmaticGold](+50 툴리움)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyardResourceAward1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이러면 우리 비축분이 거의 남지 않겠지만, 잘 써 주길 바라오. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyardResourceAward2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이러면 우리 비축분이 거의 남지 않겠지만, 잘 써 주길 바라오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyardResourceAward3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이러면 우리 비축분이 거의 남지 않겠지만, 잘 써 주길 바라오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DestroyDrath_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탈란이 당신들에 대해 옳았소. 인간은 믿을 수 없소. 당신들은 은하의 종말을 불러올 거요. 그걸 보지 않아도 된다는 게 우리의 유일한 위안이오.
+
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureKorathHome_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇게 무른 종족치고는 이빨이 좀 있군. 하지만 이븐 III는 우리에게서 빼앗지 못할 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureKorathHome_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>얼마든지 큰소리쳐라.  그래도 드렝긴은 상대할 맛이라도 있었지.  </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DestroyKorath_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리를 물리쳤다고 생각하겠지만, 코라스는 드렝긴 제국의 심장이고 우리는 다시 일어설 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DestroyKorath_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>바퀴벌레답게 그늘에 숨어 있어라. 안 그러면 기꺼이 또 짓밟아 주지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대령님, 이븐 III를 장악했습니다. 
+
+유물의 외곽 고리를 뚫자마자 지표면에서 거대한 동력 급증이 감지되었습니다. 
+
+저 아래에서 뭔가가 깨어나고 있습니다! 우리 통신을 압도하고 있습니다.... </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 신호를 차단해!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>반갑다. 나는 마지막 드레드 로드, 조란이다. 너희에게 마지막 경고를 전하기 위해 수천 년 동안 이 감옥에서 기다려 왔다.
+
+너희 지도자는 포켓 우주에서 끔찍한 도구를 가지고 돌아왔고, 그것은 끔찍한 목적으로만 쓰일 수 있다. 베인의 힘은 너무 크고, 너무 타락시키며, 너무 사악하다. 그것으로 그는 은하를 파괴할 것이다. 이전에도 그랬듯이.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이전에도? 어떻게 그럴 수가 있지?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그는 이 은하의 파멸을 피해 또 다른 우주로 달아나 순환을 다시 시작할 것이다.
+
+그렇게 되게 둬서는 안 된다. 엘리멘탈 행성으로 가라. 그곳에서 이 일이 되풀이되는 것을 막는 데 필요한 것, 텔레난스의 마지막 파편을 찾게 될 것이다. 그것을 손에 넣어야만 베인을 무력화하고 순환을 끊을 수 있다. 하지만 그것을 쓰는 건 D.L. 브래들리의 몫이다. 
+
+그것이 그와 우리가 구원받을 유일한 희망이다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>엘리멘탈? 그런 행성은 모른다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희는 그곳을 알타리아로 알고 있다.
+
+이제 가라. 이 일로 나는 마침내 완성되었고, 이제 망각 속으로 풀려날 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Contingency_ThalanTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Contingency_ThalanTechTree_Name</Label>
+    <String>탈란 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanColonizationTech_Name</Label>
+    <String>적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanXenoIndustrializationTech_Name</Label>
+    <String>산업화 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanPracticalFusion_ShortDec</Label>
+    <String>개선된 발전소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanQuantumPower_ShortDec</Label>
+    <String>특수 발전소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveTech_Name</Label>
+    <String>군락</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveTech_ShortDec</Label>
+    <String>차원 군락을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization1_Name</Label>
+    <String>도움이 되는 군락</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization1_ShortDec</Label>
+    <String>모든 시설의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization2_Name</Label>
+    <String>생산적인 군락</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization2_ShortDec</Label>
+    <String>모든 시설의 생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization3_Name</Label>
+    <String>조율된 군락</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization3_ShortDec</Label>
+    <String>모든 시설의 인접 보너스가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGaiaTheory_Name</Label>
+    <String>가이아 이론</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGaiaTheory_ShortDec</Label>
+    <String>가이아 소용돌이 업적을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanMotherHiveTech_Name</Label>
+    <String>모체 군락</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanMotherHiveTech_ShortDec</Label>
+    <String>모체 군락을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHyperionMatrixTech_Name</Label>
+    <String>히페리온 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHyperionMatrixTech_ShortDec</Label>
+    <String>히페리온 매트릭스 업적을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanInstitutionalResearch_Name</Label>
+    <String>기술 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanPlanetaryImprovement_Name</Label>
+    <String>행성 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanXenoBiology_Name</Label>
+    <String>생물학적 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanEnvironmentalEngineering_Name</Label>
+    <String>환경 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanUniversalSoilAdaptation_Name</Label>
+    <String>만능 토양 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanUniversalSoilAdaptation_ShortDec</Label>
+    <String>만능 토양 적응기를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanEngineeringTech_Name</Label>
+    <String>탐험</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonics_Name</Label>
+    <String>중력학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonics_ShortDec</Label>
+    <String>함선의 선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization1_Name</Label>
+    <String>공격 중력학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization1_ShortDec</Label>
+    <String>무기 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization2_Name</Label>
+    <String>방어 중력학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization2_ShortDec</Label>
+    <String>방어 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization3_Name</Label>
+    <String>체계 중력학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization3_ShortDec</Label>
+    <String>드라이브, 생명 유지 장치, 센서 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicManipulating_Name</Label>
+    <String>중력 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicManipulating_ShortDec</Label>
+    <String>함선의 선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicMastery_Name</Label>
+    <String>중력학의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicMastery_ShortDec</Label>
+    <String>함선의 선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanSelfHealingHulls_Name</Label>
+    <String>자가 수리 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanPhotonTorpedos_Name</Label>
+    <String>광자 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanKineticOptimization1_Name</Label>
+    <String>키네틱 사거리 확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeapons_Name</Label>
+    <String>차원 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeapons_ShortDec</Label>
+    <String>모든 종류의 무기 공격력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus1_Name</Label>
+    <String>빔 위상 이동</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus1_ShortDec</Label>
+    <String>빔 무기의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus2_Name</Label>
+    <String>미사일 위상 이동</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus2_ShortDec</Label>
+    <String>미사일 무기의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus3_Name</Label>
+    <String>키네틱 위상 이동</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus3_ShortDec</Label>
+    <String>키네틱 무기의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanOrbitalDefencePlatform_Name</Label>
+    <String>궤도 방어 플랫폼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazing_Name</Label>
+    <String>차원 위상화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazing_ShortDec</Label>
+    <String>적의 조준 체계를 교란합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus1_Name</Label>
+    <String>실드 위상화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus1_ShortDec</Label>
+    <String>함선의 실드 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus2_Name</Label>
+    <String>위상 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus2_ShortDec</Label>
+    <String>함선의 요격 방어가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus3_Name</Label>
+    <String>위상 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus3_ShortDec</Label>
+    <String>함선의 장갑이 강화됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanShieldOptimization1_Name</Label>
+    <String>실드 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanArreonMissileDefenseTech_Name</Label>
+    <String>아레온 미사일 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanCommunicationsTech_Name</Label>
+    <String>관계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanInterstellarGovernance_ShortDec</Label>
+    <String>항성 제국 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanXenoAnthropology_Name</Label>
+    <String>외계 인류학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanXenoAnthropology_ShortDec</Label>
+    <String>외계 인류학 센터를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization1_Name</Label>
+    <String>적응형 인류학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization1_ShortDec</Label>
+    <String>다른 종족과의 관계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization2_Name</Label>
+    <String>교육 인류학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization2_ShortDec</Label>
+    <String>우리 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization3_Name</Label>
+    <String>경제 인류학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization3_ShortDec</Label>
+    <String>경제를 키우는 데 도움이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanUniversalOutreach_Name</Label>
+    <String>만능 교류</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanUniversalOutreach_ShortDec</Label>
+    <String>만능 교류 센터를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanFutureStudies_Name</Label>
+    <String>미래학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanFutureStudies_ShortDec</Label>
+    <String>미래학 센터를 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGalacticCruseLines_Name</Label>
+    <String>은하 크루즈 노선</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

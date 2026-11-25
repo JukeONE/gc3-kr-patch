@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	  <FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_RESISTANCE</SpeakerFaction>
+		  </Requirements>
+		  <Text>즉시 의도를 밝혀라, {PLAYERFACTION:2}.</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+		
+				<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_RESISTANCE</SpeakerFaction>
+			<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+		  </Requirements>
+		  <Text>이게 누구야. 아직도 우릴 덜 사냥했나, 드렝긴 쓰레기들아? </Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+		
+		
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_RESISTANCE</SpeakerFaction>
+			<ListenerFaction>FACTION_TERRAN</ListenerFaction>
+		  </Requirements>
+		  <Text>이게 누구야, 오랫동안 숨어 있던 사촌들이잖아. 은하가 기억하던 것보다 좀 험해졌지?</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+   
+   	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_RESISTANCE</SpeakerFaction>
+			<ListenerFaction>FACTION_YOR</ListenerFaction>
+		  </Requirements>
+		  <Text>이게 누구야. 아직도 우릴 덜 사냥했나, 더러운 로봇 쓰레기들아? </Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+	</FlavorTextDef>
+	
+	  <FlavorTextDef>
+	  <InternalName>FIRST_CONTACT_MAIN</InternalName>
+	   	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_ONXY_HIVE</SpeakerFaction>
+		  </Requirements>
+		  <Text>우리에게 뭘 원하나, 지상을 걷는 자들이여?</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+   </FlavorTextDef>
+   
+   	  <FlavorTextDef>
+	  <InternalName>FIRST_CONTACT_MAIN</InternalName>
+   	   	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_SYLNE</SpeakerFaction>
+		  </Requirements>
+		  <Text>봐라, 이 은하가 좋아하는 듯한 기괴한 다세포 생물이 또 하나 왔군.</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+	</FlavorTextDef>
+	
+</FlavorTextDefs>

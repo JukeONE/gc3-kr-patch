@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- EXP1_Mercenaries_FlavorText.xml -->
+  
+  <FlavorTextDef>
+    <InternalName>MERC_FIRST_CONTACT_MAIN</InternalName>
+  
+    <FlavorTextOption>
+      <Text>안녕하신가, {LEADERNAME:2}. 은하 바자에 온 걸 환영하네! 바깥 은하가 위험하다는 건 이미 깨달았겠지. 좋은 소식은 코르크스가 여기서 도움의 손길을 내밀 준비가 되어 있다는 거야!
+        자네를 도와줄 실력 있는 용병들이 여럿 대기 중이라네. 물론 합리적인 가격에 말이지. 이 기회를 놓치지 말게!  물량은 한정되어 있고, 자네의 적들이 더 기꺼이 거래하려 할지도 모르니까.</Text>
+      <PreferenceWeight>2</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>안녕하신가, {LEADERNAME:2}. 은하 바자에 온 걸 환영하네! 바깥 은하가 위험하다는 건 이미 깨달았겠지. 좋은 소식은 코르크스가 여기서 도움의 손길을 내밀 준비가 되어 있다는 거야!
+        자네를 도와줄 실력 있는 용병들이 여럿 대기 중이라네. 그들이 얼마나 쓸모 있는지 직접 볼 수 있도록 [COLOR=UIDefaultHot]무료 용병[/COLOR]까지 제공하겠네. 하지만 물량이 한정되어 있으니 서두르게.</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+      </Requirements>
+      <Text>안녕하신가, {LEADERNAME:2}. 은하 바자에 온 걸 환영하네! 바깥 은하가 위험하다는 건 이미 깨달았겠지. 좋은 소식은 코르크스가 여기서 도움의 손길을 내밀 준비가 되어 있다는 거야!
+        자네를 도와줄 실력 있는 용병들이 여럿 대기 중이라네. 물론 합리적인 가격에 말이지. 이 기회를 놓치지 말게! 물량은 한정되어 있고, 자네의 적들이 더 기꺼이 거래하려 할지도 모르니까.</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>안녕하신가, {LEADERNAME:2}. 은하 바자에 온 걸 환영하네! 바깥 은하가 위험하다는 건 이미 깨달았겠지. 좋은 소식은 코르크스가 여기서 도움의 손길을 내밀 준비가 되어 있다는 거야!
+        자네를 도와줄 실력 있는 용병들이 여럿 대기 중이라네. 그들이 얼마나 쓸모 있는지 직접 볼 수 있도록 [COLOR=UIDefaultHot]무료 용병[/COLOR]까지 제공하겠네. 하지만 물량이 한정되어 있으니 서두르게.</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+      </Requirements>
+      <Text>안녕하신가, {LEADERNAME:2}. 은하 바자에 온 걸 환영하네! 바깥 은하가 위험하다는 건 이미 깨달았겠지. 좋은 소식은 코르크스가 여기서 도움의 손길을 내밀 준비가 되어 있다는 거야!
+        자네를 도와줄 실력 있는 용병들이 여럿 대기 중이라네. 물론 합리적인 가격에 말이지. 이 기회를 놓치지 말게!  물량은 한정되어 있고, 자네의 적들이 더 기꺼이 거래하려 할지도 모르니까.</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>안녕하신가, {LEADERNAME:2}. 은하 바자에 온 걸 환영하네! 바깥 은하가 위험하다는 건 이미 깨달았겠지. 좋은 소식은 코르크스가 여기서 도움의 손길을 내밀 준비가 되어 있다는 거야!
+        자네를 도와줄 실력 있는 용병들이 여럿 대기 중이라네. 그들이 얼마나 쓸모 있는지 직접 볼 수 있도록 [COLOR=UIDefaultHot]무료 용병[/COLOR]까지 제공하겠네. 하지만 물량이 한정되어 있으니 서두르게.</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>Mercenaries_DLC_Torians</ListenerFaction>
+      </Requirements>
+      <Text>이런, {LEADERNAME:2}, 이렇게 빨리 다시 보니 반갑군. 와살루 사령관이 도움이 됐으리라 믿네.
+
+다른 종족에게 고용되기 전에 지금 명단을 한번 보게. 안타깝게도 일부 사령관들은 우리보다 덜 까다로워서 거의 아무에게나 고용되거든.</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+  </FlavorTextDef>
+  
+  
+  <FlavorTextDef>
+    <InternalName>MERC_FIRST_CONTACT_RESPONSE_ACCEPT</InternalName>
+  
+    <FlavorTextOption>
+      <Text>그럼 뭐가 있는지 볼까?</Text>
+      <PreferenceWeight>2</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>정말 친절하군. 잘 쓰겠네. 그런데 그 밖에 또 뭘 내놓을 수 있는지 보여 주겠나?</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+      </Requirements>
+      <Text>그럼 뭐가 있는지 볼까?</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>정말 친절하군. 잘 쓰겠네. 그런데 그 밖에 또 뭘 내놓을 수 있는지 보여 주겠나?</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+      </Requirements>
+      <Text>그럼, 뭐가 있는지 볼까?</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>정말 친절하군. 잘 쓰겠네. 그런데 그 밖에 또 뭘 내놓을 수 있는지 보여 주겠나?</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>Mercenaries_DLC_Torians</ListenerFaction>
+      </Requirements>
+      <Text>좋아, 누가 고용 가능한지 보지.</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+  </FlavorTextDef>
+  
+  
+  <FlavorTextDef>
+    <InternalName>MERC_FIRST_CONTACT_RESPONSE_NOTNOW</InternalName>
+  
+    <FlavorTextOption>
+      <Text>지금은 용병이 필요 없지만, 나중에 들를지도 모르겠군.</Text>
+      <PreferenceWeight>2</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>견본 고맙네. 더 쇼핑하기 전에 이 용병이 어떻게 하는지부터 보지.</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+      </Requirements>
+      <Text>지금은 용병이 필요 없지만, 나중에 들를지도 모르겠군.</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>견본 고맙네. 더 쇼핑하기 전에 이 용병이 어떻게 하는지부터 보지.</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+      </Requirements>
+      <Text>지금은 용병이 필요 없지만, 나중에 들를지도 모르겠군.</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>견본 고맙네. 더 쇼핑하기 전에 이 용병이 어떻게 하는지부터 보지.</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>Mercenaries_DLC_Torians</ListenerFaction>
+      </Requirements>
+      <Text>주변 우주를 확보할 때까지는 기회를 놓칠 위험을 감수해야겠군.</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+  </FlavorTextDef>
+  
+  
+  </FlavorTextDefs>

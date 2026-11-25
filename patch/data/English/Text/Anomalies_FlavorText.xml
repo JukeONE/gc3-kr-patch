@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Anomalies_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Anomalies_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탐사팀이 이상 현상 발견 건수가 갑자기 급증했다고 보고하고 있습니다. 이 추세를 처음 발견한 게 자신들이라고 생각하지만, 다른 종족들도 곧 알아챌 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Anomalies_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 물건들이 올바른 손에 들어가도록 동맹들에게 이 사실을 알려야 합니다. [COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Anomalies_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>훌륭합니다! 이 상황을 활용할 수 있도록 탐사선 생산을 늘려야 합니다. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Anomalies_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>적 탐사선을 노려 파괴하고 이상 현상을 우리가 차지해야 합니다. [COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

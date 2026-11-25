@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ImprovementText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+    <StringTable>
+    <Label>TempleOfJeff_Name</Label>
+    <String>제프의 신전</String>
+  </StringTable>
+  <StringTable>
+    <Label>TempleOfJeff_ShortDec</Label>
+    <String>공동체의 중심지이자, 제프의 말씀을 듣고 더 깊이 이해할 수 있는 조용한 장소입니다. 행성의 지지율과 영향력을 높입니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

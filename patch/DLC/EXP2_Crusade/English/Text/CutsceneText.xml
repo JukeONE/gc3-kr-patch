@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+ 
+<!-- Event Names and Descriptions -->
+	<StringTable>
+		<Label>FIRST_COLONY_NAME</Label>
+		<String>첫 식민지</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_COLONY_DESC</Label>
+		<String>긴 여정 끝에 마침내 정착민들이 외계 행성에 발을 디딥니다. 여기까지 오는 데도 헤아릴 수 없는 노력과 투쟁이 필요했지만, 이것은 시작일 뿐입니다. 은하는 차지할 행성으로 가득합니다.</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_MEDIUM_SHIP_NAME</Label>
+		<String>첫 주력함</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_MEDIUM_SHIP_DESC</Label>
+		<String>부드러운 가속과 함께 함대의 자랑이 둥지를 떠납니다. 첫 번째 함선이지만 곧 다른 함선들이 합류할 것입니다. 그 뜻이 무엇이든, 은하를 당신의 뜻대로 굴복시킬 수 있는 함대가.</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_DURANTIUM_NAME</Label>
+		<String>첫 듀란티움 광산</String>
+	</StringTable>
+
+  <StringTable>
+    <Label>FIRST_DURANTIUM_DESC</Label>
+    <String>광부들이 첫 듀란티움 광석을 싣고 돌아옵니다. 특유의 은금빛 반짝임이 섞인 암석 부스러기입니다. 당신의 종족이 이제껏 본 무엇보다 밀도가 높고 튼튼하며, 새로운 유형의 제조와 선체를 가능하게 할 것입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_ELERIUM_NAME</Label>
+    <String>첫 엘레리움 광산</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_ELERIUM_DESC</Label>
+    <String>채굴선이 수수께끼의 물질 엘레리움의 첫 분량을 끌어들이자 부자연스러운 빛이 선내를 가득 채웁니다. 고에너지 장치를 증폭하는 것 같은 물질입니다. 고에너지 광선 무기와 일부 민간 용도에 필수적일 것입니다. </String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_PROMETHION_NAME</Label>
+    <String>첫 프로메티온 광산</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_PROMETHION_DESC</Label>
+    <String>첫 탐사기가 귀중한 프로메티온이 담긴 용기를 싣고 돌아옵니다. 엄청나게 불안정한 이 물질은 연구 역량을 높이는 데 필수적일 것입니다. 놀라운 밀도 덕분에 운동 에너지 기반 무기에도 귀중할 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_THULIUM_NAME</Label>
+    <String>첫 툴리움 광산</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_THULIUM_DESC</Label>
+    <String>광부들이 첫 툴리움을 내리기 시작합니다. 놀랍도록 칙칙해 보이지만, 툴리움은 고차원에서만 진정한 성질, 즉 엄청난 밀도를 드러냅니다. 안정된 형태의 뉴트로늄으로서 실용적인 쓰임새가 많습니다. 새로운 유형의 운동 에너지 무기와 수많은 평화적 용도 모두에 필수적일 것입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_ANTIMATTER_NAME</Label>
+    <String>첫 반물질 광산</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_ANTIMATTER_DESC</Label>
+    <String>첫 반물질 채굴 탐사기(국자 달린 엔진이나 다름없는)가 귀중한 화물을 싣고 망각의 표면에서 돌아옵니다. 합성하려는 모든 노력을 거부해 온 반물질은 첨단 폭발물 기반 무기와 발전에 필수적입니다.</String>
+  </StringTable>
+
+  <StringTable>
+		<Label>FIRST_TRANSPORT_NAME</Label>
+		<String>첫 수송선</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_TRANSPORT_DESC</Label>
+    <String>왔노라, 보았노라... 아, 뭐 어때? 간단히 말해서, 이 함선엔 새로운 임시 친구들을 잔뜩 사귀고 은하 곳곳에 당신의 복수를 실어 나를 병력이 실려 있습니다. 즐기세요!</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>FIRST_TRADE_ROUTE_NAME</Label>
+		<String>첫 교역로</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_TRADE_ROUTE_DESC</Label>
+		<String>조촐한 의식과 함께 첫 교역 프리깃이 선착장을 떠납니다. 은하의 부 가운데 작은 몫을 싣고 돌아올 것이며, 이것은 분명 당신의 종족에게 이윤을 가져다줄 긴 교류의 시작이 될 것입니다.</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_RAIDED_NAME</Label>
+		<String>첫 약탈</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_RAIDED_DESC</Label>
+		<String>정찰선이 잔해를 발견하기 훨씬 전부터 끊임없이 울리던 조난 신호가 사연을 말해 주었습니다. 누군가 당신의 교역 프리깃을 공격하기 시작했습니다. 목숨은 헛되이 버려지고 자원은 손아귀에서 빼앗겼습니다. 당신의 종족은 버틸 만큼 강하지만, 이 일의 배후에 있는 악당들에 대해 무언가 조치를 취해야 할 것입니다.</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_STARBASE_NAME</Label>
+		<String>첫 스타베이스</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_STARBASE_DESC</Label>
+		<String>당신의 종족은 이전에도 우주에 영구 구조물을 지었지만, 이런 건 없었습니다. 시설 이상의 것, 함선을 짓는 곳 이상의 것, 이 스타베이스는 당신 문명 그 자체의 연장입니다. 당신이 하는 모든 일, 자랑스러워하는 모든 것, 당신과 당신의 종족이라는 존재 전부가 이곳에 깃들 것입니다.</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_ANOMALY_NAME</Label>
+		<String>첫 이상 현상 탐사</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_ANOMALY_DESC</Label>
+		<String>탐사선이 모든 센서를 최대 감도로 맞춘 채 수수께끼의 물체에 조심스럽게 다가갑니다. 우주의 비밀, 앞으로 숱하게 만날 비밀 가운데 첫 번째가 막 모습을 드러내려 합니다.</String>
+	</StringTable>
+ 
+  <!--Crusade events-->
+
+  <StringTable>
+    <Label>FIRST_CITIZEN_NAME</Label>
+    <String>첫 시민</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_CITIZEN_DESC</Label>
+    <String>%s(%s 출신)이(가) 모든 동료를 넘어 은하 시민이 되었습니다. 이제 이 시민을 점점 늘어나는 여러 전문 분야로 훈련시켜 문명의 운명을 빚어 나갈 수 있습니다.</String>
+  </StringTable>
+  
+</StringTableList>

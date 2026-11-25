@@ -1,0 +1,650 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- StartingEventsText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Cloningevent_Name</Label>
+    <String>불법 복제</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Dec</Label>
+    <String>{PLANETNAME}에서 곧 우리 인구를 크게 늘릴 불법 복제 실험을 발견했습니다.  하지만 DNA는 시민들의 허락 없이 채취한 것입니다. 어떻게 할까요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Benevolent_Bonus_Name</Label>
+    <String>아직 과정이 시작되지 않았으니, DNA를 주인들에게 돌려주고 그들이 결정하게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 인구 증가율 10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Neutral_Bonus_Name</Label>
+    <String>식민 사업으로 인구가 한계까지 몰릴 거다. 이번 한 번만 이 복제인간들을 쓰겠다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 해당 행성 25턴 동안 성장률 100%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Merciless_Bonus_Name</Label>
+    <String>이 복제인간들에겐 권리가 없다. 즉시 부화시켜라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 행성 인구 +2.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Name</Label>
+    <String>선조 유물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Dec</Label>
+    <String>{PLANETNAME} 근처에서 고대 선조 문명의 것으로 여겨지는 고대 유물을 발견했습니다.  작동시키자 그것이 우리 상태를 평가하더니 도움을 주겠다고 제안했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Benevolent_Bonus_Name</Label>
+    <String>정찰선으로 변환하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 정찰선 획득.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Neutral_Bonus_Name</Label>
+    <String>센서 기록을 살펴 주변 우주를 검토하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 식민지 센서 범위 +6.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Merciless_Bonus_Name</Label>
+    <String>우리 행성에서 일할 로봇 노예 군대로 개조하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 인구 +1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Name</Label>
+    <String>버려진 장치</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Dec</Label>
+    <String>{PLANETNAME} 근처에서 고대 선조 문명의 것으로 여겨지는 고대 장치를 발견했습니다.  작동시키자 장치는 그들과 강력한 적 사이에 한때 큰 전쟁이 있었다고 알려 줍니다.  이 장치는 그들이 패배할 경우 미래의 문명들을 약탈로부터 보호하도록 남겨진 것입니다. 두 가지 선택지를 제시합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Benevolent_Bonus_Name</Label>
+    <String>근처 행성을 테라포밍하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Benevolent_Bonus_Dec</Label>
+    <String>식민지로 삼을 만한 그저 그런 새 행성을 얻습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Neutral_Bonus_Name</Label>
+    <String>우리 선택은 우리가 한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Neutral_Bonus_Dec</Label>
+    <String>함선으로 개조하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Merciless_Bonus_Name</Label>
+    <String>확장을 늘리도록 행성의 생산을 일시적으로 높여라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Merciless_Bonus_Dec</Label>
+    <String>행성의 현재 건설 프로젝트를 완료합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Name</Label>
+    <String>선조의 유품</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Dec</Label>
+    <String>{PLANETNAME} 근처에서 수백 년 동안 떠돌던 것으로 보이는 고대 기록 장치를 발견했습니다. 기술이 섬세하지만 엄청나게 발전되어 있습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Benevolent_Bonus_Name</Label>
+    <String>그 기록을 활용해 우리 행성을 영향력의 중심지로 만들자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 영향력 +1000</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Neutral_Bonus_Name</Label>
+    <String>그 섬세한 장비로 한동안 행성 개발을 앞당기자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 현재 건설 프로젝트 완료</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Merciless_Bonus_Name</Label>
+    <String>무기화해서 함선으로 만들어라. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 군함 획득.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Name</Label>
+    <String>수수께끼의 전초 기지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Dec</Label>
+    <String>{PLANETNAME} 근처 외곽 행성 하나에서 오래전에 버려진 외계 전초 기지를 발견했습니다.  누가 우리를 지켜보고 있었을까요? 왜? 과학자들은 이 전초 기지를 우리가 쓸 수 있다고 봅니다. 어떻게 할까요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Benevolent_Bonus_Name</Label>
+    <String>전초 기지로 개조하자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 1등급 행성 획득</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Neutral_Bonus_Name</Label>
+    <String>장비를 회수해 현재 건설 프로젝트를 완료하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 행성 생산 +80</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Merciless_Bonus_Name</Label>
+    <String>노예를 보내 전초 기지에 주둔시켜 행정 능력을 높여라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 행정 +5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Name</Label>
+    <String>메시지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Dec</Label>
+    <String>우리 백성이 우주로 신호를 보내고 싶어 합니다. 언젠가 만나게 될 다른 우주 항행 종족에게 보내는 메시지입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Benevolent_Bonus_Name</Label>
+    <String>평화와 희망의 메시지를 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 외교 +1, 병력 -10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Neutral_Bonus_Name</Label>
+    <String>시간 낭비다. 그 자원은 더 실용적인 조치에 써라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 크레딧 +100</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Merciless_Bonus_Name</Label>
+    <String>언젠가 노예가 될 테니 준비하라는 메시지를 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 외교 -1, 병력 +10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Name</Label>
+    <String>기근</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Dec</Label>
+    <String>{PLANETNAME}에 병충해가 닥쳤습니다. 행정관들은 모든 시민이 먹기엔 식량이 부족할 거라고 경고합니다. 부유층은 벌써 식량을 사재기하기 시작했고, 절박한 이들은 그 비축분을 약탈하기 시작했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Benevolent_Bonus_Name</Label>
+    <String>비축분을 몰수해 덜 가진 이들과 나눠라. 함께 고통을 견딜 것이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 10턴 동안 성장률 -25%, 수입 -10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Neutral_Bonus_Name</Label>
+    <String>비축분을 몰수해 지도자들에게 나눠 줘라. 이 고비를 넘기려면 그들의 힘이 필요하다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 10턴 동안 성장률 -25%, 사기 -10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Merciless_Bonus_Name</Label>
+    <String>백성끼리 전쟁을 붙여라. 누가 이기든 상관없다. 끝나고 나면 먹일 입이 줄어들기만 하면 된다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 해당 행성 인구 -1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Name</Label>
+    <String>새로운 세대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Dec</Label>
+    <String>{PLANETNAME}에서 새로운 세대가 태어났습니다. 먼 행성에서 살다 죽을 가능성이 높은 첫 세대입니다. 그들의 미래를 어떻게 준비시키는 게 좋을까요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Benevolent_Bonus_Name</Label>
+    <String>그들의 길을 우리가 정해선 안 된다. 그건 그들의 선택이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Neutral_Bonus_Name</Label>
+    <String>가장 뛰어난 사상가들이 우리를 우주로 이끌 것이다. 그들을 찾아내 교육하는 데 노력을 아끼지 마라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 연구 +10%, 수입 -10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Merciless_Bonus_Name</Label>
+    <String>지금이 바로 그때다. 식민선에 태워 우주로 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 무료 식민선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Name</Label>
+    <String>선조 탐사기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Dec</Label>
+    <String>{PLANETNAME} 궤도를 도는 선조 탐사기를 발견했습니다. 왜 이곳에 보내졌는지, 얼마나 오래 있었는지는 모르지만 기술이 발전되어 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Benevolent_Bonus_Name</Label>
+    <String>이걸 연구해서 뭘 배울 수 있는지 보자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 10턴 동안 연구 +5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Neutral_Bonus_Name</Label>
+    <String>조사하도록 신호기를 과학자들에게 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 현재 기술 완료</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Merciless_Bonus_Name</Label>
+    <String>무기에 쓸 수 있는 부품으로 분해하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 1000 크레딧</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Name</Label>
+    <String>유산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Dec</Label>
+    <String>우리의 첫 우주선 중 하나의 잔해를 발견했습니다. 우리가 {PLANETNAME} 너머로 조심스럽게 첫발을 내딛던 시절의 증거입니다. 이 역사의 한 조각을 어떻게 할까요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Benevolent_Bonus_Name</Label>
+    <String>미래 세대에게 영감을 주도록 박물관에 두어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 해당 행성 연구 +5%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Neutral_Bonus_Name</Label>
+    <String>향수는 아무 가치가 없다. 분해해서 부품으로 써라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 크레딧 +250</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Merciless_Bonus_Name</Label>
+    <String>다시 운용하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 무료 정찰선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Name</Label>
+    <String>광신 집단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Dec</Label>
+    <String>{PLANETNAME}에서 새로운 광신 집단이 퍼지기 시작했습니다. 이 집단은 부유한 신도들을 설득해 막대한 헌금을 받아 부자가 되었습니다. 신도들은 우리가 외계 종족에게서 생명을 받았으며, 이 창조주들이 곧 돌아와 우리를 이끌 거라고 믿습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Benevolent_Bonus_Name</Label>
+    <String>원하는 대로 믿게 둬라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Neutral_Bonus_Name</Label>
+    <String>세금을 무겁게 매겨라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 해당 행성 경제 +5%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Merciless_Bonus_Name</Label>
+    <String>좋은 생각이군. 나를 숭배하는 집단을 만들어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 해당 행성 사기 +5%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Name</Label>
+    <String>시위</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Dec</Label>
+    <String>한 단체가 은하 탐험에 쓰이는 자원에 반대하는 시위를 시작했습니다. 그들은 그 자원을 {PLANETNAME} 사람들의 삶을 개선하는 데 쓰는 게 낫다고 주장합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Benevolent_Bonus_Name</Label>
+    <String>예산 위원회 앞에서 의견을 발표하게 해 줘라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 해당 행성 수입 -5%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Neutral_Bonus_Name</Label>
+    <String>시위는 해도 되지만, 그 이상 나가는 자는 체포하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Merciless_Bonus_Name</Label>
+    <String>행성을 개선하고 싶다면 바로 그 일을 하게 시켜라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 해당 행성 생산 +5%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Name</Label>
+    <String>예산 흑자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Dec</Label>
+    <String>행정관들이 예산 흑자가 났다고 보고합니다. 남는 자금을 어떻게 할까요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Benevolent_Bonus_Name</Label>
+    <String>시민들에게 세금을 감면해 줘라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 10턴 동안 사기 +25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Neutral_Bonus_Name</Label>
+    <String>연구에 쏟아부어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 현재 연구 완료</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Merciless_Bonus_Name</Label>
+    <String>내 개인 계좌에 넣어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 크레딧 +250</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Name</Label>
+    <String>예산 흑자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Dec</Label>
+    <String>한 전기 작가가 당신이 권력을 잡기까지의 과정을 책으로 쓰려고 당신을 인터뷰하고 있습니다. 그는 {PLANETNAME}을(를) 떠나 미지의 우주로 나아가는 일을 이끈 동기가 무엇이었는지 묻습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Benevolent_Bonus_Name</Label>
+    <String>우리는 위대함을 이루었다. 그것을 은하와 나누는 것이 우리의 책임이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 10턴 동안 영향력 +25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Neutral_Bonus_Name</Label>
+    <String>우리는 우주가 내놓는 것 중 극히 일부만 보았을 뿐이다. 훨씬 더 많은 것이 기다리고 있다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 무료 정찰선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Merciless_Bonus_Name</Label>
+    <String>정복할 새 행성을 찾고 있다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 병력 +5%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Name</Label>
+    <String>박물관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Dec</Label>
+    <String>한 박물관이 당신의 일생에 관한 전시를 열려고 합니다. 당신이 생각하는 가장 위대한 업적이 무엇인지 알고 싶어 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Benevolent_Bonus_Name</Label>
+    <String>나는 아무것도 하지 않았다. 우리가 함께 모든 것을 해냈다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 10턴 동안 사기 +25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Neutral_Bonus_Name</Label>
+    <String>나의 가장 위대한 업적은 아직 오지 않았다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 10턴 동안 연구 +25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Merciless_Bonus_Name</Label>
+    <String>내 적들의 무덤.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Merciless_Bonus_Dec</Label>
+    <String>+10 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Name</Label>
+    <String>인터뷰</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Dec</Label>
+    <String>인터뷰에서 우리가 은하를 탐험하고 외계 종족과 만나는 동안 {PLANETNAME}의 시민들이 성공하려면 무엇이 가장 필요하다고 생각하느냐는 질문을 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Benevolent_Bonus_Name</Label>
+    <String>희망.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 자애, 무료 탐사선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Neutral_Bonus_Name</Label>
+    <String>결단력.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 실용, 무료 식민선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Merciless_Bonus_Name</Label>
+    <String>고출력 무기.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 악의, 무료 군함</String>
+  </StringTable>
+ 
+</StringTableList>

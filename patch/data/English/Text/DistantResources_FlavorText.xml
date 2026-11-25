@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- DistantResources_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>DistantResources_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>심우주 스캔 기술에 돌파구가 마련되었습니다. 그 결과 이전에 알려지지 않은 반물질과 엘레리움 광맥을 탐지할 수 있게 되었습니다. 광부들과 군 모두 크게 들떠 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DistantResources_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>적들이 이것으로 무기를 만들기 전에 이 새로운 자원을 차지해야 합니다. [COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DistantResources_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이렇게 귀한 자원을 놀려 둬서는 안 됩니다. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DistantResources_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 군은 엘레리움과 반물질을 언제든 쓸 수 있습니다. 무슨 수를 써서라도 차지해야 합니다. [COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

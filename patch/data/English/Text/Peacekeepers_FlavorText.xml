@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Peacekeepers_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Peacekeepers_Peacekeepers_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>정찰선에서 이상한 소식이 왔습니다. 심우주를 순찰하는 거대한 우주 로봇 함선 여러 척과 마주쳤다고 합니다.
+그들은 "우리는 평화를 지킬 것이다"라는 메시지 하나만 계속 방송하고 있습니다. 그리고 현재 전쟁 중인 모든 종족의 함선을 공격하기 시작했습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Peacekeepers_Peacekeepers_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 상황을 활용해 현재의 분쟁들을 해결하도록 노력해야 합니다.
+[COLOR=BenevolentBlue](자애 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Peacekeepers_Peacekeepers_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들이 평화를 장려한다면 지지해야 합니다. 하지만 우리를 위협한다면 파괴할 것입니다. [COLOR=PragmaticGold](실용 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Peacekeepers_Peacekeepers_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 성간 평화주의자들의 변덕에 굴복하지 않겠습니다. 적들과 함께 그들도 파괴할 것입니다. [COLOR=WarRed](악의 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

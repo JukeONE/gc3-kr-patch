@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+
+<!-- Government High Morale -->
+	<FlavorTextDef>
+		<InternalName>WORDONTHESTREET_GOVERNMENT_HIGHMORALE</InternalName>
+		<FlavorTextOption>
+			<Text>{LEADERNAME:1}을(를) 지지하는 집회를 계획하고 있어요!</Text>
+			<Text>{PLANETNAME:1}에서 착취하기 좋은 맛있는 새 동물을 찾았다던데요. 잘됐네요.</Text>
+			<Text>{PLAYERFACTIONLONG:1}은(는) 은하 최고의 문명이에요. 어쩌면 다른 은하에서도요.</Text>
+			<Text>{PLANETNAME:1}은(는) 아름다워요. {LEADERNAME:1}의 이름을 따서 불러야 한다고 생각해요.</Text>
+			<Text>{PLAYERFACTIONLONG:1}에서 살 수 없는 외계인들이 안됐어요. 뭘 놓치고 있는지 모르니까요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Coalition</ListenerGovernment>
+			</Requirements>
+			<Text>이 연립 정부는 시간만 낭비하고 있어요. {LEADERNAME:1}을(를) 다시 권좌에 앉혀야 해요!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Colonial</ListenerGovernment>
+			</Requirements>
+			<Text>여기 {PLANETNAME:1}이(가) 정말 좋아요. 때 묻지 않았잖아요. 다음 언덕 너머에 뭐가 있을지 모르는 것도 좋고요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>EmergencyCoalition</ListenerGovernment>
+			</Requirements>
+			<Text>사람들은 그만 불평해야 해요. 지금은 비상 상황이고, 당국이 잘 대처하고 있어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Communion</ListenerGovernment>
+			</Requirements>
+			<Text>{PLAYERFACTIONLONG:1}이(가) 최고인 건 우리가 다 함께하기 때문이에요. 반대하는 사람은 태양으로 쏘아 보내야 해요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Empire</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) 현명하고 강력해요. 정적들이 모두 의문의 실종을 당해서 다행이에요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Kingdom</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) 현명하고 공정해요. 이렇게 사려 깊은 통치자를 둔 우리는 운이 좋아요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Imperial</ListenerGovernment>
+			</Requirements>
+			<Text>말쑥한 제복을 입고 행진하는 {PLAYERFACTIONLONG:1}의 병사들을 보니 좋네요.</Text>
+			<Text>이 은하에서 본 어떤 행성도 {PLANETNAME:1}만큼 좋지 않아. 곧 우리가 이 한심한 은하를 지배할 거야.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Jihad</ListenerGovernment>
+			</Requirements>
+			<Text>군단에 입대할 수 있는 나이가 되길 손꼽아 기다리고 있어! {LEADERNAME:1} 만세! 그 적들에게 죽음을!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Oligarchy</ListenerGovernment>
+			</Requirements>
+			<Text>변경에서 들려오는 건 좋은 소식뿐이에요. {PLAYERFACTIONLONG:1}에 사는 게 자랑스러워요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Plutocracy</ListenerGovernment>
+			</Requirements>
+			<Text>더 부유해지고 싶으면 더 열심히 일해야죠. {PLANETNAME:1}은(는) 아주 잘하고 있어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Republic</ListenerGovernment>
+			</Requirements>
+			<Text>은하의 모두가 우리가 얼마나 강한지 알아요. 우리가 휘둘리지 않는다는 걸 알죠. 하지만 우리가 결코 먼저 공격하지 않는다는 것도 알아요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Objectivism</ListenerGovernment>
+			</Requirements>
+			<Text>그 어느 때보다 돈을 많이 벌고 있어요. {LEADERNAME:1}이(가) 확실히 우릴 올바른 길로 이끌었어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Aristocracy</ListenerGovernment>
+			</Requirements>
+			<Text>불평하는 사람들은 그냥 질투하는 거예요. 우리는 지성체가 지성체를 다스리는 자연의 질서를 따르고, 그 덕분에 영광스러운 거죠.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Singularity</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) {PLANETNAME:1}을(를) 정말 잘 관리했어요. 본성이 어떻든, 우리가 어떻게 살고 싶어 하는지 잘 알아요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Federation</ListenerGovernment>
+			</Requirements>
+			<Text>{PLAYERFACTIONLONG:1} 밖에서 막 이사 왔어요. 기대했던 것보다 훨씬 좋아요. 다들 정말 따뜻하게 맞아 줬어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Monarchy</ListenerGovernment>
+			</Requirements>
+			<Text>매일 밤 밤하늘을 올려다보며 미소 지어요. 저 모든 별이 언젠가 {LEADERNAME:1}의 이름으로 차지될 거라는 걸 아니까요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Scientific</ListenerGovernment>
+			</Requirements>
+			<Text>제대로 된 지도부가 들어서기 전에 {PLANETNAME:1}이(가) 얼마나 비효율적이었는지 생각하면 어처구니가 없어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Theocracy</ListenerGovernment>
+			</Requirements>
+			<Text>운명이 정한 대로, {PLANETNAME:1}의 또 하나의 영광스러운 날이에요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Unity</ListenerGovernment>
+			</Requirements>
+			<Text>단일체는 양호하다. 단일체는 모든 사안에서 단일체의 진척을 승인한다.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Utopian</ListenerGovernment>
+			</Requirements>
+			<Text>불만 없어요. 예전에 불만이 있던 남자를 본 적이 있는데, 그 뒤로 어디론가 가 버렸어요. 잘됐죠.</Text>
+		</FlavorTextOption>
+
+	</FlavorTextDef>
+	
+	<FlavorTextDef>
+		<InternalName>WORDONTHESTREET_GOVERNMENT_MIDMORALE</InternalName>
+		<FlavorTextOption>
+			<Text>우리끼리 얘긴데, {LEADERNAME:1}은(는) 잘 모르겠어요. 지키지도 못할 약속만 계속하잖아요.</Text>
+			<Text>{LEADERNAME:1}을(를) 믿어요. 우리 정부를 지켜 낼 만큼 강하길 바라요.</Text>
+			<Text>{PLANETNAME:1}은(는) 시설이 형편없이 부족해요. {PLAYERFACTIONLONG:1}의 나머지가 우릴 두고 앞서가는 기분이 자주 들어요.</Text>
+			<Text>모든 게 꽤 잘 돌아가고 있어요. 완벽하진 않지만. 그래도 모든 게 완벽하길 기대하는 건 현실적이지 않죠.</Text>
+			<Text>상황이 좀 나아졌어요. 그래도 {LEADERNAME:1}은(는) 아직 긴장을 풀면 안 돼요. 아직 개선할 여지가 있어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Coalition</ListenerGovernment>
+			</Requirements>
+			<Text>연립 정부로 바뀌었을 때 걱정했는데, 놀랍게도 일이 잘 돌아가고 있어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Colonial</ListenerGovernment>
+			</Requirements>
+			<Text>식민에만 이렇게 집중하는 게 문제예요. 사람을 그냥 숫자로만 보잖아요. 진짜 삶이 이리저리 옮겨지고 있다고요!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>EmergencyCoalition</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) 우리 같은 평범한 시민에게 걸린 이런 제한을 안 지켜도 된다던데요. 비상은 무슨, 웃기고 있네.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Communion</ListenerGovernment>
+			</Requirements>
+			<Text>사촌 말로는 {PLANETNAME:1}에는 여기보다 공공시설이 훨씬 많대요. 정말이에요? 그래도 돼요?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Empire</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) 약속은 많이 하고 실천은 별로 안 해요. 이런 식으로 은하를 차지할 수 있다고 생각하는 걸까요?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Kingdom</ListenerGovernment>
+			</Requirements>
+			<Text>또 다른 성계를 정복할 계획인가요? 언젠가는 가진 것에 만족해야 하지 않을까 싶어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Imperial</ListenerGovernment>
+			</Requirements>
+			<Text>최근에 행성을 더 굴복시켰어요? {PLANETNAME:1}을(를) 떠나고 싶어요. 나름의 이유가 있거든요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Jihad</ListenerGovernment>
+			</Requirements>
+			<Text>이 전쟁은 얼마나 계속될까요? 이 광기에 아이들을 얼마나 더 잃어야 하죠? 이대로는 못 버텨요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Oligarchy</ListenerGovernment>
+			</Requirements>
+			<Text>{PLANETNAME:1}에서는 좋은 소식만 들린다는 게 수상하다고 생각하는 사람이 나뿐인가요?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Plutocracy</ListenerGovernment>
+			</Requirements>
+			<Text>마크 3020을 막 샀는데 벌써 3021이 나왔어요. 사고 싶지 않은데, 어떻게 안 살 수가 있겠어요?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Republic</ListenerGovernment>
+			</Requirements>
+			<Text>인기 있는 말은 아니라는 거 알지만, {LEADERNAME:1}의 정부는 그럭저럭 잘하고 있다고 생각해요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Objectivism</ListenerGovernment>
+			</Requirements>
+			<Text>요즘 장사가 영 안 돼요. 뭔가 이상해요. 분명 누가 {PLANETNAME:1} 식민 정부에서 빼돌리고 있을 거예요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Aristocracy</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}이(가) 여론 조사를 한다고요? 퍽이나. 지역 귀족들 말만 듣잖아요. 그리고 지역 귀족들은 우리 말을 절대 안 듣고요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Singularity</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}이(가) 우리보다 먼저 우리가 뭘 원하는지 안다는 게 묘해요. 나쁘진 않아요. 그냥 묘해요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Federation</ListenerGovernment>
+			</Requirements>
+			<Text>{PLAYERFACTIONLONG:1}이(가) 어떤 위협에 직면하든 우리 핵심 원칙을 절대 타협해선 안 돼요. 요즘 그 의지가 흔들리는 것 같아 걱정이에요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Monarchy</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}이(가) 우릴 여기까지 이끌었어요. 혁명 얘기는 접어 두고 조금만 더 믿어 보자고요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Scientific</ListenerGovernment>
+			</Requirements>
+			<Text>{PLANETNAME:1}에 대학이 더 필요해요. 대학이 없으면 우리 아이들은 이등 시민이 될 수밖에 없어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Theocracy</ListenerGovernment>
+			</Requirements>
+			<Text>우리끼리 얘긴데, 여기 형제자매들은 내 모행성에 있을 때보다 신앙심이 좀 약해요. 고위 성직자들이 너무 봐주고 있어요!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Unity</ListenerGovernment>
+			</Requirements>
+			<Text>단일체는 최근 고전했다. 단일체는 이를 인지한다. 단일체는 더 잘해야 한다는 것을 안다.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Utopian</ListenerGovernment>
+			</Requirements>
+			<Text>며칠 전 여기 {PLANETNAME:1}에서 결함을 하나 봤어요. 지도자들이 해결하고 있길 바라요.</Text>
+		</FlavorTextOption>
+
+	</FlavorTextDef>
+	
+	<FlavorTextDef>
+		<InternalName>WORDONTHESTREET_GOVERNMENT_LOWMORALE</InternalName>
+		<FlavorTextOption>
+			<Text>{LEADERNAME:1}을(를) 지지하지만, 나만 그런 것 같은 기분이에요.</Text>
+			<Text>{PLANETNAME:1}은(는) 엉망이에요! 정부가 우선순위를 잘못 잡고 있어요. 이게 누구 탓이죠?</Text>
+			<Text>{PLANETNAME:1}은(는) 끔찍해요. {LEADERNAME:1}의 이름을 따서 불러야 한다고 생각해요.</Text>
+			<Text>{PLAYERFACTIONLONG:1}의 상황이 좋지 않아요. 그렇게 생각하는 게 나만이 아니에요!</Text>
+			<Text>끝없는 사고와 재난이 너무 오래 계속되고 있어요. 누군가 이걸 멈춰야 해요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Coalition</ListenerGovernment>
+			</Requirements>
+			<Text>{PLAYERFACTIONLONG:1}은(는) 제 기능을 못 하고 있어요. 이 연립 정부는 오래 못 갈 거고, 그럼 우린 어떻게 되죠?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Colonial</ListenerGovernment>
+			</Requirements>
+			<Text>임시변통 시설이랑 야생 짐승의 습격이랑 이상하고 맛없는 음식에 질렸어요. 변경 생활이 지긋지긋해요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>EmergencyCoalition</ListenerGovernment>
+			</Requirements>
+			<Text>비상사태가 얼마나 오래 갈 수 있는 거죠? {PLANETNAME:1}은(는) 날이 갈수록 긴장감이 커지고 있어요. 누가 폭발할까 봐 걱정이에요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Communion</ListenerGovernment>
+			</Requirements>
+			<Text>이웃들이 지역 협동조합에 할 수 있는 만큼 기여하지 않고 있어요. 익명 신고 제도가 더 필요해요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Empire</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) 괴물이에요. 잠깐. 이거 받아 적고 있어요? 안 돼요, 그만!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Kingdom</ListenerGovernment>
+			</Requirements>
+			<Text>평생 {PLANETNAME:1}에서 살았는데, 남은 게 이것뿐이에요. 내가 버는 건 전부 지주들한테 가요. 나는요?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Imperial</ListenerGovernment>
+			</Requirements>
+			<Text>은하의 모든 행성이 {PLANETNAME:1}보다 나아요. 우리가 그걸 다 정복할 거라니 다행이에요. 여길 떠나고 싶거든요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Jihad</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) 적보다 건설에 더 신경 써야 해요. {PLANETNAME:1}은(는) 엉망진창이에요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Oligarchy</ListenerGovernment>
+			</Requirements>
+			<Text>진짜 생각을 말해 주고 싶지만, 어차피 기사로 안 내보낼 거잖아요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Plutocracy</ListenerGovernment>
+			</Requirements>
+			<Text>빈민가에서 사람들이 죽어 나간다고 불평했더니 생명 보험을 팔려고 하더라고요. 사긴 했는데, 여전히 뭔가 잘못된 것 같아요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Republic</ListenerGovernment>
+			</Requirements>
+			<Text>지난 식민지 선거 결과를 조사할 독립 감사관이 필요해요. 뭔가 수상한 일이 있었어요. 이 정부를 그렇게 좋아하는 사람은 없다고요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Objectivism</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) 사기꾼이에요! 이 체제는 그와 측근들만 이롭게 해요! 진짜 빼앗아 가는 건 그들이라고요!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Aristocracy</ListenerGovernment>
+			</Requirements>
+			<Text>가족 대부분이 새 식민지로 끌려간 뒤로 {PLANETNAME:1}이(가) 싫어졌어요. 이젠 여기가 너무 텅 빈 느낌이에요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Singularity</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) 틀렸어요! {LEADERNAME:1}은(는) 완벽하지 않아요! 왜 아무도 내 말을 안 듣죠?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Federation</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}이(가) 너무 오래 집권한 것 같아요. 생각이 낡았어요. 변화가 필요해요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Monarchy</ListenerGovernment>
+			</Requirements>
+			<Text>옛 세계에는 선출된 지도자가 있는 정부가 있었대요. 지금 우리한테 있는 {LEADERNAME:1}의 꼭두각시들 말고 진짜 지도자요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Scientific</ListenerGovernment>
+			</Requirements>
+			<Text>아, 서류상 경력은 아주 인상적이죠. 그런데 {LEADERNAME:1}이(가) 이 은하에서 무슨 일이 벌어지는지 제대로 이해하는지는 모르겠어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Theocracy</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}은(는) 나약해요. 위에서 선택받았든 아니든 이제 바꿀 때예요. 다른 이가 선택받을 수 있어요.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Unity</ListenerGovernment>
+			</Requirements>
+			<Text>나... 단일체는 가끔 단일체 이전의 시절이 그립다. 단일체에도 단점이 있다는 건 모두가 안다.</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Utopian</ListenerGovernment>
+			</Requirements>
+			<Text>모든 게 완벽하고 좋고, 그건 좋은 거고, 나도 찬성하고... 이사 갈까 생각 중이에요. 모든 게 완벽하면 뭘 하고 살죠?</Text>
+		</FlavorTextOption>
+
+	</FlavorTextDef>
+
+</FlavorTextDefs>

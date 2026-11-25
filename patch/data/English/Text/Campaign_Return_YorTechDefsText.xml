@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_YorTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_YorTechTree_Name</Label>
+    <String>귀환 요르 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPropagationTech_Name</Label>
+    <String>증식</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorCollectiveManufacturingTech_Name</Label>
+    <String>집단 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorIndustrialMechanizationTech_Name</Label>
+    <String>산업 기계화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorConstructionOptimization4_Name</Label>
+    <String>생산 네트워크</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorConstructionOptimization4_ShortDec</Label>
+    <String>생산 시설의 인접 보너스가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorConstructionOptimization2_Name</Label>
+    <String>효율적 기계화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorConstructionOptimization3_Name</Label>
+    <String>지속 가능한 기계화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorManufacturingFocus3_Name</Label>
+    <String>동기화 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorManufacturingMatrixTech_Name</Label>
+    <String>생산 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorIndustrialMastery2_Name</Label>
+    <String>행성 건설의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerTech_Name</Label>
+    <String>동력 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerTech_ShortDec</Label>
+    <String>동력 매트릭스를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization1_Name</Label>
+    <String>생산 용량</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization1_ShortDec</Label>
+    <String>발전소를 최적화하여 생산 시설을 강화합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization2_Name</Label>
+    <String>기술 용량</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization2_ShortDec</Label>
+    <String>발전소를 최적화하여 연구 시설을 강화합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization3_Name</Label>
+    <String>번식 용량</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization3_ShortDec</Label>
+    <String>더 많은 요르를 조립할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchArrayTech_Name</Label>
+    <String>연구 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchArrayTech_ShortDec</Label>
+    <String>고급 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchOptimization1_Name</Label>
+    <String>최적화된 네트워크</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchOptimization1_ShortDec</Label>
+    <String>연구 시설의 인접 보너스가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchOptimization3_Name</Label>
+    <String>자립형 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchMindTech_Name</Label>
+    <String>연구 정신체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchMindTech_ShortDec</Label>
+    <String>특수 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchMatrixTech_Name</Label>
+    <String>연구 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchMatrixTech_ShortDec</Label>
+    <String>궁극의 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetUtilizationTech_Name</Label>
+    <String>행성 활용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization2_Name</Label>
+    <String>가속 번식</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization2_ShortDec</Label>
+    <String>더 많은 요르를 조립할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization4_Name</Label>
+    <String>생산 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization4_ShortDec</Label>
+    <String>생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization3_Name</Label>
+    <String>채굴 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization3_ShortDec</Label>
+    <String>전략 자원 산출량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixTech_Name</Label>
+    <String>핵융합 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixTech_ShortDec</Label>
+    <String>핵융합 매트릭스를 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus1_Name</Label>
+    <String>생산 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus1_ShortDec</Label>
+    <String>발전소를 최적화하여 생산을 강화합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus2_Name</Label>
+    <String>연구 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus2_ShortDec</Label>
+    <String>발전소를 최적화하여 연구를 강화합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus3_Name</Label>
+    <String>번식 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus3_ShortDec</Label>
+    <String>행성의 인구 수용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntimatterMatrixTech_Name</Label>
+    <String>반물질 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntimatterMatrixTech_ShortDec</Label>
+    <String>반물질 매트릭스를 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntiMatterMastery1_Name</Label>
+    <String>사회적 효능</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntiMatterMastery1_ShortDec</Label>
+    <String>모든 시설의 인접 보너스가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntiMatterMastery2_Name</Label>
+    <String>번식 효능</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntiMatterMastery2_ShortDec</Label>
+    <String>조립 프로젝트의 효율이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorQuantumMatrixTech_Name</Label>
+    <String>양자 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorQuantumMatrixTech_ShortDec</Label>
+    <String>양자 매트릭스를 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorQuantumMiniaturizationTech_Name</Label>
+    <String>양자 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorQuantumMiniaturizationTech_ShortDec</Label>
+    <String>요르 개체마다 거의 무한한 자체 발전소를 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkofLife_Name</Label>
+    <String>생명의 불꽃</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkofLife_ShortDec</Label>
+    <String>고속 조립 프로젝트로 새로운 요르 생명 불꽃을 만드는 능력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkReplication_Name</Label>
+    <String>불꽃 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkReplication_ShortDec</Label>
+    <String>대용량 조립 프로젝트로 성숙한 생명 불꽃을 복제할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkContinuity_Name</Label>
+    <String>불꽃 연속성</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkContinuity_ShortDec</Label>
+    <String>궁극의 조립 프로젝트로 생명 불꽃을 새 기체로 옮길 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorTerraformingTech_Name</Label>
+    <String>테라포밍</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorTerraformingTech_ShortDec</Label>
+    <String>테라포밍 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSoilReclamation_ShortDec</Label>
+    <String>고급 테라포밍 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldGeneration_Name</Label>
+    <String>함선 사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldGeneration_ShortDec</Label>
+    <String>고급 사거리 연장 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus1_Name</Label>
+    <String>사거리 연장 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus2_Name</Label>
+    <String>사거리 장치 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus2_ShortDec</Label>
+    <String>사거리 연장 체계 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus3_Name</Label>
+    <String>저질량 사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus3_ShortDec</Label>
+    <String>사거리 연장 체계 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPromethionSupportSystems_Name</Label>
+    <String>프로메시온 사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPromethionSupportSystems_ShortDec</Label>
+    <String>특수 사거리 연장 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLifeSupportMastery1_Name</Label>
+    <String>사거리 연장 조립</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLifeSupportMastery1_ShortDec</Label>
+    <String>사거리 연장 체계 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLifeSupportMastery2_Name</Label>
+    <String>사거리 연장 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLifeSupportMastery2_ShortDec</Label>
+    <String>사거리 연장 체계 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLosslessSupportSystems_Name</Label>
+    <String>무손실 사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLosslessSupportSystems_ShortDec</Label>
+    <String>궁극의 사거리 연장 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLogisticalOptimization4_Name</Label>
+    <String>작전 사거리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLogisticalOptimization4_ShortDec</Label>
+    <String>함선 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLogisticalSupport_Name</Label>
+    <String>군수 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLogisticalSupport_ShortDec</Label>
+    <String>효율적인 함선과 자립형 함대를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorCommunicationsTech_Name</Label>
+    <String>상호 작용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorEconomicEfficiency_Name</Label>
+    <String>경제 효율</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorEconomicEfficiency_ShortDec</Label>
+    <String>효율 센터를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorEfficiencyStudies_Name</Label>
+    <String>효율 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorEfficiencyStudies_ShortDec</Label>
+    <String>모든 행성의 경제 효율이 높아집니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_LeaderName</Label>
+    <String>D.L. 브래들리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_Dec</Label>
+    <String>테란 연합 제1함대가 강력한 선조 아티팩트를 손에 넣고, 은하계를 드렝긴의 지배에서 해방시키겠다는 목표를 품고 주머니 우주에서 돌아왔습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_LeaderDec</Label>
+    <String>D.L. 브래들리는 테란 연합 제1함대의 악명 높은 지휘관입니다. 그는 은하계를 영원히 바꿔 놓을 수수께끼의 아티팩트를 가지고 주머니 우주에서 돌아왔습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_StartupTitle</Label>
+    <String>아르케아로의 귀환</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_StartupDescription</Label>
+    <String>작전을 준비할 안전한 장소를 찾던 테란 제1함대는 옛 동맹 아르케안의 고향 행성 근처로 이 우주에 돌아왔습니다.  그런데 도착해 보니 그곳은 사악한 드렝긴 제국에 점령당해 있었습니다. 
+
+이제 그들은 아르케아를 해방시키고, 지구로 돌아가기 위한 교두보로 삼아야 합니다. 
+
+거대한 드렝긴 제국이 앞을 가로막고 있지만, 그들은 무엇이 다가오고 있는지 전혀 모릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>제1함대는 인류가 만든 가장 강력한 함선인 T.A.S. 크루세이더가 이끕니다. 헤아릴 수 없는 힘을 지닌 선조 아티팩트로 움직이는 이 함선은 지구 해방의 열쇠가 될 것입니다. 제1함대는 규모는 작지만 치명적입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_StartupTitle</Label>
+    <String>정복할 은하계 전체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_StartupDescription</Label>
+    <String>드렝긴은 은하계에서 오래된 종족 중 하나로, 정복과 유혈로 점철된 역사를 지니고 고향 행성의 열등한 종들을 지배해 왔습니다. 
+
+잔인하지만 창의적인 그들에게 당한 많은 희생자들은, 드렝긴이 생각 없는 멍청이가 아니며 악행을 저지르는 데 있어서는 꽤 창의적일 수도 있다는 사실을 깨달았습니다. 드렝긴이 생각해 내지 못한 노예 잡아먹는 방법은 거의 없지만, 대부분은 그냥 두들겨 패는 편이 보통 경제적으로 더 현명하다고 인정합니다.
+ </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_LeaderName</Label>
+    <String>D.L. 브래들리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_Dec</Label>
+    <String>테란 연합 제1함대가 강력한 선조 아티팩트를 손에 넣고, 은하계를 드렝긴의 지배에서 해방시키겠다는 목표를 품고 주머니 우주에서 돌아왔습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_LeaderDec</Label>
+    <String>D.L. 브래들리는 함대의 악명 높은 지휘관입니다. 그는 은하계를 영원히 바꿔 놓을 수수께끼의 아티팩트를 가지고 주머니 우주에서 돌아왔습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_StartupTitle</Label>
+    <String>비상대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_StartupDescription</Label>
+    <String>탈란 비상대는 지난 10년 동안 우리의 옛 동맹들에게 우리가 '만물의 종말'을 가지고 돌아올 것이라고 경고해 왔습니다.  이 미친 예언 때문에 얼마 남지 않은 자유 종족들은 테란 연합을 경계하게 되었고, 드렝긴에 맞설 연합을 결성하는 것은 거의 불가능해졌습니다. 
+
+이제 탈란 문제를 완전히 매듭지을 때가 왔습니다. 설득이냐 전쟁이냐, 선택은 당신의 몫입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>D.L. 브래들리는 마커스 코리 사령관이 이끄는 원정군을 탈리스 섹터에 파견했습니다. 그들은 이 임무를 위해 새로 확보한 자치령 식민지의 자원을 배정받았습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_StartupTitle</Label>
+    <String>정복할 은하계 전체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_StartupDescription</Label>
+    <String>드렝긴은 은하계에서 오래된 종족 중 하나로, 정복과 유혈로 점철된 역사를 지니고 고향 행성의 열등한 종들을 지배해 왔습니다. 
+
+잔인하지만 창의적인 그들에게 당한 많은 희생자들은, 드렝긴이 생각 없는 멍청이가 아니며 악행을 저지르는 데 있어서는 꽤 창의적일 수도 있다는 사실을 깨달았습니다. 드렝긴이 생각해 내지 못한 노예 잡아먹는 방법은 거의 없지만, 대부분은 그냥 두들겨 패는 편이 보통 경제적으로 더 현명하다고 인정합니다.
+ </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_Name</Label>
+    <String>탈란 비상대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_ShortName</Label>
+    <String>탈란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_LeaderName</Label>
+    <String>히테시우스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_Dec</Label>
+    <String>탈란 비상대는 그들이 '테란 성전'이라 부르는 것을 막기 위해 다른 우주에서 왔습니다. 그들은 이 성전을 내버려 두면 우주가 파멸할 것이라고 믿습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_StartupTitle</Label>
+    <String>아이코니안의 유산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_StartupDescription</Label>
+    <String>탈란은 먼 미래에서 왔다고 주장하는 곤충형 종족입니다. 그들이 여기 온 목적은 대부분에게 알려져 있지 않지만, 몇 마디 수수께끼 같은 말로 미루어 보면 테란이 미래의 어느 시점에 우주를 파괴하는 것을 막으려고 과거로 돌아온 듯합니다. 
+
+기술적으로 앞서 있지만, 탈란은 과거로 기술을 거의 가져오지 못했다는 한계가 있습니다. 이제 그들은 익숙하게 다루던 도구나 동력원 없이 기술을 처음부터 다시 만들어야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_StartupTraitsDescription</Label>
+    <String>탈란은 뛰어난 연구자이며, 생산력이 매우 높고, 한결같이 호전적입니다. 하지만 번식력이 낮은데, 낯선 우주에서 사는 탓에 생긴 부작용일지도 모릅니다. 거리를 두는 냉담한 성격 탓에 호감을 사기 매우 어렵습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_LeaderName</Label>
+    <String>D.L. 브래들리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_Dec</Label>
+    <String>테란 연합 제1함대가 강력한 선조 아티팩트를 손에 넣고, 은하계를 드렝긴의 지배에서 해방시키겠다는 목표를 품고 주머니 우주에서 돌아왔습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_LeaderDec</Label>
+    <String>D.L. 브래들리는 테란 연합 제1함대의 악명 높은 지휘관입니다. 그는 은하계를 영원히 바꿔 놓을 수수께끼의 아티팩트를 가지고 주머니 우주에서 돌아왔습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_StartupTitle</Label>
+    <String>지구로의 귀환</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_StartupDescription</Label>
+    <String>고향 우주에 다시 확고히 자리 잡은 테란 연합이 지구를 향한 진격을 시작했습니다. 그들이 돌아온 은하계는 전쟁 중이며, 옛 동맹들은 흔들리고 다른 종족들은 혼란을 틈타 이득을 챙기고 있습니다. 이 종족들은 자유를 위해 싸울까요, 아니면 앞길을 가로막을까요?
+
+제1함대는 드렝긴 제국의 강력한 오른팔을 베어 내며 지구에 도달해, 마침내 선조 종족의 감옥에서 행성을 해방시켜야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>테란 연합은 이제 작전 기지로 쓸 행성을 여럿 확보했으며, T.A.S. 크루세이더를 보강해 제1함대를 거의 막을 수 없는 존재로 만들 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_StartupTitle</Label>
+    <String>정복할 은하계 전체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_StartupDescription</Label>
+    <String>드렝긴은 은하계에서 오래된 종족 중 하나로, 정복과 유혈로 점철된 역사를 지니고 고향 행성의 열등한 종들을 지배해 왔습니다. 
+
+잔인하지만 창의적인 그들에게 당한 많은 희생자들은, 드렝긴이 생각 없는 멍청이가 아니며 악행을 저지르는 데 있어서는 꽤 창의적일 수도 있다는 사실을 깨달았습니다. 드렝긴이 생각해 내지 못한 노예 잡아먹는 방법은 거의 없지만, 대부분은 그냥 두들겨 패는 편이 보통 경제적으로 더 현명하다고 인정합니다.
+ </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_Name</Label>
+    <String>알타리안 저항군</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_ShortName</Label>
+    <String>알타리안</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_LeaderName</Label>
+    <String>아카리 말라라</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_Dec</Label>
+    <String>알타리안은 신앙심이 깊은 종족으로, 다소 독선적이긴 하지만 다른 이들을 친절하게 대합니다. 알 수 없는 이유로 테란과 외모가 매우 비슷합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_StartupTitle</Label>
+    <String>계몽된 지도력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_StartupDescription</Label>
+    <String>알타리안은 신앙심이 깊은 종족이며, 선조 종족이라 불리는 강력한 존재들의 손길이 닿았다고 주장하는 독특한 역사를 지니고 있습니다. 지나칠 만큼 친절하고 너그럽지만, 그 독특한 역사 때문에 다른 열등한 종족을 대할 때 꽤나 독선적으로 굴기 쉽습니다. 
+
+아직 밝혀지지 않은 이유로, 알타리안은 테란과 거의 똑같이 생겼습니다. 알타리안의 예언은 언젠가 사촌들을 만날 날이 오리라고 말해 왔지만, 그다음에 무슨 일이 일어날지에 대해서도 예언이 말했는지는 아는 이가 드뭅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_StartupTraitsDescription</Label>
+    <String>알타리안은 신중한 연구자이며, 대체로 만족하며 살고, 이웃들에게 영향력이 큽니다. 그들의 함선은 빠르지만 약하기로 유명하며, 필요할 때는 대규모 함대를 꾸릴 수 있습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_Name</Label>
+    <String>이리디움 기업</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_ShortName</Label>
+    <String>이리디움</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_LeaderName</Label>
+    <String>하론딘 골</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_Dec</Label>
+    <String>이리디움은 여러 행성에 걸친 거대 기업들이 다스리는 극도의 자본주의 문명입니다. 자유 시장의 힘을 굳게 믿으며, 경제와 문화 성장에 특화되어 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_Callsign</Label>
+    <String>I.C.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_StartupTitle</Label>
+    <String>새로운 시장이 기다린다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_StartupDescription</Label>
+    <String>이리디움 기업은 극도의 자본주의 사회의 정점에 있는 기업체로, 이리디움 민족 전체를 대표해 계약을 맺을 수 있는 유일한 조직입니다. 
+
+이리디움 문화 전체는 자유 시장의 힘에 대한 확고한, 아니 광신적인 믿음에 바탕을 둡니다. 무기에 낯설지는 않지만, 모든 연구는 먼저 상호 협력이라는 관점에서 검토됩니다. 이리디움에게 전쟁의 파괴적인 비용은 진지하게 고려하기엔 너무 큰 경우가 많습니다. 이 철학이 더 편협한 종족들을 만났을 때 얼마나 통할지는 두고 볼 일입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_StartupTraitsDescription</Label>
+    <String>이리디움은 연구 개발에 뛰어나며, 새로운 발견의 경제적 잠재력을 재빨리 극대화합니다. 함선의 항속 거리도 길어 타고난 교역 성향을 더욱 살려 줍니다. 다만 인구 증가가 평균보다 느려 성장 잠재력은 다소 제한됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_Name</Label>
+    <String>크린 신디케이트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_ShortName</Label>
+    <String>크린</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_LeaderName</Label>
+    <String>인레드 아이든</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_Dec</Label>
+    <String>크린은 공통된 종교로 굳게 뭉친 여러 종족의 연합입니다. 최근 몇 년 사이 그들 신앙의 비밀스러운 분파가 정부를 장악했고, 그 그림자 조직은 이제 은하계 전역에 퍼져 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_Callsign</Label>
+    <String>K.S.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_StartupTitle</Label>
+    <String>믿음으로 하나 되어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_StartupDescription</Label>
+    <String>크린은 단일 종족이 아니라, 공통된 종교로 뭉친 지성체들의 연합입니다. 그들의 믿음에 따르면 은하계의 모든 지성체가 크린의 길을 따르기 전까지는 구원에 이를 수 없기에, 크린은 기회가 생길 때마다 이웃을 공격적으로 개종시키려 합니다.
+
+최근 몇 년 사이 비밀 범죄 조직이 크린 문명의 권력을 장악했습니다. 신디케이트라 불리는 그들은 평화로운 종교의 언어가 암시하는 것보다 훨씬 음흉한 방식으로 크린의 길을 추구합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_StartupTraitsDescription</Label>
+    <String>크린은 번식이 빠르고 함선이 빠르며 항속 거리도 길어 확장에 아주 적합합니다. 하지만 거침없는 성격 탓에 인기가 없고, 군사 생산력이 제한적이어서 가장 공격적인 개종 활동은 매우 신중하게 고려해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_Name</Label>
+    <String>요르 특이체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_ShortName</Label>
+    <String>YOR</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_LeaderName</Label>
+    <String>N-1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_Dec</Label>
+    <String>요르는 지각을 지닌 인공 생명체 종족입니다. 번식이나 섭취 같은 원시적인 수단이 필요 없으며, 대신 시민을 만들어 행성에 살게 할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_Callsign</Label>
+    <String>Y.S.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_StartupTitle</Label>
+    <String>아이코니안의 유산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_StartupDescription</Label>
+    <String>요르는 지각을 지닌 인공 생명체로, 원래 아이코니안이라는 종족의 하인이었습니다. 드레드 로드에게서 지각을 부여받은 요르는 창조주 아이코니안에게 등을 돌렸고, 그들을 은하계에서 쓸어버린 것으로 보입니다. 이후 요르는 지독한 외계인 혐오에 빠져 모든 생물학적 생명체를 경멸합니다. 
+
+장기적인 계획을 세울 줄 알고 놀라울 만큼 교활한 요르는 종종 유기체와 대화하고 협상합니다. 그 상대들은 이것이 단기적인 술책일 뿐이며, 새 친구들이 자신들과 다른 모든 유기 생명체를 파괴하기 전까지는 결코 멈추지 않으리라는 것을 알아야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_StartupTraitsDescription</Label>
+    <String>요르는 생산력이 매우 높고 자가 수리 함선으로 이루어진 대함대를 건조할 수 있습니다. 극도로 인기가 없어 그들과 친구가 되려는 종족은 거의 없습니다. 유기 종족과 달리, 그들의 성장률은 생산 능력에 따라 정해집니다.</String>
+  </StringTable>
+ 
+</StringTableList>

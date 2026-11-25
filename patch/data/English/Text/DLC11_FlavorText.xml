@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+		    <Text>위대한 스며드는 모공이시여! 당신들이 진짜로 우리랑 말을 하고 있잖아!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>어서 오십시오, 다정한 외계인이여. 두 팔 벌려 가장 고운 소망으로 맞이합니다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>또 다른 친절한 방문자를 보내 주신 제프를 찬양하라. 친절한 분들 맞죠?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>동맹 종족 연방을 대표하여 환영합니다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		
+		</FlavorTextDef>
+		
+		<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_PEACEFUL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+		    <Text>말하고 있지. 그리고 지금까지는 대체로 즐겁군.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>저희야말로 영광입니다, 자유 트랜달.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>우리는 우호적이며, 함께 평화롭고 생산적인 관계를 맺기를 바랍니다.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>저희도 만나 뵙게 되어 기쁩니다.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+		</FlavorTextDef>	
+		
+		<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_NEUTRAL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			 <Text>조심해라, 민달팽이. 우리는 바보를 참아 주지 않는다. 축축하든 아니든.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>세상에, 다들 덩치 크고 살집 좋은 분들이네요. 조심할게요.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>친절한지 어떤지는 두고 봐야지. 그건 너희가 우리에게 무엇을 해 줄 수 있느냐에 크게 달려 있다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>그 촉수 휘두르는 데 조심해라, 오징어.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+      </FlavorTextDef>
+		
+
+	<FlavorTextDef>
+		<InternalName>GENERIC_GREETING</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>어서 와요, 친구들!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+			<Text>안녕하십니까, 다정한 외계인이여. 오늘 하루는 어떠신지요?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>어서 와요, 외계인! 제프에 대해 더 알아보러 오셨나요?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>스퀵. 크고 기쁜 거품을 잔뜩 보내요, 친절한 외계인.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>DECLARE_WAR_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TYWOM_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>어떻게 말해야 할지 모르겠으니 그냥 말할게. 우리 너희랑 전쟁할 거야.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>우리 관계가 이제 주먹다짐으로 번진다니 유감입니다. 하지만 당신들은 사나운 들개이고, 당신들 같은 부류가 알아듣는 건 주먹뿐인 것 같군요.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>음, 우리끼리 의논해 보고 제프라면 어떻게 하실지 생각해 봤는데, 제프라면 너희를 멸망시키실 거래. 그래서 지금 그러는 중이야.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>심연 의회가 이 문제를 깊이 숙고했다, 외계인. 너희가 물고기처럼 배신을 일삼는다고 판단했으니, 이제부터 물고기 취급을 하겠다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ASK_FOR_PEACE_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>어어어어어이 친구우우우우. 그러니까 우리 지금 전쟁 중인 거 말인데. 그거 말고 다른 거 하면 안 될까?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>제발요, 다정한 외계인이여. 이 우주엔 공간이 그토록 넉넉합니다. 우리 둘 다 자리를 차지할 만큼은 충분하지 않을까요?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>안녕, 친절한 외계인! 우리끼리 전쟁하는 관계를 다시 생각해 봤는데, 제프께서 좋아하실 일이 아닌 것 같아. 그러니까 그만하자!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>동맹 종족 연방은 평화를 사랑하는 기구이며 우리 사이의 이 분쟁을 끝내기를 바랍니다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>AI_CREATED_TRADE_OFFER</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>선물을 가져왔어, 친구. 부탁도 하나 있고. 친구.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>소식을 가져왔습니다, 다정한 외계인이여. 그리고 제안도 하나요.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>제프께서 대가 없이 선물을 주시는 것과는 정반대로, 우리는 대가를 바라고 선물을 가져왔어.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>제안을 품고 헤엄쳐 왔어요, 친절한 외계인. 대등한 이들끼리의 교환이에요.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>TRADE_OFFER_ACCEPT</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TYWOM_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>기꺼이 받아들일게! 우리 사이가 얼마나 가까워지는지 봐!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FREETRANDALS</SpeakerFaction>
+			</Requirements>
+		    <Text>기꺼이 받아들이겠습니다. 거래하는 내내 즐겁고 기뻤습니다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>조건을 받아들일게! 제프를 찬양하라!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>스퀵! 기꺼이 받아들일게요!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TALK_TYWOM_GENERAL</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>그래서, 요즘 어때? 연애는 잘돼? 미안. 대답하지 마. 너무 앞서 나갔네. 잡담에 관한 새 책을 사서 연습 문제를 풀고 있거든. 이거 어렵다!</Text>
+			<Text>내 하루가 어떤지 들어 볼래? 아마 아니지? 잘 생각했어. 아주 현명하네.</Text>
+			<Text>그러니까 오늘 정말 놀라운 일이 있었어. 아니 놀랍진 않고 흥미로운 일. 아니 흥미롭진 않고 긴 일. 말하다 보니 얘기할 마음이 싹 사라졌네.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>안녕, 아마도 친절한 외계인들! 이 동네엔 무슨 일로? 사업? 멋지다!</Text>
+		    <Text>만나서 반가워! 반갑지 않은 일이 아니라면. 오늘 우리를 멸망시키러 온 거야?</Text>
+		    <Text>다들 잘 지내, 외계인? 너희 신도 너희한테 지치고 질렸어?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>첨벙. 오늘 하루는 어때요, 친절한 외계인? 물은 잔잔하고 맑은가요?</Text>
+		    <Text>즐거운 낚시 되세요, 친절한 외계인. 이 은하를 함께 쓰는 원시적인 짐승들에 대해 무슨 소식이라도 들으셨나요?</Text>
+		    <Text>아, 그 외계인들이구나. 조그만 문명을 꾸리고 사는 그 외계인들. 오늘은 무슨 일로 왔어?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+	
+	<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_ACCEPT</InternalName>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+      </Requirements>
+      <Text>우리는 우호적이며, 함께 평화롭고 생산적인 관계를 맺기를 바랍니다.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+      </Requirements>
+      <Text>친절한지 어떤지는 두고 봐야지. 그건 너희가 우리에게 무엇을 해 줄 수 있느냐에 크게 달려 있다.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+      </Requirements>
+      <Text>말하고 있지. 그리고 지금까지는 대체로 즐겁군.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+      </Requirements>
+      <Text>조심해라, 민달팽이. 우리는 바보를 참아 주지 않는다. 축축하든 아니든.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+		<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+      </Requirements>
+      <Text>저희도 만나 뵙게 되어 기쁩니다.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+      </Requirements>
+      <Text>그 촉수 휘두르는 데 조심해라, 오징어.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+			<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+      </Requirements>
+      <Text>저희야말로 영광입니다, 자유 트랜달.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+      </Requirements>
+      <Text>세상에, 다들 덩치 크고 살집 좋은 분들이네요. 조심할게요.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	</FlavorTextDef>
+	
+	
+	
+	
+</FlavorTextDefs>

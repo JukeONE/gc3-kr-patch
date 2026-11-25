@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- SpecialShipComponentText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>PrecurserHullReinforcement_Name</Label>
+    <String>선조 선체 보강</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecurserHullReinforcement_Dec</Label>
+    <String>함선의 내구도를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheBane_Name</Label>
+    <String>베인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheBane_Dec</Label>
+    <String>헤아릴 수 없는 힘을 지닌 선조 아티팩트입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalDisplacementFiled_Name</Label>
+    <String>만능 변위장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalDisplacementFiled_Dec</Label>
+    <String>함선의 군수 비용을 줄여 주는 선조 아티팩트입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalIntegrityFiled_Name</Label>
+    <String>만능 무결성장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalIntegrityFiled_Dec</Label>
+    <String>함선이 노후화되지 않게 해 주는 선조 아티팩트입니다.</String>
+  </StringTable>
+ 
+</StringTableList>

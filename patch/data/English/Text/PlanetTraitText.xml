@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetTraitText.XML -->
+
+ 
+  <StringTable>
+    <Label>DesertWorld_Name</Label>
+    <String>[ICON=DesertWorldIcon] 사막 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DesertWorld_Dec</Label>
+    <String>제조에는 아주 좋지만, 농사짓기는 어렵습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ActiveCore_Name</Label>
+    <String>[ICON=Active_Core_Icon] 활성 핵</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ActiveCore_Dec</Label>
+    <String>지열 에너지가 풍부하지만, 주민에게는 위험합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GhostWorld_Name</Label>
+    <String>[ICON=GhostWorldIcon] 유령 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GhostWorld_Dec</Label>
+    <String>연구할 기이한 새 유물로 가득한 버려진 행성입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SereneWorld_Name</Label>
+    <String>[ICON=SereneWorldIcon] 평온</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SereneWorld_Dec</Label>
+    <String>모두가 은퇴하고 싶어 하는 그런 행성입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BountifulWorld_Name</Label>
+    <String>[ICON=BountifulWorldIcon] 풍요</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BountifulWorld_Dec</Label>
+    <String>귀중하고 희귀한 자원으로 가득한 행성입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BreadBasketWorld_Name</Label>
+    <String>[ICON=BreadBasketWorldIcon] 곡창 지대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BreadBasketWorld_Dec</Label>
+    <String>식량과 인구를 키우기에 완벽한 행성입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TidallyLockedWorld_Name</Label>
+    <String>[ICON=TidallyLockedWorldIcon] 조석 고정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TidallyLockedWorld_Dec</Label>
+    <String>거대한 위성 하나를 지닌 행성으로, 상인과 제조업에 도움이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldedWorld_Name</Label>
+    <String>[ICON=ShieldedWorldIcon] 차폐됨</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldedWorld_Dec</Label>
+    <String>조밀한 자기장에 두껍게 보호받고 있어, 연구와 방어에 아주 유용합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThinAtmosphereWorld_Name</Label>
+    <String>[ICON=ThinAtmosphereWorldIcon] 희박한 대기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThinAtmosphereWorld_Dec</Label>
+    <String>식량을 키우기에는 좋지만, 사람을 키우기에는 그리 좋지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShroudedWorld_Name</Label>
+    <String>[ICON=ShroudedWorldIcon] 장막에 싸임</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShroudedWorld_Dec</Label>
+    <String>먼지 구름에 둘러싸인 행성으로, 방어에는 도움이 되지만 주민들을 매우 고립시킵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LowGravityWorld_Name</Label>
+    <String>[ICON=LowGravityWorldIcon] 저중력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LowGravityWorld_Dec</Label>
+    <String>저중력은 제조업에 도움이 되고, 관광객들도 무척 좋아합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScenicWorld_Name</Label>
+    <String>[ICON=ScenicWorldIcon] 절경 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScenicWorld_Dec</Label>
+    <String>이에 비하면 다른 모든 행성은 못생겼습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticWorld_Name</Label>
+    <String>[ICON=AquaticWorldIcon] 수중 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticWorld_Dec</Label>
+    <String>거대한 바다 탓에 일반적인 식민지 개척에 필요한 땅이 부족합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CorrosiveWorld_Name</Label>
+    <String>[ICON=ToxicWorldIcon] 부식성 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CorrosiveWorld_Dec</Label>
+    <String>산성 호수와 폭풍 때문에 비탄소 생명체가 식민지로 삼기에 적합하지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BacterialWorld_Name</Label>
+    <String>[ICON=FrozenWorldIcon] 세균 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BacterialWorld_Dec</Label>
+    <String>공격적이고 치명적인 온갖 세균 때문에 일반적인 식민지 개척에 적합하지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FrozenWorld_Name</Label>
+    <String>[ICON=FrozenWorldIcon] 동토 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FrozenWorld_Dec</Label>
+    <String>온도가 너무 낮아 일반적인 식민지 개척을 할 수 없습니다 .</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BarrenWorld_Name</Label>
+    <String>[ICON=BarrenWorldIcon] 불모 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BarrenWorld_Dec</Label>
+    <String>생물량이 전혀 없어 일반적인 식민지 개척이 불가능합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ToxicWorld_Name</Label>
+    <String>[ICON=ToxicWorldIcon] 독성 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ToxicWorld_Dec</Label>
+    <String>대기가 너무 유독해 일반적인 식민지 개척을 할 수 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RadioactiveWorld_Name</Label>
+    <String>[ICON=RadioactiveWorldIcon] 방사능 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RadioactiveWorld_Dec</Label>
+    <String>방사능 수치가 너무 높아 일반적인 식민지 개척을 할 수 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorShielded_Name</Label>
+    <String>차폐됨</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorShielded_Dec</Label>
+    <String>뚫을 수 없는 선조 방어막 뒤에 갇혀 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CampaignPrecursorPrisonTrait_Name</Label>
+    <String>[ICON=PrecursorPrisonIcon] 선조 감옥</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CampaignPrecursorPrisonTrait_Dec</Label>
+    <String>선조 감옥</String>
+  </StringTable>
+ 
+</StringTableList>

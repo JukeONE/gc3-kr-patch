@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- FactionText.xml -->
+ 
+  <StringTable>
+    <Label>AP_1_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_LeaderName</Label>
+    <String>그레고리 매슈스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_HomeworldName</Label>
+    <String>SolSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_Callsign</Label>
+    <String>U.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_StartupTitle</Label>
+    <String>알타리안의 예언</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_StartupDescription</Label>
+    <String>2190년 8월: 새로 창설된 테란 연합은 계속 확장하고 있습니다. 주변의 다섯 주요 종족에 대한 정보는 모두 모았지만, 아르케안을 제외하면 아직 누구와도 직접 마주한 적이 없습니다.
+
+그런데 가장 멀리 떨어진 식민지 한 곳에서 이 종족들 가운데 가장 수수께끼에 싸인 알타리안 연맹과 접촉했다는 보고가 들어왔습니다. 
+
+이 강력한 이웃과 친구가 되는 것이 인류의 최우선 과제 중 하나가 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_StartupTraitsDescription</Label>
+    <String>은하계로 확장한 지 10여 년, 인류는 큰 발전을 이루었고 스스로 만들지 않은 위협들에 맞서 왔습니다.
+
+하지만 이제 모든 것이 바뀌려 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_Name</Label>
+    <String>알타리안 연맹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_ShortName</Label>
+    <String>알타리안</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_LeaderName</Label>
+    <String>아카리 말라라</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_HomeworldName</Label>
+    <String>AltariaSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_StartupTraitsDescription</Label>
+    <String>알타리안은 신중한 연구자이며, 대체로 만족하며 살고, 이웃들에게 영향력이 큽니다. 그들의 함선은 빠르지만 약하기로 유명하며, 필요할 때는 대규모 함대를 꾸릴 수 있습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_Name</Label>
+    <String>코르크스 자치령</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_ShortName</Label>
+    <String>코르크스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_LeaderName</Label>
+    <String>코르크스의 크랄락스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_HomeworldName</Label>
+    <String>SolSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_StartupTraitsDescription</Label>
+    <String>코르크스는 궁극의 용병입니다. 돈만 충분하다면 무엇이든 팔고 무슨 일이든 합니다. 물어보면 틀림없이 당신에게만 주는 '특별 가격'이 있다고 할 겁니다!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_LeaderName</Label>
+    <String>그레고리 매슈스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_HomeworldName</Label>
+    <String>SolSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_Callsign</Label>
+    <String>U.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_StartupTitle</Label>
+    <String>동맹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_StartupDescription</Label>
+    <String>코르크스 자치령을 알타리안 영역에서 몰아낸 테란 연합과 알타리안 연맹은 마침내 외교에 신경 쓸 여유가 생겼습니다. 
+정식 동맹이 제안되었고, 감사해하는 알타리안은 동의할 것으로 보입니다.
+
+하지만 알타리안과 지속적인 평화를 이루는 데에는 여전히 몇 가지 위협이 있습니다. 코르크스는 후퇴하면서도 알타리안 외곽 식민지를 계속 습격하고 있습니다.  더 우려스러운 것은 알타리안의 오랜 숙적인 드렝긴 제국이 개입하려 한다는 점입니다. 코르크스가 드렝긴을 전쟁에 끌어들인다면, 알타리안과 테란 연합의 연합군으로도 그들을 막지 못할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_StartupTraitsDescription</Label>
+    <String>테란 연합 사무총장은 젊지만 뛰어난 지휘관 D.L. 브래들리를 보내 옛 코르크스 행성 볼을 확보하게 했습니다. 그의 임무는 알타리안이 코르크스와의 전쟁을 치르도록 돕고, 무슨 수를 써서라도 드렝긴의 개입을 막는 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_Name</Label>
+    <String>알타리안 연맹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_ShortName</Label>
+    <String>알타리안</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_LeaderName</Label>
+    <String>아카리 말라라</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_HomeworldName</Label>
+    <String>AltariaSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_StartupTraitsDescription</Label>
+    <String>알타리안은 신중한 연구자이며, 대체로 만족하며 살고, 이웃들에게 영향력이 큽니다. 그들의 함선은 빠르지만 약하기로 유명하며, 필요할 때는 대규모 함대를 꾸릴 수 있습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_Name</Label>
+    <String>코르크스 자치령</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_ShortName</Label>
+    <String>코르크스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_LeaderName</Label>
+    <String>코르크스의 크랄락스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_HomeworldName</Label>
+    <String>SolSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_StartupTraitsDescription</Label>
+    <String>코르크스는 궁극의 용병입니다. 돈만 충분하다면 무엇이든 팔고 무슨 일이든 합니다. 물어보면 틀림없이 당신에게만 주는 '특별 가격'이 있다고 할 겁니다!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_HomeworldName</Label>
+    <String>DrengiSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_LeaderName</Label>
+    <String>그레고리 매슈스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_HomeworldName</Label>
+    <String>SolSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_Callsign</Label>
+    <String>U.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_StartupTitle</Label>
+    <String>영문 모를 졸</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_StartupDescription</Label>
+    <String>새로 결성된 테란과 알타리안의 동맹이 코르크스의 항복을 받아 냈습니다. 하지만 그들은 코르크스가 더 강력하고 오래된 종족인 드라스 군단에게 조종당하고 있었다는 사실을 알게 됩니다.
+
+드라스는 알타리아가 자신들의 조상 대대로의 고향이며, 수천 년 전 알타리안에게 그곳에서 쫓겨났다고 주장합니다. 하이퍼드라이브가 발견된 뒤 수십 년 동안, 그들은 코르크스를 이용해 알타리안을 약화시키면서 자신들의 전력을 키워 왔고, 옛 고향을 되찾을 기회를 노리고 있었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_StartupTraitsDescription</Label>
+    <String>드라스 영토 변두리에 새 식민지 몇 곳을 확보한 테란과 알타리안은 전쟁을 준비하고 있습니다. 함께 드라스에 맞서, 이 오랜 반목을 영원히 끝낼 방법을 찾아야 합니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_Name</Label>
+    <String>알타리안 연맹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_ShortName</Label>
+    <String>알타리안</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_LeaderName</Label>
+    <String>아카리 말라라</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_HomeworldName</Label>
+    <String>AltariaSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_StartupTraitsDescription</Label>
+    <String>알타리안은 신중한 연구자이며, 대체로 만족하며 살고, 이웃들에게 영향력이 큽니다. 그들의 함선은 빠르지만 약하기로 유명하며, 필요할 때는 대규모 함대를 꾸릴 수 있습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_Name</Label>
+    <String>드라스 군단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_ShortName</Label>
+    <String>드라스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_LeaderName</Label>
+    <String>엠브리스 드라켄</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_Dec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_LeaderDec</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_HomeworldName</Label>
+    <String>ArceaSystem</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_Callsign</Label>
+    <String>D.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_StartupTraitsDescription</Label>
+    <String>드라스는 원래 지금의 알타리아에서 지배적인 종이었던 파충류 종족입니다. 거대한 몸집에도 드라스는 그림자 속에 머물기를 좋아하며, 멀리서 배후 조종하는 데 능합니다.</String>
+  </StringTable>
+ 
+</StringTableList>

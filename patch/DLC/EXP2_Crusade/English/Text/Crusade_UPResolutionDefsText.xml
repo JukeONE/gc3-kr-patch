@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+  
+  <StringTable>
+    <Label>TechnologyOutreach_Name</Label>
+    <String>기술 보급</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TechnologyOutreach_Dec</Label>
+    <String>서로 협력하면 모든 문명이 현재 진행 중인 연구 프로젝트를 끝낼 수 있습니다</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TechnologyOutreach_Question</Label>
+    <String>모두가 현재 연구 프로젝트를 완료하게 해야 합니까?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ANewHomeWorld_Name</Label>
+    <String>젠다르 고향 행성</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ANewHomeWorld_Dec</Label>
+    <String>젠다르의 고향 행성은 오래전에 파괴되었습니다. 그 뒤로 그들은 새로운 행성을 찾아왔습니다.  마침내 그들이 정착할 만한 행성을 찾았습니다.  그들에게 고향 행성을 주어야 합니까?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ANewHomeWorld_Question</Label>
+    <String>젠다르에게 행성을 주어야 합니까?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ThuliumNeeded_Name</Label>
+    <String>툴륨 필요</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ThuliumNeeded_Dec</Label>
+    <String>은하계에 툴륨이 확실히 부족합니다. 이 안건은 모든 자원을 동원해 죽은 행성 5개를 툴륨으로 전환하도록 요구합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ThuliumNeeded_Question</Label>
+    <String>죽은 행성 5개를 툴륨으로 전환해야 합니까?</String>
+  </StringTable>
+  
+</StringTableList>

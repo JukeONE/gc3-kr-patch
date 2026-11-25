@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FACTION_THALAN_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>탈란 기술 트리</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>역사</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>이곳으로 건너오며 잃어버린 기술을 다시 배웁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>수륙 교육</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>가장 뛰어난 인재들에게는 교육, 그리고 더 중요하게는 연구를 이어 갈 장소가 필요합니다. 대학은 이 귀중한 연구를 장려할 최고의, 가장 촉촉한 환경을 제공할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>교육 최적화</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>학교 행정가들이 교육 제도를 개선할 때 어디에 힘을 쏟아야 할지 지시해 달라고 요청합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>최적화된 학교</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>토리안 교육 관행을 바꿔 생각이 가장 빠른 토리안들이 함께 무리 지어 배우도록 장려했습니다. 신기술 개발이 빨라지고, 생각이 빠른 토리안들이 괴롭힘을 덜 당하게 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>비용 효율적인 학교</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>토리안은 교육용 연못에 드는 비용이라면 무엇이든 기꺼이 써 왔습니다. 그 탓에 비용 효율은 별로였습니다. 가장 지혜로우면서 아직 귀 뒤가 축축한 토리안들에게 예산을 맡기면 연구 학교가 더 효율적이 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>지속 가능한 학교</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 학교에는 토리안을 더 똑똑한 토리안으로 만드는 데 필요한 값비싼 실험 장비가 가득합니다. 수업마다 장비를 버리는 대신 일부를 재사용하면 유지비를 크게 줄일 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>학문의 도시</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>국민 교육이 계속 결실을 맺고 있습니다. 이제 특화된 공동체에서 함께 살며 일하고 싶어 하는 독립 학자 집단이 많이 생겼습니다. 이 흐름을 장려하면 지속적인 기술 발전을 보장할 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>교육 집중</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>토리안 학자들은 지혜롭지만 가끔 연구가 표류하는 버릇이 있습니다. 그들의 노력을 특정 방향으로 다시 모아야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>집중 대학</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>토리안 교육 제도의 폭넓은 범위는 우리 문화의 소중한 부분으로, 토리안이 지적 관심이 이끄는 대로 떠다닐 수 있게 해 줍니다. 하지만 순수 연구에 노력을 조금만 더 집중하면 신기술을 발견하는 속도를 높일 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>대학 생산 집중</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>토리안 학자들이 자기 시설을 직접 짓도록 하는 토리안 교육의 새 패러다임이 새 연구 시설의 건설 비용을 줄이는 데 도움이 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>경제적인 대학</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>토리안 학자는 지혜로워질수록 낭비가 심해지는 것 같습니다. 그 작은 지느러미에 축복을. 학습 활동의 정당성을 조금만 더 입증하게 하면 연구 시설의 유지비를 줄일 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>연구 공동체</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>가장 위대한 학자들이 이제 지식 공유에 바탕을 둔 독특한 문화를 이루었습니다. 이 공동체는 모든 종류의 지식 발전에 헌신하는, 뜻이 맞는 학자들로 가득한 번영하는 연구 공동체로 성장했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoBiology_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>익숙한 식물들이 외계 행성에서 어떻게 자라는지 이해하는 것은 별을 식민지화할 때 생존 가능성을 좌우할 것입니다. 그리고 새 보금자리의 생물권을 파괴하고 싶지 않다면, 우리 세균이 그곳에 무슨 짓을 할지도 파악해 둬야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>가장 독성이 강한 행성에서 사는 어려움조차 극복했습니다. 여전히 헬멧 없이 밖에 나가고 싶지는 않겠지만, 어차피 갈 만한 곳은 대부분 실내로 옮겨 두었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>이 기술은 비쌀 수 있지만 매우 유용하기도 합니다. 가장 척박한 곳조차 살 만한 지형으로 바꿀 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SoilReclamation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>이제 행성의 거의 모든 지형을 테라포밍할 수 있습니다. 함선을 처박을 수 있는 곳이라면 쓸모 있게 만들 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpWaves_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>하이퍼워프 파동은 함선 앞쪽에서 연쇄적으로 펼쳐지는 워프 필드로, 워프 드라이브가 이미 압축된 공간을 한 번 더 압축할 수 있게 해 줍니다. 실제로 작동하게 하려고 풀어야 했던 복잡한 수학적 문제를 여럿 대충 넘긴 설명이지만, 연구원들은 이제 훨씬 빠른 드라이브를 개발하기 시작할 수 있다고 봅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 함선은 은하의 부러움을 사고 있으며, 기술자들은 어디를 가든 영웅으로 칭송받습니다. 다행히 그들은 밖에 나가는 걸 별로 좋아하지 않습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>은하의 어떤 문명도 드라이브를 만드는 효율과 손쉬움에서 우리를 따라오지 못합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldSensors_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리는 오래전부터 모든 함선이 하이퍼드라이브를 제어하려고 내뿜는 필드를 탐지할 수 있었습니다. 하지만 공간 접기의 효과에 대한 이해가 깊어지면서, 그 필드가 예전에 생각했던 것보다 훨씬 먼 거리에서도 탐지된다는 사실이 밝혀졌습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>장비를 현장에 보내면 흔히 그렇듯, 실제로 쓰는 기술자들이 곧 효율과 효과를 높일 여러 방법을 생각해 냈습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TargetingAssistTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 함선이 전투에서 보여 준 성과(그리고 가끔은 부진)를 연구한 끝에 전술 조준 체계를 여러모로 개선했습니다. 동시에 적 센서를 혼란시키는 체계도 고안해 전술적 이점을 더욱 높였습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoArcheology_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리는 얼마 전부터 선조 종족이라 불리는, 오래전에 사라진 외계 종족(들)이 있었다는 것을 알고 있었습니다. 그들은 기술력에서 우리를 한참 앞서 있었던 게 분명하며, 그들의 유물을 유물로 알아보도록 탐사 체계와 기법을 조정하는 것만도 꽤 공이 들었습니다. 하지만 이제 해냈으니 그들의 비밀 몇 가지를 알아낼 수 있기를 바랍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>대중은 선조 종족이라는 개념 자체에 매료된 듯하며, 우리가 찾아낸 몇 안 되는 유물이 사회에 놀라울 만큼 다양한 영향을 끼쳤습니다. 원한다면 이런 문화적 이점을 활용해 볼 수 있습니다. 선조 종족 기념품. 엉뚱한 선조 종족 유행어. 그런 것들 말이죠.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>손에 넣을 수 있는 선조 종족 유물 대부분은 이제 겨우 겉만 긁어 본 수준이며, 대부분 예쁜 빛의 패턴을 만들어 내는 것 말고는 하는 일이 없어 보입니다. 그런데 알고 보니 그런 것에 대한 소비자 시장이 엄청나게 크다고 하니...</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorUnderstanding_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>새로 찾은 선조 종족 유물은 거의 즉시 물리 우주에 대한 우리의 이해에 편입되며, 이제 우리는 직접 유물을 만들어 내기 직전까지 왔습니다. 선조 종족 기술에 대한 우리의 이해는 선조 종족 자신의 이해에 거의 맞먹습니다. 그들이 우리 친구가 되어 줄까요?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>필드 기반 생명 유지 장치를 만들려던 초기 시도는 많은 엉망진창과 많은 개선의 여지를 남겼고, 이제 그것들을 찾아내기 시작했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>직접 영양 주입 기술을 거의 완벽히 익혔으며, 장비 크기와 비용을 줄이기 위해 몇 가지 추가 효율을 짜내고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>내장된 프로메시온 필드 작동기를 이용해 영양 죽이 스스로 승무원에게 전달되게 하는 법을 알아내, 무거운 고정식 작동기를 싣고 다닐 필요가 없어졌습니다. 그리고 내장 작동기는 배설물과 함께 바로 나와 재사용할 준비가 됩니다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>궤도면 변경 기동은 비싸서 가능하면 피하고 싶은 일입니다. 알맞은 궤도에 알맞은 때 물자를 보내는 일은 이제 겨우 감을 잡아 가는 엄청난 과제입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 조선소는 이미 문명화된 은하의 부러움을 사고 있습니다. 하지만 아무리 훌륭해도 여전히 더 해낼 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CarrierFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>뭔가를 몇 번 해 보는 것만큼 얼마나 더 나아질 수 있는지 알게 해 주는 것도 없습니다. 항모 운용 방식에서 여러 효율 개선점이 분명해졌습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarfareTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>근절</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlasmaProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>봉쇄 기술의 돌파구 덕분에 이제 엄청난 거리에서 평행 플라스마 봉쇄 필드를 생성할 수 있습니다. 요컨대, 우리가 별로 좋아하지 않는 무언가를 향해 막대한 양의 플라스마를 상대론적 속도로 보낼 수 있게 되었다는 뜻입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>이제 빔 무기를 물리 법칙이 허용하는 한계까지 밀어붙일 수 있습니다. 출력을 더 높이고 싶다면 다른 우주로 이사해야 할지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DoomRayTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>페이저 입자 방사기를 개량하여 유도 물질 분해 반응을 대폭 강화했고, 가장 밀도 높은 장갑에도 효과적이 되었습니다. 또한 과학자들은 이 반응이 우주 전체를 집어삼키지는 않을 거라고 꽤 확신하고 있으니, 마음껏 계속 배치하셔도 됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 빔 무기는 발사 전에 다양한 체계로 에너지를 축적합니다. 이 에너지 저장 체계의 용량을 외부 필드로 증강하면, 비싸긴 하지만 빔 출력을 높일 수 있다는 것을 발견했습니다. 무엇보다 흥미로운 점은 이론상 이런 필드를 먼 거리까지 투사할 수 있어, 함대 전체의 빔 출력을 높일 가능성이 있다는 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyMagnification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>빔 증강 필드의 효과를 더 잘 이해하게 되면서 빔 출력을 더욱 높일 가능성이 열렸습니다. 빔 무기에서 또 그 이상한 냄새가 나지만, 불평하는 승무원은 별로 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PhotonicWarheads_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>미사일 기반 기술의 가장 큰 단점 중 하나는 에너지 상당 부분이 적 함선 외피에서 소모된다는 것입니다. 충돌 순간 고에너지 광자를 방출하는 장치를 탄두에 넣으면 장갑과 실드 체계를 모두 상당히 관통할 수 있어, 탄두의 파괴력이 크게 늘어납니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>탄두가 폭발할 때 다양한 선체와 보호막 체계에 일으키는 아원자 상호작용을 모델링한 결과, 더 가볍고 효율적인 탄두를 만들 가능성이 드러났습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PulseCannonTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>촘촘한 입자 다발을 고속으로 방출하려는 연구 끝에, 탄환 기반 질량 투사기의 현실적인 한계 일부를 우회하는 무기를 만들어 냈습니다. 펄스 캐논이라 불리며, 이전 세대 키네틱 무기와 전술적 특성이 비슷합니다. 그저 훨씬 더 강력할 뿐입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>최신 세대 초전도체 덕분에 무기 체계에 훨씬 빠르게 에너지를 전달할 수 있게 되었습니다. 대신 발사체가 작아지지만, 더 빠른 속도로 발사되므로 파괴력은 비슷하고 유효 사거리는 훨씬 길어집니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitonThrower_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>중력자 펄스를 합성해 적에게 발사하면 맞은 함선 체계의 국지 중력에 엄청난 변화를 일으킬 수 있습니다. 이는 막대한 피해를 입히고, 아마 근처에 서 있던 이들은 정말 심한 어지럼증을 느낄 것입니다. 죽기 직전에요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>'우리는 키네틱 무기를 더 빨리 만든다'는 아마 역사상 가장 멍청한 구호일 테지만, 공장 노동자들이 그걸 정말 자랑스러워해서 아무도 차마 말하지 못했습니다. 그리고 공정하게 말하자면, 요즘 정말 빨리 만들긴 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>행정과 감독은 분명 군에서 가장 화려하지 않은 분야지만, 그것이 주는 이점은 매우 중요합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우주 방어가 늘 효과적일 거라고 가정할 순 없습니다. 지상 요새를 강화하고 정착민 민병대를 신속히 조직할 계획을 마련하면 우리 행성은 훨씬 안전해질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryInvasion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>행성에 상륙해 무력으로 점령하는 데 필요한 장비와 전술을 개발했습니다. 이제 우리가 외계 침략자입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>알고 보니 질량의 특성상 무언가를 진압하는 가장 쉬운 방법은 그냥 그 위에 뭔가를 떨어뜨리는 것입니다. 제대로 하려면 연습이 좀 필요하지만, 그 연습도 재미있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>정보전에는 본능적인 짜릿함이 부족하지만, EMP와 표적 해킹 공격으로 적의 조율 능력을 마비시켜 방어 효과를 크게 떨어뜨릴 수 있습니다. 그 뒤에도 계속 싸우겠다면, 그때부터는 짜릿해질 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>외계 침략자가 가할 생물학적 공격의 형태는 예측할 수 없으므로 기존 방식으로는 백신을 만들 수 없습니다. 그래서 적응형 백신을 개발했습니다. 이는 몸의 면역 체계를 최대한 다양한 감염 유형에 노출시키려고 반무작위적인 여러 단계를 순환하는 공학 바이러스입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>전투 상황에서 해군 장교들의 생존성을 높이라는 과제를 받은 기술자들의 첫 해법은 '전투 상황에 들어가지 마십시오'였는데, 별 도움이 안 됐습니다. 그래서 전투에서 잃은 함선 몇 척의 잔해를 연구한 끝에 방어 기술에 적용할 수 있는 여러 개선안을 내놓았습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierFieldGeneration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>최신 세대 실드 기술인 이른바 방벽장은 이전 체계보다 여러모로 개선되었습니다. 자신을 때리는 에너지의 일부를 흡수할 수 있어 체계의 에너지 효율이 극적으로 높아지며, 결과적으로 훨씬 강력한 실드를 만들 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DurantiumCompositeTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>실험 결과, 특정 소재들을 특정 배열로 쌓으면 압축력을 받을 때 이웃 소재의 강도를 높이는 상승 효과를 내어 피해 흡수 능력이 크게 늘어난다는 것이 밝혀졌습니다. 이 새로운 복합재를 듀란티움이라 부르며, 이는 함선의 생존성을 엄청나게 높여 줄 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KanviumLaminateTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>칸비움 장갑 체계는 새로운 방식의 적층 기술을 써서, 충격을 받으면 주변 소재가 부분적으로 유체화되어 에너지를 흡수하도록 복구 가능한 방식으로 변형됩니다. 충격이 훨씬 넓은 면적으로 퍼져 장갑의 효과가 높아집니다. 충격 후 장갑은 원래 모양으로 다시 흘러 돌아가, 반복 피격의 위험을 최소화합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>현대 장갑 체계에서는 장갑 설계가 함선의 형태를 결정하는 만큼 함선이 장갑을 결정하기도 하며, 함선에 장갑을 제대로 두르려면 장갑 설계자와 함선 설계자 사이에 복잡한 절충이 필요합니다. 본질적으로 예술이며, 우리는 그 예술을 통달했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리는 셀 수 없이 많은 세대의 장갑을 만들고 갈가리 찢었으며, 사격 연습으로 시험장 여러 곳을 통째로 닳게 했습니다. 무게 기준으로 우리 장갑 체계는 이제 가능한 한 최고로 효율적입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommunicationsTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>관계</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>외계 문화에 더 많이 노출되면서 그들을 상대할 때 쓸 다양한 수사적, 외교적 접근법을 모의 실험할 기회가 생겼고, 그들이 우리를 대하는 태도를 개선할 방법을 몇 가지 찾아냈습니다. 쉽게 말해, 역할극 덕분에 말을 더 예쁘게 하게 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>먼 전초 기지까지 몇 주씩 여행해야 하는 문명을 다스리는 일은 새로운 과제가 아닙니다. 수백 년 전 우리 세계를 탐험하던 경험과 닮았으니까요. 하지만 누가 우리 항구에 우주 차를 쏟아붓기 전에, 그 분야를 서둘러 다시 익혀야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>가장 중요한 기능은 중앙 정부에 남겨 두고, 사회의 여러 요소에 제한된 자치권을 부여하면 대중의 만족도가 높아지고 진부한 정치 구호도 늘어날 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 일을 계속 관리하고, 또 자주 잘못 관리하다 보니, 예전에는 실현 가능성이 없다고 여겼던 여러 정치 이론이 은하 규모에서는 실제로 매우 실용적일 수 있다는 것이 분명해졌습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>중상주의자들은 신중한 협상, 어렵게 얻은 정보, 또는 지독히 불공정한 관세를 통한 무역으로 문명의 번영을 보장하려 합니다. 상인들이 다른 문명과 접촉하면서 첩보 활동에도 독특한 이점을 얻게 됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>기술주의자들은 역사를 통틀어 두 문명이 만날 때마다 기술이 덜 발전한 쪽이 아주 비참한 결말을 맞았다는 걸 압니다. 모든 노력과 자원을 연구 개발에 쏟음으로써 기술주의자들은 결코 그 덜떨어진 문명이 되지 않기를 바랍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarDemocracyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>사람들이 직접 통치자를 고르게 하는, 아니면 적어도 직접 고른다고 믿게 하는 체제는 정치 이론의 가장 빛나는 성취 중 하나였습니다. 은하에 걸친 문명에 맞추는 데는 여러 어려움이 있었지만(선거 유세 일정이 이제 좀 깁니다), 대중의 만족도와 시장의 안정성이 높아지니 그만한 가치가 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomacyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>이웃과의 동맹이 가져올 수 있는 이익은 늘 고려해야 합니다. 그게 안 되더라도, 대화하는 비용은 전쟁을 벌이는 비용의 극히 일부에 불과할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>어떤 조약은 다른 조약보다 우리에게 이득이 크므로, 곧바로 외교 자세를 그쪽으로 기울이기 시작해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarAlliances_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우호적인 종족을 공식 동맹으로 만드는 일은 극도로 섬세한 과정입니다. 협상이 잘 풀리는 길은 단 하나지만, 틀어지는 길은 천 가지나 됩니다. 외계인과의 악수 예절 하나만 해도 위험천만합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalInfluence_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 국민과 이웃 모두의 마음을 얻으면 이 문명을 운영하는 거의 모든 측면이 쉬워질 것입니다. 새로운 질량 투사기처럼 본능적인 매력은 없지만, 길게 보면 훨씬 효과적일지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>예술 활동에 필요한 시설은 유지하는 데 돈이 들고, 많은 예술가와 감독들은 취향이 정말 비쌉니다. 재료, 소품, 개그를 재활용하도록 장려하면 이런 사업의 운영 비용을 줄일 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarEmigration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 문명은 은하 전역에서 더 충만한 지적 삶을 원하는 모든 이의 안식처로 여겨집니다. 이주 절차를 더 쉽게 만들면 영향력을 더욱 넓게 퍼뜨릴 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalAssimilation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리는 이미 오래전에 다른 문화의 가치 있는 생각을 모두 우리 것으로 흡수했으며, 이제 그것들은 물을 흐리는 것 말고는 아무 쓸모가 없다고 자신 있게 말할 수 있습니다. 새로 온 이들, 심지어 그저 지나가는 이들의 문화적 겉치레까지 재빨리 동화시키고 벗겨 내면 우리 문화의 침투력과 수용도를 더욱 높일 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>행성 밖 규모로 시장을 관리하고 규제해 본 경험이 조금 쌓였으니, 이제 여러모로 우리에게 이로울 구체적인 경제 개선을 겨냥할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>세율을 선별적으로 정하면 경제의 여러 분야를 장려할 수 있습니다. 예컨대 기업과 투자에 유리한 세금 정책은 결국 더 부유한 경제로 이어질 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEconomics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>최근 새로 쓸 수 있게 된 상품이 폭발적으로 늘어난 데다 구매자와 판매자 사이의 거리가 워낙 멀어서 여러 경제학 이론을 다시 써야 했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>무역은 오래전부터 과학인 만큼 예술이기도 했습니다. 상인들이 과학을 조금만 더 쓰게 하면 특정 부문과 거래할 때 이익을 극대화할 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticFacilitation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>무역항을 거쳐 가는 물동량은 어마어마해서, 물자의 흐름을 원활하게, 그리고 안전하게 관리하기 위한 새 장비와 조직 기법을 여럿 개발해야 했습니다. 커다란 화물이 부두 노동자를 아주, 아주 납작하게 만든 일이 너무 잦아서 절차를 재검토하지 않을 수 없었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticCruseLines_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 시민들이 우주에서 보내는 시간에 비해 즐기려고 보내는 시간이 거의 없다는 건 사실 놀라운 일입니다. 공정하게 말하면 우주가 엄청나게 지루하고 아직 좀 위험하기 때문이지만요. 하지만 조금 꾸며 본다면 관광 수입이 생길지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WondersoftheGalaxy_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>은하 공동체가 우리가 얼마나 멋진지 깨닫기 시작했고, 아직 모른다면 곧 그걸 알려 줄 맞춤형 광고를 내보낼 것입니다. 예상되는 관광 수입 증가는 정말 근사할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PilgrimageTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>이 은하에서 우리의 아름다운 문명을 방문하고 싶어 하지 않는 지성체는 단 하나도 없으며, 많은 이들에게는 종교적 의무이기도 합니다. 우리의 고향은 지성체가 아는 가장 중요한 목적지가 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>디스커버리</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_THALAN</ListenerFaction>
+      </Requirements>
+      <Text>산업화 적응</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+</FlavorTextDefs>

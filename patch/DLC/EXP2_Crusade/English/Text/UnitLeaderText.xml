@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- UnitLeaderText.xml -->
+ 
+  <StringTable>
+    <Label>ApprovalLeader_Name</Label>
+    <String>지지율</String>
+  </StringTable>
+  <StringTable>
+    <Label>ApprovalLeader_Dec</Label>
+    <String>행성의 사기를 높입니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SocialManufacturingLeader_Name</Label>
+    <String>사회 건설</String>
+  </StringTable>
+  <StringTable>
+    <Label>SocialManufacturingLeader_Dec</Label>
+    <String>행성 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchLeader_Name</Label>
+    <String>연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResearchLeader_Dec</Label>
+    <String>연구를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryManufacturingLeader_Name</Label>
+    <String>함선 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitaryManufacturingLeader_Dec</Label>
+    <String>함선 생산을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EconomicLeader_Name</Label>
+    <String>재화</String>
+  </StringTable>
+  <StringTable>
+    <Label>EconomicLeader_Dec</Label>
+    <String>행성 재화 수입을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfluenceLeader_Name</Label>
+    <String>영향력</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfluenceLeader_Dec</Label>
+    <String>행성 영향력 생성을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FarmingLeader_Name</Label>
+    <String>농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>FarmingLeader_Dec</Label>
+    <String>식량 생산을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdministrationLeader_Name</Label>
+    <String>행정</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdministrationLeader_Dec</Label>
+    <String>행정 점수를 제공합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryLeader_Name</Label>
+    <String>저항군</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitaryLeader_Dec</Label>
+    <String>행성 저항력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetLeader_Name</Label>
+    <String>함대</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetLeader_Dec</Label>
+    <String>함대 내구도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EspionageLeader_Name</Label>
+    <String>방첩</String>
+  </StringTable>
+  <StringTable>
+    <Label>EspionageLeader_Dec</Label>
+    <String>적이 당신의 기술을 훔치기 어렵게 만듭니다.</String>
+  </StringTable>
+ 
+ 
+ 
+</StringTableList>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Name</Label>
+    <String>스나시의 복수</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Name</Label>
+    <String>스나시의 복수</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Dec</Label>
+    <String>수천 년 동안 자신들을 가둬 온 감옥 행성에서 탈출하는 무자비한 스나시 종족을 이끄십시오. 그들의 신인 드레드 로드를 무찌른 종족들에게 복수하도록 그들을 인도하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_ShortDec</Label>
+    <String>수천 년 동안 자신들을 가둬 온 감옥 행성에서 탈출하는 무자비한 스나시 종족을 이끄십시오. 그들의 신인 드레드 로드를 무찌른 종족들에게 복수하도록 그들을 인도하십시오.</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Snathi_DLC_SNATHI_Name</Label>
+    <String>스나시 복수단</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Snathi_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Snathi_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_FACTION_SNATHI_WARDENS_Name</Label>
+    <String>아르노르 감시자</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_FACTION_PIRATES_Name</Label>
+    <String>우주 해적</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_CaptureTheRevenge_Message</Label>
+    <String>T.A.S. 리벤지 III 나포</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_SurveyArea_Message</Label>
+    <String>지역 탐사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_DefeattheWardens_Message</Label>
+    <String>감시자 격파 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_ColonizeStepstone_Message</Label>
+    <String>스텝스톤 식민 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_DestroyTerrans_Message</Label>
+    <String>테란 전멸 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_SnathiPrime_Message</Label>
+    <String>스나시 프라임 탈환</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_DestroyDrengin_Message</Label>
+    <String>드렝긴 격파 (선택)</String>
+  </StringTable>
+ 
+</StringTableList>

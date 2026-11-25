@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Wormholes_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Wormholes_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탐사팀이 마주치는 웜홀의 수가 크게 늘었다고 보고하고 있습니다. 웜홀을 이용해 우리 국경 너머 먼 곳까지 탐험하는 함선들이 있다는 보고까지 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Wormholes_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>웜홀은 득보다 실이 많은 경우가 흔하니 탐사선들에게 조심하라고 지시하십시오.
+[COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Wormholes_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탐사선에 건설선을 붙여서 저편에서 뭘 차지할 수 있는지 볼 때가 된 것 같습니다. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Wormholes_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>저편에 뭐가 있는지 보고, 착취할 새 행성을 찾아봐야겠군요.
+[COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

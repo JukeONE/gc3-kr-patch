@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- ShipHullStatText.xml -->
+ 
+  <StringTable>
+    <Label>Tiny_Name</Label>
+    <String>초소형 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tiny_Dec</Label>
+    <String>약하지만 값싼 선체입니다. 정찰선이나 전투기 같은 아주 작은 함선에 적합합니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Small_Name</Label>
+    <String>소형 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Small_Dec</Label>
+    <String>소형 강습함과 호위함에 알맞은 선체입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Medium_Name</Label>
+    <String>중형 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Medium_Dec</Label>
+    <String>소형 주력함과 대형 호위함에 알맞은 선체입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Large_Name</Label>
+    <String>대형 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Large_Dec</Label>
+    <String>비싸지만 튼튼한 선체로, 어떤 용도로든 쓸 수 있을 만큼 적재량이 넉넉합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Huge_Name</Label>
+    <String>초대형 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Huge_Dec</Label>
+    <String>궁극의 전투함을 위해 설계된 선체입니다. 비싸지만 혼자서도 작은 함대에 맞먹는 무장을 실을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cargo_Name</Label>
+    <String>화물 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Cargo_Dec</Label>
+    <String>약한 선체로 전투용이 아닙니다. 식민선이나 건설선 같은 함선을 만드는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Starbase_Name</Label>
+    <String>스타베이스 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starbase_Dec</Label>
+    <String>새 스타베이스를 설계할 때 쓰는 선체입니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

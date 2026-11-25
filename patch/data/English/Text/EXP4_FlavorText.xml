@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>어떤 더러운 오염 덩어리가 내 화면에 나타났나?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>좋은 하루 되십시오.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_PEACEFUL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>너희 종족을 만나서 반갑다, 코라스.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>그쪽도요, 드라스.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>	
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_NEUTRAL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>예의를 지켜라, 코라스. 여기서 너희에게 겁먹을 자는 없다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>얼마나 좋은 하루가 될지 두고 보지.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+	</FlavorTextDef>	
+
+
+	<FlavorTextDef>
+		<InternalName>GENERIC_GREETING</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>빨리 끝내라, 외계 쓰레기.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>안녕하시오, 외계인. 당신들과의 통신이라면 언제든 시간이 있소.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>DECLARE_WAR_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TYWOM_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>우리 일원이 아니라니 얼마나 비참한 삶을 사는 거냐. 곧 끝날 거다. 너와 너희 족속 모두에게.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>드라스가 평화로운 종족이라는 건 모두가 아오. 당신들이 우리를 전쟁으로 몰아넣었다는 데 모두 놀랄 거요.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ASK_FOR_PEACE_MAIN</InternalName>
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>힘은 증명했다, 외계인. 싸움은 이제 됐다. 상처나 돌보자.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>함께라면 이 폭력을 끝낼 수 있소. 은하 전체가 우리에게 차이를 접어 두라고 간청하고 있소.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>AI_CREATED_TRADE_OFFER</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>봐라, 외계인. 제안이자 선물이다. 받아들이지 않는다면 바보다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>모든 면에서 서로에게 이로운 제안을 가져왔소.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>TRADE_OFFER_ACCEPT</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TYWOM_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>제안을 받아들이지, 외계인.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>이 제안은 분명 당신들에게 이롭군. 받아들이겠소. 우리에게도 이로울까? 아마도.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>은하에 더러운 외계인이 넘쳐 나는군. 역겹다.</Text>
+			<Text>그 흉측한 얼굴에서 나는 소리가 지겹지도 않나? 나는 지겹다.</Text>
+			<Text>쓸데없는 잡담으로 내 시간이든 네 시간이든 낭비하지 마라. 특히 내 시간은.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>대화하러 왔군. 좋소. 마음에 드는군.</Text>
+			<Text>말을 주고받으면 생각을 주고받게 되지. 생각의 씨앗을 뿌리는 거요! 그 자체로 강력한 생각이지.</Text>
+			<Text>보시오, 우리와 대등한 또 하나의 강대한 문명이군. 당신들 같은 이들에게는 언제든 시간이 있소.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>GENERAL_CONVERSATION_ACCEPT</InternalName>
+
+
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>나도 얘기 나눠서 반갑다, 코라스.</Text>
+			<PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>오늘따라 평소보다 더 못생겨 보이는군.</Text>
+			<PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>저도 얘기 나눠서 반갑습니다, 드라스.</Text>
+			<PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>지켜보고 있다, 드라스.</Text>
+			<PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+</FlavorTextDefs>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC11_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_Name</Label>
+    <String>타이웜</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_ShortName</Label>
+    <String>타이웜</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_LeaderName</Label>
+    <String>축축하신 각하 스플럼</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_Dec</Label>
+    <String>친근한, 어쩌면 지나치게 친근한 지적인 민달팽이 종족입니다. 축축하고, 끈적하며, 무엇이든 할 준비가 되어 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_LeaderDec</Label>
+    <String>타고난 지도자인 스플럼은 타이웜 정치를 이루는, 서로 어색하게 경쟁하는 이해관계의 바다를 헤쳐 나가는 데 남다른 능력을 보여 주었습니다. 뛰어난 외교관인 그를 외계인들은 어디서나 어렴풋이 거슬려 하지만, 보통의 타이웜보다는 훨씬 덜합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_StartupTitle</Label>
+    <String>찰싹 달라붙는 친구들</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_StartupDescription</Label>
+    <String>타이웜은 민달팽이를 닮은 외발 종족으로, 친근함과 지나친 친근함 모두로 유명합니다. 수천 년 전 역병이 행성을 휩쓸어, 가장 고립되고 멀리 떨어져 살던 타이웜만 빼고 모두 죽었습니다. 살아남은 이들은 애초에 자신들을 고립시켰던 특성, 즉 어색함과 끈적함, 그리고 가늘고 연약한 팔을 바탕으로 문명을 재건했습니다.
+ 
+지능이 높고 꽤 자애롭지만, 타이웜은 외교에 서툴러 외계인과, 심지어 자기들끼리 대할 때도 '분위기 파악'을 못 하기 일쑤입니다. 그래서 타이웜은 고립된 곳에서의 장기 임무를 선호하는 경우가 많으며, 외계인들에게 물어봐도 타이웜은 그렇게 지내는 게 좋다고 할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_StartupTraitsDescription</Label>
+    <String>타이웜의 엄청난 애정 결핍 덕분에, 그들과 사이가 좋은 외계 문명 하나하나가 내부 지지율을 크게 끌어올립니다. 또한 손재주가 좋고 기동성이 뛰어난 함선으로도 유명합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_Name</Label>
+    <String>무케이</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_ShortName</Label>
+    <String>무케이</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_LeaderName</Label>
+    <String>심연의 메아리꾼 바루아</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_Dec</Label>
+    <String>지적인 두족류 종족입니다. 친근하고 자애로우며 약간 거들먹거리는 그들은 연합종족연방의 창립자입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_LeaderDec</Label>
+    <String>심연 평의회의 대변인인 바루아는 무케이와 연합종족연방의 얼굴입니다. 친절하고 지적이며 물고기를 뼛속 깊이 혐오하는 그녀는 무케이안다움의 모든 것을 보여 주는 본보기입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_StartupTitle</Label>
+    <String>1인 연방 (아직은)</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_StartupDescription</Label>
+    <String>무케이는 전적으로 수중 환경에서 사는 지적인 두족류이며, 그들의 함선은 흐르는 듯한 유기적인 곡선으로 유명합니다. 호기심 많고 과학적인 사고를 지닌 종족으로, 연합종족연방의 창립자입니다. 다만 어쩌면 지나친 신중함 탓에 연방 회원 명부를 다른 누구에게도 여는 것을 무척 꺼려 왔습니다.
+ 
+타고난 지능 덕분에 뛰어난 연구자이며, 정중한 (가끔은 거들먹거리는) 태도는 외교에 잘 어울립니다. 유일한 예외는 물고기로, 무케이는 물고기를 철저히 경멸합니다. 물고기를 닮은 외계인에게도 아마 마찬가지일 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_StartupTraitsDescription</Label>
+    <String>무케이는 타고난 외교 능력 덕분에 만능 번역기와 성간 동맹 기술을 즉시 사용할 수 있어, 정말로 용기를 낸다면 빠르게 동맹을 구축할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_Name</Label>
+    <String>모울링</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_ShortName</Label>
+    <String>모울링</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_LeaderName</Label>
+    <String>수석 사제 무플스</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_Dec</Label>
+    <String>작고, 사고뭉치이며, 열렬히 신앙심 깊은 족제비 같은 생물 종족입니다. 페럿 같기도 하고, 들쥐 같기도 하고? 그들의 종교는 엄청나게 강력한 외계인을 숭배하는 것이 중심입니다. 그의 이름은 제프입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_LeaderDec</Label>
+    <String>국가 원수이자 모울링 국교의 지도자인 무플스는 제프와 제프에 관련된 일에 대한 지식으로 동료들에게 존경과 감탄을 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_StartupTitle</Label>
+    <String>서툴지만 다정한</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_StartupDescription</Label>
+    <String>모울링은 작은 포유류 생물로 이루어진 친근한 종족으로, 쾌활한 족제비나 페럿과 꽤 닮았습니다. 독실한 신자인 그들의 국교, 아니 문명 전체가 제프라는 엄청나게 강력한 외계인을 숭배하는 데 집중되어 있습니다.
+ 
+제프는 괜찮은 녀석입니다.
+ 
+모울링 자체는 쾌활하고 놀라울 만큼 사고를 잘 칩니다. 이는 당연히 산업 안전 문제를 일으키고 전투 능력에도 확실한 한계를 두지만, 제프가 여기저기서 그들을 도와준다고 알려져 있습니다. 모울링에게 총을 쏠 생각이라면 이 점을 명심하십시오.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_StartupTraitsDescription</Label>
+    <String>제프가 있으면 그가 공전하는 행성은 막대한 보너스를 받지만, 그가 모든 곳에 동시에 있을 수는 없습니다. 모울링은 그를 숭배하는 신전도 지을 수 있으며, 신전은 영향력과 지지율에 큰 보너스를 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_Name</Label>
+    <String>자유 트랜달</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_ShortName</Label>
+    <String>자유 트랜달</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_LeaderName</Label>
+    <String>클러그 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_Dec</Label>
+    <String>강력한 전사 종족의 자유로운 생존자들로, 그들의 동족은 여전히 사악한 AI의 통제를 받고 있습니다. 자유 트랜달은 문화를 처음부터 다시 세우면서 자유를 지키려고 분투합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_LeaderDec</Label>
+    <String>클러그 경은 진정한 군주라기보다는 동등한 이들 중 첫째에 가깝습니다. 자유 트랜달은 이제 막 통치와 위계의 개념을 다시 세웠기 때문입니다. 그가 '경'이라는 칭호를 고른 건 더 나은 생각이 없었기 때문입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_StartupTitle</Label>
+    <String>처음부터 다시</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_StartupDescription</Label>
+    <String>자유 트랜달은 한때 강력했던 전사 종족 트랜달에서 탈출한 세력입니다. 그들의 동족은 여전히 오버마인드라는 사악한 AI에게 노예로 묶여 있으며, 오버마인드는 그들의 몸을 이용해 자신의 사악한 목적을 이루고 있습니다. 자유 트랜달은 이제 더 많은 동족을 오버마인드에게서 해방시키는 한편, 잃어버린 문화를 재건하고 있습니다.
+ 
+첨단 기술을 다루는 데 놀라운 능력(과 건전한 편집증)을 지닌 자유 트랜달은 결코 무력하지 않으며, 오랫동안 잠들어 있던 전사의 본능 덕분에 그들의 함선은 수는 적어도 엄청나게 강력합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_StartupTraitsDescription</Label>
+    <String>자유 트랜달만큼 합성 생명체 종족의 약점을 잘 아는 이는 드물어서, 그런 적과의 전투에서 막대한 보너스를 받습니다. 하지만 새로운 연구 앞에서는 지나칠 만큼 극도로 신중합니다.</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- TradeResourcesText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>HarmonyCrystals_Name</Label>
+    <String>조화의 수정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystals_ShortDec</Label>
+    <String>희귀하고 아름다운 이 수정들은 은은하게 웅웅거리며 공명합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColony_Name</Label>
+    <String>스너글러 군락</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColony_ShortDec</Label>
+    <String>이 털복숭이 생물들은 은하계 아이들이 꿈꾸는 애완동물입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpice_Name</Label>
+    <String>울트라 향신료</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpice_ShortDec</Label>
+    <String>울트라 향신료를 넣으면 무엇이든 더 맛있어집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollen_Name</Label>
+    <String>에피메테우스 꽃가루</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollen_ShortDec</Label>
+    <String>이 희귀한 꽃의 꽃가루는 프로메시온 가스를 정제하는 데 쓸 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOre_Name</Label>
+    <String>헬리오스 광석</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOre_ShortDec</Label>
+    <String>이 광석을 합금하면 금속을 더 가볍게 만들 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalyst_Name</Label>
+    <String>툴륨 촉매</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalyst_ShortDec</Label>
+    <String>이 금속은 센서에 쓰이는 툴륨의 감도를 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHive_Name</Label>
+    <String>테카포드 둥지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHive_ShortDec</Label>
+    <String>이 작은 생물들은 우주선에서 허드렛일을 하도록 훈련시킬 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusViriles_Name</Label>
+    <String>아르토카르푸스 비릴레스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusViriles_ShortDec</Label>
+    <String>이 과일은 맛이 좋고 대부분의 종족의 번식력을 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDeposit_Name</Label>
+    <String>몬사티움 매장지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDeposit_ShortDec</Label>
+    <String>이 광물을 비료로 쓰면 농장의 수확량이 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedElerium_Name</Label>
+    <String>결정화 엘레리움</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedElerium_ShortDec</Label>
+    <String>이 결정 구조는 에너지를 전달할 때 효율을 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDeposit_Name</Label>
+    <String>크산티움 매장지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDeposit_ShortDec</Label>
+    <String>크시나시움 장갑에 쓰이는 것으로 유명하며, 장갑판을 강화합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretum_Name</Label>
+    <String>오로러스 수목원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretum_ShortDec</Label>
+    <String>이 생물 발광 나무들은 은하계의 자연 경관 중 하나입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStone_Name</Label>
+    <String>프로메테우스 석</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStone_ShortDec</Label>
+    <String>고체 프로메시온 가스 매장층은 추진 장치를 개선할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicates_Name</Label>
+    <String>하이퍼 규산염</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicates_ShortDec</Label>
+    <String>이 초전도 규산염으로 거의 무한한 저장 장치를 만들 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanites_Name</Label>
+    <String>선조 나노봇</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanites_ShortDec</Label>
+    <String>이 유물은 어떤 종류의 기계 장치든 정비하는 데 쓸 수 있습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

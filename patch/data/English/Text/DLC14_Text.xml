@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
+
+  <StringTable>
+    <Label>Dark_Hub_Base_Name</Label>
+    <String>다크 허브 스타베이스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DLC14TerraformingPlant_Name</Label>
+    <String>시제형 초고성능 테라포머</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DLC14TerraformingPlant_ShortDec</Label>
+    <String>품질에 상관없이 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DLC14TerraformingPlant_Dec</Label>
+    <String>품질에 상관없이 타일 하나를 테라포밍합니다.</String>
+  </StringTable>
+
+
+</StringTableList>

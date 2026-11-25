@@ -1,0 +1,964 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+  <StringTable>
+    <Label>BAZAAR_BUY_RESOURCES</Label>
+    <String>자원 구매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SELL_LABEL</Label>
+    <String>판매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>BUY_LABEL</Label>
+    <String>구매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STOCK_LABEL</Label>
+    <String>가능</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_VALUE_LABEL</Label>
+    <String>가격</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_TOTAL_VALUE_LABEL</Label>
+    <String>총 가치:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_BUY_VALUE</Label>
+    <String>구매가</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_SELL_VALUE</Label>
+    <String>판매가</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MINUS_TEN</Label>
+    <String>-10</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MINUS_FIVE</Label>
+    <String>-5</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>PLUS_TEN</Label>
+    <String>+10</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>PLUS_FIVE</Label>
+    <String>+5</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>BuyResourceFormat</Label>
+    <String>{OBJECTNAME} 구매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SellResourceFormat</Label>
+    <String>{OBJECTNAME} 판매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_TRANSACTION_VALUE</Label>
+    <String>거래 금액:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_GAIN_FORMAT</Label>
+    <String>{AMOUNT} 획득</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_SPEND_FORMAT</Label>
+    <String>{AMOUNT} 지출</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_NO_CHANGE</Label>
+    <String>대등</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_NO_RESOURCES_TOOLTIP</Label>
+    <String>시장에 살 자원이 없고, 당신에게도 팔 자원이 없습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_BLOCKEDBYGOVERNMENT_TOOLTIP</Label>
+    <String>현재 정부는 은하 시장과의 거래를 허용하지 않습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_NOT_YOUR_TURN_TOOLTIP</Label>
+    <String>자원은 자기 턴에만 거래할 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_CANT_AFFORD_TOOLTIP</Label>
+    <String>거래할 자금이 부족합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>WORKSHOP_UPLOAD_DISABLED_COMMONWEALTH_FACTION</Label>
+    <String>연방 자치령은 창작마당에 올릴 수 없습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commonwealth_Setup_Label</Label>
+    <String>연방 자치령 설정</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commonwealth_Choose_Civ_Label</Label>
+    <String>문명 선택</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Commonwealth_Change_Civ_Label</Label>
+    <String>문명 변경</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_LABEL</Label>
+    <String>연방 자치령 만들기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_PROMPT_MESSAGE</Label>
+    <String>이 행성을 수도로 삼아 새 연방 자치령을 만드시겠습니까?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_REMOVE_PLANET_TTILE</Label>
+    <String>행성 제거</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>COMMONWEALTH_REMOVE_MULTIPLE_PLANETS_MESSAGE</Label>
+    <String>이 행성을 제거하면 다른 행성들이 연방 자치령의 나머지와 너무 멀어집니다. 해당 행성을 모두 제거하시겠습니까?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DEFAULT_COMMONWEALTH_NAME</Label>
+    <String>새 {PLAYERFACTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DEFAULT_COMMONWEALTH_DESCRIPTION</Label>
+    <String>한때 {PLAYERFACTIONLONG}의 일부였던 연방 자치국</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Error_CantUseCapitalForCommonwealth</Label>
+    <String>수도는 연방 자치령에 넘길 수 없습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_TooCloseToCapital</Label>
+    <String>이 행성은 수도와 너무 가까워 연방 자치령에 추가할 수 없습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_AlreadyAdded</Label>
+    <String>이미 연방 자치령에 추가되었습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_TooFarFromOtherWorlds</Label>
+    <String>연방 자치령 행성들과 너무 멉니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_CannotGiveYourLastWorld</Label>
+    <String>마지막 행성은 연방 자치령에 넘길 수 없습니다!</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_NoSuitablePlanetsFound</Label>
+    <String>연방 자치령에 추가할 적합한 행성이 없습니다.[BR][BR]조건:[BR]수도는 넘길 수 없습니다.[BR]행성이 셋 이상 있어야 합니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commonwealth_Planet_Requirements_MinDistanceFromCapital</Label>
+    <String>[BR]수도에서 {AMOUNT}파섹보다 멀어야 합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_NoSuitableObjectsFound</Label>
+    <String>연방 자치령에 추가할 적합한 대상이 없습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_AlreadyCreatingACommonwealth</Label>
+    <String>이미 연방 자치령을 만들고 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_NotEnoughPlanetsAdded</Label>
+    <String>연방 자치령을 만들 행성이 부족합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_MustSetACapital</Label>
+    <String>수도를 지정해야 합니다.</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>Error_Commonwealth_HasDuplicateLogo</Label>
+    <String>연방 자치령의 로고가 다른 문명과 같습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_HasDuplicateLeaderName</Label>
+    <String>연방 자치령의 지도자 이름이 다른 문명과 같습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_HasDuplicateDisplayName</Label>
+    <String>연방 자치령의 표시 이름이 다른 문명과 같습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_HasDuplicateShortName</Label>
+    <String>연방 자치령의 짧은 이름이 다른 문명과 같습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Error_AtMaxNumPlayers</Label>
+    <String>이미 최대 플레이어 수만큼 만들어졌습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Error_Government_Cannot_Speak</Label>
+    <String>외교를 할 수 없는 정부 형태의 문명입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_Init</Label>
+    <String>연방 자치령 생성 초기화 오류: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_Cancel</Label>
+    <String>연방 자치령 만들기를 취소했습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_Commit</Label>
+    <String>연방 자치령 플레이어 생성 오류: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_SetCapital</Label>
+    <String>이 행성을 수도로 지정할 수 없습니다: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_AddObject</Label>
+    <String>{OBJECTNAME}을(를) 연방 자치령에 추가할 수 없습니다: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_RemoveObject</Label>
+    <String>{OBJECTNAME}을(를) 연방 자치령에서 제거하는 중 오류: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ERROR_OBJECT_NOT_OWNED_COMMONWEALTH</Label>
+    <String>소유하지 않은 대상은 추가할 수 없습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_ActionDisabledWhileCreatingCommonwealthPlayer</Label>
+    <String>연방 자치령 플레이어를 만드는 동안에는 쓸 수 없는 기능입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_ActionDisabledWhileSavingFactionData</Label>
+    <String>세력 데이터를 저장하는 동안에는 쓸 수 없는 기능입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>View_Government_Title</Label>
+    <String>정부와 연방 자치령 관리</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Select_Government_Title</Label>
+    <String>정부 형태 선택</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Setup_Government_Available_Title</Label>
+    <String>가능한 정부 형태</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Setup_Government_Text</Label>
+    <String>문명의 시작 정부를 고르십시오. 정부 형태에 따라 배정할 수 있는 내각 직책이 정해집니다. 새 정부 형태는 기술 트리의 통치 분야에서 연구할 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Description_Text</Label>
+    <String>민주주의는 사회 지향적인 소규모 문명을 효율적으로 다스리게 해 줍니다. 하지만 문명이 커지거나 전쟁이 터지면 번거로울 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Slots_Title</Label>
+    <String>내각 직책:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Title</Label>
+    <String>직책에 배정 가능한 관리자</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Assign_Title</Label>
+    <String>배정</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Slot_Name_Title</Label>
+    <String>상무 장관</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Slot_Name</Label>
+    <String>장관 이름</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Slot_Bonuses</Label>
+    <String>보너스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Government_Name</Label>
+    <String>정부 이름</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Domestic_Government_Name</Label>
+    <String>정부</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GOVERNMT_CHANGE_TURNS_COUNTDOWN</Label>
+    <String>{AMOUNT}턴 후 정부 형태를 바꿀 수 있습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GOVERNMT_CHANGE_TURN_COUNTDOWN</Label>
+    <String>{AMOUNT}턴 후 정부 형태를 바꿀 수 있습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GOVERNMENT_CHANGE_BTN</Label>
+    <String>정부 변경</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GOVERNMENT_CHANGE_APPROVAL_NEEDED</Label>
+    <String>지지율이 너무 낮습니다. 이 정부 형태로 바꾸려면 지지율이 {AMOUNT} 이상이어야 합니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>NEED_MORE_APPROVAL</Label>
+    <String>더 높은 지지율이 필요합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CANNOT_UPGRADE_GOVERNMENT_SHIP</Label>
+    <String>정부 함선은 업그레이드할 수 없습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ERROR_OUT_OF_FACTION_DATA_STORAGE</Label>
+    <String>세력 데이터 저장 공간이 부족합니다. 새 세력을 추가할 수 없습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>UNKNOWN_PLANET_LABEL</Label>
+    <String>알 수 없는 행성</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MyGovernmentLabel</Label>
+    <String>당신의 정부</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ChangeGovernmentLabel</Label>
+    <String>정부 변경</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>AVAILABLE_RESOURCES_LABEL</Label>
+    <String>가용 자원</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TAX_RATE_LABEL</Label>
+    <String>세율</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TAX_UNREST_LABEL</Label>
+    <String>소요</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COLONYLIMIT_LABEL</Label>
+    <String>식민지 과다</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MainUI_Market_Title</Label>
+    <String>시장</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Screen_Title</Label>
+    <String>은하 원로원 개회</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Screen_Pre_Title</Label>
+    <String>은하 원로원 소집</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Dialog_Pre_Title</Label>
+    <String>원로원 의원들이 투표 준비를 마쳤습니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Election_Dialog_Title_Win</Label>
+    <String>{PLAYERFACTIONLONG}이(가) {GOVERNMENTNAME:2} 정부를 승인하는 데 투표했습니다.</String>
+  </StringTable>
+  <StringTable>
+    
+    <Label>Election_Dialog_Title_Lose</Label>
+    <String>{PLAYERFACTIONLONG}이(가) {GOVERNMENTNAME:1} 정부에 불신임 투표를 했습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Dialog_Description_Win</Label>
+    <String>{PLAYERFACTIONLONG}이(가) 국민 투표 {AMOUNT:1}%의 지지로 현 정부를 승인했습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Dialog_Description_Lose</Label>
+    <String>오늘 {LEADERNAME}은(는) {GOVERNMENTNAME:1} 정부에 대한 국민의 지지를 잃고 겨우 {AMOUNT:1}%의 표를 얻는 데 그쳤으며, 원로원은 {GOVERNMENTNAME:2} 정부를 세웠습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TopApprovingTitle</Label>
+    <String>지지율 상위 행성</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TopDissentingTitle</Label>
+    <String>반대율 상위 행성</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>PartyBreakdownTitle</Label>
+    <String>정당 구성</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalSummaryTitle</Label>
+    <String>정부 요약</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentalBonusesTitle</Label>
+    <String>보너스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalNameTitle</Label>
+    <String>정부 이름</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalNameDec</Label>
+    <String>성간 공화국은 사회 지향적인 중소 규모 문명을 효율적으로 다스리게 해 줍니다. 식민지에 권한을 나누어, 일부 결정을 다른 방식보다 빠르게 내릴 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalPartyName</Label>
+    <String>정당 이름</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalPercent</Label>
+    <String>33%</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Title</Label>
+    <String>정부</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SelectGovernmentLabel</Label>
+    <String>정부 변경</String>
+  </StringTable>
+  
+<StringTable>
+  <Label>ElectionsHeldLabel</Label>
+  <String>[ICON=Hold_Election_Icon] 선거 실시</String>
+</StringTable>
+
+  <StringTable>
+    <Label>NoElectionsLabel</Label>
+    <String>[ICON=No_Election_Icon] 선거 없음</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ColonyLimitLabel</Label>
+    <String>[ICON=Colony_Limit_Icon] 식민지 한도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MilitaryShipsOnlyLabel</Label>
+    <String>[ICON=Crisis_Icon] 위기: 군함만 건조 가능</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GalacticCurrencyLabel</Label>
+    <String>[ICON=Cyrptocurrency_Icon] 암호 화폐: 은하 시장 이용 가능</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NoDeclareWarLabel</Label>
+    <String>[ICON=Buraucracy_Icon] 관료제: 선전포고 불가</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CanSendMissionsLabel</Label>
+    <String>[ICON=Controlling_Icon] 계약: 임무 파견 가능</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NoColonyLimitLabel</Label>
+    <String>[ICON=Galactic_Government_Icon] 은하 정부: 식민지 한도 없음</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NoRushingLabel</Label>
+    <String>[ICON=Workers_Rights_Icon] 노동자 권리: 긴급 구매 불가</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ActiveGovernmentLabel</Label>
+    <String>현 정부</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentSurveyLabel</Label>
+    <String>정부 여론 조사</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentApprovalPastTurnsLabelFormat</Label>
+    <String>(최근 {AMOUNT}주)</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentColoniesLabel</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] 식민지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentPopulationLabel</Label>
+    <String>[ICON=Stat_Population_Icon] 총인구</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentUntilChangeLabel</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] 변경 가능까지 턴</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentNextElectionLabel</Label>
+    <String>[ICON=Stat_Population_Icon] 선거까지 턴</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentApprovalLabel</Label>
+    <String>평균 지지율 {AMOUNT}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Notification_selectGovernment_short</Label>
+    <String>정부 선택</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SpecialModifierStationedAtColony</Label>
+    <String>주둔 시 식민지</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>SpecialModifierSeparated</Label>
+    <String>{TARGET}, {TARGET:1}</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>SpecialModifierLastStatFormat</Label>
+    <String>{TARGET} 및 {TARGET:1}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SpecialModifierLastStatFormatOR</Label>
+    <String>{TARGET} 또는 {TARGET:1}</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>SpecialModifierFormat</Label>
+    <String>{CONDITION}을(를) 위해 {TARGET}에 {VALUE} 보너스.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>AVERAGEAPPROVAL_HAPPY_TITLE</Label>
+    <String>[ICON=APPROVAL_HAPPY_ICON] 평균 지지율</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>AVERAGEAPPROVAL_CONTENT_TITLE</Label>
+    <String>[ICON=APPROVAL_CONTENT_ICON] 평균 지지율</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>AVERAGEAPPROVAL_SAD_TITLE</Label>
+    <String>[ICON=APPROVAL_SAD_ICON] 평균 지지율</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GreedTrait4b_Name</Label>
+    <String>밀수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GreedTrait4b_ShortDec</Label>
+    <String>이제 모든 교역로가 크레딧과 함께 밀수품도 가져옵니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GreedTrait4b_Dec</Label>
+    <String>약간의 창의적인 관리 덕분에, 우리 상인들은 대개 교역 상대가 눈치채지 못하게 외국 행성에서 값진 밀수품을 들여오기 시작했습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentPrerequsTooltipHeader</Label>
+    <String>해금 조건:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentPrerequsTooltipLockedHeader</Label>
+    <String>다음이 없으면 불가:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Ship_Color_Government</Label>
+    <String>정부</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commonwealths_Tab_Label</Label>
+    <String>연방 자치령</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CHANGE_GOVERNMENT_CONFIRM_TITLE</Label>
+    <String>정부 형태를 바꾸시겠습니까?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CHANGE_GOVERNMENT_CONFIRM_MSG</Label>
+    <String>한 번 바꾸면 {VALUE}주가 지나야 다시 바꿀 수 있습니다. 계속하시겠습니까?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NotEnoughColoniesFormat</Label>
+    <String>정부를 바꾸려면 식민지를 {VALUE}개 이상 보유해야 합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ProductionSubWnd_Taxes_Entry</Label>
+    <String>[ICON=Stat_Wealth_Icon] 세금</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ProductionSubwnd_Colony_Net_income</Label>
+    <String>[ICON=Stat_Wealth_Icon] 식민지 수입</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TargetTypeHeaderFormat</Label>
+    <String>{TARGET}에:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GOVERNMENT_UNLOCKED_LABEL</Label>
+    <String>%s 정부</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_ship_postfix</Label>
+    <String>[ICON=Guardian_Fighters_Icon] {OBJECTNAME} [COLOR=UIDefaultHighlight](고유 함선)[/COLOR]</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UniqueShip</Label>
+    <String>고유 함선</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ToStationedColony</Label>
+    <String>주둔 식민지에:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealth_Title</Label>
+    <String>연방 자치령 관리 및 만들기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealth_Create</Label>
+    <String>새 연방 자치령 만들기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Planet_Context_Commonwealth</Label>
+    <String>새 연방 자치령</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_List_Header</Label>
+    <String>{PLAYERFACTION} 연방 자치령</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_Colonies</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] 식민지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_Power</Label>
+    <String>[ICON=Stat_Faction_Power_Icon] 국력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_Wealth</Label>
+    <String>[ICON=Stat_Credits_Icon] 재화</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_TradeRoutes</Label>
+    <String>[ICON=Stat_Trade_Icon] 교역로</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>SelectGovernmentBeforeLeavingTitle</Label>
+    <String>정부 선택</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SelectGovernmentBeforeLeaving</Label>
+    <String>정부를 고르고 "정부 변경"을 눌러 시작 정부를 정하십시오.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NoGovernmentLabel</Label>
+    <String>아직 정부 형태를 고르지 않았습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentRequirementsLabel</Label>
+    <String>요구 조건</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentBonusesLabel</Label>
+    <String>효과</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipFighterDesc</Label>
+    <String>강력한 전투 함선</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentRequiresFormat</Label>
+    <String>{OBJECTNAME} 요구 조건:</String>
+  </StringTable>
+
+    <StringTable>
+    <Label>Customize_Commonwealth_Edit_Label</Label>
+    <String>연방 자치령 설정</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_PLANETLIST_CAPITAL</Label>
+    <String>수도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_PLANETLIST_ADDED</Label>
+    <String>추가됨</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_PLANETLIST_AVAILABLE</Label>
+    <String>가능</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_PLANETLIST_UNAVAILABLE</Label>
+    <String>불가</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_ADD_BUTTON_TOOLTIP</Label>
+    <String>연방 자치령에 행성 추가</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_REMOVE_BUTTON_TOOLTIP</Label>
+    <String>연방 자치령에서 행성 제거</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_SET_CAPITAL_BUTTON_TOOLTIP</Label>
+    <String>이 행성을 연방 자치령의 수도로 지정합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_SHIPYARD_BUTTON_TOOLTIP</Label>
+    <String>이 행성은 조선소를 후원하고 있습니다.  재배정하지 않으면 그 조선소는 연방 자치령으로 넘어갑니다.</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_SHIPS_BUTTON_TOOLTIP</Label>
+    <String>이 행성 궤도의 함선은 빼내지 않으면 연방 자치령으로 넘어갑니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ALERT_OtherChangedGovernment</Label>
+    <String>%s이(가) %s 정부로 바뀌었습니다</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ILLEGAL_TRADEROUTE</Label>
+    <String>노예 교역로</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentExtrasTooltip_ColonyLimit</Label>
+    <String>전체 지지율에 불이익이 생기기 전까지 이 정부가 감당할 수 있는 식민지 수입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CommonwealthParsecs</Label>
+    <String>연방 자치령 파섹</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DefaultPlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DefaultOpponentPartyAName</Label>
+    <String>무정부주의자</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DefaultOpponentPartyBName</Label>
+    <String>폐지파</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>Creating_Commonweath_Title</Label>
+    <String>연방 자치령 만드는 중</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>RunElectionButton</Label>
+    <String>선거 실시</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ElectionResultsUnknownPartyLabel</Label>
+    <String>???</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Market_No_Resources</Label>
+    <String>현재 은하 시장에 나와 있는 자원이 없습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Market_No_Resources_To_Sell</Label>
+    <String>은하 시장에 팔 자원이 없습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisesScreenHeader</Label>
+    <String>은하가 위기에 빠졌습니다</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisesHeader</Label>
+    <String>위기 제목</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisesText</Label>
+    <String>위기 내용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisesOrders</Label>
+    <String>어떻게 하시겠습니까?</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrisesOptionTitle</Label>
+    <String>위기 선택지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisManagerUnlockTooltip</Label>
+    <String>위기를 성공적으로 해결하면 위기 관리자를 배정할 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisManagerClickToChange</Label>
+    <String>클릭하여 변경</String>
+  </StringTable>
+  
+</StringTableList>

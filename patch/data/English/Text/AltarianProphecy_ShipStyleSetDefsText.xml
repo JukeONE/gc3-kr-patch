@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- AltarianProphecy_ShipStyleSetDefsText.xml -->
+ 
+  <StringTable>
+    <Label>AP_TerranShipStyleSet_Name</Label>
+    <String>테란 함선 양식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_DrenginShipStyleSet_Name</Label>
+    <String>드렝긴 함선 양식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_AltarianShipStyleSet_Name</Label>
+    <String>알타리안 함선 양식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_KorxShipStyleSet_Name</Label>
+    <String>코르크스 함선 양식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_M2_DrathShipStyleSet_Name</Label>
+    <String>드라스 함선 양식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_M3_DrathShipStyleSet_Name</Label>
+    <String>드라스 함선 양식</String>
+  </StringTable>
+ 
+</StringTableList>

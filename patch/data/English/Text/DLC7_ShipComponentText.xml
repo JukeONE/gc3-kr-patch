@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the GalCiv editor -->
+<!-- DLC7_ShipComponentText.xml -->
+ 
+  <StringTable>
+    <Label>HyperGateGeneratorP_Name</Label>
+    <String>하이퍼게이트 생성기-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperGateGeneratorP_Dec</Label>
+    <String>함선 이동력을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateGeneratorM_Name</Label>
+    <String>하이퍼게이트 생성기-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperGateGeneratorM_Dec</Label>
+    <String>함선 이동력을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterB_Name</Label>
+    <String>아공간 파편-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceSplinterB_Dec</Label>
+    <String>함선 이동력을 높이고, 적 무기를 부분적으로 교란합니다 </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterP_Name</Label>
+    <String>아공간 파편-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceSplinterP_Dec</Label>
+    <String>함선 이동력을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterM_Name</Label>
+    <String>아공간 파편-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceSplinterM_Dec</Label>
+    <String>함선 이동력을 높이고, 함대 내 모든 함선의 빔 피해를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorP_Name</Label>
+    <String>아공간 공명기-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceResonatorP_Dec</Label>
+    <String>함선 하나의 센서 출력을 상당히 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorM_Name</Label>
+    <String>아공간 공명기-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceResonatorM_Dec</Label>
+    <String>함선 하나의 센서 출력을 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientPromethionCleanserP_Name</Label>
+    <String>고대 프로메시온 정화기-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientPromethionCleanserP_Dec</Label>
+    <String>함선 하나의 사거리를 상당히 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientPromethionCleanserM_Name</Label>
+    <String>고대 프로메시온 정화기-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientPromethionCleanserM_Dec</Label>
+    <String>함선 하나의 사거리를 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderB_Name</Label>
+    <String>원자 결합기-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>AtomicBonderB_Dec</Label>
+    <String>함선 하나의 내구도를 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderP_Name</Label>
+    <String>원자 결합기-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AtomicBonderP_Dec</Label>
+    <String>함선 하나의 내구도를 상당히 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcP_Name</Label>
+    <String>플라스마 아크-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlasmaArcP_Dec</Label>
+    <String>매우 강력한 빔 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcM_Name</Label>
+    <String>플라스마 아크-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlasmaArcM_Dec</Label>
+    <String>극도로 강력한 빔 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponB_Name</Label>
+    <String>선조 에너지 무기-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorEnergyWeaponB_Dec</Label>
+    <String>여러 종류의 피해를 주는 매우 강력한 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponP_Name</Label>
+    <String>선조 에너지 무기-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorEnergyWeaponP_Dec</Label>
+    <String>여러 종류의 피해를 주는 매우 강력한 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponM_Name</Label>
+    <String>선조 에너지 무기-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorEnergyWeaponM_Dec</Label>
+    <String>매우 강력한 빔 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleB_Name</Label>
+    <String>역장 거품-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>ForceBubbleB_Dec</Label>
+    <String>이 장비를 단 함선이 있는 함대의 모든 함선에 실드를 제공합니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleM_Name</Label>
+    <String>역장 거품-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>ForceBubbleM_Dec</Label>
+    <String>극도로 강력한 실드 체계입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemP_Name</Label>
+    <String>고대 방어 체계-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientDefenseSystemP_Dec</Label>
+    <String>강력한 미사일 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemM_Name</Label>
+    <String>고대 방어 체계-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientDefenseSystemM_Dec</Label>
+    <String>극도로 강력한 미사일 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponEvent_Name</Label>
+    <String>반물질 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>AntimatterWeaponEvent_Dec</Label>
+    <String>극도로 강력한 미사일 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodB_Name</Label>
+    <String>방어 드론 포드-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>DefenceDronePodB_Dec</Label>
+    <String>극도로 강력한 요격 방어 체계입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodP_Name</Label>
+    <String>방어 드론 포드-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>DefenceDronePodP_Dec</Label>
+    <String>함선에 모든 종류의 방어를 제공합니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonB_Name</Label>
+    <String>고대 특이점 대포-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientSingularityCannonB_Dec</Label>
+    <String>극도로 강력한 키네틱 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonP_Name</Label>
+    <String>고대 특이점 대포-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientSingularityCannonP_Dec</Label>
+    <String>매우 강력한 키네틱 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonM_Name</Label>
+    <String>고대 특이점 대포-M </String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientSingularityCannonM_Dec</Label>
+    <String>극도로 강력한 키네틱 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterB_Name</Label>
+    <String>고대 키네틱 증폭기-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientKineticAugmenterB_Dec</Label>
+    <String>함대 내 모든 함선의 키네틱 공격력을 상당히 높입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterP_Name</Label>
+    <String>고대 키네틱 증폭기-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientKineticAugmenterP_Dec</Label>
+    <String>함대 내 모든 함선의 키네틱 공격력을 높여 주는 강력한 키네틱 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterM_Name</Label>
+    <String>고대 키네틱 증폭기-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientKineticAugmenterM_Dec</Label>
+    <String>극도로 강력한 키네틱 무기입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerP_Name</Label>
+    <String>원자 편광기-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AtomicPolorizerP_Dec</Label>
+    <String>강력한 장갑 강화 체계입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerM_Name</Label>
+    <String>원자 편광기-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>AtomicPolorizerM_Dec</Label>
+    <String>극도로 강력한 장갑 강화 체계입니다. (플레이어당 1개)</String>
+  </StringTable>
+ 
+</StringTableList>

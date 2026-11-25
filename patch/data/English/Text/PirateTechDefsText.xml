@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PirateTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>PirateTechTree_Name</Label>
+    <String>기본 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateTechTree_ShortDec</Label>
+    <String>기본 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateTechTree_Dec</Label>
+    <String>기본 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PiratePirateBasesTech_Name</Label>
+    <String>해적 기지</String>
+  </StringTable>
+  <StringTable>
+    <Label>PiratePirateBasesTech_ShortDec</Label>
+    <String>해적이 행성 없이도 살아남는 데 필요한 것을 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PiratePirateBasesTech_Dec</Label>
+    <String>해적이 행성 없이도 살아남는 데 필요한 것을 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateArtificialGravity_Name</Label>
+    <String>인공 중력</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateArtificialGravity_ShortDec</Label>
+    <String>무궁무진하게 응용할 수 있는 중력 조작이 가능해집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateArtificialGravity_Dec</Label>
+    <String>중력을 만들어 내는 게 아니라 끌어다 쓰는 것입니다.  이를 통해 행성 밖 생활을 훨씬 생산적으로 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateSubspaceSensors_Dec</Label>
+    <String>아공간은 우리 우주와 직각을 이루며 살짝 뒤편에 놓인 12차원 공간 영역을 부르는 말입니다. 늘 눈가에 어른거리는 바로 그곳이며, 아주 똑똑한 사람들이 그것을 들여다볼 방법을 알아내는 데 아주 오랜 시간이 걸렸습니다. 결론적으로, 이를 통해 그 어느 때보다 훨씬 먼 거리를 내다볼 수 있게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateSensorMastery1_Dec</Label>
+    <String>오합지졸 과학 회계사들이 최첨단 센서 체계에서 비용 절감 요소를 찾겠다고 뭉쳤을 때, 성공하리라 믿은 사람은 거의 없었습니다. 대놓고 비웃는 사람도 많았고, 침을 뱉는 사람도 있었습니다. 하지만 그들은 어떻게든 해냈습니다. 그리고 우리 모두가 그 혜택을 누릴 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateTargetingSupport_Dec</Label>
+    <String> 전술 센서 개선 사항을 지원 모듈에 적용해, 함선 한 척이 함대 전체에 같은 센서 정확도와 회피 효과를 제공할 수 있게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateSupportFieldGeneration_Dec</Label>
+    <String>다양한 역장 기술에 점점 익숙해지면서 원시적인 기계식 생명 유지 장치를 더 우아한 필드 기반 처리 장치로 대체할 수 있게 되었습니다. 이제 식량은 영양이 풍부한 덩어리 죽 하나에 저장되어 상하는 일이 크게 줄고, 필드가 사용자의 입으로 곧장 흘려 넣어 주니 식기도 필요 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateCarrierTech_Dec</Label>
+    <String> 항모전을 통해 주력함을 위험에서 멀리 두면서도 여러 방향에서 적에게 수많은 무기를 집중할 수 있습니다. 전투기는 주력함보다 교체하기가 훨씬 쉽고, 조종하겠다는 지원자도 넘쳐납니다. 아주 작은 함선 안에서 증발하는 데는 뭔가 멋진 구석이 있나 봅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateInterstellarLogistics_Dec</Label>
+    <String>함선을 만드는 것과 계속 굴러가게 하는 것은 전혀 다른 일입니다. 연료든, 탄약이든, 인력이든, 심우주 함선을 계속 운용하려면 보이지 않는 곳에서 엄청나게 많은 일이 벌어집니다. 물론 신나는 일은 하나도 없습니다. 군수 장교는 살면서 만나게 될 사람 중 가장 지루한 축에 속합니다. 하지만 필요악입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateWeaponsSystemsTech_Dec</Label>
+    <String>최선의 방어는 좋은 공격입니다. 흥미롭게도 최선의 공격도 좋은 공격입니다. 이를 염두에 두고, 우주 방어에 아주 적합할 무기 체계를 여럿 개발했습니다. 그리고 말씀드렸듯이, 공격에도요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateEnergyPhasing_Dec</Label>
+    <String>페이저 입자의 합성은 고급 학위 몇 개와 어쩌면 여분의 뇌 하나 없이는 이해하기가 거의 불가능합니다. 간단히 말해, 적에게 이 입자를 적당량 보내면 물질을 유령 같은 중성미자로 분해하는 연쇄 반응을 일으켜 사실상 증발시킬 수 있습니다. 지금 다루는 건 악랄하고 고약한 물건이니, 부디 잘 다뤄 주십시오.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateAdvancedMissileGuidance_Dec</Label>
+    <String>개선된 기만체와 적응형 위장 체계 덕분에 요격 방어 체계를 마주한 미사일의 생존성이 크게 높아졌습니다. 또한 함선 및 스타베이스 기반 유도 체계에 여러 예측 체계가 탑재되어, 더 효율적인 비행 경로로 사거리가 늘어날 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateMassManipulation_Dec</Label>
+    <String>관성 변형 기술을 개조해 발사체 안에 넣었습니다. 이제 발사체는 잠시 동안 초고밀도 외피를 만들어 엄청난 장갑 관통력을 얻습니다. 또한 함대 관성 변형 체계도 개선했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateInertialMagnification_Dec</Label>
+    <String>관성 변형 발사체가 이제 적 장갑을 직접 공격해 곳곳에 저밀도 균열을 만들고, 제대로 맞히면 구조 전체를 산산조각 냅니다. 또한 함대 관성 변형 체계가 거의 완성되어, 우리 함대를 위협하는 것은 무엇이든 치명적인 우박 세례를 맞게 될 것입니다. 죽음의 우박을요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateZeroPointArmorTech_Dec</Label>
+    <String>영점 장갑은 존재한다는 것조차 증명하기 어려운 물질의 얇은 층으로, 그 효과를 통해서만 알 수 있습니다. 충격을 받으면 주변 양자 진공의 영점 에너지를 끌어다 날아오는 모든 발사체를 밀어내는 데 쓰는 것으로 보입니다. 거의 불가능할 만큼 튼튼하다는 것만큼은 증명할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateArmorSupportSystems_Dec</Label>
+    <String>공장에서는 다양한 역장 기반 기술로 장갑판을 생산하기 시작했습니다. 그중 일부를 함선 탑재형 장거리 방사기로 개조하면 상당한 거리에서도 소재에 경화 효과를 일으킬 수 있습니다. 이 기술로 함대의 모든 함선을 상당히 튼튼하게 만들 수 있습니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

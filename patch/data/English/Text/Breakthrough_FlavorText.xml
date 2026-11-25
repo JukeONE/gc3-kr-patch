@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Breakthrough_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Breakthrough_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>몇몇 독립 연구자들이 스스로 돌파구를 마련해 {TECHNAME:2} 기술을 발견한 것 같습니다. 안타깝게도 그들은 우리뿐 아니라 은하 전체와 그것을 공유하고 있는 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Breakthrough_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇게 너그럽다니 고결한 이들이군요. 이 돌파구를 은하를 더 나은 곳으로 만드는 데 써야 합니다. [COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Breakthrough_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 횡재를 최대한 빨리 활용할 수 있는지 봅시다. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Breakthrough_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>기술을 공짜로 나눠 줄 만큼 어리석다면, 우리가 잘 써 주지요. [COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

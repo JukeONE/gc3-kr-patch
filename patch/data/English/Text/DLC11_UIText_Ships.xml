@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
+
+<StringTable>
+    <Label>JeffShip_Name</Label>
+    <String>제프</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>JeffShip_Dec</Label>
+    <String>조심하라. 내가 가까이 있다.</String>
+  </StringTable>
+</StringTableList>

@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AnomalyDefText.xml -->
+ 
+<!-- Artifacts -->
+ 
+  <StringTable>
+    <Label>FinishProjectArtifact_Name</Label>
+    <String>선조의 건설자들</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinishProjectArtifact_Dec</Label>
+    <String>연구를 위해 가장 가까운 식민지로 보내진 이 기묘한 선조 유물은 수천 개의 작은 작업 로봇을 풀어놓고, 로봇들은 진행 중이던 행성 프로젝트를 거의 즉시 완성합니다. 안타깝게도 프로젝트가 끝나자 작동을 멈춥니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinishTechArtifact_Name</Label>
+    <String>불운한 천재</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinishTechArtifact_Dec</Label>
+    <String>심우주에 떠 있던 수수께끼의 구체가 탐사선을 스캔한 뒤 자폭합니다. 그 여파로 지적으로 별로 뛰어나지 않던 승무원 한 명이 갑자기 놀라운 재능을 보입니다. 그는 놀라운 기술적 돌파구를 이뤄 낸 뒤 머리가 폭발합니다... 안타깝게도 말 그대로.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GiveCreditsArtifact_Name</Label>
+    <String>고대의 재물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GiveCreditsArtifact_Dec</Label>
+    <String>막대하고 누가 봐도 금전적 가치가 있는 이 고대 유물이 어떻게 함대 사령부까지 왔는지는 확실치 않지만, 탐사대원들은 평생 터무니없는 사치를 누리는 천박한 보상보다는 등 두드림과 반짝이는 훈장을 분명 더 좋아할 겁니다.</String>
+  </StringTable>
+ 
+<!-- Capsules -->
+ 
+  <StringTable>
+    <Label>ContrabandTech_Name</Label>
+    <String>수수께끼의 하드웨어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ContrabandTech_Dec</Label>
+    <String>이 캡슐에서 발견된 외계 연산 장치는 너무나 발전되어서, 탐사팀은 가장 기초적인 기능 말고는 설명할 말조차 찾지 못합니다. 하지만 그 저수준 기능만으로도 우리 기술 연구를 비약적으로 발전시키기에 충분합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CargoPod_Name</Label>
+    <String>분실물 센터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CargoPod_Dec</Label>
+    <String>그을리고 움푹 팬 이 버려진 화물 포드의 외관을 보면 원래 주인이 이승에서 다시 찾으러 올 것 같지는 않습니다. 안에 든 귀중품을 썩히는 건 아까운 일이겠지요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DataKeyTech_Name</Label>
+    <String>수수께끼의 하드웨어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DataKeyTech_Dec</Label>
+    <String>이 캡슐에서 발견된 외계 연산 장치는 너무나 발전되어서, 탐사팀은 가장 기초적인 기능 말고는 설명할 말조차 찾지 못합니다. 하지만 그 저수준 기능만으로도 우리 기술 연구를 비약적으로 발전시키기에 충분합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Name</Label>
+    <String>수수께끼의 무기 하드웨어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Dec</Label>
+    <String>이 기묘한 외계 무기 모듈은 영겁의 세월 동안 우주를 떠돌아 왔습니다. 약간의 노력으로 우리 시스템에 통합하는 데 성공했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Kin_Name</Label>
+    <String>수수께끼의 무기 하드웨어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Kin_Dec</Label>
+    <String>이 기묘한 외계 무기 모듈은 영겁의 세월 동안 우주를 떠돌아 왔습니다. 약간의 노력으로 우리 시스템에 통합하는 데 성공했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Miss_Name</Label>
+    <String>수수께끼의 무기 하드웨어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Miss_Dec</Label>
+    <String>이 기묘한 외계 무기 모듈은 영겁의 세월 동안 우주를 떠돌아 왔습니다. 약간의 노력으로 우리 시스템에 통합하는 데 성공했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule_Name</Label>
+    <String>잃어버린 화물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule_Dec</Label>
+    <String>이 컨테이너에는 어딘지 모를 곳에서 채굴한 귀중한 자원이 들어 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule1_Name</Label>
+    <String>잃어버린 화물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule1_Dec</Label>
+    <String>이 컨테이너에는 어딘지 모를 곳에서 채굴한 귀중한 자원이 들어 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule2_Name</Label>
+    <String>잃어버린 화물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule2_Dec</Label>
+    <String>이 컨테이너에는 어딘지 모를 곳에서 채굴한 귀중한 자원이 들어 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule3_Name</Label>
+    <String>잃어버린 화물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule3_Dec</Label>
+    <String>이 컨테이너에는 어딘지 모를 곳에서 채굴한 귀중한 자원이 들어 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule4_Name</Label>
+    <String>잃어버린 화물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule4_Dec</Label>
+    <String>이 컨테이너에는 어딘지 모를 곳에서 채굴한 귀중한 자원이 들어 있습니다.</String>
+  </StringTable>
+ 
+<!-- ShipGraveyard -->
+ 
+  <StringTable>
+    <Label>LostScoutAnomoly_Name</Label>
+    <String>실종된 정찰선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostScoutAnomoly_Dec</Label>
+    <String>심우주에 작은 함선 한 척이 죽은 채 떠 있습니다. 조사해 보니 이전 전쟁 때의 구형 정찰선인 것 같습니다. 그 성능은 탐사선 승무원의 평범한 지능으로도 충분히 이해할 수 있는 수준이며, 약간만 손보면 다시 쓸 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostSurveyAnomoly_Name</Label>
+    <String>웜홀 하나 너무 많이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostSurveyAnomoly_Dec</Label>
+    <String>이 탐사선의 낯선 설계는 일부 테란 함선을 떠올리게 하지만, 승무원들은 데이터베이스 어디에서도 정확히 일치하는 것을 찾지 못합니다. 외부에는 웜홀을 통과한 흔적이 있고, 내부에는 탐사대원들이 원래 승무원이었을 거라 추측하는 초록색 끈적이를 치우는 정리가 좀 필요합니다. 좋은 점은 함선 자체는 완벽하게 작동한다는 겁니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostCutterAnomoly_Name</Label>
+    <String>그을렸지만 타진 않았다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostCutterAnomoly_Dec</Label>
+    <String>탐사대원들이 드레드 로드 전쟁 중 잊힌 소규모 교전의 잔해 속에서 약간 그을렸지만 회수할 만한 소형 함선을 발견합니다. 레이저와 보호막이 아직 작동하는 걸 보면 승무원들은 아마 비겁하다는 이유로 총살당했겠지만, 덕분에 우리 승무원들이 함선을 수리해 투입하는 데 방해물이 줄었을 뿐입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostDefenderAnomoly_Name</Label>
+    <String>결코 항복하지 않는다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostDefenderAnomoly_Dec</Label>
+    <String>드레드 로드 전쟁의 끔찍한 무기에 파괴된 행성의 잔해 궤도를 온전한 방어함 한 척이 돌고 있습니다. 오래전에 죽은 승무원들은 끝내 오지 않은 증원군을 기다리며 여전히 자기 위치를 지키고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostGunboatAnomoly_Name</Label>
+    <String>먼저 돌을 던져라</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostGunboatAnomoly_Dec</Label>
+    <String>심우주에 떠 있는 거대한 드렝긴 전투순양함은 수천 개의 작은 운동 에너지 충격으로 선체가 벌집이 되어 전혀 회수할 수 없습니다. 하지만 근처에 표류하는 테란 포함은 아직 작동합니다. 유일하게 남은 승무원의 미라가 된 유해는 여전히 함포 조종간을 두 손으로 쥐고 있으며, 그 얼굴에는 미소가 영원히 얼어붙어 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostColonyAnomoly_Name</Label>
+    <String>얼어붙은 친구들</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostColonyAnomoly_Dec</Label>
+    <String>승무원 없는 식민선 한 척이 냉동된 정착민으로 가득한 화물칸을 실은 채 심우주를 떠돌고 있습니다. 그들을 해동해 보니 드레드 로드 전쟁을 피해 10년 넘게 표류해 온 난민들이었습니다. 함선을 수리해 준 데 감사하며 기꺼이 당신의 제국에 합류하려 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostConstructorAnomoly_Name</Label>
+    <String>건설적인 회수</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostConstructorAnomoly_Dec</Label>
+    <String>파괴된 이 스타베이스의 잔해는 쓸모가 없습니다. 하지만 근처에 버려진 건설선은 스타베이스를 확장하는 임무를 수행할 기회를 얻지 못했던 모양입니다. 약간의 수리만 하면 건설선이 다시 작동하고, 곧 당신만의 스타베이스를 만들거나 강화할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipSpeedBoost_Name</Label>
+    <String>꼭 필요했던 가속</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipSpeedBoost_Dec</Label>
+    <String>강력한 함선 한 척이 수리할 수 없을 만큼 전투 피해를 입은 채 떠돌고 있습니다. 하지만 첨단 추진 장치는 놀랍도록 잘 보존되어 있습니다. 더 특이한 부품 몇 개를 개조하고 나자 우리 추진 장치가 공장 사양을 훨씬 넘어서는 속도로 내달립니다. (함대 모든 함선 이동력 +2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipRangeBoost_Name</Label>
+    <String>신선한 공기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipRangeBoost_Dec</Label>
+    <String>기체 이상 현상을 조사하던 탐사대원들이 놀라운 성질을 지닌 미지의 원소를 발견합니다. 승무원 중 선임 과학자 한 명이 이 기묘한 원소를 쓸 수 있도록 기존 생명 유지 장치를 개조해, 장치의 효율과 함대의 항속 거리를 크게 높입니다. (함대 모든 함선 항속 거리 +25%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipSensorBoost_Name</Label>
+    <String>안개를 걷어 내다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipSensorBoost_Dec</Label>
+    <String>탐사선이 우연히 발견한 고대 정찰선은 승무원들이 짐작만 할 수 있는 기술 원리로 만들어졌습니다. 하지만 공학자 한 명이 센서 기술 일부의 비밀을 해독했고, 약간의 창의력으로 우리 함선에 적용할 수 있었습니다. (함대 모든 함선 센서 범위 +25%)</String>
+  </StringTable>
+ 
+<!-- SpaceJunk -->
+ 
+  <StringTable>
+    <Label>BigCredits_Name</Label>
+    <String>화물 포드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BigCredits_Dec</Label>
+    <String>말 그대로 천문학적인 값어치의 물건이 가득 찬 이 화물 포드들은 어디서 왔을까요? 주인은 어디 있을까요? 왜 버렸을까요? 이 질문들 중 돈이 되는 답은 하나도 없으니, 애초에 물어볼 이유가 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediumCredits_Name</Label>
+    <String>잔해 지대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediumCredits_Dec</Label>
+    <String>어떤 함선의 잔해로 보입니다. 꼼꼼히 조사한 끝에 잔해 속에서 귀중한 함선 부품과 희귀 원소를 꽤 찾았습니다. 호기심은 위험할 때가 많지만, 돈이 될 때도 자주 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmallCredits_Name</Label>
+    <String>우주 쓰레기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmallCredits_Dec</Label>
+    <String>유망해 보이던 잔해 지대를 집중 조사한 끝에, 탐사대원들은 회수할 만한 게 거의 남아 있지 않다고 인정할 수밖에 없었습니다. 물론 실패에 대한 징계는 그대로입니다.</String>
+  </StringTable>
+ 
+<!-- Wormholes -->
+ 
+  <StringTable>
+    <Label>WormholeAnomaly_Name</Label>
+    <String>웜홀 타기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeAnomaly_Dec</Label>
+    <String>탐사선이 정체불명의 장에 붙잡혀 공간 자체에 난 구멍으로 빨려 들어갑니다. 승무원들은 계획에 없던 우회에 짜증이 났을지 모르지만, 눈 깜짝할 사이에 그토록 먼 거리를 이동하고도 어떻게인지 무사하다는 사실 덕분에 사기는 그럭저럭 유지될 것입니다.</String>
+  </StringTable>
+ 
+</StringTableList>

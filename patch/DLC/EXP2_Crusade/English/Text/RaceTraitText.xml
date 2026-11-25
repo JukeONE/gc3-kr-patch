@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- RaceTraitText.xml -->
+ 
+  <StringTable>
+    <Label>ProductiveGroup_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  생산적</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProductiveGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive1_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  생산적 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive1_Dec</Label>
+    <String>행성에 시설을 짓는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive2_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  생산적 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive2_Dec</Label>
+    <String>행성에 시설을 짓는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive3_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  비생산적 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive3_Dec</Label>
+    <String>행성에 시설을 짓는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive4_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  비생산적 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive4_Dec</Label>
+    <String>행성에 시설을 짓는 속도가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CleverGroup_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  영리함</String>
+  </StringTable>
+  <StringTable>
+    <Label>CleverGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever1_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  영리함 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever1_Dec</Label>
+    <String>기술을 익히는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever2_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  영리함 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever2_Dec</Label>
+    <String>기술을 익히는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever3_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  어리석음 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever3_Dec</Label>
+    <String>기술을 익히는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever4_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  어리석음 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever4_Dec</Label>
+    <String>기술을 익히는 속도가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfluentialGroup_Name</Label>
+    <String>[ICON=Stat_Influential_Icon]  영향력 있음</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfluentialGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential1_Name</Label>
+    <String>[ICON=Stat_Influential_Icon]  영향력 있음 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential1_Dec</Label>
+    <String>국경이 넓어지는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential2_Name</Label>
+    <String>[ICON=Stat_Influential_Icon]  영향력 있음 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential2_Dec</Label>
+    <String>국경이 넓어지는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential3_Name</Label>
+    <String>[ICON=Stat_Influential_Icon]  존재감 없음 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential3_Dec</Label>
+    <String>국경이 넓어지는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential4_Name</Label>
+    <String>[ICON=Stat_Influential_Icon]  존재감 없음 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential4_Dec</Label>
+    <String>국경이 넓어지는 속도가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EconomicalGroup_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  경제적</String>
+  </StringTable>
+  <StringTable>
+    <Label>EconomicalGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical1_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  경제적 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical1_Dec</Label>
+    <String>크레딧을 얻는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical2_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  경제적 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical2_Dec</Label>
+    <String>크레딧을 얻는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical3_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  낭비벽 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical3_Dec</Label>
+    <String>크레딧을 얻는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical4_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  낭비벽 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical4_Dec</Label>
+    <String>크레딧을 얻는 속도가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ContentGroup_Name</Label>
+    <String>[ICON=Stat_Content_Icon]  만족</String>
+  </StringTable>
+  <StringTable>
+    <Label>ContentGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content1_Name</Label>
+    <String>[ICON=Stat_Content_Icon] 만족 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content1_Dec</Label>
+    <String>시민들이 당신을 보는 시각이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content2_Name</Label>
+    <String>[ICON=Stat_Content_Icon]  만족 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content2_Dec</Label>
+    <String>시민들이 당신을 보는 시각이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content3_Name</Label>
+    <String>[ICON=Stat_Content_Icon]  불만 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content3_Dec</Label>
+    <String>시민들이 당신을 보는 시각이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content4_Name</Label>
+    <String>[ICON=Stat_Content_Icon]  불만 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content4_Dec</Label>
+    <String>시민들이 당신을 보는 시각이 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertileGroup_Name</Label>
+    <String>[ICON=Stat_Fertile_Icon]  다산</String>
+  </StringTable>
+  <StringTable>
+    <Label>FertileGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile1_Name</Label>
+    <String>[ICON=Stat_Fertile_Icon]  다산 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile1_Dec</Label>
+    <String>행성 인구가 늘어나는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile2_Name</Label>
+    <String>[ICON=Stat_Fertile_Icon]  다산 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile2_Dec</Label>
+    <String>행성 인구가 늘어나는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile3_Name</Label>
+    <String>[ICON=Stat_Infertile_Icon]  저출산 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile3_Dec</Label>
+    <String>행성 인구가 늘어나는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile4_Name</Label>
+    <String>[ICON=Stat_Infertile_Icon]  저출산 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile4_Dec</Label>
+    <String>행성 인구가 늘어나는 속도가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HandyGroup_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  손재주</String>
+  </StringTable>
+  <StringTable>
+    <Label>HandyGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy1_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  손재주 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy1_Dec</Label>
+    <String>식민지 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy2_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  손재주 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy2_Dec</Label>
+    <String>식민지 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy3_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  서투름 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy3_Dec</Label>
+    <String>모든 종류의 유지비가 조금 늘어납니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy4_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  서투름 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy4_Dec</Label>
+    <String>모든 종류의 유지비가 크게 늘어납니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DenseGroup_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  밀집</String>
+  </StringTable>
+  <StringTable>
+    <Label>DenseGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense1_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  밀집 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense1_Dec</Label>
+    <String>함선이 실을 수 있는 질량이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense2_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  밀집 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense2_Dec</Label>
+    <String>함선이 실을 수 있는 질량이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense3_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  거대함 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense3_Dec</Label>
+    <String>함선이 실을 수 있는 질량이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense4_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  거대함 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense4_Dec</Label>
+    <String>함선이 실을 수 있는 질량이 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitantGroup_Name</Label>
+    <String>[ICON=Stat_Militant_Icon]  호전적</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitantGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant1_Name</Label>
+    <String>[ICON=Stat_Militant_Icon]  호전적 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant1_Dec</Label>
+    <String>조선소의 함선 생산 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant2_Name</Label>
+    <String>[ICON=Stat_Militant_Icon]  호전적 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant2_Dec</Label>
+    <String>조선소의 함선 생산 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant3_Name</Label>
+    <String>[ICON=Stat_Militant_Icon]  수동적 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant3_Dec</Label>
+    <String>조선소의 함선 생산 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant4_Name</Label>
+    <String>[ICON=Stat_Militant_Icon] 수동적 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant4_Dec</Label>
+    <String>조선소의 함선 생산 속도가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PopularGroup_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  인기</String>
+  </StringTable>
+  <StringTable>
+    <Label>PopularGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular1_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  인기 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular1_Dec</Label>
+    <String>관광으로 버는 크레딧이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular2_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  인기 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular2_Dec</Label>
+    <String>관광으로 버는 크레딧이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular3_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  비인기 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular3_Dec</Label>
+    <String>관광으로 버는 크레딧이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular4_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  비인기 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular4_Dec</Label>
+    <String>관광으로 버는 크레딧이 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersGroup_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  상인</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders1_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  상인 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders1_Dec</Label>
+    <String>교역로로 버는 크레딧이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders2_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  상인 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders2_Dec</Label>
+    <String>교역로로 버는 크레딧이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders3_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  서툰 상인 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders3_Dec</Label>
+    <String>교역로로 버는 크레딧이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders4_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  서툰 상인 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders4_Dec</Label>
+    <String>교역로로 버는 크레딧이 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FarmersGroup_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  농부</String>
+  </StringTable>
+  <StringTable>
+    <Label>FarmersGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers1_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  농부 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers1_Dec</Label>
+    <String>행성이 먹여 살릴 수 있는 인구가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers2_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  농부 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers2_Dec</Label>
+    <String>행성이 먹여 살릴 수 있는 인구가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers3_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  서툰 농부 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers3_Dec</Label>
+    <String>행성이 먹여 살릴 수 있는 인구가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers4_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  서툰 농부 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers4_Dec</Label>
+    <String>행성이 먹여 살릴 수 있는 인구가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BrutalGroup_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon]  잔혹함</String>
+  </StringTable>
+  <StringTable>
+    <Label>BrutalGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal1_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon]  잔혹함 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal1_Dec</Label>
+    <String>행성 침공의 성공률이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal2_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon]  잔혹함 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal2_Dec</Label>
+    <String>행성 침공의 성공률이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal3_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon]  온순함 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal3_Dec</Label>
+    <String>행성 침공의 성공률이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal4_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon]  온순함 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal4_Dec</Label>
+    <String>행성 침공의 성공률이 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CourageousGroup_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon]  용감함</String>
+  </StringTable>
+  <StringTable>
+    <Label>CourageousGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous1_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon]  용감함 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous1_Dec</Label>
+    <String>침공에 저항하는 능력이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous2_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon]  용감함 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous2_Dec</Label>
+    <String>침공에 저항하는 능력이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous3_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon]  비겁함 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous3_Dec</Label>
+    <String>침공에 저항하는 능력이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous4_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon]  비겁함 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous4_Dec</Label>
+    <String>침공에 저항하는 능력이 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ToughGroup_Name</Label>
+    <String>[ICON=Stat_Tough_Icon]  튼튼함</String>
+  </StringTable>
+  <StringTable>
+    <Label>ToughGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough1_Name</Label>
+    <String>[ICON=Stat_Tough_Icon]  튼튼함 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough1_Dec</Label>
+    <String>함선의 내구성이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough2_Name</Label>
+    <String>[ICON=Stat_Tough_Icon]  튼튼함 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough2_Dec</Label>
+    <String>함선의 내구성이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough3_Name</Label>
+    <String>[ICON=Stat_Tough_Icon]  허약함 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough3_Dec</Label>
+    <String>함선의 내구성이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough4_Name</Label>
+    <String>[ICON=Stat_Tough_Icon]  허약함 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough4_Dec</Label>
+    <String>함선의 내구성이 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SharpEyedGroup_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  정확함</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyedGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed1_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  정확함 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed1_Dec</Label>
+    <String>함선 공격의 명중률이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed2_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  정확함 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed2_Dec</Label>
+    <String>함선 공격의 명중률이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed3_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  부정확함 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed3_Dec</Label>
+    <String>함선 공격의 명중률이 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed4_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  부정확함 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed4_Dec</Label>
+    <String>함선 공격의 명중률이 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AgileGroup_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  민첩함</String>
+  </StringTable>
+  <StringTable>
+    <Label>AgileGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile1_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  민첩함 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile1_Dec</Label>
+    <String>함선을 맞히기 어려워집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile2_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  민첩함 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile2_Dec</Label>
+    <String>함선을 맞히기 조금 어려워집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile3_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  둔함 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile3_Dec</Label>
+    <String>함선을 맞히기 조금 쉬워집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile4_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  둔함 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile4_Dec</Label>
+    <String>함선을 맞히기 쉬워집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResilientGroup_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon]  회복력</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResilientGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient1_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon]  회복력 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient1_Dec</Label>
+    <String>전투 후 함선이 수리되는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient2_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon]  회복력 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient2_Dec</Label>
+    <String>전투 후 함선이 수리되는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient3_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon]  깨지기 쉬움 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient3_Dec</Label>
+    <String>전투 후 함선이 수리되는 속도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient4_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon]  깨지기 쉬움 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient4_Dec</Label>
+    <String>전투 후 함선이 수리되는 속도가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdventuresomeGroup_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  모험심</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdventuresomeGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome1_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  모험심 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome1_Dec</Label>
+    <String>함선이 국경에서 얼마나 멀리 갈 수 있는지가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome2_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  모험심 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome2_Dec</Label>
+    <String>함선이 국경에서 얼마나 멀리 갈 수 있는지가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome3_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  모험심 부족 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome3_Dec</Label>
+    <String>함선이 국경에서 얼마나 멀리 갈 수 있는지가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome4_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  모험심 부족 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome4_Dec</Label>
+    <String>함선이 국경에서 얼마나 멀리 갈 수 있는지가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LikeableGroup_Name</Label>
+    <String>[ICON=Stat_Likable_Icon]  호감형</String>
+  </StringTable>
+  <StringTable>
+    <Label>LikeableGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable1_Name</Label>
+    <String>[ICON=Stat_Likable_Icon]  호감형 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable1_Dec</Label>
+    <String>다른 플레이어들이 당신을 대하는 태도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable2_Name</Label>
+    <String>[ICON=Stat_Likable_Icon]  호감형 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable2_Dec</Label>
+    <String>다른 플레이어들이 당신을 대하는 태도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable3_Name</Label>
+    <String>[ICON=Unlikeable_Ability_Icon]  비호감형 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable3_Dec</Label>
+    <String>다른 플레이어들이 당신을 대하는 태도가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable4_Name</Label>
+    <String>[ICON=Unlikeable_Ability_Icon]  비호감형 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable4_Dec</Label>
+    <String>다른 플레이어들이 당신을 대하는 태도가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObservantGroup_Name</Label>
+    <String>[ICON=Stat_Observant_Icon]  관찰력</String>
+  </StringTable>
+  <StringTable>
+    <Label>ObservantGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant1_Name</Label>
+    <String>[ICON=Stat_Observant_Icon]  관찰력 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant1_Dec</Label>
+    <String>함선 주변의 시야 범위가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant2_Name</Label>
+    <String>[ICON=Stat_Observant_Icon]  관찰력 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant2_Dec</Label>
+    <String>함선 주변의 시야 범위가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FastGroup_Name</Label>
+    <String>[ICON=Stat_Fast_Icon]  신속함</String>
+  </StringTable>
+  <StringTable>
+    <Label>FastGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast1_Name</Label>
+    <String>[ICON=Stat_Fast_Icon]  신속함 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast1_Dec</Label>
+    <String>함선이 턴마다 이동할 수 있는 거리가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast2_Name</Label>
+    <String>[ICON=Stat_Fast_Icon]  신속함 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast2_Dec</Label>
+    <String>함선이 턴마다 이동할 수 있는 거리가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrganizedGroup_Name</Label>
+    <String>[ICON=Stat_Organized_Icon]  조직력</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrganizedGroup_Dec</Label>
+    <String>그룹 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized1_Name</Label>
+    <String>[ICON=Stat_Organized_Icon]  조직력 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized1_Dec</Label>
+    <String>함대에 편성할 수 있는 함선 수가 달라집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized2_Name</Label>
+    <String>[ICON=Stat_Organized_Icon]  조직력 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized2_Dec</Label>
+    <String>함대에 편성할 수 있는 함선 수가 달라집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnlimitedRange1_Name</Label>
+    <String>무제한 항속 거리</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnlimitedRange1_Dec</Label>
+    <String>플레이어는 사용할 수 없으며, 해적과 괴물 전용입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PirateGold1_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  수수께끼의 재력</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateGold1_Dec</Label>
+    <String>플레이어는 사용할 수 없으며, 해적과 괴물 전용입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PirateSmarts1_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  숨겨진 지식</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateSmarts1_Dec</Label>
+    <String>플레이어는 사용할 수 없으며, 해적과 괴물 전용입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PirateBuilding1_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  알 수 없는 자원</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateBuilding1_Dec</Label>
+    <String>플레이어는 사용할 수 없으며, 해적과 괴물 전용입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsterBuilding1_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  알 수 없는 자원</String>
+  </StringTable>
+  <StringTable>
+    <Label>MonsterBuilding1_Dec</Label>
+    <String>플레이어는 사용할 수 없으며, 해적과 괴물 전용입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TutorialRace_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  알 수 없는 자원</String>
+  </StringTable>
+  <StringTable>
+    <Label>TutorialRace_Dec</Label>
+    <String>플레이어는 사용할 수 없으며, 튜토리얼 종족 약화 표시용입니다</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

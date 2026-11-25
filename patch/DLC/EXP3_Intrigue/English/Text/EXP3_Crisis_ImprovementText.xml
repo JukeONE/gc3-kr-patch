@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP3_Crisis_ImprovementText.xml -->
+ 
+  <StringTable>
+    <Label>DMPP_Crisis_BrainTrust1c_Name</Label>
+    <String>듀란티움 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>DMPP_Crisis_BrainTrust1c_ShortDec</Label>
+    <String>"브레인 트러스트"가 발명한 강력한 신형 듀란티움 보호막 체계를 이용해 막대한 동력을 생산합니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DMPP_Crisis_BrainTrust1e_Name</Label>
+    <String>듀란티움 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>DMPP_Crisis_BrainTrust1e_ShortDec</Label>
+    <String>"브레인 트러스트"가 발명한 강력한 신형 듀란티움 보호막 체계를 이용해 막대한 동력을 생산합니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DMPP_Crisis_BrainTrust1f_Name</Label>
+    <String>듀란티움 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>DMPP_Crisis_BrainTrust1f_ShortDec</Label>
+    <String>"브레인 트러스트"가 발명한 강력한 신형 듀란티움 보호막 체계를 이용해 막대한 동력을 생산합니다.</String>
+  </StringTable>
+ 
+</StringTableList>

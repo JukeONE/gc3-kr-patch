@@ -1,0 +1,1946 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.xsd">
+
+	<StringTable>
+		<Label>STATNAME_FactionPower</Label>
+		<String>[ICON=Stat_Faction_Power_Icon] 세력 국력</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_EconomicPower</Label>
+		<String>[ICON=Stat_Economic_Power_Icon] 경제력</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_MilitaryPower</Label>
+		<String>[ICON=Stat_Military_Power_Icon] 군사력</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_TechPower</Label>
+		<String>[ICON=Stat_Research_Icon] 기술력</String>
+	</StringTable>
+	
+	<StringTable>
+    <Label>STATNAME_PlanetClass</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] 행성 등급</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UsablePlanetClass</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] 행성 등급</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_IsHomeworld</Label>
+    <String>[ICON=Stat_Temp_Icon] 모성</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_IsCapital</Label>
+    <String>[ICON=CivilizationCapital_Stat_Icon] 수도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Credits</Label>
+    <String>[ICON=Stat_Credits_Icon] 국고</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Approval</Label>
+    <String>[ICON=ApprovalStatIcon] 지지율</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Approval</Label>
+    <String>지지율을 높이려면 사기 시설을 건설하십시오. 지지율이 높으면 영향력, 성장, 저항력이 올라갑니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_GoodsAndServices</Label>
+    <String>[ICON=Stat_Morale_Icon] 사기</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_FundedProduction</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 생산 능력</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATDESCRIPTION_FundedProduction</Label>
+    <String>예산을 전부 투입했을 때 얻을 수 있는 최대 생산량입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_FundedResearch</Label>
+    <String>[ICON=Stat_Research_Icon] 연구 능력</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATDESCRIPTION_FundedResearch</Label>
+    <String>예산을 전부 투입했을 때 얻을 수 있는 최대 생산량입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Military</Label>
+    <String>[ICON=MilitaryManufacturingStatIcon] 함선 건조</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Research</Label>
+    <String>[ICON=Stat_Research_Icon] 연구</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Research</Label>
+    <String>연구는 더 많은 것을 알게 해 주는 길입니다. 그래야 똑똑해지고 이것저것 할 수 있으니까요.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CultureBenevolent</Label>
+    <String>[ICON=Stat_Temp_Icon] 자애</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CultureNeutral</Label>
+    <String>[ICON=Stat_Temp_Icon] 실용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CultureMerciless</Label>
+    <String>[ICON=Stat_Temp_Icon] 악의</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CreditsPerTurn</Label>
+    <String>[ICON=Stat_Credits_Net_Icon] 주간 순수입</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_GrossCreditsPerTurn</Label>
+    <String>[ICON=Stat_Credits_Net_Icon] 주간 총수입</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_InfluencePerTurn</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 영향력 증가</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CulturePerTurnBenevolent</Label>
+    <String>[ICON=Stat_Temp_Icon] 자애 문화 생산</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CulturePerTurnNeutral</Label>
+    <String>[ICON=Stat_Temp_Icon] 실용 이념 생산</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CulturePerTurnMerciless</Label>
+    <String>[ICON=Stat_Temp_Icon] 악의 문화 생산</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ProductionPoints</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 기본 생산력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_ProductionPoints</Label>
+    <String>식민지의 기본 생산력은 생산, 연구, 재화에 쓰입니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_PreviousTurnProductionPoints</Label>
+    <String>[ICON=Stat_Temp_Icon] 지난 턴 생산 점수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ColonyGrossIncome</Label>
+    <String>[ICON=Stat_Credits_Icon] 총수입</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Influence</Label>
+    <String>[ICON=Stat_Influence_Icon] 영향력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_InfluenceTally</Label>
+    <String>[ICON=Stat_Influence_Icon] 영향력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Growth</Label>
+    <String>[ICON=Stat_Growth_Icon] 성장</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Tourism</Label>
+    <String>[ICON=Stat_Tourism_Income_Icon] 관광 수입</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Tourism</Label>
+    <String>관광 명소를 지으면 소유한 파섹, 특히 수도로 이어지는 파섹에서 수입을 거둘 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Food</Label>
+    <String>[ICON=Stat_Food_Icon] 식량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Food</Label>
+    <String>농장에서 생산한 식량은 도시에서 소비되며, 이를 통해 인구 수용량이 늘어납니다.</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_ColonyNetIncome</Label>
+    <String>[ICON=Stat_Credits_Net_Icon] 순수입</String>
+  </StringTable>
+	
+  <StringTable>
+    <Label>STATNAME_ColonySpending</Label>
+    <String>[ICON=Stat_Credits_Icon] 식민지 지출</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CreditSpending</Label>
+    <String>[ICON=Stat_Credits_Icon] 지출</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Population</Label>
+    <String>[ICON=Stat_Population_Icon] 인구</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PopulationCap</Label>
+    <String>[ICON=Stat_Population_Cap_Icon] 인구 한도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PopulationCapYor</Label>
+    <String>[ICON=Stat_Population_Cap_Icon] 합성 인구 한도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_GrowthYor</Label>
+    <String>[ICON=Stat_Growth_Icon] 합성 성장</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SyntheticLife</Label>
+    <String>합성 생명체</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EngineersAbility</Label>
+    <String>기술자</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_UnrelentingAbility</Label>
+    <String>불굴</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AncientAbility</Label>
+    <String>[ICON=Ancient_Icon] 고대 능력</String>
+  </StringTable>
+
+    <StringTable>
+    <Label>STATNAME_EntrepreneursAbility</Label>
+    <String>기업가 능력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PatrioticAbility</Label>
+    <String>애국 능력</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>STATNAME_CanColonizeExtremeWorld</Label>
+		<String>극한 행성을 식민지로 만들 수 있습니다.</String>
+	</StringTable>
+
+  <StringTable>
+    <Label>STATNAME_OperationsPoints</Label>
+    <String>[ICON=Stat_Temp_Icon] 작전 점수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PlanetaryBombardment</Label>
+    <String>[ICON=Stat_Temp_Icon] 행성 폭격</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PlanetaryDefense</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] 행성 방어</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_PlanetaryDefense</Label>
+    <String>행성 방어 시설은 침공 병력이 식민지 지표에 닿기 전에 막아 줍니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ResistanceBonus</Label>
+    <String>[ICON=Planetary_Resistance_Icon] 저항력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_ResistanceBonus</Label>
+    <String>저항력이 높으면 침공당했을 때 주민이 스스로를 더 잘 지키고, 외부의 영향력에도 덜 흔들립니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanBeSurveyed</Label>
+    <String>[ICON=Stat_Temp_Icon] 탐사할 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AssaultFightersCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 강습 전투기 한도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AssaultFighters</Label>
+    <String>[ICON=Stat_Temp_Icon] 강습 전투기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_InterceptorFighters</Label>
+    <String>[ICON=Stat_Temp_Icon] 요격 전투기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_InterceptorFightersCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 요격 전투기 한도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EscortFighters</Label>
+    <String>[ICON=Stat_Temp_Icon] 호위 전투기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EscortFightersCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 호위 전투기 한도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_GaurdianFighters</Label>
+    <String>[ICON=Stat_Temp_Icon] 수호 전투기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_GaurdianFightersCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 수호 전투기 한도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TradeLicensesMax</Label>
+    <String>[ICON=Stat_Trade_Icon] 최대 교역 허가증</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TradeLicensesUsed</Label>
+    <String>[ICON=Stat_Trade_Icon] 사용 중인 교역 허가증</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanTourism</Label>
+    <String>[ICON=Stat_Temp_Icon] 관광 활성화</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TradeRouteIncome</Label>
+    <String>[ICON=Stat_Trade_Icon] 교역로 수입</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_RaidIncome</Label>
+    <String>[ICON=Stat_Raid_Icon] 교역 약탈 수입</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UseLocalSliders</Label>
+    <String>[ICON=Stat_Temp_Icon] 문명 생산 수준 사용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Diplomacy</Label>
+    <String>[ICON=Stat_Temp_Icon] 외교 보너스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacyBenevolent</Label>
+    <String>[ICON=Stat_Temp_Icon] 자애 외교</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacyNeutral</Label>
+    <String>[ICON=Stat_Temp_Icon] 실용 외교</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacyMerciless</Label>
+    <String>[ICON=Stat_Temp_Icon] 악의 외교</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacyTradeRouteWeight</Label>
+    <String>[ICON=Stat_Temp_Icon] 교역로 외교</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacySharedBordersWeight</Label>
+    <String>[ICON=Stat_Temp_Icon] 국경 인접 페널티</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ImmuneToWar</Label>
+    <String>[ICON=Stat_Temp_Icon] 전쟁 면역</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ImmuneToCultureFlip</Label>
+    <String>[ICON=Stat_Temp_Icon] 문화 전향 면역</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AngersOthersWhenWarVictimWeight</Label>
+    <String>[ICON=Stat_Temp_Icon] 전쟁 시 타국 분노 유발</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AlliesNeutralRaces</Label>
+    <String>[ICON=Stat_Temp_Icon] 모성 침공 시 분노</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomaticTradeOfferValueMult</Label>
+    <String>[ICON=Stat_Temp_Icon] 외교 거래 가치</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomaticTradeOfferValueMultMinors</Label>
+    <String>[ICON=Stat_Temp_Icon] 소수 문명 외교 거래 가치</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Favored</Label>
+    <String>[ICON=Stat_Temp_Icon] 호감</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UnlimitedRange</Label>
+    <String>[ICON=Stat_Temp_Icon] 무제한 항속 거리</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_Elerium</Label>
+    <String>[ICON=Stat_Elerium_Icon] 엘레리움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Asteroid</Label>
+    <String>[ICON=Stat_Asteroid_Icon] 소행성대</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>STATNAME_Durantium</Label>
+    <String>[ICON=Stat_Durantium_Icon] 듀란티움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Antimatter</Label>
+    <String>[ICON=Stat_Antimatter_Icon] 반물질</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Promethion</Label>
+    <String>[ICON=Stat_Promethion_Icon] 프로메시온</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Thulium</Label>
+    <String>[ICON=Stat_Thulium_Icon] 툴륨</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EleriumCost</Label>
+    <String>[ICON=Stat_Elerium_Icon] 엘레리움 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DurantiumCost</Label>
+    <String>[ICON=Stat_Durantium_Icon] 듀란티움 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AntimatterCost</Label>
+    <String>[ICON=Stat_Antimatter_Icon] 반물질 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PromethionCost</Label>
+    <String>[ICON=Stat_Promethion_Icon] 프로메시온 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumCost</Label>
+    <String>[ICON=Stat_Thulium_Icon] 툴륨 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EleriumNet</Label>
+    <String>[ICON=Stat_Elerium_Icon] 엘레리움 순수지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DurantiumNet</Label>
+    <String>[ICON=Stat_Durantium_Icon] 듀란티움 순수지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AntimatterNet</Label>
+    <String>[ICON=Stat_Antimatter_Icon] 반물질 순수지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PromethionNet</Label>
+    <String>[ICON=Stat_Promethion_Icon] 프로메시온 순수지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumNet</Label>
+    <String>[ICON=Stat_Thulium_Icon] 툴륨 순수지</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>STATNAME_AscensionPoints</Label>
+		<String>[ICON=AscensionPointsStatIcon] 승천 점수</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_AscensionPointsPerTurn</Label>
+		<String>[ICON=AscensionPointsStatIcon] 턴당 승천 점수</String>
+	</StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TechVictoryPoints</Label>
+    <String>[ICON=Stat_Temp_Icon] 기술 승리 점수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HitPoints</Label>
+    <String>[ICON=Hitpoints_Icon] 내구도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HitPointsCap</Label>
+    <String>[ICON=Hitpoints_Icon] 내구도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_StrategicRepair</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 전략 수리</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ExpPoints</Label>
+    <String>[ICON=Stat_Temp_Icon] 경험치</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ExpPointsCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 경험치 한도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TacticalRepair</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 전술 수리</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArmorMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 장갑 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShieldMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 실드 장치 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PointMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 요격 방어 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 빔 무기 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MissileMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 미사일 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 키네틱 무기 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipRangeMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 생명 유지 질량</String>
+  </StringTable>
+	
+	<StringTable>
+    <Label>STATNAME_SupportMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 지원 모듈 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MovesCapMass</Label>
+    <String>[ICON=Moves_Icon] 추진 장치 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MassCap</Label>
+    <String>[ICON=Moves_Icon] 용량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SensorRangeMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 센서 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SensorRange</Label>
+    <String>[ICON=Sensorrange_Icon] 센서 범위</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_SensorPower</Label>
+    <String>[ICON=Sensorrange_Icon] 센서 출력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Mass</Label>
+    <String>[ICON=Stat_Temp_Icon] 질량</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Logistics</Label>
+    <String>[ICON=ShipLogistics_Icon] 군수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_LogisticsCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 군수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Administration</Label>
+    <String>[ICON=Stat_Admin_Icon] 행정관</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Administration</Label>
+    <String>행정관</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_Moves</Label>
+    <String>[ICON=Moves_Icon] 이동력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MovesCap</Label>
+    <String>[ICON=Moves_Icon] 이동력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TacticalSpeed</Label>
+    <String>[ICON=TacticalSpeed_Icon] 전술 속도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Acceleration</Label>
+    <String>[ICON=Stat_Temp_Icon] 가속</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DefenseRange</Label>
+    <String>[ICON=Stat_Temp_Icon] 방어 범위</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Level</Label>
+    <String>시설 등급</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AdjacencyOnlyLevel</Label>
+    <String>인접 등급</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Crew</Label>
+    <String>[ICON=Stat_Temp_Icon] 승무원</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CreditValue</Label>
+    <String>[ICON=Stat_Credits_Icon] 가치</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShieldManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 실드 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PointManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 요격 방어 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 빔 무기 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MissileManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 미사일 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 키네틱 무기 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipRangeManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 생명 유지 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MovesCapManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 추진 장치 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SensorRangeManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 센서 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Maintenance</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 유지비</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Maintenance</Label>
+    <String>기술 트리에서 여러 유지비 감소 보너스를 연구하면 이 지출을 줄일 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipMaintenance</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 함선 유지비</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_StarbaseMaintenance</Label>
+    <String>[ICON=Stat_Starbase_Maintenance_Icon] 스타베이스 유지비</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SalvageRatio</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 회수 비율</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 건설 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MaxManufacturing</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 전체 건설</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Manufacturing</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 사회 건설</String>
+  </StringTable>
+
+    <StringTable>
+        <Label>STATNAME_ManufacturingOverflow</Label>
+        <String>[ICON=Stat_Manufacturing_Icon] 비축 물자</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>STATDEC_ManufacturingOverflow</Label>
+        <String>다음 프로젝트에 쓸 수 있는 남은 생산량입니다.</String>
+    </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArmorManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 장갑 비용</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ModuleConstructionPoints</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 건설 점수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ModuleConstructionPointsCap</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 건설 점수 한도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanDetectCloak</Label>
+    <String>[ICON=Stat_Temp_Icon] 은폐 탐지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanCloak</Label>
+    <String>[ICON=Stat_Temp_Icon] 은폐</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanSurvey</Label>
+    <String>[ICON=Stat_Temp_Icon] 이상 현상 탐사</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanColonize</Label>
+    <String>[ICON=Stat_Temp_Icon] 행성 식민지화</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanConstruct</Label>
+    <String>[ICON=Stat_Temp_Icon] 스타베이스 &amp; 조선소 건설</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanCreateTradeRoute</Label>
+    <String>[ICON=Stat_Trade_Icon] 교역로 개설</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanInvade</Label>
+    <String>[ICON=Stat_Temp_Icon] 행성 침공</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanSalvage</Label>
+    <String>[ICON=Stat_Temp_Icon] 함선 회수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanGenocidePlanet</Label>
+    <String>[ICON=Stat_Temp_Icon] 행성 학살 가능</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_IsImmuneToNebula</Label>
+    <String>[ICON=Stat_Temp_Icon] 성운 영향 면역</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipRange</Label>
+    <String>[ICON=Shiprange_Icon] 함선 항속 거리</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Accuracy</Label>
+    <String>[ICON=Stat_Temp_Icon] 명중률</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_Jamming</Label>
+    <String>[ICON=Intuitive_Icon] 회피</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamWeapon</Label>
+    <String>[ICON=BeamAttackIcon] 빔 무기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticWeapon</Label>
+    <String>[ICON=KineticAttackIcon] 키네틱 무기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MissileWeapon</Label>
+    <String>[ICON=MissileAttackIcon] 미사일 무기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShieldDamageWeapon</Label>
+    <String>[ICON=ShieldDamageIcon] 실드 피해</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArmorDamageWeapon</Label>
+    <String>[ICON=ArmorDamageIcon] 장갑 피해</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PointDamageWeapon</Label>
+    <String>[ICON=PointDamageIcon] 요격 피해</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamRange</Label>
+    <String>[ICON=BeamRangeIcon] 빔 사거리</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamCooldown</Label>
+    <String>[ICON=BeamCooldownIcon] 빔 재사용 대기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticRange</Label>
+    <String>[ICON=KineticRangeIcon] 키네틱 사거리</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MissileRange</Label>
+    <String>[ICON=MissileRangeIcon] 미사일 사거리</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MissileCooldown</Label>
+    <String>[ICON=MissileCooldownIcon] 미사일 재사용 대기</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>STATNAME_BeamAccuracy</Label>
+		<String>[ICON=BeamAccuracyIcon] 빔 명중률</String>
+	</StringTable>
+	
+  <StringTable>
+    <Label>STATNAME_KineticAccuracy</Label>
+    <String>[ICON=KineticAccuracyIcon] 키네틱 명중률</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MissileAccuracy</Label>
+    <String>[ICON=MissileAccuracyIcon] 미사일 명중률</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_BeamAttack</Label>
+    <String>[ICON=BeamAttackIcon] 빔 공격력</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_KineticAttack</Label>
+    <String>[ICON=KineticAttackIcon] 키네틱 공격력</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MissileAttack</Label>
+    <String>[ICON=MissileAttackIcon] 미사일 공격력</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_IgnoreShield</Label>
+    <String>[ICON=ShieldDamageIcon] 실드 무시</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_IgnoreArmor</Label>
+    <String>[ICON=ArmorDamageIcon] 장갑 무시</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_IgnorePoint</Label>
+    <String>[ICON=PointDamageIcon] 요격 무시</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_ShieldStrength</Label>
+    <String>[ICON=ShieldStrengthIcon] 실드 강도</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_ArmorRating</Label>
+    <String>[ICON=ArmorRateingIcon] 장갑 등급</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_PointDefense</Label>
+    <String>[ICON=PointDefenseIcon] 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Threat</Label>
+    <String>[ICON=ThreatStatIcon] 위협도</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Fortitude</Label>
+    <String>[ICON=FortitudeStatIcon] 강인함</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Value</Label>
+    <String>[ICON=ValueStatIcon] 가치</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_StarbaseRange</Label>
+    <String>[ICON=Stat_Temp_Icon] 스타베이스 범위</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MoveCost</Label>
+    <String>[ICON=Stat_Temp_Icon] 이동 비용</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Mining</Label>
+    <String>[ICON=Stat_Temp_Icon] 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Soldiering</Label>
+    <String>[ICON=Stat_Temp_Icon] 병력</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_TradeRouteValueRaw</Label>
+    <String>[ICON=Stat_Temp_Icon] 교역로 가치</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_TradeRouteValue</Label>
+    <String>[ICON=Stat_Temp_Icon] 교역로 가치</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_RaidBonus</Label>
+    <String>[ICON=Stat_Temp_Icon] 약탈 보너스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_RaidValue</Label>
+    <String>[ICON=Stat_Temp_Icon] 약탈 가치</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_IsInitiator</Label>
+    <String>[ICON=Stat_Temp_Icon] 개시자 여부</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ModifierValue</Label>
+    <String>[ICON=Stat_Temp_Icon] 수정치</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticCooldown</Label>
+    <String>[ICON=KineticCooldownIcon] 키네틱 재사용 대기</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Productive</Label>
+    <String>[ICON=Stat_Productive_Icon] 생산적</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Brutal</Label>
+    <String>[ICON=Stat_Brutal_Icon] 잔혹</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Influential</Label>
+    <String>[ICON=Stat_Influential_Icon] 영향력 있음</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Organized</Label>
+    <String>[ICON=Stat_Organized_Icon] 조직적</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Resilient</Label>
+    <String>[ICON=Stat_Resilient_Icon] 회복력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Tough</Label>
+    <String>[ICON=Stat_Tough_Icon] 강인</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Trader</Label>
+    <String>[ICON=Stat_Trader_Icon] 상인</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Adventure</Label>
+    <String>[ICON=Stat_Adventure_Icon] 모험</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Fast</Label>
+    <String>[ICON=Stat_Fast_Icon] 신속</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Wealth</Label>
+    <String>[ICON=Stat_Wealth_Icon] 재화</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_Courageous</Label>
+    <String>[ICON=Stat_Courageous_Icon] 용감</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Clever</Label>
+    <String>[ICON=Stat_Clever_Icon] 영리</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Lease</Label>
+    <String>[ICON=Stat_Lease_Icon] 임대</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_United_Planets_Tax</Label>
+    <String>[ICON=Stat_United_Planets_Tax_Icon] 행성 연합세</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>STATNAME_SponsorDecay</Label>
+		<String>[ICON=Stat_Temp_Icon] 조선소 노후화</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Faction</Label>
+		<String>세력</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Planet</Label>
+		<String>행성</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Colony</Label>
+		<String>식민지</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Starbase</Label>
+		<String>스타베이스</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Shipyard</Label>
+		<String>조선소</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Ship</Label>
+		<String>함선</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Fleet</Label>
+		<String>함대</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_AllShipsInFleet</Label>
+		<String>함대 내 모든 함선</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Improvement</Label>
+		<String>시설</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Tile</Label>
+		<String>타일</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_StrategicResource</Label>
+		<String>전략 자원</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_StarbaseModule</Label>
+		<String>스타베이스 모듈</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_TradeRoute</Label>
+		<String>교역로</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_TradeRoutePath</Label>
+		<String>교역로 경로</String>
+	</StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DroneCount</Label>
+    <String>드론 수</String>
+  </StringTable>
+	
+	  <StringTable>
+    <Label>STATNAME_RebellionPointsMax</Label>
+    <String>반란 점수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamDamageReduction</Label>
+    <String>[ICON=Stat_Temp_Icon] 빔 피해 저항</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MissileDamageReduction</Label>
+    <String>[ICON=Stat_Temp_Icon] 미사일 피해 저항</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticDamageReduction</Label>
+    <String>[ICON=Stat_Temp_Icon] 키네틱 피해 저항</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>STATNAME_IsImmuneToPirates</Label>
+    <String>[ICON=Stat_Temp_Icon] 해적 면역</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanRespawnOnTradeRouteDeath</Label>
+    <String>[ICON=Stat_Temp_Icon] 경로가 끊기면 재생성</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanColonizeDeadWorld</Label>
+    <String>[ICON=Stat_Temp_Icon] 죽은 행성 식민지화 가능</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MovesCapOverride</Label>
+    <String>[ICON=Stat_Temp_Icon] 함대와 이동력 공유</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipRangeOverride</Label>
+    <String>[ICON=Stat_Temp_Icon] 함대와 항속 거리 공유</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanColonizeAquaticWorld</Label>
+    <String>[ICON=Stat_Temp_Icon] 수중 행성 식민지화 가능</String>
+  </StringTable>
+
+    <StringTable>
+        <Label>STATNAME_ExpValue</Label>
+        <String>[ICON=Stat_Temp_Icon] 경험치 가치</String>
+    </StringTable>
+
+	<!--Invasion Immunity-->
+
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion1</Label>
+		<String>[ICON=Military_Priority_Icon] 정보전 면역</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion2</Label>
+		<String>[ICON=Military_Priority_Icon] 생물학전 면역</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion3</Label>
+		<String>[ICON=Military_Priority_Icon] 폭격 면역</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion4</Label>
+		<String>[ICON=Military_Priority_Icon] 조석 교란 면역</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion5</Label>
+		<String>[ICON=Military_Priority_Icon] 행성 핵 폭파 면역</String>
+	</StringTable>
+
+  <!-- Scavengers Ability -->
+  <StringTable>
+    <Label>STATNAME_ScavengersAbility</Label>
+    <String>[ICON=Ancient_Icon] 약탈자 능력</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ScavengersChance</Label>
+    <String>[ICON=Ancient_Icon] 약탈자 확률</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Coercion</Label>
+    <String>강압</String>
+  </StringTable>
+
+  <!--Crusade stats-->
+
+  <StringTable>
+    <Label>STATNAME_ResistanceToPlanetCapture</Label>
+    <String>포획 저항</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CitizenRate</Label>
+    <String>시민 생성 속도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TrainingRate</Label>
+    <String>시민 훈련 속도</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PointsPerAgent</Label>
+    <String>[ICON=Stat_Legion_Icon] 첩보 점수</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SecurityLevel</Label>
+    <String>[ICON=Stat_Legion_Icon] 보안</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_SecurityLevel</Label>
+    <String>
+      방첩 첩자는 우리 기술을 훔치려는 국내외 위협으로부터 우리를 지키는 데 전념합니다.  통치 화면에서 지도자를 일시적으로 배정하면 경계 태세를 강화할 수 있습니다.
+
+      방첩에 시민을 더 배정하면 외국 첩자가 우리 기술을 훔치는 것을 늦추거나 막을 수 있습니다.
+    </String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_LegionsAvailable</Label>
+    <String>[ICON=Stat_Legion_Icon] 군단</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_LegionsAvailable</Label>
+    <String>군단</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_StartingSoldierAmount</Label>
+    <String>[ICON=Stat_Legion_Icon] 시작 병사</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Resource_Commanders</Label>
+    <String>[ICON=Stat_Commander_Icon] 지휘관</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Resource_Agents</Label>
+    <String>[ICON=Stat_Agent_Icon] 첩자</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_Population</Label>
+    <String>턴당 인구 증가량입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_ColonyNetIncome</Label>
+    <String>식민지들이 턴마다 공급하는 은하 크레딧의 양입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_ShipRangeUnderride</Label>
+    <String>소속 함대의 항속 거리에 맞춥니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_MovesCapUnderride</Label>
+    <String>소속 함대의 속도에 맞춥니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_TriggerAndNoShipBattle</Label>
+    <String>공격할 때 전투 대신 특정 효과를 일으킵니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_Administration</Label>
+    <String>건설선, 식민선, 탐사선을 만들려면 행정관이 필요합니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AirSuperiority</Label>
+    <String>[ICON=Stat_Legion_Icon] 제공권</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Garrisons</Label>
+    <String>[ICON=Stat_Defending_Legion_Icon] 수비대</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Garrisions</Label>
+    <String>침략자를 막아 냅니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_LegionsAvailable</Label>
+    <String>행성을 침공하거나, 장군과 함께 자국 행성을 방어하는 데 쓸 수 있는 군단</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Food_Cost</Label>
+    <String>[ICON=Stat_Food_Icon] 식량 지출</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Food</Label>
+    <String>식량</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>STATNAME_EleriumIncome</Label>
+    <String>[ICON=Stat_Elerium_Icon] 엘레리움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DurantiumIncome</Label>
+    <String>[ICON=Stat_Durantium_Icon] 듀란티움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AntimatterIncome</Label>
+    <String>[ICON=Stat_Antimatter_Icon] 반물질</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PromethionIncome</Label>
+    <String>[ICON=Stat_Promethion_Icon] 프로메시온</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumIncome</Label>
+    <String>[ICON=Stat_Thulium_Icon] 툴륨</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>STATNAME_UltraSpice</Label>
+    <String>[ICON=Icon_Res_UltraSpice] 아르노르 향신료</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UltraSpiceCost</Label>
+    <String>[ICON=Icon_Res_UltraSpice] 아르노르 향신료</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UltraSpiceIncome</Label>
+    <String>[ICON=Icon_Res_UltraSpice] 아르노르 향신료</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_UltraSpice</Label>
+    <String>아르노르 향신료</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_UltraSpiceCost</Label>
+    <String>아르노르 향신료</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_UltraSpiceIncome</Label>
+    <String>아르노르 향신료</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EpimetheusPollen</Label>
+    <String>[ICON=Icon_Res_EpimetheusPollen] 에피메테우스 꽃가루</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EpimetheusPollenCost</Label>
+    <String>[ICON=Icon_Res_EpimetheusPollen] 에피메테우스 꽃가루</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EpimetheusPollenIncome</Label>
+    <String>[ICON=Icon_Res_EpimetheusPollen] 에피메테우스 꽃가루</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_EpimetheusPollen</Label>
+    <String>에피메테우스 꽃가루</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_EpimetheusPollenCost</Label>
+    <String>에피메테우스 꽃가루</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_EpimetheusPollenIncome</Label>
+    <String>에피메테우스 꽃가루</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HeliosOre</Label>
+    <String>[ICON=Icon_Res_HeliosOre] 헬리오스 광석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HeliosOreCost</Label>
+    <String>[ICON=Icon_Res_HeliosOre] 헬리오스 광석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HeliosOreIncome</Label>
+    <String>[ICON=Icon_Res_HeliosOre] 헬리오스 광석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HeliosOre</Label>
+    <String>헬리오스 광석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HeliosOreCost</Label>
+    <String>헬리오스 광석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HeliosOreIncome</Label>
+    <String>헬리오스 광석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumCatalyst</Label>
+    <String>[ICON=Icon_Res_ThuliumCatalyst] 툴륨 촉매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumCatalystCost</Label>
+    <String>[ICON=Icon_Res_ThuliumCatalyst] 툴륨 촉매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumCatalystIncome</Label>
+    <String>[ICON=Icon_Res_ThuliumCatalyst] 툴륨 촉매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ThuliumCatalyst</Label>
+    <String>툴륨 촉매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ThuliumCatalystCost</Label>
+    <String>툴륨 촉매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ThuliumCatalystIncome</Label>
+    <String>툴륨 촉매</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TechapodHive</Label>
+    <String>[ICON=Icon_Res_TechapodHive] 테카포드 둥지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TechapodHiveCost</Label>
+    <String>[ICON=Icon_Res_TechapodHive] 테카포드 둥지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TechapodHiveIncome</Label>
+    <String>[ICON=Icon_Res_TechapodHive] 테카포드 둥지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_TechapodHive</Label>
+    <String>테카포드 둥지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_TechapodHiveCost</Label>
+    <String>테카포드 둥지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_TechapodHiveIncome</Label>
+    <String>테카포드 둥지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArtocarpusViriles</Label>
+    <String>[ICON=Icon_Res_ArtocarpusViriles] 아르토카르푸스 비릴레스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArtocarpusVirilesCost</Label>
+    <String>[ICON=Icon_Res_ArtocarpusViriles] 아르토카르푸스 비릴레스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArtocarpusVirilesIncome</Label>
+    <String>[ICON=Icon_Res_ArtocarpusViriles] 아르토카르푸스 비릴레스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ArtocarpusViriles</Label>
+    <String>아르토카르푸스 비릴레스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ArtocarpusVirilesCost</Label>
+    <String>아르토카르푸스 비릴레스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ArtocarpusVirilesIncome</Label>
+    <String>아르토카르푸스 비릴레스</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MonsatiumDeposit</Label>
+    <String>[ICON=Icon_Res_MonsatiumDeposit] 몬사티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MonsatiumDepositCost</Label>
+    <String>[ICON=Icon_Res_MonsatiumDeposit] 몬사티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MonsatiumDepositIncome</Label>
+    <String>[ICON=Icon_Res_MonsatiumDeposit] 몬사티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_MonsatiumDeposit</Label>
+    <String>몬사티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_MonsatiumDepositCost</Label>
+    <String>몬사티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_MonsatiumDepositIncome</Label>
+    <String>몬사티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CrystallizedElerium</Label>
+    <String>[ICON=Icon_Res_CrystallizedElerium] 결정화 엘레리움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CrystallizedEleriumCost</Label>
+    <String>[ICON=Icon_Res_CrystallizedElerium] 결정화 엘레리움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CrystallizedEleriumIncome</Label>
+    <String>[ICON=Icon_Res_CrystallizedElerium] 결정화 엘레리움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_CrystallizedElerium</Label>
+    <String>결정화 엘레리움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_CrystallizedEleriumCost</Label>
+    <String>결정화 엘레리움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_CrystallizedEleriumIncome</Label>
+    <String>결정화 엘레리움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_XanthiumDeposit</Label>
+    <String>[ICON=Icon_Res_XanthiumDeposit] 크산티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_XanthiumDepositCost</Label>
+    <String>[ICON=Icon_Res_XanthiumDeposit] 크산티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_XanthiumDepositIncome</Label>
+    <String>[ICON=Icon_Res_XanthiumDeposit] 크산티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_XanthiumDeposit</Label>
+    <String>크산티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_XanthiumDepositCost</Label>
+    <String>크산티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_XanthiumDepositIncome</Label>
+    <String>크산티움 매장지</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AurorusArboretum</Label>
+    <String>[ICON=Icon_Res_AurorusArboretum] 오로러스 수목원</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AurorusArboretumCost</Label>
+    <String>[ICON=Icon_Res_AurorusArboretum] 오로러스 수목원</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AurorusArboretumIncome</Label>
+    <String>[ICON=Icon_Res_AurorusArboretum] 오로러스 수목원</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_AurorusArboretum</Label>
+    <String>오로러스 수목원</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_AurorusArboretumCost</Label>
+    <String>오로러스 수목원</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_AurorusArboretumIncome</Label>
+    <String>오로러스 수목원</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrometheusStone</Label>
+    <String>[ICON=Icon_Res_PrometheusStone] 프로메테우스 석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrometheusStoneCost</Label>
+    <String>[ICON=Icon_Res_PrometheusStone] 프로메테우스 석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrometheusStoneIncome</Label>
+    <String>[ICON=Icon_Res_PrometheusStone] 프로메테우스 석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrometheusStone</Label>
+    <String>프로메테우스 석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrometheusStoneCost</Label>
+    <String>프로메테우스 석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrometheusStoneIncome</Label>
+    <String>프로메테우스 석</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HyperSilicates</Label>
+    <String>[ICON=Icon_Res_HyperSilicates] 하이퍼 규산염</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HyperSilicatesCost</Label>
+    <String>[ICON=Icon_Res_HyperSilicates] 하이퍼 규산염</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HyperSilicatesIncome</Label>
+    <String>[ICON=Icon_Res_HyperSilicates] 하이퍼 규산염</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HyperSilicates</Label>
+    <String>하이퍼 규산염</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HyperSilicatesCost</Label>
+    <String>하이퍼 규산염</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HyperSilicatesIncome</Label>
+    <String>하이퍼 규산염</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrecursorNanites</Label>
+    <String>[ICON=Icon_Res_PrecursorNanites] 선조 나노봇</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrecursorNanitesCost</Label>
+    <String>[ICON=Icon_Res_PrecursorNanites] 선조 나노봇</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrecursorNanitesIncome</Label>
+    <String>[ICON=Icon_Res_PrecursorNanites] 선조 나노봇</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrecursorNanites</Label>
+    <String>선조 나노봇</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrecursorNanitesCost</Label>
+    <String>선조 나노봇</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrecursorNanitesIncome</Label>
+    <String>선조 나노봇</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HarmonyCrystals</Label>
+    <String>[ICON=Icon_Res_HarmonyCrystals] 조화의 수정</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HarmonyCrystalsCost</Label>
+    <String>[ICON=Icon_Res_HarmonyCrystals] 조화의 수정</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HarmonyCrystalsIncome</Label>
+    <String>[ICON=Icon_Res_HarmonyCrystals] 조화의 수정</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HarmonyCrystals</Label>
+    <String>조화의 수정</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HarmonyCrystalsCost</Label>
+    <String>조화의 수정</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HarmonyCrystalsIncome</Label>
+    <String>조화의 수정</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SnugglerColony</Label>
+    <String>[ICON=Icon_Res_SnugglerColony] 스너글러 군락</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SnugglerColonyCost</Label>
+    <String>[ICON=Icon_Res_SnugglerColony] 스너글러 군락</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SnugglerColonyIncome</Label>
+    <String>[ICON=Icon_Res_SnugglerColony] 스너글러 군락</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_SnugglerColony</Label>
+    <String>스너글러 군락</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_SnugglerColonyCost</Label>
+    <String>스너글러 군락</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_SnugglerColonyIncome</Label>
+    <String>스너글러 군락</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Elerium</Label>
+    <String>엘레리움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Durantium</Label>
+    <String>듀란티움</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Antimatter</Label>
+    <String>반물질</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Promethion</Label>
+    <String>프로메시온</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Thulium</Label>
+    <String>툴륨</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TaxationRate</Label>
+    <String>[ICON=Stat_Credits_Icon] 세금</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CommonwealthIncome</Label>
+    <String>[ICON=Stat_Credits_Icon] 연방 수입</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATDEC_CommonewalthIncome</Label>
+    <String>연방 자치령에서 들어오는 조공 수입입니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanSupplySocial</Label>
+    <String>[ICON=CanSupplySocial_Icon] 초과 사회 생산</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanSupplyMilitary</Label>
+    <String>[ICON=CanSupplyMilitary_Icon] 초과 군사 생산</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanBuildHypergate</Label>
+    <String>[ICON=Stat_Temp_Icon] 하이퍼게이트 건설</String>
+  </StringTable>
+
+    <StringTable>
+        <Label>STATNAME_MoveCost_Hyperlane</Label>
+        <String>[ICON=Stat_Temp_Icon] 하이퍼레인 속도</String>
+    </StringTable>
+    
+</StringTableList>

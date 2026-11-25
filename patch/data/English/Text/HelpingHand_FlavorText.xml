@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- HelpingHand_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>HelpingHand_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사령관님, 전례 없는 일이 일어났습니다. 은하의 다른 종족에서 한 명씩 온 과학자 대표단이 우리에게 접근했습니다. 그들은 우리 군사력이 커지는 것을 우려하며 우리와 비밀 협정을 맺고 싶어 합니다. 우리가 군비 증강을 늦추는 데 동의하면 귀중한 기술 도구를 주겠다고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>HelpingHand_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 남에게 우리 관점을 강요할 생각이 없습니다. 기꺼이 그들과 협력하겠습니다.
+[COLOR=BenevolentBlue](자애 +60, 연구 점수 +1000, 30턴 동안 생산 -50%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>HelpingHand_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>활용할 만한 기회 같군요. 그들이 얼마나 거래를 원하는지 봅시다.
+[COLOR=PragmaticGold](실용 +50, 연구 점수 +700, 20턴 동안 생산 -50%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>HelpingHand_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 우위를 포기할 이유가 없습니다.  대표단을 붙잡아서 뭘 짜낼 수 있는지 보십시오.
+[COLOR=WarRed](악의 +60, 기술 점수 +250, 외교 -3)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

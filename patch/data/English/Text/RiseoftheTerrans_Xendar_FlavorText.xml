@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- RiseoftheTerrans_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Xendar_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>새로 결성된 테란 연합이 첫 번째 큰 위협을 극복했습니다. 젠다르의 위협은 사라졌고, 젠다르 종족 전체가 말살되었습니다.
+
+이제 은하의 다른 종족들은 테란을 얕봐서는 안 된다는 것을 압니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Xendar_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>새로 결성된 테란 연합은 가장 두려워하던 상황에 맞닥뜨렸지만 준비가 되어 있지 않았습니다. 행성들을 잃고 지구가 폐허가 된 그들은, 그릇된 관대함으로 스스로를 파멸시키고 은하에 대식민 시대를 연 추진 장치를 선사한 종족으로 갤럭타피디아의 각주에만 남게 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReport_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사무총장님, 헤이븐 학살에서 탈출한 정찰병의 보고 청취를 마쳤습니다. 
+그녀의 보고에 따르면 헤이븐 조선소는 젠다르가 접근하는 걸 알고 평화적인 만남을 기대하며 접촉을 시도했다고 합니다.
+젠다르가 우리 호출을 무시했거나, 우리 만능 번역기가 그들의 통신 체계와 호환되지 않는 것 같습니다.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReport_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>행성이 파괴된 걸 보면 대화에 관심이 있었을 것 같지는 않군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>참모들도 같은 의견입니다. 헤이븐과 여러 차례 접촉을 시도했지만 아무 응답이 없었습니다. 
+확인한 바로는 그들은 행성의 방비를 강화하고 있습니다. 당분간 떠날 생각은 없어 보입니다.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알타리안 친구들이 이 젠다르에 대해 알려 준 정보가 있나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들은 언제나처럼 알쏭달쏭하게 굴고 있습니다. 확인한 바로는 그들도 젠다르에 대해 우리 이상으로 아는 게 없습니다.
+이름은 들어 봤지만 한 번도 상대한 적은 없고, 적어도 하이퍼드라이브 이전에는 은하에서 주목할 만한 세력이 아니었다고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리를 돕기로는 했나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>매우 정중하고 우아했지만, 그 미사여구를 대충 번역하면 '우리 일 아님'이었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>젠다르는 우리가 직접 처리해야겠군. 그래도 무척 실망스럽네. 새 코르벳 소식은?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>모든 식민지에서 보고가 들어왔습니다. 신형 코르벳급 함선의 첫 생산분이 완성되었습니다.
+
+곧 젠다르를 상대로 전투에 나설 준비가 될 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아. 헤이븐에 대해 새로 들어온 소식은?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이제야 됐군. 이 젠다르를 은하에서 몰아내려면 이런 함선이 더 필요하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>죄송하지만 없습니다.
+공격 이후 식민지로 철수한 뒤로, 우리 식민지가 직접 장악한 성계를 빼고는 센서 데이터 대부분이 사라지거나 믿을 수 없게 되었습니다.
+안타깝게도 나쁜 소식이 더 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>뭔가?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>조선소들은 전함 건조를 계속하고 싶어 하고, 많은 연구진이 다음 생산분 함선을 개선할 방법을 여럿 내놓았습니다. 
+
+안타깝게도 나쁜 소식도 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>뭔가?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 스타베이스와의 연락이 끊겼습니다. 젠다르가 더 이상 식민지를 공격하려 하지는 않지만, 우리 기반 시설은 기꺼이 제거하려는 것 같습니다.
+또한 화성 총독이 여러 차례 오경보가 있은 뒤 행성 대피를 명령했습니다. 그는 생태계가 취약한 화성이 젠다르에게 너무 손쉬운 표적이라며 수십억 명의 목숨을 걸 수 없다고 판단했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그의 우려는 타당하고, 옳은 일을 했네. 어차피 그의 주민들은 지구에서 더 도움이 될 걸세. [COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1A_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>현명한 계획일 수도 있지만, 태양계를 확보하는 대로 화성에 새 식민선을 보내야 하네. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1A_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>지구에 허락을 구했어야지. 그를 체포하고, 즉시 화성으로 떠날 새 식민선을 준비하게. [COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 스타베이스와의 연락이 끊겼습니다. 젠다르가 더 이상 식민지를 공격하려 하지는 않지만, 우리 기반 시설은 기꺼이 제거하려는 것 같습니다.
+또한 화성 총독이 여러 차례 오경보가 있은 뒤 행성 대피를 명령했습니다. 그는 생태계가 취약한 화성이 젠다르에게 너무 손쉬운 표적이라며 수십억 명의 목숨을 걸 수 없다고 판단했습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그의 우려는 타당하고, 옳은 일을 했네. 어차피 그의 주민들은 지구에서 더 도움이 될 걸세. [COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2A_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>현명한 계획일 수도 있지만, 태양계를 확보하는 대로 화성에 새 식민선을 보내야 하네. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2A_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>지구에 허락을 구했어야지. 그를 체포하고, 즉시 화성으로 떠날 새 식민선을 준비하게. [COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드디어 좋은 소식이 들어왔습니다.
+한 과학자가 헤이븐에 남아 있던 초기 식민 탐사 모듈 하나를 원격으로 재가동하는 데 성공했습니다. 
+이것으로 적어도 헤이븐 인근에서는 젠다르가 무엇을 꾸미는지 알 수 있을 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아. 아직 보고할 게 있나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이제야 좋은 소식이 오는군. 정기적으로 보고받길 기대하겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아직은 별로 없습니다. 행성의 방비가 꽤 탄탄한 것 같습니다. 행성에는 젠다르 생명체가 꽤 널리 퍼져 있지만, 여전히 그들의 통신 체계는 번역하지 못했습니다.
+
+그들이 무엇을 원하는지, 무엇을 하고 있는지조차 여전히 전혀 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아. 더 알아내는 대로 계속 보고하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>헤이븐에서 받은 데이터를 이용해, 연구진은 우리 정착민을 죽인 원인을 알아낸 것 같습니다. 
+
+젠다르는 대기에 인간에게 치명적인 모종의 독소를 가득 퍼뜨린 것 같습니다. 그들 자신은 영향을 받지 않는 것 같습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 독소가 우리 정착민을 죽일 줄 그들이 몰랐을 가능성은 없나? [COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>몹시 우려스럽군. 대응책을 개발할 만큼 독소에 대한 정보가 있나? [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>첫 공격 수단이 행성 하나 전체에 대한 집단 학살이었으니, 헤이븐을 되찾을 때 똑같이 갚아 주겠네. [COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇지 않은 것 같습니다. 우리와의 소통을 거부하는 걸 보면 극도로 배타적인 종족 같습니다. 
+
+분석가들은 그들이 자기가 무슨 짓을 하는지 알고 있었다고 확신합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>반드시 대가를 치르게 하겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아직은 없습니다. 센서가 심하게 손상되어서, 알아내는 것 대부분을 부분적인 데이터로 짜 맞춰야 하는 상황입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>계속 보고하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BuildUp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>최근 헤이븐의 움직임으로 보아, 분석가들은 젠다르가 성계 방비 강화에 대부분의 노력을 쏟고 있다고 봅니다.
+
+가능한 한 많은 자원을 모으는 데 무척 관심이 많은 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BuildUp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리도 그렇게 해야 하네. 우리가 나머지 식민지를 확보하기 전에 젠다르가 헤이븐의 방비를 갖추면 반드시 우리를 치러 올 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BuildUp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그들이 헤이븐의 방비를 갖추기 전에 신속히 공격해야 하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Transports_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>젠다르가 수송선 여러 척을 건조했다는 보고가 들어오고 있습니다. 분석가들은 그들의 방비 강화 단계가 끝나 가는 것으로 봅니다. 
+
+지금처럼 계속 힘을 키운다면, 우리 식민지 한 곳 이상에 대한 공격이 임박했을 가능성이 높습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Transports_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>모든 방어함을 대기시키게. 그 수송선들이 우리 식민지 근처에 오게 해서는 안 되네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Transports_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>병력을 모아서 그 수송선들이 젠다르 영역을 떠나기 전에 제거해야 하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarLeaveing_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 함선들이 헤이븐에 가까이 다가갔습니다. 젠다르는 반격을 우려하는지, 민간인 대피로 보이는 명령을 내렸습니다.
+
+수많은 소형 비무장 함선이 행성을 떠나고 있는 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarLeaveing_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 목표는 헤이븐 탈환이네. 나머지 젠다르는 그 뒤에 처리하지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_RetakeHaven_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>침공 함대가 헤이븐을 탈환했습니다. 
+젠다르는 행성을 지킬 수 없다는 걸 깨닫자 남은 주민의 대규모 철수를 시작했습니다.
+그들이 남긴 후위대는 용맹하게 싸웠지만, 포로가 되기 전에 자결하라는 명령을 받은 모양입니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_RetakeHaven_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>대기 중의 독소는 어떻게 됐나?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_RetakeHaven_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어느 정도 옅어진 것 같습니다. 젠다르 시신은 모두 환경 보호복을 입고 있었습니다. 
+
+연구진은 노력하면 대기를 원래 상태로 되돌릴 수 있을 거라고 봅니다. 그때까지 주민들은 호흡기를 착용해야 할 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>도주하는 함선을 찾았습니다. 침공 함대 사령관이 그 함선을 어떻게 할지 지시를 바랍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>보내 주게. 오늘은 이미 충분히 많은 목숨이 희생됐네. [COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 함선을 나포해 보게. 이놈들 중 하나는 심문해야 하네. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 함선을 플라스마로 만들어 버리게. 나머지 젠다르에게 무엇이 닥칠지 알려 주게. [COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>젠다르 탈출선이 헤이븐 영역을 빠져나가도록 놔두었습니다. 근처 소행성 지대로 숨어든 것 같고, 신호를 놓쳤습니다. 
+
+일부 병사들은 지구가 이 살인자들을 놓아준 것에 몹시 분개하고 있습니다. 그들을 지켜봐야 할 겁니다. 또 다른 항성 길드 사태는 원치 않으니까요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 적보다 나은 존재가 되려 노력해야 하네. 그들도 이해해야 할 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>젠다르 탈출선을 나포했습니다.
+안타깝게도 함선에 승선하던 중 사고가 있었는지, 하이퍼드라이브 장치가 노심 융해를 일으켰습니다. 공격대 사령관은 폭발에서 가까스로 벗어났다고 보고합니다.
+폭발로 젠다르 함선 전체와 헤이븐에서 남은 젠다르 모두가 죽었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>안타깝지만, 적어도 인간의 목숨은 더 잃지 않았군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>젠다르 탈출선이 헤이븐 근처 소행성대로 달아나려다 파괴되었습니다. 
+그 함선을 파괴한 승무원 전원이 대부분의 병사들 사이에서 영웅이 된 것 같습니다. 아마 다시는 자기 돈으로 술을 사 마실 일이 없을 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아. 이제 그들의 고향을 찾아서 이 위협을 영원히 제거해야 하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_LocatedXenderHome_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>헤이븐에서 찾은 정보로 젠다르 모행성의 위치를 알아냈습니다. 
+확인한 바로는 젠다르가 장악한 유일한 다른 행성입니다. 
+등급은 매우 높지만, 대기에 독성이 있어 환경 보호복 없이는 인간이 숨 쉴 수 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_LocatedXenderHome_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아. 이제 헤이븐의 빚을 갚아 줄 수 있겠군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DiscoveredXenderHome_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 함선 한 척이 섹터 가장자리에서 젠다르 모행성으로 보이는 행성을 찾았습니다. 
+
+등급은 매우 높지만, 대기에 독성이 있어 환경 보호복 없이는 인간이 숨 쉴 수 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DiscoveredXenderHome_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아. 이제 헤이븐의 빚을 갚아 줄 수 있겠군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenignMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>몇 섹터 떨어진 곳에서 신호가 들어오고 있습니다. 헤이븐 식민 직후에 만났던 드렝긴 연구진과 같은 발신지인 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenignMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연결하게...</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>반갑다, 인간. 나는 드렝긴 탐사선 심문관호의 코나 사령관이다. 
+
+너희가 젠다르 때문에 애를 먹고 있는 걸 지켜봤다. 조언만이라도 도움이 될 수 있을 것 같군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어떤 도움이든 환영합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 오래전에 젠다르와 마주쳤다. 끔찍한 종족이지. 그들은 우리조차 살 수 없다고 여길 만큼 독한 행성에 산다. 
+
+그런데 젠다르는 거의 모든 행성의 대기를 독성으로 바꾸는 모종의 무기를 가진 것 같다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 무기는 이미 겪었습니다. 그들이 우리 식민지 한 곳에 그걸 썼습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 그들의 무기를 무력화하는 기술을 만들어 마침내 그들을 물리칠 수 있었다. 하이퍼드라이브라는 선물에 대한 보답으로 이 기술을 너희에게 주고 싶다.
+
+수송선에 이 항포자 방사기를 장착하기만 하면, 독성 대기 때문에 병력을 잃을 걱정 없이 젠다르 모행성을 점령할 수 있을 거다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>공정한 거래 같군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>도움에 감사드립니다만, 우리는 아르케안 말고 누구와도 하이퍼드라이브를 공유한 줄 몰랐습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 선물로 너희에 대한 우리의 빚은 다 갚은 것으로 하겠다. 
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>도와주셔서 감사합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 너희 시간으로 10년도 더 전에 하이퍼드라이브 기술을 받았다. 아르케안에게 공개 채널로 방송되었지. 우리는 너희가 일종의 선물로 은하 전체와 그것을 나누는 줄 알았다.
+
+사실 지금은 은하의 주요 종족 모두가 그 기술을 가지고 있고, 많은 종족이 벌써 쓰고 있을 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>물론, 그게 원래 의도였죠. 그 말씀 드리는 걸 깜빡했나 보군요...</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 선물로 너희에 대한 우리의 빚은 다 갚은 것으로 하겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럴 의도는 아니었지만, 덕분에 어려울 때 여러분을 만나게 되었군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 선물로 너희에 대한 우리의 빚은 다 갚은 것으로 하겠다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_AntiSporeEquiped_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>모든 수송선에 새로운 항포자 장치를 장착했습니다. 
+
+기회가 오는 대로 젠다르 모행성을 점령할 준비가 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_AntiSporeEquiped_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋아. 드렝긴이 약속한 만큼 잘 작동하기만 바라세. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>젠다르 모행성을 점령했습니다. 항포자 장치는 잘 작동했습니다. 어쩌면 너무 잘요. 
+불과 몇 순간 만에 행성 전체의 대기를 바꿔 놓은 것 같습니다. 젠다르 주민은 거의 즉시 질식한 것으로 보입니다.
+모든 보고에 따르면 젠다르는 전멸했습니다. 다른 식민지가 없었다면, 우리가 방금 집단 학살을 저지른 건지도 모릅니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 우리 행동의 결과를 안고 살아가야 하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>안타깝지만, 살아남기 위해 해야 할 일을 했을 뿐이네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>속이 시원하군. 지구를 위협하는 종족은 모두 이걸 교훈으로 삼게 하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연구진이 드렝긴의 항포자 장치를 연구해 왔습니다. 젠다르가 헤이븐에 썼던 무기와 거의 똑같은 것 같습니다. 두 종족이 동시에 그런 무기를 각자 개발했다는 건 무척 이상해 보입니다. 
+
+마치 드렝긴이 우리가 젠다르를 쓸어버리길 바랐던 것 같습니다.
+
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>앞으로 드렝긴을 더 경계해야겠군. 우리가 본 것보다 숨은 게 더 있을지도 모르네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연구진이 드렝긴의 항포자 장치를 연구해 왔습니다. 젠다르가 헤이븐에 썼던 무기와 거의 똑같은 것 같습니다. 두 종족이 동시에 그런 무기를 각자 개발했다는 건 무척 이상해 보입니다. 
+
+어쩌면 드렝긴과 젠다르는 코나가 말한 것보다 더 최근에 기술을 교환했는지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아무리 좋게 봐도 불안한 일이군. 앞으로 드렝긴을 더 경계해야겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연구진이 드렝긴의 항포자 장치를 연구해 왔습니다. 젠다르가 헤이븐에 썼던 무기와 거의 똑같은 것 같습니다. 두 종족이 동시에 그런 무기를 각자 개발했다는 건 무척 이상해 보입니다. 
+
+마치 드렝긴이 우리가 젠다르를 쓸어버리길 바랐던 것 같습니다. 그냥 부탁하면 됐을 텐데요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴이 내비치는 것보다 뭔가 더 있다는 건 알고 있었지. 앞으로 그들을 계속 지켜봐야겠군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Hummm_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연구진이 남은 젠다르 기반 시설을 조사하기 시작했습니다. 헤이븐을 잃기 전에 우리가 감지했던 신호는 이 행성에서 나온 것으로 보입니다.
+아직 암호는 풀지 못했습니다. 지금까지 알아낸 내용은 불안합니다. 신호의 목적지를 삼각 측량했는데,
+최근 드렝긴에게서 온 메시지와 같은 위치였습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Hummm_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>적이었다면서 드렝긴이 왜 젠다르와 교신하고 있었던 거지?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Hummm_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>모두가 그 질문을 하고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ProximaTaken Note - Award survey ship humans-->
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_ProximaTaken_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>프록시마 우르사이가 젠다르에게 점령당했습니다.
+민간 탐사선 한 척이 탈출한 것 같은데, 젠다르가 대기에 독소를 뿌리는 것으로 침공을 시작했다고 보고하고 있습니다. 주민들은 즉시 죽어 가기 시작했습니다. 
+생존자들이 지구로 오려 하고 있지만 도움을 요청하고 있습니다. 무장한 젠다르 함선 여러 척이 그들을 추격하고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_ProximaTaken_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>즉시 생존자들에게 지원을 보내겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_AlphaTaken_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알파 센타우리를 잃었습니다. 
+이번에도 젠다르는 식민지를 완전히 쓸어버렸지만, 이번에는 좀 더 재래식 수단을 쓴 것 같습니다. 
+그들은 포획한 소행성으로 행성을 폭격했습니다. 그 참상은 우리가 이제껏 본 어떤 것보다도 심합니다. 
+알파 센타우리는 식민지로서 별 가치가 없다고 여긴 모양입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_AlphaTaken_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이대로라면 곧 지구까지 오겠군. 가진 모든 걸 쏟아부어야 하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_EarthTaken_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>젠다르가 지구에 도달했습니다.
+
+대기 중에 젠다르 독소가 쌓이고 있다는 보고가 들어오고 있습니다.
+
+병력은 독에 맞서 싸울 수 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_EarthTaken_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>모두 대피소로 들여보내게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_EarthTaken_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>침묵.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

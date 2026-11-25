@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Haven_FACTION_TERRAN_Name</Label>
+    <String>지구 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_TERRAN_ShortName</Label>
+    <String>지구 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_TERRAN_LeaderName</Label>
+    <String>그레고리 매슈스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_TERRAN_Dec</Label>
+    <String>테란 연합의 전신인 통합 지구 정부입니다.  은하계의 나머지로부터 순진하다는 평을 듣지만, 혁신 정신과 살아남기 위해 해야 할 일을 기꺼이 하는 의지로 곧 존중받아 마땅한 세력임을 증명할 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_TERRAN_LeaderDec</Label>
+    <String>통합 지구의 마지막 위대한 지도자이자 테란 연합의 아버지입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_TERRAN_Callsign</Label>
+    <String>U.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_TERRAN_StartupDescription</Label>
+    <String> 2178년 1월: 아르케안 제국이 인류에게 스타게이트 건설 방법을 보내 더 넓은 은하 공동체에 초대한 지 10년이 지났습니다.
+하지만 인류는 그 선물에 놀라운 방식으로 보답했습니다. 스타게이트 기술을 역설계한 뒤 한 단계 더 발전시킨 것입니다. 이를 자신들의 위대한 발견인 연쇄 핵융합과 결합해, 스타게이트 없이도 우주선이 은하계 어디로든 빛보다 빠르게 이동할 수 있는 새로운 추진 장치를 만들어 냈습니다.
+선의를 품은 기술자들이 이 새로운 '하이퍼드라이브'를 아르케안과 공유한 직후, 그들과의 모든 연락이 끊겼습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>인류는 스스로 은하계를 탐험하기로 했습니다. 거대한 새 식민선 중 처음 두 척을 완성한 그들은 고향 성계 밖으로 첫발을 내디딜 준비가 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_GUILD_Name</Label>
+    <String>항성 길드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_GUILD_ShortName</Label>
+    <String>항성 길드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_GUILD_LeaderName</Label>
+    <String>스카일러 모어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_GUILD_Dec</Label>
+    <String>무언가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_GUILD_LeaderDec</Label>
+    <String>무언가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_GUILD_Callsign</Label>
+    <String>S.G.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_GUILD_StartupTraitsDescription</Label>
+    <String>해적 세력은 분권적이고 잔혹합니다. 대부분의 종족만큼 자원이 없어 전력을 늘리는 속도는 느리지만, 내버려 두면 시간이 지나 강력한 위협이 될 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_FACTION_GUILD_Name</Label>
+    <String>항성 길드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_FACTION_GUILD_ShortName</Label>
+    <String>항성 길드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_FACTION_GUILD_LeaderName</Label>
+    <String>스카일러 모어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_FACTION_GUILD_Dec</Label>
+    <String>무언가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_FACTION_GUILD_LeaderDec</Label>
+    <String>무언가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_FACTION_GUILD_HomeworldName</Label>
+    <String>알 수 없음</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_FACTION_GUILD_Callsign</Label>
+    <String>S.G.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_FACTION_GUILD_StartupTraitsDescription</Label>
+    <String>항성 길드는 초기 식민지에 대한 지구의 통치에 불만을 품은 인류의 분파로 시작했습니다. 이후 통합 지구 정부를 전복하거나 파괴하려는 자들을 끌어들이는 구심점이 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_DRENGIN_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_DRENGIN_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_DRENGIN_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_DRENGIN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_DRENGIN_StartupTitle</Label>
+    <String>정복할 은하계 전체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_DRENGIN_StartupDescription</Label>
+    <String>드렝긴은 은하계에서 오래된 종족 중 하나로, 정복과 유혈로 점철된 역사를 지니고 고향 행성의 열등한 종들을 지배해 왔습니다. 
+
+잔인하지만 창의적인 그들에게 당한 많은 희생자들은, 드렝긴이 생각 없는 멍청이가 아니며 악행을 저지르는 데 있어서는 꽤 창의적일 수도 있다는 사실을 깨달았습니다. 드렝긴이 생각해 내지 못한 노예 잡아먹는 방법은 거의 없지만, 대부분은 그냥 두들겨 패는 편이 보통 경제적으로 더 현명하다고 인정합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DLC_SPACEMONSTER_Name</Label>
+    <String>우주 괴물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DLC_SPACEMONSTER_ShortName</Label>
+    <String>우주 괴물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DLC_SPACEMONSTER_LeaderName</Label>
+    <String>전체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DLC_SPACEMONSTER_Dec</Label>
+    <String>무언가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DLC_SPACEMONSTER_LeaderDec</Label>
+    <String>무언가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DLC_SPACEMONSTER_Callsign</Label>
+    <String>우주 괴물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DLC_SPACEMONSTER_StartupTraitsDescription</Label>
+    <String>해적 세력은 분권적이고 잔혹합니다. 대부분의 종족만큼 자원이 없어 전력을 늘리는 속도는 느리지만, 내버려 두면 시간이 지나 강력한 위협이 될 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_SPACEMONSTER_Name</Label>
+    <String>우주 괴물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_SPACEMONSTER_ShortName</Label>
+    <String>우주 괴물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_SPACEMONSTER_LeaderName</Label>
+    <String>전체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_SPACEMONSTER_Dec</Label>
+    <String>무언가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_SPACEMONSTER_LeaderDec</Label>
+    <String>무언가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_SPACEMONSTER_Callsign</Label>
+    <String>우주 괴물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Spawned_SPACEMONSTER_StartupTraitsDescription</Label>
+    <String>해적 세력은 분권적이고 잔혹합니다. 대부분의 종족만큼 자원이 없어 전력을 늘리는 속도는 느리지만, 내버려 두면 시간이 지나 강력한 위협이 될 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_FACTION_TERRAN_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_FACTION_TERRAN_LeaderName</Label>
+    <String>그레고리 매슈스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_FACTION_TERRAN_Dec</Label>
+    <String>테란은 하이퍼드라이브를 발명한 종족이자 은하 무대에서 가장 젊은 종족입니다. 헌신적인 외교관이지만, 테란에게는 많은 이들을 놀라게 한 호전적인 기질이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_FACTION_TERRAN_LeaderDec</Label>
+    <String>통합 지구의 마지막 위대한 지도자이자 테란 연합의 아버지입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_FACTION_TERRAN_StartupTitle</Label>
+    <String>젠다르의 위협</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_FACTION_TERRAN_StartupDescription</Label>
+    <String>2214년 9월: 인류가 첫 식민지를 세운 지 수십 년이 지났습니다. 이제 그 행성들은 지구에 맞먹을 만큼 성장했습니다. 그들은 함께 새로운 정부, 그리고 모든 인류를 하나로 묶는 동맹인 테란 연합을 결성했습니다. 
+그동안 그들은 수수께끼에 싸인, 너무나 인간을 닮은 알타리안 공화국과 적대적인 코르크스 자치령을 비롯한 새로운 종족들과 마주쳤지만, 지구와 핵심 식민지들은 지금까지 위협받은 적이 없었습니다.
+헤이븐과의 모든 연락이 끊겼습니다. 정찰선 한 척이 역사상 최악의 인명 손실이라는 소식을 안고 인류 영역으로 돌아왔습니다. 헤이븐은 젠다르라는 미지의 종족에게 점령당했고, 식민지 주민은 모두 살해당했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>지구와 남은 식민지들은 복수를 맹세하고 강력한 성간 함대 건조를 시작했습니다. 그들의 목표는 헤이븐을 되찾고 젠다르의 위협을 제거하는 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_Xendar_Faction_Name</Label>
+    <String>젠다르</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_Xendar_Faction_ShortName</Label>
+    <String>젠다르</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_Xendar_Faction_LeaderName</Label>
+    <String>알 수 없음</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_Xendar_Faction_Dec</Label>
+    <String>젠다르</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_Xendar_Faction_LeaderDec</Label>
+    <String>무언가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_Xendar_Faction_HomeworldName</Label>
+    <String>젠다르</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_Xendar_Faction_Callsign</Label>
+    <String>X.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xendar_Xendar_Faction_StartupTraitsDescription</Label>
+    <String>젠다르는 우리와 의사소통이 되지 않는 수수께끼의 종족입니다. 그들은 아무런 경고 없이 헤이븐 행성을 공격했습니다. 우리가 관찰할 수 있었던 얼마 안 되는 정보로 보아 용맹한 전사 종족인 듯합니다.</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- LudicrousSpeed_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>LudicrousSpeed_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>모행성의 한 과학자가 모든 종류의 하이퍼드라이브 장치의 효율을 크게 높일 방법을 발견했습니다. 안타깝게도 그는 출신 종족을 가리지 않고 모든 동료와 이 지식을 공유하려고 작정한 것 같습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LudicrousSpeed_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연구를 공유하게 두십시오. 모든 종족이 함께 발전한다면 누구 하나가 우위를 차지할까 두려워할 필요가 없습니다.
+[COLOR=BenevolentBlue](자애 +50, 모두의 함선 기본 이동력 +100%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LudicrousSpeed_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>약간의 재정적 동기만 주면 이 지식을 우리만 갖게 할 수 있을 겁니다.
+[COLOR=PragmaticGold](실용 +25, 크레딧 -2500, 우리 함선 기본 이동력 +100%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LudicrousSpeed_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 바보에게 사고가 나게 하십시오. 우리 연구진이 그의 기록으로 뭔가 만들어 낼 수 있을 겁니다.
+[COLOR=WarRed](악의 +25, 우리 함선 기본 이동력 +50%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- DreadLords_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>DreadLords_DreadLords_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>사령관님, 불안한 보고가 들어왔습니다.  휴면 중이던 드레드 로드 식민지가 발견되었는데, 그걸 발견한 바보들이 그들을 깨워 버렸다고 합니다! 
+그들이 막을 수 없을 만큼 강해지기 전에 새 식민지를 파괴하는 것만이 유일한 희망입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DreadLords_DreadLords_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 재앙이 돌아오게 둘 수 없습니다! 드레드 로드 섬멸을 최우선 과제로 삼아야 합니다.
+[COLOR=BenevolentBlue](자애 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DreadLords_DreadLords_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>신속히 공격하고, 은하를 설득해 그들을 함께 파괴해야 합니다. [COLOR=PragmaticGold](실용 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DreadLords_DreadLords_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드디어 상대할 가치가 있는 적이군. 그들을 추적해서 멸종을 마무리하겠습니다. [COLOR=WarRed](악의 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

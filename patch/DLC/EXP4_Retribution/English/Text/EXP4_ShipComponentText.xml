@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_ShipComponentText.xml -->
+ 
+  <StringTable>
+    <Label>SupplyModule_Name</Label>
+    <String>화물칸</String>
+  </StringTable>
+  <StringTable>
+    <Label>SupplyModule_Dec</Label>
+    <String>보낸 식민지에 건설력 100을 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EngineerComponent_Name</Label>
+    <String>공병 부품</String>
+  </StringTable>
+  <StringTable>
+    <Label>EngineerComponent_Dec</Label>
+    <String>보낸 식민지에 함선 생산력 100을 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HypergateComponent_Name</Label>
+    <String>하이퍼게이트 부품</String>
+  </StringTable>
+  <StringTable>
+    <Label>HypergateComponent_Dec</Label>
+    <String>하이퍼게이트를 건설할 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SporeComponent_Name</Label>
+    <String>포자 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>SporeComponent_Dec</Label>
+    <String>방어되지 않은 행성의 인구 전체를 몰살할 수 있는 포자선을 만듭니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

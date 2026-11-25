@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_FACTION_DRATH_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>드라스 기술 트리</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>언어 변환</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>다른 종족의 말을 우리 모국어로 변환합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MinistryOfAliensAffairs_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>외세 영향 경찰</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MinistryOfAliensAffairs_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>외계인을 우리 영역에 들이기 전에, 먼저 그들이 고귀한 우리 백성을 잘못된 길로 이끌지 못하게 할 조직을 세워야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Immigration_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>자유 여행</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Immigration_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>외계 종족이 우리 행성을 방문하게 허락하면 성장이 빨라지겠지만, 가장 호전적인 시민들이 분노할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OpenImmigration_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>외계인 통합</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OpenImmigration_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>고귀한 우리 시민 모두가 다른 행성에서 노동자를 들여올 필요성을 이해하지는 않을 것입니다. 하지만 이들을 우리 경제에 통합하는 건 필요악입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  
+ <FlavorTextDef>
+    <InternalName>DepartmentofColonization_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>내일의 도시</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DepartmentofColonization_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>고대 기록을 통해 우리가 다른 지성체보다 훨씬 크다는 걸 알고 있습니다. 다른 행성에 도시를 건설하려면 신중한 계획과 관리가 많이 필요합니다.  이 기술로 고귀한 건축가들은 모행성에서도 이 기술을 연마할 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  
+
+</FlavorTextDefs>

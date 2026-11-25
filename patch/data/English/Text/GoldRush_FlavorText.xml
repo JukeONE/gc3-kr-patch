@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- GoldRush_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>GoldRush_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탐사팀이 이상한 아공간 파동을 감지했습니다. 이 파동이 시공간 균열을 열어 은하 곳곳에 매우 귀중한 유물 이상 현상을 떨어뜨리고 있습니다.  </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>GoldRush_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탐사선들이 계속 연구하게 하고 상황을 계속 보고하게 하십시오.
+[COLOR=BenevolentBlue](자애 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>GoldRush_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탐사팀에게 무엇보다 이 유물을 찾는 데 집중하라고 하십시오. [COLOR=PragmaticGold](실용 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>GoldRush_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>다른 자들이 우리 조사를 방해하지 못하도록 탐사선에 무장 호위를 붙이십시오.
+[COLOR=WarRed](악의 +15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

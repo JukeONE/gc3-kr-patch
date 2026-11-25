@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>MilkyWay_Name</Label>
+    <String>우리 은하</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_Name</Label>
+    <String>우리 은하</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_Dec</Label>
+    <String>테란 연합으로 플레이하며 지구에서 시작해 갤럭틱 시빌라이제이션 은하계를 탐험합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_ShortDec</Label>
+    <String>테란 연합으로 플레이하며 지구에서 시작해 갤럭틱 시빌라이제이션 은하계를 탐험합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_ALTARIAN_Name</Label>
+    <String>알타리안 저항군</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_IRIDIUM_Name</Label>
+    <String>이리디움 기업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_KRYNN_Name</Label>
+    <String>크린 신디케이트</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_YOR_Name</Label>
+    <String>요르 특이체</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_THALAN_Name</Label>
+    <String>탈란 비상대</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_ICONIAN_Name</Label>
+    <String>아이코니안 피난처</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_MARAUDER_Name</Label>
+    <String>약탈자</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_DARK_YOR_Name</Label>
+    <String>어둠의 요르</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_BURRAN_Name</Label>
+    <String>버란</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_SNATHI_Name</Label>
+    <String>스나시</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_GAULOX_Name</Label>
+    <String>골록스</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_KAXX_Name</Label>
+    <String>칵스 집단</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_ODAIR_Name</Label>
+    <String>오데어 비밀회의</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_EXIS_Name</Label>
+    <String>엑시스 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_KLEPART_Name</Label>
+    <String>클레파르트</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_LANTERN_Name</Label>
+    <String>랜턴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_GOSSAMER_Name</Label>
+    <String>고서머</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_ORPHICA_Name</Label>
+    <String>오르피카 고립지</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_PIRATES_Name</Label>
+    <String>우주 해적</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_Win_Message</Label>
+    <String>모든 승리의 길이 열려 있습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

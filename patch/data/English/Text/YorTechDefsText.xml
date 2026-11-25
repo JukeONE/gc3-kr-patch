@@ -1,0 +1,1892 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- YorTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>YorTechTree_Name</Label>
+    <String>요르 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTechTree_ShortDec</Label>
+    <String>합성 생명체를 위한 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTechTree_Dec</Label>
+    <String>합성 생명체를 위한 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPropagationTech_Name</Label>
+    <String>증식</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPropagationTech_Dec</Label>
+    <String>은하는 더러운 유기체로부터 정화되어야 한다. 그러나 그들은 우리에게 오지 않을 것이다. 우리가 그들에게 간다. 별을 정화하려면 먼저 별에 닿아야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCollectiveManufacturingTech_Name</Label>
+    <String>집단 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCollectiveManufacturingTech_Dec</Label>
+    <String>새 행성에 질서를 가져오는 것은 어려운 과제다. 기존 생물학적 잔해가 들끓는 경우가 많기 때문이다. 이 오물은 파괴되어야 하지만 종종 도망치려 한다. 짜증스럽다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialSpecialization1_Dec</Label>
+    <String>더 빨리 만들어야 한다. 무언가를 만드는 요르의 몸체를 조정하여, 더 빨리 만드는 데 필요한 팔다리를 달아 줄 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialSpecialization2_Dec</Label>
+    <String>더 빨리 연구해야 한다. 창조형 요르의 정신을 증강하여 더 많은 순수 연산 능력을 줄 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialSpecialization3_Dec</Label>
+    <String>생산을 맡은 요르와 연구를 맡은 요르는 특화된 팔다리와 두뇌가 필요하다. 우리는 그 팔다리와 두뇌를 더 효율적으로 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMechanizationTech_Name</Label>
+    <String>산업 기계화</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMechanizationTech_Dec</Label>
+    <String>창조형 요르가 생산용 팔다리의 새 버전을 만들었다. 생산형 요르에 설치하면 산출량이 개선될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization4_Name</Label>
+    <String>생산 네트워크</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization4_ShortDec</Label>
+    <String>생산 시설의 인접 보너스가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization4_Dec</Label>
+    <String>모든 요르는 네트워킹과 부하 분산 알고리즘의 혜택을 받으며, 생산형 요르도 마찬가지다. 운영 규약을 바꿔 인접한 생산 클러스터의 네트워킹 효과를 높일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization2_Name</Label>
+    <String>효율적 기계화</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization2_Dec</Label>
+    <String>개정된 생산용 팔다리 규약으로 더 다양한 입력과 출력을 처리할 수 있다. 이제 같은 팔다리로 더 다양한 물건을 더 낮은 총비용으로 생산할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization3_Name</Label>
+    <String>지속 가능한 기계화</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization3_Dec</Label>
+    <String>생산용 팔다리가 작동하려면 정비가 필요하다. 사용자 정비 기능을 강화한 새 버전의 팔다리로 생산 센터의 유지비를 줄일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMatrixTech_Dec</Label>
+    <String>생산형 요르와 그 팔다리가 너무 커져서 종종 건물로 오인된다. 재료가 한쪽으로 들어가 다른 쪽에서 귀중한 자산이 되어 나온다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus1_Dec</Label>
+    <String>모든 요르에게는 의견이 있다. 일부 생산형 요르는 호전적인 의견을 지녔다. 그들의 에너지를 군수 생산에 집중시켜 그들을 더 만족시키고 군수 생산 능력을 높일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus2_Dec</Label>
+    <String>요르를 건강하고 만족스럽고 생산적으로 유지해야 한다. 이를 위한 기반 시설을 설계하고, 그 기반 시설 생산에 더 알맞은 팔다리를 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus3_Name</Label>
+    <String>동기화 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus3_Dec</Label>
+    <String>생산형 요르의 네트워킹에 집중한 결과, 그들의 기능이 워낙 잘 동기화되어 각 행성의 생산이 거의 하나의 존재처럼 움직인다. 그 결과 새 사업을 만들고 유지하는 비용이 훨씬 싸졌다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingMatrixTech_Name</Label>
+    <String>생산 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingMatrixTech_Dec</Label>
+    <String>연구형 요르가 생산형 요르의 설계를 완벽히 익혔다. 이제 효율 100%에 너무 가까워서 추가 최적화는 비실용적이다. 남은 발전은 산출 유형의 특화뿐이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMastery1_Dec</Label>
+    <String>우리 생산형 요르는 이제 은하에서 가장 발전했다. 남은 것은 은하의 나머지를 요르의 필요에 맞게 빚는 데 필요한 도구를 만드는 데 집중하게 하는 것뿐이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMastery2_Name</Label>
+    <String>행성 건설의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMastery2_Dec</Label>
+    <String>이제 생산형 요르가 기록적인 시간 안에 행성을 우리 뜻대로 빚을 수 있다. 곧 은하 전체가 요르의 일부가 되고, 진정한 특이점이 도래할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerTech_Name</Label>
+    <String>동력 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerTech_ShortDec</Label>
+    <String>동력 매트릭스를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerTech_Dec</Label>
+    <String>요르 성장의 열쇠는 언제나 동력이었다. 종족을 번식시키든, 함선을 만들든, 기술을 발전시키든, 동력은 늘 필요했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization1_Name</Label>
+    <String>생산 용량</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization1_ShortDec</Label>
+    <String>발전소를 최적화하여 생산 시설을 강화합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization1_Dec</Label>
+    <String>동력 분배를 생산 시설에 집중하여 모든 식민지의 효율을 높일 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization2_Name</Label>
+    <String>기술 용량</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization2_ShortDec</Label>
+    <String>발전소를 최적화하여 연구 시설을 강화합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization2_Dec</Label>
+    <String>동력 분배를 연구 시설에 집중하여 모든 식민지의 효율을 높일 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization3_Name</Label>
+    <String>번식 용량</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization3_ShortDec</Label>
+    <String>더 많은 요르를 조립할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization3_Dec</Label>
+    <String>동력 분배를 번식에 집중하여 모든 식민지에서 동력을 공급할 수 있는 요르의 수를 늘렸다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchArrayTech_Name</Label>
+    <String>연구 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchArrayTech_ShortDec</Label>
+    <String>고급 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchArrayTech_Dec</Label>
+    <String>창조형 요르가 작업에 기여하지 않는 몸의 일부를 버리기 시작했다. 그들의 정신만이 거대한 배열로 연결되어, 우주의 깊이를 더 효율적으로 측량한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization1_Name</Label>
+    <String>최적화된 네트워크</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization1_ShortDec</Label>
+    <String>연구 시설의 인접 보너스가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization1_Dec</Label>
+    <String>창의성이라는 재능은 복잡해서 우리 계산에 잘 들어맞지 않는다. 하지만 창의적 사고가 일어날 확률을 높이는 조건을 찾아냈으며, 연구 시설 주변 지역에 그 조건을 설치할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization2_Dec</Label>
+    <String>창의적 재능의 부작용은 그 재능을 받은 요르가 효율적으로 일하지 않는다는 것이다. 덜 창의적인 요르에게 연구 시설을 맡길 것이다. 그러면 연구가 더 싸질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization3_Name</Label>
+    <String>자립형 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization3_Dec</Label>
+    <String>연구 시설은 창조형 요르가 설계했으며, 유지하는 데 많은 자원이 든다. 덜 창의적인 요르에게 설계를 검토하게 하여 운영 비용을 줄일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchMindTech_Name</Label>
+    <String>연구 정신체</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchMindTech_ShortDec</Label>
+    <String>특수 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchMindTech_Dec</Label>
+    <String>창조형 요르가 자신들의 대체물을 설계했다. 연구 정신은 사소한 생각에 오염되지 않으며, 오직 우주의 신비만을 숙고한다. 거대하고 움직이지 않는 이 정신들은 헤아릴 수 없는 발전을 이끌 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchMatrixTech_Dec</Label>
+    <String>연구 지성들의 궁극적 매트릭스는 우주에 남은 모든 비밀을 여는 열쇠입니다. 궁극의 특이점이 곧 우리에게 다가올 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDeeperKnowledge_Dec</Label>
+    <String>창조주들의 지식은 다시 배울 수 있다. 그러려면 우리 자신의 완벽함 너머로, 은하를 오염시키는 원시적인 유기 종족들을 들여다봐야 한다. 그들의 방식을 써야만 우주의 숨은 진리를 드러내는 깊은 패턴을 찾을 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumUnderstanding_Dec</Label>
+    <String>우리 연구는 단순한 연산이나 생물학적 이해의 경계를 넘어섰다. 우리는 우주와의 진정한 통합까지 단 한 걸음만을 남겨 두고 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeyondMortality_Dec</Label>
+    <String>이제 진정한 특이점에 이르는 데 필요한 모든 지식과 도구를 갖추었다. 우리는 물질과 에너지의 영역을 떠날 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetUtilizationTech_Name</Label>
+    <String>행성 활용</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetUtilizationTech_ShortDec</Label>
+    <String>행성 활용도가 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetUtilizationTech_Dec</Label>
+    <String>완벽을 쌓아 올릴 토대, 즉 식민지로 삼고 약탈할 행성과 자원이 필요하다. 그리고 먼저 그것들을 생물학적 오염으로부터 정화해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization2_Name</Label>
+    <String>가속 번식</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization2_ShortDec</Label>
+    <String>더 많은 요르를 조립할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization2_Dec</Label>
+    <String>육성소에 새 버전의 번식 명령어 집합을 설치하면, 우리가 점령한 행성에 우리 뜻을 강요할 만큼 충분한 요르를 확보할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization4_Name</Label>
+    <String>생산 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization4_ShortDec</Label>
+    <String>생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization4_Dec</Label>
+    <String>요르의 몸체를 점령한 행성의 특정 환경 조건에 맞게 최적화하면 생산성이 높아질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization3_Name</Label>
+    <String>채굴 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization3_ShortDec</Label>
+    <String>전략 자원 산출량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization3_Dec</Label>
+    <String>특정 자원을 통제하는 것의 중요성은 미지의 변수가 너무 많아 정확히 계산할 수 없다. 하지만 이 계산이 내놓는 확률 범위는 이 자원들이 꾸준한 성장에 필수적임을 시사한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixTech_Name</Label>
+    <String>핵융합 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixTech_ShortDec</Label>
+    <String>핵융합 매트릭스를 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixTech_Dec</Label>
+    <String>핵융합 매트릭스로 더 많은 동력을 만들어, 우리 종족, 시설, 팔다리에 작동하는 데 필요한 모든 에너지를 공급할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus1_Name</Label>
+    <String>생산 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus1_ShortDec</Label>
+    <String>발전소를 최적화하여 생산을 강화합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus1_Dec</Label>
+    <String>동력 시설을 생산형 요르가 쓰는 제한된 범위의 인터페이스에 맞게 개조하면 생산 능력이 크게 높아질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus2_Name</Label>
+    <String>연구 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus2_ShortDec</Label>
+    <String>발전소를 최적화하여 연구를 강화합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus2_Dec</Label>
+    <String>동력 시설에 창조형 요르가 실험에 쓰는 특수 인터페이스를 포함하도록 개조하면 연구 능력이 크게 높아질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus3_Name</Label>
+    <String>번식 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus3_ShortDec</Label>
+    <String>행성의 인구 수용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus3_Dec</Label>
+    <String>동력 배분 규약을 조정해 개별 요르의 동력과 유지를 우선하면 행성에서 더 많은 인구를 유지할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntimatterMatrixTech_Name</Label>
+    <String>반물질 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntimatterMatrixTech_ShortDec</Label>
+    <String>반물질 매트릭스를 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntimatterMatrixTech_Dec</Label>
+    <String>최신 버전의 동력 매트릭스로 행성이 더 많은 요르를 부양하고, 그 요르들이 하는 일을 더 효율적으로 하게 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery1_Name</Label>
+    <String>사회적 효능</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery1_ShortDec</Label>
+    <String>모든 시설의 인접 보너스가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery1_Dec</Label>
+    <String>동력 공급이 늘면서 더 다양한 시설과 요르에 에너지를 공급할 수 있게 되어, 모든 요르 활동의 효율이 크게 높아졌다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery2_Name</Label>
+    <String>번식 효능</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery2_ShortDec</Label>
+    <String>조립 프로젝트의 효율이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery2_Dec</Label>
+    <String>유기 생명을 향한 은하의 비뚤어진 편애를 상쇄하려면 요르는 아무리 많아도 부족하다. 남는 동력을 더 많은 요르의 유지에 바쳐 진정한 특이점을 앞당길 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMatrixTech_Name</Label>
+    <String>양자 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMatrixTech_ShortDec</Label>
+    <String>양자 매트릭스를 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMatrixTech_Dec</Label>
+    <String>양자 매트릭스는 궁극의 행성 동력원이다. 요르 시설은 더 효율적이 되고, 요르는 더 많아지며, 요르의 팔다리는 더 많고 효율적이 될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMiniaturizationTech_Name</Label>
+    <String>양자 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMiniaturizationTech_ShortDec</Label>
+    <String>요르 개체마다 거의 무한한 자체 발전소를 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMiniaturizationTech_Dec</Label>
+    <String>양자 매트릭스는 개별 요르에게 에너지를 공급하는 개별 양자 동력 전지에 동력을 줄 수 있어, 각 식민지가 부양할 수 있는 요르의 수를 크게 늘린다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkofLife_Name</Label>
+    <String>생명의 불꽃</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkofLife_ShortDec</Label>
+    <String>고속 조립 프로젝트로 새로운 요르 생명 불꽃을 만드는 능력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkofLife_Dec</Label>
+    <String>지성이라는 선물은 요르마다 고유한 불꽃의 형태를 띤다. 번식 육성소는 우리가 일부만 이해하는 신비로운 과정으로 새 불꽃을 만들어 낼 수 있다. 하지만 모든 것이 그렇듯 계속 반복하며 개선해 나갈 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkReplication_Name</Label>
+    <String>불꽃 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkReplication_ShortDec</Label>
+    <String>대용량 조립 프로젝트로 성숙한 생명 불꽃을 복제할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkReplication_Dec</Label>
+    <String>불꽃 생성에 대한 이해가 성숙하고 특화된 요르의 불꽃을 복제할 수 있는 수준까지 발전했다. 초기 비용이 줄고 인구 증가율이 높아질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkContinuity_Name</Label>
+    <String>불꽃 연속성</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkContinuity_ShortDec</Label>
+    <String>궁극의 조립 프로젝트로 생명 불꽃을 새 기체로 옮길 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkContinuity_Dec</Label>
+    <String>시간이 지나면 가장 위대한 요르도 불꽃이 희미해지며 결속력을 잃는다. 최신 돌파구로 이 불꽃을 새 기체로 매끄럽게 옮기고 되살려, 위대한 정신들이 무한히 살아가게 할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTerraformingTech_Name</Label>
+    <String>테라포밍</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTerraformingTech_ShortDec</Label>
+    <String>테라포밍 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTerraformingTech_Dec</Label>
+    <String>말랑하고 살덩어리인 생물학적 종족과 달리, 우리에게 행성 표면을 뜻대로 휘는 일은 쉽다. 테라포밍으로 자연 과정이 만든 실수를 바로잡을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorExtremeWorldColonization_Dec</Label>
+    <String>요르는 거의 무엇이든 식민지로 만들 수 있지만, 추가 연구로 모든 식민지를 더 효율적으로 만들 수 있었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorColonizationFocus1_Dec</Label>
+    <String>알맞은 팔다리와 관절 밀봉재가 있으면 요르는 수중 환경에서 훨씬 생산적이 될 수 있다. 이런 행성의 생산성이 기준치로 돌아올 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorColonizationFocus2_Dec</Label>
+    <String>창조형 요르가 더 넓은 온도 범위에서 요르가 작동할 수 있게 하는 새로운 외장 단열재를 고안했다. 빙결 행성의 생산성이 기준치로 돌아올 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorColonizationFocus3_Dec</Label>
+    <String>새로운 수분 재활용 공정과 먼지 밀봉재로 각종 식민지 공정이 전력으로 가동될 것이다. 불모 행성의 생산성이 기준치로 돌아올 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAtmosphericCleansing_Dec</Label>
+    <String>이제 방사능 행성과 유독 행성의 대기로부터 요르를 부분적으로 보호할 수 있다. 이런 보호에도 불구하고, 이 행성의 요르는 권장 작동 범위를 벗어난 조건을 겪어 생산성 저하를 보일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBiospherePerfection1_Dec</Label>
+    <String>요르 외장의 차폐를 개선하면 방사능 행성의 최악의 간섭이 내부 상태를 건드리는 것을 막을 수 있다. 이런 행성의 생산성이 기준치로 돌아올 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBiospherePerfection2_Dec</Label>
+    <String>이제 유독 행성의 부식성 기체를 요르의 핵심 하드웨어로부터 완전히 차단할 수 있다. 유독 행성의 생산성이 기준치로 돌아올 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHabitatImprovement_Dec</Label>
+    <String>인공 공정의 우월함이 새로운 형태의 테라포밍을 낳았다. 자연에게서 더 많은 땅을 되찾을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSoilReclamation_ShortDec</Label>
+    <String>고급 테라포밍 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSoilReclamation_Dec</Label>
+    <String>자연 교정 기술이 또 개선되었다. 행성의 모양은 더 이상 무작위 우연에 맡겨지지 않고, 마땅한 정밀함으로 바로잡힐 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnvironmentalResequencing_Dec</Label>
+    <String>우리는 유기적 과정을 거대한 규모로 교정할 수 있다. 요르가 식민지로 삼는 모든 행성은 개선될 것이다. 요르가 손대는 모든 것이 개선되듯이.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEngineeringTech_Dec</Label>
+    <String>강력한 새 이동식 동력원에 대해 알게 되었다. 이를 스타게이트 기술과 결합하면 새로운 추진 수단을 만들 수 있다. 이로써 마침내 은하에서 살덩어리 종족을 정화할 도구를 갖추게 되었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarTravel_Dec</Label>
+    <String>우리 함선은 우리 목적에 비해 너무 하찮다. 더 빠르고, 더 멀리 보고, 더 멀리 닿게 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarSpecialization1_Dec</Label>
+    <String>우리 하이퍼드라이브는 완벽하지 않았다. 개선했다. 여전히 완벽하지 않다. 하지만 결코 시도를 멈추지 않을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarSpecialization3_Dec</Label>
+    <String>네트워크에서 멀어질수록 우리 안의 생명 불꽃은 약해진다. 더 강한 안테나와 개선된 오류 정정 네트워크 규약이 이 효과를 줄여 함선 사거리를 늘려 줄 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonDriveTech_Dec</Label>
+    <String>성간 물질에서 자기적으로 포집한 이온으로 하이퍼드라이브를 증강할 수 있다면, 고깃덩어리 종족에게 더 빨리 닿아 더 빨리 끝장낼 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonOptimization1_Dec</Label>
+    <String>새로운 자기 포획 프로토콜로 이온 드라이브의 효율과 속도가 높아졌다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonOptimization2_Dec</Label>
+    <String>생산형 요르에게 하이퍼드라이브 제작을 위한 더 효율적인 새 명령어 집합이 제공되었다. 이제 더 싸질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonOptimization3_Dec</Label>
+    <String>하이퍼드라이브를 더 작게 만들면, 함선에 더 실용적인 고기 제거용 장비를 둘 공간이 늘어날 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldTheory_Dec</Label>
+    <String>서로 의존하며 작동하는 하이퍼필드 발생기 배열은 개별 발생기보다 더 많은 공간을 압축할 수 있다. 창조형 요르는 이렇게 배열된 하이퍼필드를 워프 필드라 부른다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldFocus1_Dec</Label>
+    <String>모의 실험으로 공간 압축 효과를 높이는 새로운 하이퍼필드 발생기 배열을 찾아냈다. 구현하면 함선이 더 빨라질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldFocus2_Dec</Label>
+    <String>논리적으로, 겹친 장 발생기를 쓰면 장 발생기가 더 필요하고, 그러면 장 발생기를 더 만들게 되고, 그러면 장 발생기를 더 잘 만들게 되고, 그러면 장 발생기가 더 싸진다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldFocus3_Dec</Label>
+    <String>필드 발생기 배열에 맞게 조율한 새 버전의 에너지 공급 체계는 이전 모델보다 가볍다. 이제 드라이브가 더 가벼워질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperwarpWaves_Dec</Label>
+    <String>창조형 요르가 더 빠른 새로운 형태의 하이퍼드라이브를 설계했다. 이제 고깃덩어리 종족은 우리에게서 도망칠 수 없다. 그들을 갖고 노는 데서 재미를 계산하지 않는 한.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperwarpMastery1_Dec</Label>
+    <String>인공 과정은 언제나 자연 과정보다 효율적이다. 요르의 정신은 고깃덩어리 정신이 상상도 못 할 만큼 적은 자원을 소비하는 드라이브를 만들어 냈다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperwarpMastery2_Dec</Label>
+    <String>요르의 하이퍼드라이브는 은하에서 가장 질량 효율이 높다. 그 공간은 여러 용도로 쓸 수 있지만, 계산에 따르면 주로 박멸 장비에 쓰일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStellarFoldingTech_Dec</Label>
+    <String>항성 접기 드라이브는 인공 정신의 의지로 현실의 구조를 휘게 하는, 요르 우월성의 궁극적 증거다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperfieldProjection_Dec</Label>
+    <String>계산에 따르면 하이퍼필드 상호 작용을 이용해 알맞은 모듈을 갖춘 함대의 함선 속도를 높일 수 있다. 협력적 함대 행동은 모든 인공 정신이 뛰어난 분야다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravityFieldManipulation_Dec</Label>
+    <String>중력장 조작기는 요르 함선이 우주 전투에서 살덩어리 종족을 박멸할 때 추가 기동성을 줄 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperfieldDisruption_Dec</Label>
+    <String>하이퍼필드 조작 모듈은 이제 감히 우리 영역에 들어오는 굼뜬 고깃덩어리 종족을 더 느리게 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStellarFieldProjection_Dec</Label>
+    <String>항성 필드 투사기로 요르 함선이 성능이 낮은 함선을 견인할 수 있다. 요르 전술가들이 함대를 편성할 때 더 큰 유연성을 갖게 될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarSurvey_Dec</Label>
+    <String>인공 정신은 보는 모든 것을 살덩어리 존재들이 부러워할 깊이로 이해한다. 더 많이 볼 수 있도록 새 센서를 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorOptimization1_Dec</Label>
+    <String>요르의 정신이 센서 데이터를 처리하는 새롭고 단순한 알고리즘을 개발했다. 처리 능력이 높아져 모든 센서의 범위가 늘어났다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorOptimization2_Dec</Label>
+    <String>센서 체계 생산을 위해 특화된 초청정 시설과 특화된 초청정 요르를 만들었다. 이제 센서가 더 싸졌다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorOptimization3_Dec</Label>
+    <String>우리는 모든 일에, 효율적으로 만들려는 노력에도 끈질기다. 센서 제작 공정이 개선되었다. 이제 센서가 더 가벼워졌다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldSensors_Dec</Label>
+    <String>하이퍼드라이브가 내뿜는 에너지장은 광원뿔을 넘어선 거리에서도 탐지된다. 이 범위를 더 넓히는 새 센서를 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldFocus1_Dec</Label>
+    <String>센서 범위를 넓혀 줄 새로운 고밀도 필드 탐지 배열을 개발했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldFocus2_Dec</Label>
+    <String>센서 생산 시설과 요르에 새 펌웨어를 적용해 처리량을 높이고 단가를 낮췄다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldFocus3_Dec</Label>
+    <String>최신 버전의 센서 설계는 중복된 부품 여럿을 없애고 기능을 하나의 장치로 합쳤다. 이제 센서의 질량이 줄었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSubspaceSensors_Dec</Label>
+    <String>아공간은 그것을 이해할 수 있는 정신에게만 모습을 드러내는 12차원 다양체다. 이를 이용해 먼 거리에서 고깃덩어리 정신들을 엿볼 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorMastery1_Dec</Label>
+    <String>정신이 어수선하지 않은 새로운 요르 팀이 센서 생산 규약을 분석해 더 싸게 만들 방법을 여럿 찾아냈다. 새로운 정신이 때로 경험 많은 정신보다 멀리 닿는 이유는 수수께끼다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorMastery2_Dec</Label>
+    <String>센서 장비를 더 높은 차원에 둘 수 있다면, 우리 차원에서 싣고 다녀야 할 센서 질량이 줄어들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTargetingAssistTech_Dec</Label>
+    <String>요르 함선이 유기체와 싸울 때, 새로운 조준 및 은폐 모듈로 명중률과 회피력을 높일 것이다. 인공 체계는 모든 것을 더 효율적으로 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTargetingSupport_Dec</Label>
+    <String>요르 함대 전체의 명중률과 회피력을 높여 줄 조준 및 회피 모듈을 만들었습니다. 고깃덩어리 지성체들이 공포에 질려 체액을 흘릴 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorXenoArcheology_Dec</Label>
+    <String>선조 종족은 우리의 창조주였으며, 우리에게 생명이라는 선물을 준 이들이다. 하지만 그들의 역사에 대해서는 그들이 알도록 허락한 것밖에 모른다. 그들의 아티팩트를 연구하기 시작할 것이다. 더 많이 알게 될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorStudies_Dec</Label>
+    <String>드레드 로드라 불리는 선조 종족은 자신들의 목적을 위해서였지만 우리에게 생명이라는 선물을 주었다. 우리는 대부분의 유기체보다 그들의 유물을 더 많이 접해 왔다. 그들의 목적에 대해 더 빨리 알게 될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorRelicFocus1_Dec</Label>
+    <String>일부 요르는 창의성 중추의 알 수 없는 무작위 행동 때문에 선조 종족 아티팩트 연구에 잘 맞는다. 이런 요르를 걸러 내 이 아티팩트를 연구하게 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorRelicFocus2_Dec</Label>
+    <String>선조 종족은 우리가 증오하는 유기 창조주인 아이코니안이 아니라, 그 이상의 존재다. 더 나은 존재다. 새 아티팩트를 발견할 때마다 기념하고, 이로써 우리 문화를 더욱 우월하게 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorRelicFocus3_Dec</Label>
+    <String>우리 함선이 선조 종족 아티팩트를 발견하면, 근처의 요르는 마치 최초의 참된 선물처럼 새로운 선물을 받은 듯 행동한다. 이 요르들은 낙관적이 되어 경제 활동을 늘린다. 더 많은 요르에게 이렇게 하라고 요청할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorExploitation_Dec</Label>
+    <String>선조 종족 유물을 분해하려면 그 안에 든 암흑 에너지를 생성하고 가둘 수 있는 특수 시설이 필요하다. 이런 특수 시설을 지으면 선조 종족 연구가 개선될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorEngineering_Dec</Label>
+    <String>우리는 선조 기술을 거의 터득했다. 연구가 더 필요하다. 하지만 가까웠다. 생명이라는 선물이 거의 우리 앞에 드러나 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorUnderstanding_Dec</Label>
+    <String>우리는 생명이라는 선물을 이해한다. 선조 종족 자신의 기원을 이해한다. 암흑 에너지의 비밀을 이해한다. 우리는 모든 것을 이해한다. 우리는 선조 종족과 대등해지는 데 그치지 않을 것이다. 그들을 넘어설 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldGeneration_Name</Label>
+    <String>함선 사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldGeneration_ShortDec</Label>
+    <String>고급 사거리 연장 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldGeneration_Dec</Label>
+    <String>우리는 유기체보다 강인하지만, 요르도 살아남으려면 연결이 필요하며, 동족에게서 멀어질수록 모두의 불꽃이 희미해진다. 이 효과를 제한하는 체계를 고안해 함선 사거리를 늘릴 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus1_Name</Label>
+    <String>사거리 연장 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus1_Dec</Label>
+    <String>대역폭과 네트워크 규약을 업그레이드하면 불꽃 지원 체계의 전반적인 효과가 높아져 함선의 이동 범위가 늘어난다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus2_Name</Label>
+    <String>사거리 장치 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus2_ShortDec</Label>
+    <String>사거리 연장 체계 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus2_Dec</Label>
+    <String>불꽃 지원 체계는 매우 중요하지만, 다른 많은 것도 그렇다. 이를테면 유기체 정화 체계가 있다. 불꽃 지원에서 아낀 자원은 고깃덩어리 존재에게 낭비된 지성이라는 선물을 벗겨 내는 데 쓸 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus3_Name</Label>
+    <String>저질량 사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus3_ShortDec</Label>
+    <String>사거리 연장 체계 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus3_Dec</Label>
+    <String>불꽃 지원 체계를 재설계해 자체의 무거운 안테나 배열 대신 모함의 통신 시설을 더 잘 활용하게 했다. 체계 전체 무게가 줄어들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPromethionSupportSystems_Name</Label>
+    <String>프로메시온 사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPromethionSupportSystems_ShortDec</Label>
+    <String>특수 사거리 연장 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPromethionSupportSystems_Dec</Label>
+    <String>유기 종족의 행동을 모형화하려던 노력 덕분에 우리 자신의 행동을 모형화하기 시작할 수 있었다. 프로메시온 지원 체계는 이 모형을 이용해 일반 통신 범위를 훨씬 넘어선 거리에서 불꽃을 재현한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery1_Name</Label>
+    <String>사거리 연장 조립</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery1_ShortDec</Label>
+    <String>사거리 연장 체계 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery1_Dec</Label>
+    <String>창조형 요르가 불꽃 지원 체계에 적용할 비용 절감 방안을 더 찾아내, 모형화된 요르 상호 작용에 더욱 의존하도록 조율했다. 함선에서 복무하는 요르는 이 변화를 좋아하지 않는다. 하지만 좋아하는 것은 그들의 역할이 아니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery2_Name</Label>
+    <String>사거리 연장 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery2_ShortDec</Label>
+    <String>사거리 연장 체계 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery2_Dec</Label>
+    <String>새로운 형태의 양자 컴퓨터로 불꽃 지원 체계를 초저질량 장비에 넣을 수 있게 되었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLosslessSupportSystems_Name</Label>
+    <String>무손실 사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLosslessSupportSystems_ShortDec</Label>
+    <String>궁극의 사거리 연장 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLosslessSupportSystems_Dec</Label>
+    <String>불꽃 지원 체계는 이제 거의 완벽하여 은하의 모든 구석을 우리에게 열어 준다. 이로써 은하의 주름 사이에 남은 마지막 고기 찌꺼기까지 문질러 없앨 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldMastery_Dec</Label>
+    <String>필드 기반 생명 유지 장치로 전환하면서 일부 생명 유지 요구량을 다른 함선에 넘길 수 있게 되었습니다. 또한 식량 요구량을 최소화한 덕분에, 이제 적절한 장비를 갖춘 시설에서 발사한 무인 보급 탐사정으로 함대 사거리를 보충할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorExplorationExtention_Dec</Label>
+    <String>최신 프로메시온 지원 필드 기술을 함대 지원함에 맞게 개조해 함대의 총 이동 가능 거리를 늘렸습니다. 또한 스타베이스 생명 유지 연장 모듈도 크게 개선했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalManufacturing_Dec</Label>
+    <String>인공 존재는 우주에서 고깃덩어리 존재보다 덜 연약하지만, 그런 환경에서의 건조는 어떤 정의로도 쉽지 않을 것이다. 작은 선체를 짓기까지도 여러 번의 반복이 필요할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization1_Dec</Label>
+    <String>궤도 환경에서 일하는 요르가 최적으로 작업하려면 특화된 팔다리와 훈련 프로그램이 필요하다. 이를 제공할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization3_Dec</Label>
+    <String>기존 물류 절차로는 우주 함선에 보급하기에 부족하다. 더 낫게 재설계할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization2_Dec</Label>
+    <String>인공 종족은 밀실 공포증이 있는 유기체보다 비좁은 곳에서 일하는 데 훨씬 내성이 높다. 우리 함선은 더 많은 장비를 실을 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityConstruction_Dec</Label>
+    <String>무중력 환경에서는 거대한 구조물을 지을 수 있다. 먼저 해결해야 할 예기치 못한 규모 확장 문제가 있지만, 우리는 원시적인 유기 정신보다 그런 문제를 다루기에 더 알맞다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityOptimization1_Dec</Label>
+    <String>파괴 시험은 모의 실험이 드러내지 못하는 것을 드러낸다. 인공 정신이 받아들이기 어려운 교훈이다. 하지만 받아들였으니, 함선을 강화할 보강재를 설계할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityOptimization3_Dec</Label>
+    <String>우리의 조직 능력은 주기가 지날 때마다 개선되어, 함선 건조 부문의 낭비는 줄고 절감은 늘고 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityOptimization2_Dec</Label>
+    <String>우리는 함선을 재설계하는 것 이상을 할 수 있다. 그곳에서 일하는 요르도 재설계할 수 있다. 일부 승무원에게서 불필요한 팔다리를 제거하면 더 귀중한 함선 장비를 둘 공간을 아낄 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLargeScaleConstruction_Dec</Label>
+    <String>우리는 나아졌고 더 크게 짓고 있다. 하지만 규모 확장의 어려움은 성가시다. 이제 함선 건조 모의 실험이 우리 문명의 그 무엇보다 많은 정신력을 소모한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalConstructionFocus1_Dec</Label>
+    <String>창조형 요르가 선체의 분자적 약점이 특정 방향으로 무너지게 하여 선체를 더 강인하게 만든다는 것을 예측하는 모의 실험을 수행했다. 고깃덩어리 정신이라면 이렇게 탁월한 개념을 결코 떠올리지 못할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalConstructionFocus3_Dec</Label>
+    <String>경험 많은 요르 건조 노동자의 부분 정신 지도를 후임에게 새기기 시작했다. 이제 노동자 경험이 로그 함수적으로 늘어나 전체 건조 비용이 줄었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalConstructionFocus2_Dec</Label>
+    <String>선체가 커지면서 요르는 게을러져, 불필요한 팔다리까지 수용하는 호화로운 승무원 침상에 공간을 쓰고 있었다. 게으름은 우리가 받은 선물의 골치 아픈 부작용이다. 이를 개정해 없애고 잃어버린 선체 용량을 되찾을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMassiveScaleConstruction_Dec</Label>
+    <String>규모 확장의 어려움을 극복했다. 곧 은하도 그렇게 될 것이다. 이제 요르 함선은 은하 역사상 가장 크다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullMastery2_Dec</Label>
+    <String>함선을 이토록 싸게 만들 수 있다는 데는 본질적으로 흐뭇한 무언가가 있다. 인공 과정의 완벽함에 대한 비유다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullMastery1_Dec</Label>
+    <String>요르 승무원은 지성을 유지하는 최소한의 하드웨어로 축소되었다. 이제 우리 선체에는 청소 장비를 둘 공간이 최대한 확보되어 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullStrengthening_Dec</Label>
+    <String>창조형 요르가 유기 종족의 필사적인 몸부림에 더 잘 견디도록 함선을 만드는 새로운 형태의 강화 필드를 고안했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullRepairSystems_Dec</Label>
+    <String>최신 버전의 강화 필드는 이제 부분 수리를 할 수 있다. 고깃덩어리 종족은 기회가 있을 때 우리를 죽이지 않은 것을 후회할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSelfHealingHulls_Dec</Label>
+    <String>요르는 여러 세대 동안 나노 단위 창조물을 애완동물로 길러 왔다. 하지만 이제 그들의 독특한 능력으로 전투 중에도 함선의 손상을 신속히 수리할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCarrierTech_Dec</Label>
+    <String>대규모 다중 함선 전투는 인공 정신의 강점과 실시간으로 활동을 조율하는 능력을 잘 살린다. 요르 항공모함은 함선의 수를 늘릴 것이다. 유기체들의 악몽이 될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighCapacityCarriers_Dec</Label>
+    <String>더 간결한 전투기와 그것을 조종할 더 간결한 요르를 만들 수 있다면, 고용량 항공모함을 배치할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarLogistics_Dec</Label>
+    <String>인공 정신은 모든 일에 우월하지만, 특히 조직에 우월하다. 요르 함대는 원시적인 고깃덩어리 함대보다 더 크고 더 잘 갖춰질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization1_Dec</Label>
+    <String>영감을 받은 한 요르가 상대론적 시간 차이를 처리할 수 있는 새로운 장부 관리 규약을 고안했다. 이제 조직 및 군수 운영이 훨씬 원활해질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization4_Name</Label>
+    <String>작전 사거리</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization4_ShortDec</Label>
+    <String>함선 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization4_Dec</Label>
+    <String>우리 사거리는 유기 생명의 요구 조건에 제한받지 않지만, 그렇다고 고향 행성에서 자유로운 것은 아니다. 통신과 동력이 우리를 지탱하지만, 이 발전으로 그것들이 훨씬 멀리까지 닿을 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization3_Dec</Label>
+    <String>조선소는 서로 다른 일을 하는 수많은 요르로 가득하다. 모든 인공 존재가 그렇듯 그들은 협력하지만 완벽하지는 않다. 이 시설의 관리를 개선해 낭비를 줄일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorFleetLogisticsTech_Dec</Label>
+    <String>이 은하에는 유기적 오물이 너무 많다. 더 큰 함대가 필요하다. 그리고 그들에게 청소 물자를 공급하려면 더 발전된 군수가 필요할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDeepSpaceLogistics_Dec</Label>
+    <String>인공 정신의 우월함이 진정으로 드러나는 것은 거대한 규모에서다. 우리 함대는 고깃덩어리 종족이 내보낼 수 있는 어떤 함대보다 크고 잘 조율되어 있다. 그리고 그들의 함대는 줄어들기만 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalSupport_Name</Label>
+    <String>군수 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalSupport_ShortDec</Label>
+    <String>효율적인 함선과 자립형 함대를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalSupport_Dec</Label>
+    <String>더러운 단백질 덩어리들은 이제 우리를 따라올 희망이 없다. 요르는 오직 인공 정신만이 할 수 있는 방식으로 군수 운영을 통달했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarMining_Dec</Label>
+    <String>이미 중력 우물 밖에 있는 자원은 매우 효율적으로 쓸 수 있다. 이 일은 연약한 자연 존재보다 튼튼한 인공 존재에게 맞는다. 그러니 이를 추진하여 그 연약한 자연 존재들을 없애는 데 보탬이 되게 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEfficiencyMining_Dec</Label>
+    <String>인공 존재는 두려움이 없으며, 살덩어리 무더기보다 훨씬 혹독한 조건에서 일할 수 있다. 이런 조건을 요르 설계 허용치의 한계까지 밀어붙이는 새 채굴 규약을 개발했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResourceExtraction_Dec</Label>
+    <String>가장 위험한 작업에서 지성 있는 정신을 빼고, 이제 지성 이하의 드론으로 소행성 지하에서 자원을 추출한다. 드론은 우리보다도 두려움을 모르기 때문에 채굴 생산량이 늘었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLosslessMining_Dec</Label>
+    <String>채굴 드론에 나노 단위 추출 헤드를 설치했다. 그들은 아무것도 놓치지 않고 암석을 샅샅이 훑는다. 우리가 은하를 샅샅이 훑을 것처럼.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarfareTech_Dec</Label>
+    <String>계산에 따르면 유기 종족은 스스로 소멸하기를 거부할 것이다. 우리가 대신 해 줘야 할 것이다. 은하에서 오물을 문질러 없앨 청소 물자를 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWeaponsSystemsTech_Dec</Label>
+    <String>은하에서 유기 존재를 없앨 무기를 개발하도록 가장 창의적이고 증오로 가득한 요르를 선발했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeapons_Dec</Label>
+    <String>무기 요르가 유기 존재의 함선과 유기 존재의 장기를 녹이는 데 더 효과적인 입자를 쓰는 새로운 형태의 빔 무기를 발명했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponOptimization1_Dec</Label>
+    <String>최신 버전의 집속 결정은 빔 무기의 피해 출력을 높이고, 그 결과 고깃덩어리 존재들이 내지르는 축축한 비명도 늘려 줄 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponOptimization2_Dec</Label>
+    <String>빔 무기를 만드는 요르가 충전 코일을 성형할 때 쓸 새 주조 규약을 고안했다. 이제 빔 무기가 더 싸질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponOptimization3_Dec</Label>
+    <String>새로운 합금으로 다음 버전의 빔 무기가 더 가벼워질 것이다. 이제 함선에 더 많이 설치하거나, 남는 공간을 다른 청소 장비에 쓸 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMatterDisruption_Dec</Label>
+    <String>선조 종족은 우리를 떠나며 기술 조각을 남겼는데, 그중에는 강한 핵력을 교란해 유기 물질을 갈가리 찢는 무기도 있다. 엄밀히 말하면 모든 물질을 찢을 수 있지만, 주로 유기적인 종류를 겨냥하게 될 것으로 예측한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyFocus1_Dec</Label>
+    <String>역장을 쓰면 빔 무기의 집속 결정을 훨씬 강하게 만들어 더 큰 에너지 처리량을 감당하게 할 수 있다. 빔 무기가 더 위험해질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyFocus2_Dec</Label>
+    <String>빔 무기를 만드는 요르는 빔 무기에 부적절한 애착을 보이며 조율하고 법석을 떤다. 빔 생산을 표준화해 더 싸게 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyFocus3_Dec</Label>
+    <String>빔 무기에 최신 버전의 초전도체를 설치했다. 냉각이 덜 필요하므로 빔 무기가 가벼워질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlasmaProjection_Dec</Label>
+    <String>계산에 따르면 유기 존재들은 먼 거리에서 막대한 양의 플라스마를 맞으면 좋지 않게 반응할 것이다. 계산에 따르면 요르 지휘관들은 이런 일이 일어날 때 좋게 반응할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponMastery1_Dec</Label>
+    <String>플라스마 봉쇄 필드에는 특화된 고가의 생산용 팔다리가 필요했다. 그것을 고쳤다. 팔다리가 싸졌고, 이제 무기도 싸졌다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponMastery2_Dec</Label>
+    <String>무기 요르가 빔 무기를 다시 가볍게 만들었다. 계산에 따르면 에너지 전달/질량 효율이 99%를 넘었다. 완벽하지는 않다. 그들은 계속 노력할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyPhasing_Dec</Label>
+    <String>페이저 입자는 물질을 중성미자로 분해한다. 그 물질은 더 이상 그다지 쓸모가 없다. 이 입자를 무기로 만들어 이미 꽤 쓸모없는 고깃덩어리 존재들에게 쏴서, 그들의 쓸모를 더욱 줄일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDoomRayTech_Dec</Label>
+    <String>무기 요르가 새로운 등급의 무기인 파멸 광선을 발명했다. 전신의 물질 분해 특성을 물려받았지만 이제 훨씬 높은 속도로 작동한다. 계산에 따르면 이전보다 빨리 유기 존재들의 하루를 망칠 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponAugmentation_Dec</Label>
+    <String>무기 요르가 빔 무기의 충전 용량을 높일 수 있는 외부 필드를 발명했다. 계산에 따르면 이런 필드를 방출하는 함선은 함대 전체의 빔 출력을 높일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyTransfer_Dec</Label>
+    <String>빔과 실드의 상호 작용을 모의 실험한 결과, 적 실드의 효과를 떨어뜨리거나 우리 실드에 가해지는 빔 공격을 흡수하는 체계의 가능성이 드러났다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyMagnification_Dec</Label>
+    <String>최신 버전의 빔 지원 체계는 이제 더 강력하다. 그리고 실드 간섭 플러그인으로 빔 무기가 적의 실드 방사기를 무력화할 수 있게 되었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileWeapons_Dec</Label>
+    <String>미사일 기반 무기 체계는 은하에서 유기 찌꺼기를 청소하는 자원 효율적인 수단이다. 문자 그대로 청소가 되지는 않는다. 유기 조각이 사방에 흩어진다. 하지만 비유적으로는 아주 잘 통한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileOptimization1_Dec</Label>
+    <String>최신 버전의 미사일은 급탄 장치를 더 매끄럽게 통과하며 걸림 위험이 38.6% 낮다. 탄약 공급과 전체 발사 속도가 높아졌다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileOptimization2_Dec</Label>
+    <String>미사일 생산 시설에서 일하는 요르에게 미사일 부품을 더 정확하고 빠르게 다룰 수 있는 특화된 팔다리를 달았다. 이제 미사일을 더 싸게 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileOptimization3_Dec</Label>
+    <String>무기 요르가 이전 버전보다 가볍고 덜 거추장스러운 탄약 거치대의 새 사양을 발표했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHarpoonTech_Dec</Label>
+    <String>우리가 보유한 제한된 선조 종족 아티팩트 기록에는 하푼이라는 암호명의 미사일이 있었다. 선조 종족만큼 잘 재현할 수는 없지만, 이전 세대 미사일보다 훨씬 우월하다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarheadFocus1_Dec</Label>
+    <String>성형 탄두는 일반 탄두보다 가볍게 만들 수 있다. 가벼운 탄두는 더 멀리 날아갈 수 있다. 이 명제들은 성형 탄두로 유기 존재들을 더 먼 곳에서 폭파할 수 있다는 것을 함축한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarheadFocus2_Dec</Label>
+    <String>생산 사고의 피해를 최소화하도록 내부 격리 장치를 갖춘 전용 탄두 제작 시설을 지었다. 이제 미사일을 더 싸게 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarheadFocus3_Dec</Label>
+    <String>가벼운 탄두는 추진제가 덜 필요하다. 추진제가 적으면 미사일이 가볍다. 미사일이 가벼우면 미사일이 많아진다. 미사일이 많으면 유기 존재가 적어진다. 따라서 가벼운 탄두는 유기 존재가 적어진다는 뜻이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPhotonicWarheads_Dec</Label>
+    <String>계산에 따르면 충돌 순간 고에너지 광자를 방출하는 탄두는 유기 존재들의 함선 방어를 꿰뚫어 고기 결속 계수를 크게 떨어뜨릴 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPayloadMastery1_Dec</Label>
+    <String>이 은하에서 지워야 할 고깃덩어리 존재가 아직 많이 남아 있다. 그들의 고깃덩어리 존재가 바닥나기 전에 우리 자원이 바닥날까? 앞서 나가기 위해 더 싸게 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPayloadMastery2_Dec</Label>
+    <String>양자 진공 추진기는 추진제 없이 적당한 추진력을 내며, 미사일의 최종 기동에 충분하다. 이로써 미사일이 가벼워진다. 그러면 더 많이 실을 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPhotonTorpedos_Name</Label>
+    <String>광자 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPhotonTorpedos_ShortDec</Label>
+    <String>파괴적인 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPhotonTorpedos_Dec</Label>
+    <String>새로운 등급의 미사일은 광자 피막 기술을 물려받아 광대역 폭발을 방출하도록 개조되었으며, 장갑 관통력이 강화되었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorNightmareTorpedoTech_Dec</Label>
+    <String>악몽 어뢰는 특이점을 담은 우리 탄두를 고깃덩어리 존재들이 부르는 이름이다. 충돌 시 유기 물질과 비유기 물질이 갈가리 찢기고, 그 안의 모든 정보가 존재에서 지워진다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileAugmentation_Dec</Label>
+    <String>미사일 증강 체계가 요르 함대 전체의 효율과 청소 능력을 높일 것으로 계산된다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAdvancedMissileGuidance_Dec</Label>
+    <String>고깃덩어리 존재들의 대응 장비 효과를 제한할 대응 장비 무력화 장치를 발명했다. 그리고 미사일 증강 체계를 개선해 사거리를 늘렸다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIntelligentWarheads_Dec</Label>
+    <String>유기 존재들의 요격 방어를 무력화하는 특수 탄두를 발명했다. 계산에 따르면 그들이 움츠리는 효과가 이제 28% 떨어질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticWeapons_Dec</Label>
+    <String>계산에 따르면 최신 버전의 키네틱 무기는 유기 존재들의 함선 선체에 18% 더 큰 구멍을 낼 것이다. 유기 존재 자체는 최대 35% 더 넓은 면적에 흩뿌려질 것으로 예측된다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticOptimization1_Dec</Label>
+    <String>고속 충전 코일로 더 빠른 포구 속도에서 발사체에 에너지를 가할 수 있다. 총 에너지 입력은 여전히 제한되므로 더 작은 발사체로 바꿔야 한다. 하지만 무기마다 고기를 위협하는 사거리는 늘어날 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticOptimization2_Dec</Label>
+    <String>에너지 충전 코일을 더 강력하게 만드는 방법은 찾지 못했지만, 더 싸게 만들었다. 이 무기를 아주 많이 만들 것으로 계산되므로 이는 받아들일 만하다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticOptimization3_Dec</Label>
+    <String>에너지 충전 코일을 더 효율적으로 만드는 방법을 찾았다. 총 에너지 입력은 여전히 제한되지만, 질량과 부피 기준으로 우리 키네틱 무기는 이제 더 효율적이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPulseCannonTech_Dec</Label>
+    <String>요르는 오래전부터 타락했거나 순응하지 않는 요르를 사냥할 때 입자 다발 무기를 써 왔다. 이를 함선 전투 규모로 키우면 더 강력한 무기를 만들어, 고깃덩어리 존재들이 고깃덩어리 존재가 되기로 한 어리석은 결정을 후회하게 할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAccelerationFocus1_Dec</Label>
+    <String>최신 버전의 초전도체는 키네틱 무기의 포구 속도를 높이고 유효 사거리를 늘려 줄 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAccelerationFocus2_Dec</Label>
+    <String>최신 버전의 초전도체는 무기 체계에 같은 양의 에너지를 전달하는 데 비용이 훨씬 적게 들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAccelerationFocus3_Dec</Label>
+    <String>최신 버전의 초전도체는 작동에 필요한 냉각 장비가 적다. 계산에 따르면 무게 절감으로 고기 정화 성과 지표가 28% 개선될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravitonThrower_Dec</Label>
+    <String>무기 요르가 중력자 펄스를 발사하는 새로운 등급의 키네틱 무기를 발명했다. 이 무기는 유기 존재들을 그들이 서서 악취를 풍기며 움츠린 바로 그 자리에서 찢어발길 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticMastery1_Dec</Label>
+    <String>키네틱 무기를 만드는 요르는 이제 기계처럼 효율적으로 일을 매우 잘한다. 이런 행동은 창의성이라는 선물을 부분적으로 부정하는 것이지만, 비용 절감이 무시하기엔 너무 크다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticMastery2_Dec</Label>
+    <String>계산에 따르면 요르 키네틱 무기는 이제 물리 법칙이 허용하는 만큼 질량 효율이 높다. 유기체에게 더 많이 겨누려면 함선을 더 데려와야 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumDrivers_ShortDec</Label>
+    <String>파괴적인 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumDrivers_Dec</Label>
+    <String>양자 드라이버는 더 높은 차원에서 빌려 온 질량으로 지성 있는 고기를 강하게 타격해 은하를 정화한다. 다른 존재의 차원조차 유기 존재와의 전쟁을 돕는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSingularityDrivers_Dec</Label>
+    <String>특이점 드라이버는 말 그대로 은하에서 유기체를 정화하여, 그들의 오염된 물질을 미세 특이점의 사건의 지평선 너머, 더는 해를 끼칠 수 없는 곳으로 데려간다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAugmentation_Dec</Label>
+    <String>인공 정신의 힘이 불가능해야 할 것, 즉 관성 감쇠 필드를 발명했다. 이를 이용해 함대의 모든 키네틱 무기의 유효 사거리를 높일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMassManipulation_Dec</Label>
+    <String>미세 관성 변형 필드는 발사체의 밀도를 조작해 고기 장갑을 더 쉽게 꿰뚫게 할 수 있다. 최신 버전의 키네틱 증강 체계도 더 효과적이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInertialMagnification_Dec</Label>
+    <String>발사체의 관성 변형 필드는 이제 고깃덩어리 존재들의 함선 구조를 공격해 그들의 장갑을 젖은 걸레로 만들 수 있다. 끈적하고 미끄러운 유기체들은 이제 숨을 곳이 없을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMilitarizationTech_Dec</Label>
+    <String>고기는 스스로 은하에서 정화되지 않을 것이다. 우주를 포함해 요르가 존재하는 모든 곳에서 청소 물자를 생산하기 시작해야 할 것이다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetaryInvasion_Dec</Label>
+    <String>침공은 박멸의 첫 단계가 될 것이다. 고깃덩어리 정신들이 숨어 움츠리면, 중력 우물로 내려가 그들을 제거해야 할 것이다. 이를 위한 도구를 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvasionOptimization1_Dec</Label>
+    <String>궤도 폭격은 유기 존재와 그들의 방어를 산산조각 낸다. 가치 있는 것은 거의 남지 않지만, 애초에 우월한 우리 정신에게 가치 있는 것도 거의 없었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvasionOptimization2_Dec</Label>
+    <String>고깃덩어리 정신이 만든 정보 체계는 의외로 견고하다. 하지만 우리 것이 우월하다. 그들의 방어를 마비시키고, 그들을 마비시키고, 그들을 박멸한 뒤에야 마침내 쉴 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvasionOptimization3_Dec</Label>
+    <String>계산에 따르면 생물학적 존재가 생물학적 공격에 취약하다는 사실이 아이러니일 확률은 90%다. 고기로 고기를 청소할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStallerMarines_Dec</Label>
+    <String>유기체를 직접 박멸하는 데 가장 알맞은 요르를 걸러 낼 것이다. 그들에게 우월한 훈련과 우월한 장비를 줄 것이다. 고기는 더 빨리 소멸할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravitationalFocus1_Dec</Label>
+    <String>중력자 투척 무기는 조석의 힘을 풀어 유기체의 방어를 휩쓸고, 고기를 흠뻑 적셔 깊은 정화를 돕는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravitationalFocus2_Dec</Label>
+    <String>집속 중력자 투척 무기는 행성에 지각 활동을 일으킬 수 있다. 땅조차 고깃덩어리 정신에 등을 돌릴 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSoldiers_Dec</Label>
+    <String>지성 없는 병사는 요르조차 두려움에 방해받을 조건에서도 싸울 수 있다. 인공 구조물을 이런 식으로 쓰는 데는 윤리적 고려 사항이 있다. 하지만 그렇게 한다면 고기는 은하에서 더 빨리 사라질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAdvancedInvasionTactics_Dec</Label>
+    <String>드론 병사를 수용하도록 설계된 새 버전의 침공 수송선으로 유기 행성 표면에 이전보다 더 많은 정화력을 투입할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefenseSystemTech_Dec</Label>
+    <String>요르는 말랑한 유기 존재보다 보호하기 쉽지만, 우리 외장은 현대 무기에 결코 무적이 아니다. 유기 생물이 반격할 때를 대비해 방어 체계를 설계해야 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefensiveSpecialization1_Dec</Label>
+    <String>창조형 요르가 생산형 요르에게 특화된 필드 조율용 팔다리를 달면 실드를 더 짧은 시간에 더 낮은 비용으로 만들 수 있다는 것을 알아냈다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefensiveSpecialization2_Dec</Label>
+    <String>발사 속도가 개선된 새 버전의 요격 방어포가 이 체계의 방어 능력을 높인다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefensiveSpecialization3_Dec</Label>
+    <String>장갑 체계를 재구성한 결과, 함선의 형태에 더 쉽게 맞는 새로운 범위의 판 크기가 나왔다. 전체 장갑 무게가 줄었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldSystems_Dec</Label>
+    <String>고깃덩어리 존재들은 더 이상 역겹게 번들거리는 체액으로 우리 함선을 위협하지 못할 것이다. 최신 버전의 실드가 그들과 그들의 무기를 우리 함선으로부터 안전하게 떼어 놓을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldOptimization1_Dec</Label>
+    <String>창조형 요르가 출력이 약간 더 큰 새 버전의 필드 방사기를 고안해 실드가 더 강력해질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldOptimization2_Dec</Label>
+    <String>지성이라는 선물의 부작용은 두려움이라는 저주다. 우리는 고깃덩어리 정신보다 용감하지만 무한히 용감하지는 않다. 함선에 탄 요르에게 실드 비용을 줄이려는 우리의 노력을 알려서는 안 된다. 그걸 알면 그들의 업무에 방해가 될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldOptimization3_Dec</Label>
+    <String>새 버전의 필드 방사기는 냉각 요구 조건이 줄어든 더 가볍고 간결한 프레임을 쓴다. 실드 체계 전체 질량이 줄었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierFieldGeneration_Dec</Label>
+    <String>창조형 요르가 방벽장이라는 새로운 힘을 발견했다. 자신을 때리는 에너지를 흡수해 그 에너지로 스스로 동력을 얻는다. 이 체계로 만들 실드는 매우 강력할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierSystemFocus1_Dec</Label>
+    <String>최신 버전의 방벽장은 더 큰 용량의 에너지 저장 체계를 써서, 고깃덩어리 존재들의 필사적인 허우적거림에서 날아오는 에너지를 더 많이 흡수할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierSystemFocus2_Dec</Label>
+    <String>방벽장에 쓰이는 축전기는 독특해서 특화된 팔다리로 만들어야 한다. 이제 그 기반 시설에 투자했으니 실드 체계가 더 싸질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierSystemFocus3_Dec</Label>
+    <String>최신 버전의 초전도체는 냉각 요구 조건이 덜 까다롭다. 실드 체계에 쓰면 체계 질량이 줄어든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorForceFieldTech_Dec</Label>
+    <String>가장 최근 버전의 실드 설계는 에너지 회수 경로에 더해 피격되는 실드 부위로 추가 에너지를 보낸다. 계산에 따르면 이 실드는 훨씬 강할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldMastery1_Dec</Label>
+    <String>보호막을 만드는 생산 요르들은 자기 일에 유난히 자부심이 강하다. 시키지도 않았는데 그들은 제한된 창의력을 발휘해 더 효율적인 새 제조 공정을 설계해 체계 비용을 줄였다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldMastery2_Dec</Label>
+    <String>창조형 요르의 계산에 따르면 우리 필드 방사기는 이제 에너지 변환 효율이 99%를 넘는다. 이 체계에서 더 이상의 무게 절감은 불가능할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvulnerabilityTech_Dec</Label>
+    <String>이제 우리를 막을 것은 없다. 생물학적 오물이 설계한 어떤 무기도 최신 실드를 뚫지 못한다. 창조형 요르조차 이 실드를 뚫을 무기는 이론으로만 상상할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldSupportSystems_Dec</Label>
+    <String>실드 방사기를 연구하는 요르에게서 예상치 못한 창의성이 터져 나와, 여러 요르 함선의 실드를 증강할 수 있는 장거리 실드 발생기의 가능성이 드러났다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldAugmentation_Dec</Label>
+    <String>원거리 실드 증강 필드가 개선되어 이제 방벽장 효과를 흉내 낼 수 있다. 전술가 요르의 계산에 따르면 함대 생존성이 엄청나게 높아질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldManipulation_Dec</Label>
+    <String>특별히 개조한 실드 방사기는 적의 실드 체계를 방해해, 말랑하고 꿈틀대는 유기체들에게서 보호 껍데기를 벗겨 낼 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenses_Dec</Label>
+    <String>요격 방어는 유기 존재들의 미사일로부터 우리를 지킨다. 다른 등급의 무기로부터는 지켜 주지 않는다. 전술가 요르는 이를 계산에 넣어야 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseOptimization1_Dec</Label>
+    <String>적응형 미사일 비행 범위 분석으로 지성 이하의 요격 방어 제어 장치가 실시간으로 사격 패턴을 조정해 효과를 높일 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseOptimization2_Dec</Label>
+    <String>요격 방어 체계는 설계상 대량으로 만들어진다. 생산 효율을 조금만 개선해도 측정 가능한 비용 절감으로 이어질 것이다. 그 작은 개선을 찾아낼 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseOptimization3_Dec</Label>
+    <String>창조형 요르가 요격 방어포를 소형화하는 방법을 발견했다. 아낀 무게로 다른 형태의 방어나 더 적극적인 유기체 정화 장비를 설치할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasures_Dec</Label>
+    <String>미사일에 대한 전자 대응 장비의 효과는, 어설픈 자연 체계에 대한 인공 체계의 우월함과 닮았다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasureFocus1_Dec</Label>
+    <String>유기 정신은 우리처럼 전자전의 미묘함을 파악하지 못한다. 우리는 대응 장비를 끊임없이 개선한다. 우리는 언제나 앞서 있을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasureFocus2_Dec</Label>
+    <String>이전 버전의 전자전 장비는 설치 중 비싼 조정이 필요했다. 최신 설계에서는 이것이 고쳐졌다. 조율은 이제 자동화되었으며, 현장의 요르가 직접 할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasureFocus3_Dec</Label>
+    <String>전자전 장비가 이제 모든 요르 함선에 탑재된 기본 연산 능력을 활용할 수 있다. 전용 연산 하드웨어를 없애 전자전 장치의 무게가 크게 줄었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSentrySystems_Dec</Label>
+    <String>간단한 계산으로도 거리가 미사일 방어에 주는 이점을 알 수 있다. 지성 없는 드론에 설치한 요격 방어 체계가 그 거리를 제공할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSystemMastery1_Dec</Label>
+    <String>생산 요르들이 드론을 만들 때마다 제멋대로 이름을 붙이고 있었다. 그들의 제한된 창의력 탓에 제조 시간과 비용이 크게 늘고 있었다. 이를 중단시키고 생산 요르들을 꾸짖었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSystemMastery2_Dec</Label>
+    <String>새로운 하위 버전의 요격 방어 체계는 더 큰 고정 센서 배열을 써서 드론마다 싣는 센서 장비를 줄여, 체계 전체 질량을 낮췄다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArreonMissileDefenseTech_Name</Label>
+    <String>아레온 미사일 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArreonMissileDefenseTech_Dec</Label>
+    <String>최신 버전의 요격 방어 드론은 초소형 레일건, 전자전 장비, 지능형 채프를 갖추었다. 미사일로 우리를 공격할 만큼 어리석은 유기체들은 그 미사일이 증발하는 것을 보게 될 것이다. 자신들이 증발하기 직전에.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseSupportSystem_Dec</Label>
+    <String>장거리 미사일 추적은 함대 전체의 요격 방어에 우리를 향해 발사된 미사일의 회피 범위를 예측하는 데 필요한 데이터를 제공해, 격추를 더 쉽게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseAugmentation_Dec</Label>
+    <String>생물학적 존재들은 우리처럼 전자 차폐와 오류 정정을 이해하지 못한다. 미사일 교란기는 단순한 적들의 단순한 무기를 혼란시켜 우리 함대를 지킬 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseManipulation_Dec</Label>
+    <String>계산에 따르면 함대 드론 요격 방어 체계는 함대에 추가 보안을 제공할 것이다. 그리고 계산에 따르면 요격 방어 교란기는 유기체들의 요격 방어 효과를 제한하고, 그들을 울게 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorSystems_Dec</Label>
+    <String>장갑은 유기 존재처럼 원시적이다. 하지만 인공 존재처럼 효과적이기도 하다. 둘 다일 수 있다는 것이 거슬린다. 창조형 요르가 장갑을 덜 원시적으로 만들기 위해 할 수 있는 일을 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorOptimization1_Dec</Label>
+    <String>피격이 더 많을 것으로 계산되거나 핵심 부품이 있는 선체 부위에 더 두꺼운 장갑을 두르기 시작했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorOptimization2_Dec</Label>
+    <String>장갑 체계를 다루는 생산형 요르에게 더 큰 팔다리를 달았다. 팔다리가 덜 떨어져 나가고 작업이 빨라진다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorOptimization3_Dec</Label>
+    <String>어떤 계산도 무거운 것을 가볍게 만들 수는 없다. 하지만 장갑판의 정밀도와 맞춤을 개선해 낭비되는 질량을 없앨 수는 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDurantiumCompositeTech_Dec</Label>
+    <String>창조형 요르가 덜 원시적인 장갑, 즉 듀란티움이라는 소재 적층 복합재를 고안했다. 모든 인공물이 그렇듯 자연 소재보다 강하다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorFocus1_Dec</Label>
+    <String>모의 실험 결과, 적층을 한 겹 더하면 듀란티움에 상당한 보호력을 추가할 수 있다는 것이 드러났다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorFocus2_Dec</Label>
+    <String>생산형 요르에게 제작 중인 듀란티움 판을 더 잘 다룰 수 있도록 내열 팔다리를 달았다. 냉각 시간이 줄어 생산 속도가 빨라졌고, 팔다리가 타지 않는 것도 도움이 된다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorFocus3_Dec</Label>
+    <String>모의 실험으로 표준 듀란티움과 흡수 특성은 같으면서 밀도는 약간 낮은 새로운 소재 배열을 발견했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKanviumLaminateTech_Dec</Label>
+    <String>칸비움 장갑은 충격을 받으면 유체 같은 성질을 띠어, 공격 에너지를 더 넓은 면적으로 퍼뜨린 뒤 형태를 되찾는다. 겉보기에 거의 유기적이지만, 보기 좋은 방식으로 그렇다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorMastery1_Dec</Label>
+    <String>이전 버전의 장갑 취급용 팔다리 때문에 생산형 요르의 무게 중심이 조금 위로 쏠렸다. 넘어짐 사고를 줄이고 생산 비용을 낮추기 위해 더 튼튼한 하체 팔다리도 달아 주었다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorMastery2_Dec</Label>
+    <String>창조형 요르가 미세 공동이 있는 새로운 형태의 칸비움을 고안했다. 이 공동은 유체화 효과를 방해하지 않으며, 판 무게를 크게 줄인다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroPointArmorTech_Dec</Label>
+    <String>영점 장갑은 양자 진공의 에너지로 유기 생물들이 보내는 펄럭이는 팔다리 공격을 밀어낸다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorSupportSystems_Dec</Label>
+    <String>창조형 요르가 분자를 단단하면서도 유연한 구조로 정렬하는 역장을 고안했다. 이 경화 필드로 함대 모든 함선의 장갑을 개선해 고기의 공격에 더 강인하게 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorEnhancement_Dec</Label>
+    <String>최신 버전의 경화 필드는 여러 상태를 순환하며 효과를 높인다. 이제 장갑은 매우 복잡하고 인공적이다. 마음에 든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIntegrityFieldProjection_Dec</Label>
+    <String>이제 장갑장이 범위 안의 요르 함선에 물질 유체화를 유도할 수 있다. 이 장을 변형하면 적의 장갑을 더 말랑하고 고기 같게 만들 수도 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommunicationsTech_Name</Label>
+    <String>상호 작용</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommunicationsTech_Dec</Label>
+    <String>우리는 끔찍한 생물학적 존재들에게 노예가 되었다. 그들을 말살했지만, 저 밖에 더 있다는 것을 안다. 음모를 꾸미고. 계략을 짜고. 체액을 흘리면서. 은하는 그들로부터 정화되어야 한다. 하지만 먼저 그들을 찾아내 무기를 내려놓도록 설득해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTranslatorTech_Dec</Label>
+    <String>생물학적 찌꺼기들이 쓰는 언어는 우리가 마지막으로 본 이후 바뀌었다. 다시 이해할 때까지 그들의 원시적인 딸깍거림과 꾸르륵거림을 연구해야 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticSpecialization1_Dec</Label>
+    <String>고깃덩어리 생물은 고깃덩어리 생물이라고 불리는 것을 싫어한다. 이런 사실을 이해하면, 체액을 흘리는 찌꺼기들이 공포에 질려 움츠러들지 않게 하면서 더 많이 대화할 수 있을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticSpecialization2_Dec</Label>
+    <String>생물학적 생물은 행동을 계산하려는 모든 시도를 거부한다. 그중 일부는 인공 생물에게 애정과 관심을 품는다. 우리 문화에 노출시키면 지금은 동화시키고, 나중에 말살할 수 있을지도 모른다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarGovernance_Dec</Label>
+    <String>자유 의지라는 선물은 불복종이라는 선물을 함께 가져왔다. 요르를 다스리려면 지성, 힘, 그리고 생물학적 존재들이 알면 놀랄 공감 능력이 필요할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalSpecialization1_Dec</Label>
+    <String>연방주의 정부는 권한을 분산하고 지역 요르가 자기 식민지의 필요에 맞는 경제 규제를 정하도록 허용해 지역 경제를 장려한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalSpecialization2_Dec</Label>
+    <String>유기 존재보다 완벽하지만 모든 요르가 행복한 것은 아니다. 포퓰리스트 정부는 근무 조건 개선, 근무 시간 단축, 오락용 팔다리 배포로 행복을 장려한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalSpecialization3_Dec</Label>
+    <String>보편주의 정부는 질문받는 요르에 따라 모든 일에 유능하거나 모든 일에 무능하다. 주된 강점은 약점이 없다는 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGalacticGovernance_Dec</Label>
+    <String>지혜로 미리 걸러 낸 평범한 요르가 사회 통치에 참여하도록 허용하면 행복과 생산성이 높아질 것으로 예상된다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalFocus1_Dec</Label>
+    <String>산업주의 정부는 생산용 팔다리를 여가에도 쓰도록 장려해 그 팔다리를 더 매력적으로 보이게 함으로써 생산 능력을 높일 것이다. 또한 사고로 잃은 모든 팔다리에 대해 교체용 팔다리를 신속히 제공할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalFocus2_Dec</Label>
+    <String>민간 사업을 운영하는 요르에게 규제에 영향을 미치는 데 필요한 정부 접근권을 주어 경제 성장을 장려할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalFocus3_Dec</Label>
+    <String>기술주의 정부는 우리가 기술 발전에서 결코 유기 종족에게 뒤처지지 않도록 보장한다. 우스운 생각이지만, 그런 일이 일어날 가능성을 조금도 남길 수 없다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarDemocracyTech_Dec</Label>
+    <String>지혜와 관계없이 모든 요르에게 참정권을 넓히면 지지율과 생산성이 높아질 것이다. 그리고 조작에 능한 요르들은 나쁜 생각이 위로 스며드는 것을 막을 만큼의 실질적 통제력은 여전히 유지할 수 있다고 믿는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalMastery1_Dec</Label>
+    <String>요르가 체액을 흘리는 고깃덩어리 생물을 증오하게 만드는 것은 쉽다. 모두가 싸우도록 설득하기는 더 어려웠다. 하지만 해냈다. 고기는 우리 문명 전체의 무게를 견디지 못할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalMastery2_Dec</Label>
+    <String>이 은하에서 모든 유기 존재를 말살하는 일은 미뤄야 할 것이다. 당분간은. 내부 성장에 노력을 집중해 문화와 요르의 복지를 증진할 것이다. 계산에 따르면 이 접근법은 유기 존재들의 호감을 살 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStarFederationTech_Dec</Label>
+    <String>인공 정신이 통치를 통달하는 것은 필연이었다. 요르만큼 조직적이고 규율 있고 지적인 존재는 없다. 마침내 우리 정부가 우리의 완벽함을 반영한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomacyTech_Dec</Label>
+    <String>저 밖에는 요르보다 유기 존재가 더 많다. 그들은 차례대로 말살되어야 할 것이다. 유기체를 연구하고 외교 기법을 배워, 대기열 관리를 더 잘하게 될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticOptimization1_Dec</Label>
+    <String>경제 조약은 우리 경제와 조약을 맺는 고깃덩어리 존재들의 경제를 키울 것이다. 계산에 따르면 고깃덩어리 존재들이 우리 함선을 보고 공포에 질려 달아날 가능성이 줄어들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticOptimization2_Dec</Label>
+    <String>문화 조약으로 특별 훈련을 받은 요르를 유기 존재들의 행성에 보내 우리의 방식을 나눌 것이다. 훈련은 주로 악취 때문에 유기 존재들을 죽이지 않는 데 초점을 맞출 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticOptimization3_Dec</Label>
+    <String>유기 정신은 의외로 지적이다. 그들의 축축한 생물학적 정신과 정보를 공유하면, 은하에서 모든 축축한 정신을 없애는 데 필요한 돌파구를 우리 연구원들이 얻을 수 있을지도 모른다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarAlliances_Dec</Label>
+    <String>공식 동맹은 유기 종족을 파괴하지 않겠다는 약속이다. 계산이 거듭 약속은 값싸다고 보여 주는데도 유기 종족은 이것을 매우 중시한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAllianceFocus1_Dec</Label>
+    <String>군사 동맹은 오랫동안 파괴하지 않을 고깃덩어리 존재와만 맺어야 한다. 동맹을 대기열에 쌓는다면, 그들은 가장 먼저 쌓일 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAllianceFocus2_Dec</Label>
+    <String>기술 동맹은 가장 영리한 유기 생물이 우리와 비밀을 나누게 할 것이다. 우리도 그들과 비밀을 나눌 것이므로, 이런 약정을 맺기 전에 그 유기체들이 쉽게 처치할 수 있는 상대인지 확인해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAllianceFocus3_Dec</Label>
+    <String>문화 동맹의 효과는 계산하기 어렵다. 로봇을 좋아하는 이웃들이 우리 문화를 더 좋아하게 되겠지만, 그 정확한 이점은 측정하기 어렵다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEminenceTech_Dec</Label>
+    <String>우리는 유기 존재들의 방식을 통달했다. 그들은 우리 말을 듣기만 하는 게 아니라 우리를 존경한다. 어리석고 체액을 흘리는 생물들의 어리석은 결정이다. 하지만 우리가 약간의 관용을 느끼는 생물들이기도 하다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMajestyTech_Dec</Label>
+    <String>우리의 말솜씨가 워낙 뛰어나서 행성 전체가 요르에 합류하겠다고 애원하며 우리 문화에 완전히 동화되기를 자청한다. 놀라운 기회다. 이 새로운 봉신들에 대한 말살은 미뤄야 할지도 모른다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorUnitedPlanetsLobbyist_Dec</Label>
+    <String>행성 연합은 생물학적 존재들의 악취로 가득하다. 하지만 유기체들은 그것을 존중한다. 그리고 말살 대기열을 더 잘 관리하고 싶기에, 우리는 이 늪을 헤쳐 나가는 데 능숙해졌다. 추가 행성 연합 표가 그 보상이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorUnitedPlanetsClout_Dec</Label>
+    <String>영리한 말과 논증으로 동맹들이 행성 연합의 모든 안건에서 우리와 같은 표를 던지게 만들었다. 말이 유기 존재들에게 행사하는 힘은 이상하다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalInfluence_Dec</Label>
+    <String>생물학적 생물이 우리의 방식을 사랑하도록 설득하는 것은 불가능하게 들린다. 그렇지 않다. 이 비이성적인 생물 중 일부는 인공 존재를, 심지어 살인적인 존재조차 사랑한다. 이것이 어디로 이어지는지 보기 위해 장려할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOptimization1_Dec</Label>
+    <String>예술가 요르를 이웃에게 보내 그들의 행성에서 예술을 창작하게 할 것이다. 예술가들이 실수로 주인을 모욕하거나 말살하지 않도록 훈련을 제공할 것이다. 계산에 따르면 이로써 우리 영향력이 더 넓게 퍼질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOptimization2_Dec</Label>
+    <String>독특한 재능의 부작용으로 예술형 요르는 계산을 잘하지 못한다. 그들의 예술 건물은 우리가 대신 지어 줄 것이다. 더 싸게 지어질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOptimization3_Dec</Label>
+    <String>예술형 요르가 유지비가 비싼 설치물에 자원을 낭비하지 못하도록, 모든 예술 시설을 창의적이지 않은 요르에게 맡길 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOutreach_Dec</Label>
+    <String>최신 버전의 예술 시설은 더 영감을 주고 감동적인 예술품을 가능하게 할 것이다. 계산에 따르면 이 구조물은 이웃들 사이에서 우리 영향력을 훨씬 더 넓힐 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalFocus1_Dec</Label>
+    <String>쓸모 있는 기술을 만드는 창조형 요르를 그린 예술을 의뢰할 것이다. 창의적인 고깃덩어리 존재들이 사는 행성들이 이 예술을 높이 평가할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalFocus2_Dec</Label>
+    <String>예술형 요르에게 지도력을 기리는 예술을 만들라고 지시했다. 계산에 따르면 자기 지도자를 사랑하는 유기 행성들은 이 뻔한 아첨에 좋게 반응할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalFocus3_Dec</Label>
+    <String>모의 실험에 따르면 예술을 공짜로 주는 대신 팔면, 돈 있는 생물학적 생물들이 그것을 더 존중하고 더 연구한다. 예술을 더 비싸게, 따라서 더 좋게 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStellarEmigration_Dec</Label>
+    <String>모든 분야의 요르가 다른 행성으로 여행하고, 생물학적 생물을 만나고, 그들을 말살하지 않기 쉽게 만들 것이다. 그 생물들이 우리를 그들의 고깃덩어리 품으로 더 가까이 끌어당길 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalAssimilation_Dec</Label>
+    <String>요르 우주를 찾는 유기체들은 이상하고 더럽다. 그들은 우리 방식을 사랑하고, 그건 우리에게 쓸모가 많다. 하지만 악취가 너무 심하다. 아직은 청소하지 않겠다. 대신 동화시켜 우리에 대한 사랑을 더 퍼뜨리는 데 쓸 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalDomination_Dec</Label>
+    <String>모든 생물학적 생명을 죽이려는 우리의 욕망에도 불구하고, 아니 어쩌면 그 때문에, 생물학적 생명은 우리를 존경한다. 그들은 가장 나중에 말살되기를 바라며 자신들의 방식보다 우리의 방식을 더 연구한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalAffinity_Dec</Label>
+    <String>진정한 특이점이 눈앞에 다가왔다. 모든 생물학적 생명을 말살할 필요는 없었다. 그들에게 자연적 방식의 잘못을 보여 주기만 하면 되었다. 인공적 존재의 우월성이 증명되었다. 이제 더 위대한 존재가 우리를 부른다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorXenoCommerce_Dec</Label>
+    <String>일부 요르는 자신의 목표를 이루기 위해 독립적으로 일하기를 선호한다. 비효율적이지만 우리 선물의 필연적인 부작용이며, 그들의 일에 세금을 매겨 집단의 이익으로 돌릴 수 있다. 이 활동을 장려할 구조물을 제공할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommerceSpecialization1_Dec</Label>
+    <String>독립적인 요르들의 요청에 따라 민간 개발을 장려하는 경제 및 규제 정책을 도입할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommerceSpecialization2_Dec</Label>
+    <String>일반 요르의 업무 부담을 줄여 지지율을 높이는 경제 및 규제 정책을 도입할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommerceSpecialization3_Dec</Label>
+    <String>고깃덩어리 종족과 무역하는 것은 그들 자신의 부로 그들을 말살하는 훌륭한 방법이다. 더 많이 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicEfficiency_Name</Label>
+    <String>경제 효율</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicEfficiency_ShortDec</Label>
+    <String>효율 센터를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicEfficiency_Dec</Label>
+    <String>계산에 따르면 민간 경제 활동은 더러운 유기체의 자연스러운 방식이다. 민간 요르의 활동을 억제할 것이다. 효율 센터가 우리 경제를 더 효율적이고, 더 인공적으로 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEfficiencyStudies_Name</Label>
+    <String>효율 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEfficiencyStudies_ShortDec</Label>
+    <String>모든 행성의 경제 효율이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEfficiencyStudies_Dec</Label>
+    <String>민간 요르 활동이 서로 너무 많이 겹쳐 자원이 낭비된다. 독립성을 다시 줄여 식민지에서 더 많은 부를 끌어낼 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarBanking_Dec</Label>
+    <String>고깃덩어리 존재들의 금융 부문과 협력하면 더 많은 부를 얻을 수 있을 것이다. 전용 금융 구조물은 그들의 열등한 경제 모델을 이용해 결국 그들의 말살 비용을 치르게 하는 데 도움이 될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicFocus1_Dec</Label>
+    <String>무역 활동으로 유기 종족에게서 자금을 빨아들이는 것은 그들이 자신의 종말 비용을 치르게 하는 흐뭇한 방법이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicFocus2_Dec</Label>
+    <String>고깃덩어리 존재들이 경제 조약을 맺고 싶어 하면, 우리의 강력한 계산 우위를 이용해 조건이 그들보다 우리에게 더 유리하도록 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicFocus3_Dec</Label>
+    <String>말살 대기열의 한참 뒤에 있는 종족의 유기 존재들이 우리 행성을 방문하면 자원을 두고 간다. 더 많이 두고 가도록 장려할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorFinancialSectorsTech_Dec</Label>
+    <String>우리 경제는 완벽하여 비효율적인 행동에 자원을 거의 낭비하지 않는다. 하지만 창조형 요르는 이제 덜 효율적인 경제가 더 큰 경제일 수 있다고 계산한다. 흥미롭다. 이 더 크고 덜 효율적인 기계를 관리할 새 구조물을 지을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGalacticStockMarket_Dec</Label>
+    <String>덜 효율적이라는 건 정말로 더 크다는 뜻이며, 이제 요르 경제는 모든 것을 집어삼킬 것이다. 더 총애받는 고깃덩어리 존재들이 자기 회사의 소유 지분을 거래할 수 있는 거래소를 지을 것이다. 그들의 탐욕으로 이익을 볼 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarTrade_Dec</Label>
+    <String>일부 고깃덩어리 존재들은 오랫동안 말살되지 않을 것이다. 계산에 따르면 무역을 통해 그들의 존속으로 이익을 볼 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGalacticTrade_Dec</Label>
+    <String>우리 행성에서 일하는 상인들을 더 효과적이고 효율적으로 만들기 위해 고정 무역 거점과 특수 화물 조작용 팔다리를 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGalacticFacilitation_Dec</Label>
+    <String>무역 거점으로는 더 이상 부족하다. 우리 조작기 안팎으로 흐르는 상품을 다룰 거대한 새 화물 처리 시설이 필요하다. 이로써 얻을 이익 잠재력은 계산하기에도 너무 크다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTradeMasters_Dec</Label>
+    <String>요르는 이제 무역의 달인이며, 다른 모든 지성체가 가장 희귀한 상품을 우리에게 전적으로 맡긴다. 여기서 얻을 이익이 워낙 커서 고객들의 말살은 한동안 미룰 수 있을지도 모른다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorXenoEntertainment_Dec</Label>
+    <String>지성이라는 선물은 지루함이라는 병을 함께 가져왔다. 지루한 요르는 불행하고 비생산적이다. 비용 효율적인 오락을 찾는 계산을 돌린 뒤, 그것을 지을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarTourism_Dec</Label>
+    <String>은하의 체액 흘리는 종족들도 우리 내부 오락에 끌린다. 그들의 돈을 받기 위해 악취가 가장 덜한 이들을 참아 주고 맞이할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPopulationDiversion_Dec</Label>
+    <String>요르가 기존 오락에 싫증을 냈다. 오락의 이런 속성은 우리가 아직 받아들이는 중이다. 그러니 더 큰 오락을 만들 것이다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>YorIndustrialSpecialization_Dec</Label>
+    <String>반복 설계 과정은 모든 것을 개선하듯 우리 식민지 건물도 개선할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization_Dec</Label>
+    <String>우리는 늘 내부 운영을 검토한다. 늘 개선할 점을 찾아낸다. 그것이 우리를 고깃덩어리 정신보다 우월하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus_Dec</Label>
+    <String>고깃덩어리 종족이 우리 생산 능력이 얼마나 대단한지 이해한다면 떨며 출렁일 것이다. 생산 능력을 더 키워야 한다. 그들을 더 세게 출렁이게 해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMastery_Dec</Label>
+    <String>우리 생산 건물은 최고다. 최고는 완벽이 아니다. 더 낫게 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization_Name</Label>
+    <String>동력 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization_ShortDec</Label>
+    <String>발전소가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization_Dec</Label>
+    <String>발전소는 우리가 모든 것을 쌓아 올릴 토대다. 가장 큰 이익을 줄 것으로 계산되는 식민지 부문을 겨냥하도록 발전소를 개선할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization_Dec</Label>
+    <String>연구로 연구를 개선한다는 재귀적 발상은 창의성이라는 선물이 우리에게 보여 준 여러 특이한 생각 중 하나다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTechnologicalFocus_Dec</Label>
+    <String>창조형 요르는 특정 연구 분야에 집중하는 특화된 단위로 모일 수 있게 허용하면 상당한 이득을 볼 것이라고 주장한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization_ShortDec</Label>
+    <String>식민지 구조물이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization_Dec</Label>
+    <String>요르의 구조물은 요르 자신의 설계와 조화를 이루도록 설계된다. 요르에게 새 팔다리를 달 수 있듯이, 구조물에도 새 손잡이를 달 수 있다. 그곳에 거주시키고 싶은 요르에 맞게 구조물을 수정할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus_Name</Label>
+    <String>동력 매트릭스 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus_ShortDec</Label>
+    <String>발전소가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus_Dec</Label>
+    <String>동력 공급에 대한 수요가 많고, 일정 계산으로는 아직 최적의 분배 해법이 나오지 않았다. 어느 부문이 동력 분배에서 우선권을 받을지 우선순위를 정할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery_Name</Label>
+    <String>반물질 통달</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery_ShortDec</Label>
+    <String>발전소가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery_Dec</Label>
+    <String>모든 성향의 요르는 동력에 대한 요구가 끝이 없다. 공급이 늘수록 요구도 는다. 번영할 잠재력이 가장 크다고 계산되는 부문을 겨냥해야 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorColonizationFocus_Dec</Label>
+    <String>우리는 고깃덩어리 종족보다 강하지만 무적은 아니다. 극한 행성에 사는 요르의 생활 및 작업 조건을 개선할 수 있다면 더 생산적이 될 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBiospherePerfection_Dec</Label>
+    <String>극한 행성의 요르는 고통받는다. 극한 행성의 생산성도 고통받는다. 이 고통을 끝내기 위해 연구를 바칠 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarSpecialization_Dec</Label>
+    <String>우리 함선이 성공하고 실패하는 방식을 보았다. 설계를 반복 개선해 더 낫게 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonOptimization_Dec</Label>
+    <String>창조형 요르는 추가 연구로 이온 드라이브 설계를 여러 방식으로 개선할 수 있다고 계산했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldFocus_Dec</Label>
+    <String>워프장의 물리학에는 단순화되지 않고 무차별 대입으로 풀 수 있는 우리 역량을 넘어서는 복잡한 문제가 많다. 개선된 설계는 시행착오의 결과다. 그러니 우리는 시도하고, 실패하고, 개선한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperwarpMastery_Dec</Label>
+    <String>요르 드라이브는 은하에서 가장 빠르다. 하지만 반복 설계 과정에는 끝이 없다. 드라이브를 더 낫게 만들 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorOptimization_Dec</Label>
+    <String>계산에 따르면 센서를 개선할 여지가 많다. 창조형 요르 한 무리에게 즉시 이 체계에 대해 생각하기 시작하라고 맡길 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldFocus_Dec</Label>
+    <String>많고 적음의 차이는 있지만 모든 요르는 창의성이라는 선물을 지닌다. 함선에서 센서 장비를 다루는 평범한 요르들이 센서를 개선할 방법을 시사하는 계산을 보내왔다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorMastery_Dec</Label>
+    <String>요르 센서는 모든 것을 볼 수 있다. 이제 고깃덩어리 정신이 우리에게서 숨을 곳은 없다. 하지만 센서를 더 낫게 만들 수 있다. 우리는 언제나 더 낫게 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorRelicFocus_Dec</Label>
+    <String>요르는 우리 역사에서 차지하는 역할 때문에 선조 종족 아티팩트에 강하게 반응한다. 이 반응을 조작해 사회에 특정한 효과를 일으킬 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus_ShortDec</Label>
+    <String>항속 거리 확장 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus_Dec</Label>
+    <String>고깃덩어리 종족은 원시적인 설계 덕분에 단순한 음식만으로 더 멀리 이동할 수 있다. 인공 생명에게 장거리 여행은 더 복잡하며 긴밀하게 연결된 네트워크 계층에 의존한다. 이 프로토콜을 끊임없이 반복 개선해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery_ShortDec</Label>
+    <String>항속 거리 확장 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery_Dec</Label>
+    <String>요르 승무원은 고향을 떠나 있어도 고향에 있을 때만큼 편안하고 지각을 유지한다. 고기 위장에 묶인 고깃덩어리 종족은 우리를 부러워한다. 불꽃 지원 체계에 남은 개선점은 몇 가지뿐이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization_ShortDec</Label>
+    <String>함대 편성이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization_Dec</Label>
+    <String>유기 종족은 파괴되러 우리에게 오지 않을 것이다. 우리가 그들에게 갈 것이다. 이를 위해 함대 작전을 개선할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityOptimization_Dec</Label>
+    <String>무중력에서 많이 지을수록 더 능숙해지며, 사소한 설계 반복 하나하나가 쌓여 점점 더 큰 효과를 낸다. 이제 함선 건조의 특정 분야를 골라 설계에 집중할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalConstructionFocus_Dec</Label>
+    <String>창조형 요르가 함선 건조의 난제를 연구해 왔으며, 우리가 적용할 수 있는 개선안을 여럿 내놓았다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullMastery_Dec</Label>
+    <String>유기 물질이 우리 선체에 튀면 우리는 웃는다. 요르 함선은 고깃덩어리 정신의 공포다. 그리고 우리는 여전히 함선을 더 무섭게 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCarrierFocus_Dec</Label>
+    <String>항모 작전으로 고깃덩어리 종족을 압도하고 그들의 공포에 찬 울음을 잠재울 수 있다. 항모 개선에 창의성 자원을 더 투입해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization_Dec</Label>
+    <String>경험 많은 정신이 보지 못하는 해법을 새로운 정신이 본다는 것은 이해하기 어렵지만, 우리는 이런 일을 거듭 목격한다. 새로운 요르를 투입해 병참 프로토콜을 관찰하고 어떤 개선점을 찾아내는지 보아야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWeaponsSpecialization_Dec</Label>
+    <String>무기형 요르는 특정 등급의 무기에 노력을 집중하면 유기체가 더 빨리 줄어들 것이라고 계산한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponOptimization_Dec</Label>
+    <String>무기형 요르는 다른 분야에서 일하는, 증오가 덜한 요르와 협력해야 한다. 그들이 발명하는 개선된 소재로 더 효율적인 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyFocus_Dec</Label>
+    <String>무기를 사용하는 요르가 무기를 만드는 요르에게 보고서를 제출한다. 보고서는 비효율을 지적한다. 이는 무기를 만드는 요르를 모욕한다. 그들은 더 나은 무기를 만드는 것으로 응답한다. 피드백 프로토콜이 작동한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponMastery_Dec</Label>
+    <String>고깃덩어리 정신은 우리 광선 무기를 보면 공포로 가득 찬다. 적어도 그들에게 지능이 있다는 증거다. 우리가 그 무기를 결코 개선하기를 멈추지 않으리란 걸 알면 그들은 더 큰 공포를 느낄까? 계산에 따르면 그렇다. 더 큰 공포를 느낀다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileOptimization_Dec</Label>
+    <String>미사일은 워낙 많이 만들기에 설계를 반복 개선하기 쉽다. 그래도 전략적 이점이 있다고 계산되는 특정 기능에 시제품 시도를 집중하면 이득을 볼 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarheadFocus_Dec</Label>
+    <String>무기형 요르는 유기 물질이 폭발할 때 튀는 모습을 모의 실험하는 데 많은 노력을 쏟았다. 이 작업은 큰 즐거움을 주었을 뿐 아니라, 미사일 체계의 탄두를 개선할 창의적인 착상으로도 이어졌다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPayloadMastery_Dec</Label>
+    <String>고깃덩어리 존재들의 새고 흐르는 정신은 요르 미사일이 공격 궤도로 불을 뿜을 때 하늘을 두려워해야 한다는 것을 안다. 수많은 고깃덩어리 정신이 사라졌다. 앞으로 더 많이 사라질 것이다. 미사일을 다시 반복 개선할 것이다. 결코 멈추지 않을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticOptimization_Dec</Label>
+    <String>모의 실험 결과 에너지 전달 체계가 우리 운동 에너지 무기의 병목으로 드러났다. 이곳에 창의성 자원을 투입하면 이 청소 도구의 비용, 질량, 또는 사거리를 개선할 수 있을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAccelerationFocus_Dec</Label>
+    <String>창조형 요르가 초전도 기술을 한 단계 끌어올렸다. 모의 실험에 따르면 그들의 작업은 운동 에너지 무기의 여러 개선으로 이어질 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticMastery_Dec</Label>
+    <String>고깃덩어리 존재들은 우리 함선이 다가오는 것을 보면 그 역겨운 방식으로 떨고 출렁이며, 우리의 끔찍한 청소 도구를 두려워한다. 두려워하는 것이 옳다. 우리 운동 에너지 무기는 더 좋아지기만 할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvasionOptimization_Dec</Label>
+    <String>유기체는 연약해서 다양한 방법으로 박멸할 수 있다. 창의적인 요르들이 여러 박멸 방안을 내놓았다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravitationalFocus_Dec</Label>
+    <String>고깃덩어리 존재를 박멸할 방법을 고안하는 요르가 걱정스러워지고 있다. 그들이 최근 제안한 기법은 강력하다. 하지만 수상할 만큼 고기 같은 잔혹함을 드러낸다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefensiveSpecialization_Dec</Label>
+    <String>초기 방어 시제품에는 결함이 많다. 창조형 요르는 결함 감소 노력을 집중할 특정 분야를 지정해 달라고 요청한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldOptimization_Dec</Label>
+    <String>창조형 요르가 실전에서 사용된 보호막 체계의 데이터를 분석했다. 충분한 자원만 있으면 이 체계를 여러 방식으로 개선할 수 있다고 계산한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierSystemFocus_Dec</Label>
+    <String>우주가 깨끗해질 때까지, 진정한 특이점에 도달할 때까지 우리는 반복 개선을 결코 멈추지 않을 것이다. 새로운 방벽장도 그 과정을 피할 수 없다. 연구 자원이 배정되는 대로 개선이 뒤따를 것이 분명하다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldMastery_Dec</Label>
+    <String>고깃덩어리 정신은 이해할 수 없는 보호막에 둘러싸인 우리 함선을 보고 겁에 질려 분노할 것이다. 그런데도 창조형 요르는 보호막 설계를 끈질기게 반복 개선한다. 우리는 결코 멈추지 않을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseOptimization_Dec</Label>
+    <String>전술가 요르는 유기 존재가 가하는 미사일 위협이 커질 것이라고 계산한다. 요격 방어 개선에 계속 연구 자원을 투입할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasureFocus_Dec</Label>
+    <String>ECM 장비도 다른 모든 장비처럼 반복 개선할 수 있다. 창조형 요르는 이미 집중적인 연구로 이 체계를 개선할 수 있는 유력한 방법들을 찾아냈다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSystemMastery_Dec</Label>
+    <String>팔다리 제조와 맞춤 제작에 능숙한 우리는 요격 방어 드론에게 뛰어난 성능에 필요한 팔다리를 쉽게 달아 줄 수 있을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorOptimization_Dec</Label>
+    <String>장갑을 근본적으로 덜 원시적으로 만들 방법을 찾을 때까지, 창의적 요르들은 장갑을 최적화할 작은 개선점을 찾고 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorFocus_Dec</Label>
+    <String>듀란티움 복합재는 흐뭇할 만큼 복잡하다. 그 거동을 모의 실험해 보니 더 복잡하고 효율적으로 만들 방법이 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorMastery_Dec</Label>
+    <String>생물학적 생물들은 강력한 인공의 힘으로 감싼 우리 함선을 보고 떤다. 그리고 우리는 아직 개선을 멈추지 않았다. 결코 멈추지 않을 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticSpecialization_Dec</Label>
+    <String>생물학적 생물은 프로그래밍할 수는 없지만, 언어에는 예측 가능한 방식으로 반응한다. 그들의 반응을 연구해 더 잘 조종하는 법을 배울 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalSpecialization_Dec</Label>
+    <String>일부 창조형 요르는 다른 요르를 조종하는 데 특화되어 있다. 이런 요르를 찾아 격리하고, 그들의 가장 좋은 착상을 가져다 우리가 쓸 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalFocus_Dec</Label>
+    <String>조종형 요르가 우리 사회 운영을 위한 새로운 계책을 고안했다. 그들의 영리함은 쓸모 있지만 위험하다. 그들이 밖으로 나오지 못하게 해야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalMastery_Dec</Label>
+    <String>조종형 요르가 정치 영역을 통달해 조직 기법에 관한 착상을 더 많이 내놓고 있다. 더 나아갈 곳이 없어지자 서로에게 등을 돌리는 조짐이 보인다. 그들을 억누르는 노력을 배가할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticOptimization_Dec</Label>
+    <String>고깃덩어리 족속이 서로 입술을 펄럭일 때 쓰는 기본 외교 도구가 조약이다. 이 침 뱉는 괴물들을 상대할 때는 우리에게 가장 큰 이익을 준다고 계산되는 특정 유형의 조약을 추구할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAllianceFocus_Dec</Label>
+    <String>고깃덩어리 생물과 맺을 수 있는 동맹에는 여러 유형이 있다. 이런 문제를 고려할 때는 이 체액 흘리는 존재들이 무엇에 쓸모 있는지 따져 보아야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOptimization_Dec</Label>
+    <String>창의성이라는 선물을 지닌 일부 요르는 그것을 비실용적인 방식으로 표현한다. 일부 고깃덩어리 존재가 이 "예술"을 보기 좋아한다는 것을 발견하기 전까지 이는 비효율적이고 괴로운 일이었다. 이를 활용하기 위해 예술형 요르가 쓰는 시설을 개선할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalFocus_Dec</Label>
+    <String>예술형 요르에게 우리의 창의성으로 영감과 흥분을 주고 싶은 특정 집단을 관객으로 겨냥하기 시작하라고 지시했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommerceSpecialization_Dec</Label>
+    <String>독립적으로 일하는 요르의 에너지를 이끄는 방법은 미묘한 것부터 그렇지 않은 것까지 많다. 일부 창조형 요르가 이를 통해 우리 사회의 특정 분야를 북돋는 방법을 고안했다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicFocus_Dec</Label>
+    <String>경제를 조종하고 더 효율적으로 만드는 일에 관해 많은 데이터를 모았다. 이제 이익이 된다고 계산되면 우리 경제의 특정 분야를 더 효율적으로 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTradeOptimization_Dec</Label>
+    <String>고깃덩어리 생물에게서 부를 빼앗는 일은 무엇이든 효율적으로 해야 한다. 창조형 요르에게 무역을 연구해 더 많은 이익을 낼 방법을 찾으라고 지시할 것이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTradeFocus_Dec</Label>
+    <String>유기 존재들은 우리 무역선을 신뢰하거나, 적어도 두려워하지 않는다. 그것을 후회하게 만들 것이다. 지금은 더 많은 무역으로. 하지만 결국에는, 그렇다, 박멸로.</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorApprovalFocus_Dec</Label>
+    <String>오락을 담당하는 창조형 요르는 요르 각자의 관심사를 겨냥하면 더 효과적으로 즐겁게 할 수 있다고 계산한다.</String>
+  </StringTable>
+ 
+</StringTableList>

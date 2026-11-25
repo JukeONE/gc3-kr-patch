@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CultureTraitText.xml -->
+ 
+<!-- Culture Trait Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Tier1Mercenary01_Name</Label>
+    <String>날쌘 보릭</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary01_Dec</Label>
+    <String>날쌘 보릭은 은하계를 누비며 선조 종족의 잃어버린 경이를 찾아 작은 재산을 모았습니다. 귀중한 것이 발견되면 언제나 가장 먼저 나타나고, 그 보물이 너무 위험하다고 드러나면 대개 가장 먼저 자리를 뜹니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary01_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Moves_Icon] 빠름
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary02_Name</Label>
+    <String>아드라스토스 바냐</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary02_Dec</Label>
+    <String>아드라스토스 바냐는 미지의 세계를 두려움 없이 탐험하는 것으로 유명합니다. 그의 작고 가볍게 무장한 함선은 행성 탐사에는 뛰어나지만, 스스로를 지키는 데는 그리 효과적이지 않습니다. 결코 싸움에서 도망치지 않는 아드라스토스의 습관을 생각하면 안타까운 일입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary02_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Shiprange_Icon] 사거리가 매우 깁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary03_Name</Label>
+    <String>케인 루인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary03_Dec</Label>
+    <String>케인 루인의 매력적인 미소에 넘어가 많은 이들이 미지로 향하는 그의 무모한 모험을 따라나섰습니다. 그의 함선은 무장을 갖추고 있지만, 진짜 강점은 사거리가 짧은 함선들로 이루어진 함대를 지원하는 능력입니다. 이름값도 하는데, 항해를 마칠 때마다 '호위함' 몇 척은 꼭 교체해야 하기 때문입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary03_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Shiprange_Icon] 함대와 사거리를 공유합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary04_Name</Label>
+    <String>미라주 이센</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary04_Dec</Label>
+    <String>좋은 거래는 절대 놓치지 않는 미라주 이센은 탐사 원정에서 발견한 이상 현상을 팔 때 언제나 최고의 값을 받아 냅니다. 가볍게 무장한 그의 함선은 빠르고 탐사 장비를 잘 갖추고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary04_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Stat_Credits_Icon] 이상 현상을 탐사할 때마다 25 크레딧을 법니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary05_Name</Label>
+    <String>랜소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary05_Dec</Label>
+    <String>랜소는 당신이 모르는 무언가를 알고 있습니다. 어떤 이유에선지 은하계의 어떤 해적도 그녀나 그녀의 함선 세이블에 감히 다가가지 못합니다. 그녀가 옛 동료인지, 오랜 적인지, 아니면 해적을 학살하는 강력한 무기를 가졌는지는 아무도 모릅니다. 결론은 그녀가 엄청나게 유능한 정찰병이라는 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary05_ShortDec</Label>
+    <String>[ICON=ImmuneToNebula] 성운 효과에 면역
+[ICON=Stat_Special_Icon] 해적이 무시함                                                                                                                                                                                                                                                </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary06_Name</Label>
+    <String>애러틱 켄</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary06_Dec</Label>
+    <String>H12-슈퍼는 은하계의 술집과 마약굴에서 가장 유명한 함선 중 하나입니다. 소유주이자 조종사인 애러틱 켄은 은하계에서 가장 빠른 배라고 주장하지만, 모두가 동의하지는 않습니다. 다만 그가 은하계에서 가장 말이 빠른 사람 중 하나라는 데는 모두 동의합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary06_ShortDec</Label>
+    <String>[ICON=Shiprange_Icon] 매우 빠름
+[ICON=Shiprange_Icon] 사거리가 매우 깁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary07_Name</Label>
+    <String>시저 세인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary07_Dec</Label>
+    <String>시저 세인은 생각하는 사람입니다. 그의 논리에 따르면 정찰선에는 센서가 필요합니다. 아주 많이요. 그런데 정찰선은 언제나 작은 함선을 씁니다. 시저 세인의 위대한 아이디어는 화물선 선체에 센서 장비를 잔뜩 욱여넣는 것이었습니다. 시저 세인은 이 아이디어를 자랑스러워합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary07_ShortDec</Label>
+    <String>[ICON=SensorRange_Icon] 센서 범위가 매우 넓습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary08_Name</Label>
+    <String>블랜던 주트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary08_Dec</Label>
+    <String>블랜던 주트는 24남매 집안 출신인데, 형제자매 모두가 전투에서 목숨을 잃었습니다. 집안에 씐 저주에서 필사적으로 벗어나고자 블랜던은 대신 채굴업에 뛰어들었고, 자신의 함선 조버트에 강력한 채굴 모듈을 달았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary08_ShortDec</Label>
+    <String>[ICON=Mining_Icon] 함선이 주둔한 채굴 스타베이스의 자원 산출량 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary09_Name</Label>
+    <String>칸의 피초타</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary09_Dec</Label>
+    <String>칸 사람들은 매력과 사교 예절로 유명하며, 피초타는 그 기술을 가장 잘 구사하는 유명인 중 하나입니다. 그의 함선 펜서는 은하계 어디서나 반가운 손님이며, 입항하는 항구마다 정치·문화 지도자들의 따뜻한 환영을 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary09_ShortDec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 함선이 주둔한 스타베이스의 턴당 영향력 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary10_Name</Label>
+    <String>레투이오 3세</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary10_Dec</Label>
+    <String>레투이오 3세는 악명 높은 해적이었던 할머니 레투이오의 유산에 걸맞게 살려고 평생 애써 왔고, 뛰어난 행정가가 되어 자신만의 새 길을 개척하려 했습니다. 하지만 피는 완전히 속일 수 없어서, 회사 생활 대신 프리랜서의 길을 택했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary10_ShortDec</Label>
+    <String>[ICON=AreaofEffectIcon] 함선이 주둔한 스타베이스의 효과 범위 +3.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary11_Name</Label>
+    <String>앙게키오 지 박사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary11_Dec</Label>
+    <String>5천 살이 넘었다는 소문이 도는 앙게키오 지 박사는 생물학적 장수의 전문가이거나, 아니면 소문 퍼뜨리기의 전문가입니다. 이제 식민 사업을 돕는 서비스를 제공하는 그의 식민선 폴렌은 새 행성 개척에서 인상적인 기록을 갖고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary11_ShortDec</Label>
+    <String>[ICON=CanColonizeIcon] 식민지 주민을 더 많이 태웁니다
+[ICON=Stat_Manufacturing_Icon] 이 함선으로 세운 식민지에 기본 생산력 +20%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary12_Name</Label>
+    <String>빈 비보</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary12_Dec</Label>
+    <String>난파선 생존자에서 생존 기술 전문가가 된 빈 비보는 은하계에서 가장 혹독한 행성들을 다녀오고도 살아남아 그 이야기를 들려줍니다. 이제 그는 가혹한 행성에서 새 삶을 개척하려는 식민지 주민들에게 자신의 서비스를 팔고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary12_ShortDec</Label>
+    <String>[ICON=CanColonizeIcon] 수중, 동토, 사막 극한 행성을 식민지로 삼을 수 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary15_Name</Label>
+    <String>아바타-278</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary15_Dec</Label>
+    <String>지각을 지닌 수확 장치 RG-278의 아바타입니다. RG-278은 신학적 광기로 벌어진 인공지능 숙청 때문에 자신이 만들어진 세계에서 도망쳐야 했습니다. 수백 년 동안 별 사이를 떠돈 RG-278은 이제 자신이 사랑했던 유일한 일을 하며 조용히 생계를 꾸리고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary15_ShortDec</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 함선이 주둔한 행성에 기본 생산력 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary16_Name</Label>
+    <String>트'이'트'느'프</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary16_Dec</Label>
+    <String>트'이'트'느'프는 외곽 변두리에서 온, 모음이 없는 수수께끼의 종족 출신입니다. 강력한 제작 기술을 갖춘 함선을 받은 그녀는 자기 종족을 위한 새 모음 공급원을 찾는 임무를 띠고 파견되었습니다. 이제 고향에서 멀리 떨어진 곳에 발이 묶인 그녀는 생계를 위해 함선의 서비스를 팔고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary16_ShortDec</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 함선이 주둔한 행성에 생산 +15%.
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary17_Name</Label>
+    <String>크레인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary17_Dec</Label>
+    <String>전쟁 범죄 혐의를 받는다는 소문 속에 고향 행성을 떠난, 크레인이라고만 알려진 수수께끼의 인물은 자신이 두고 온 과거에 대해 아무런 단서도 주지 않습니다. 가장 높은 값을 부르는 이에게 서비스와 방대한 지성을 제공하는 그는, 이 도덕적으로 의심스러운 길을 전에도 걸어 본 것 같습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary17_ShortDec</Label>
+    <String>[ICON=Stat_Research_Icon] 함선이 주둔한 행성에 연구 점수 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary18_Name</Label>
+    <String>앤자넷 실</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary18_Dec</Label>
+    <String>앤자넷은 누구나 알지만, 악명 높은 쌀쌀맞음 탓에 그녀를 잘 안다고 말할 수 있는 이는 드뭅니다. 문명화된 은하계에 알려진 모든 즐거움의 여주인인 앤자넷 실과 그녀의 악명 높은 파티선 바카날은 닻을 내리는 항구마다 사기를 (그리고 지독한 두통의 빈도도) 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary18_ShortDec</Label>
+    <String>[ICON=ApprovalStatIcon] 함선이 주둔한 행성에 사기 점수 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary19_Name</Label>
+    <String>친절한 마이크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary19_Dec</Label>
+    <String>친절한 마이크가 당신을 위한 거래를 준비했습니다! 사실 그는 모두를 위한 거래를 준비해 두지만, 흥미롭게도 그 거래에 대한 고객 만족도는 오래가지 않습니다. 결론은 친구, 그는 적으로 두는 것보다 내 편으로 두는 게 낫다는 겁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary19_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon] 함선이 주둔한 행성에 턴당 크레딧 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary20_Name</Label>
+    <String>실바이누</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary20_Dec</Label>
+    <String>실바이누의 이름은 은하계 절반에서 사실상 욕설이며, 그의 아주 작은 함선은 맞히기가 거의 불가능합니다. 하지만 그는 단순한 골칫거리 그 이상입니다. 랩터의 인상적인 무기 배열 덕분에 실바이누는 어느 기동 부대에서든 귀중한 전력이 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary20_ShortDec</Label>
+    <String>[ICON=Stat_Military_Power_Icon] 회피 +75%
+[ICON=KineticRangeIcon] 높은 매스 드라이버 공격력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary21_Name</Label>
+    <String>퀄런 도그</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary21_Dec</Label>
+    <String>자원 분배가 극도로 불균등한 행성 출신인 퀄런 도그의 씨족은 성문 밖의 야만인들로부터 부를 지켜 온 오랜 경험이 있습니다. 이 전문성을 우주로 가져간 것이 퀄런에게 큰 도움이 되었고, 방어 개선에 대한 그의 집착은 엄청나게 튼튼한 작은 군함을 만들어 냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary21_ShortDec</Label>
+    <String>[ICON=Hitpoints_Icon] 중형 함선만큼의 내구도</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary22_Name</Label>
+    <String>비투리안 왕자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary22_Dec</Label>
+    <String>자기 이름이 붙은 왕좌의 계승 서열 68위인 비투리안 왕자는 고향에서는 결코 출세할 수 없다는 것을 깨달았습니다. 가진 재산을 들고 별로 나선 그는 최신 빔 기술을 갖춘 군함을 마련해, 필요하다면 무력으로라도 영광을 쟁취하려 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary22_ShortDec</Label>
+    <String>[ICON=BeamRangeIcon] 빔 사거리 +50%
+[ICON=ShieldStrengthIcon] 빔 피해의 75%를 무시합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary23_Name</Label>
+    <String>소심한 지크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary23_Dec</Label>
+    <String>화가 나 있고 그걸 보여 주고 싶어 안달인 소심한 지크는, 비꼬듯 그 별명을 붙여 준 은하계에 평생 분노해 왔습니다. 그의 함선 블러전은 그만큼이나 호전적이며, 독특한 방어 체계 덕분에 가장 피비린내 나는 전투에 잘 어울립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary23_ShortDec</Label>
+    <String>[ICON=Stat_Special_Icon] 받는 모든 피해의 30%를 무시합니다 
+[ICON=BeamAugmentIcon] 강력한 시제 빔 무기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary24_Name</Label>
+    <String>태드 스톰브링어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary24_Dec</Label>
+    <String>피들워스 가문의 상속자 태드 피들워스로 태어난 태드는 안락한 삶을 버리고 용병으로서 더 본능적인 삶을 찾아 떠났습니다. 새 이름을 쓰기 시작한 뒤 (대부분은 좀 과하게 애쓴다고 생각하지만) 태드 스톰브링어는 미사일 무기 활용에 재능을 지닌, 놀라울 만큼 유능한 용병으로 거듭났습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary24_ShortDec</Label>
+    <String>[ICON=MissileAugmentIcon] 강력한 시제 미사일.
+[ICON=Stat_Handy_Icon] 전투가 끝나면 즉시 수리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary25_Name</Label>
+    <String>레인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary25_Dec</Label>
+    <String>레인은 전사 수도회의 최고참 단원입니다. 혹독한 신체 훈련 덕분에 그들의 몸은 우주 여행의 고된 환경에 놀라울 만큼 잘 적응하며, 생명 유지 장치의 효율과 사거리도 늘어납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary25_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 강력한 시제 빔 무기
+[ICON=Shiprange_Icon] 긴 사거리
+[ICON=Moves_Icon] 시제 하이퍼드라이브.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary26_Name</Label>
+    <String>카울의 맨크스 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary26_Dec</Label>
+    <String>함대전의 모든 면에 정통한 카울의 맨크스 경은 상상할 수 있는 모든 방식으로 우주선이 폭발하는 것을 보아 왔습니다. 은퇴를 앞둔 그는 이제 지원 역할을 선호하며, 함대 전체의 빔 효율을 높여 주는 모듈을 갖춘 그의 함선 엘렘브리얼은 이 역할에 꼭 들어맞습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary26_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 자신과 함대 내 모든 함선의 빔 공격력 +50%.
+[ICON=Stat_Planetary_Defense_Icon] 높은 방어력과 내구도.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary01_Name</Label>
+    <String>리프 파시어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary01_Dec</Label>
+    <String>리프 파시어에 대해 들어 본 사람조차 드뭅니다. 탐사 실력이 워낙 뛰어나서 일을 맡을 수 있는 때가 거의 없기 때문입니다. 잠시 문명 우주로 돌아와 벌써 새 임무를 찾아 몸이 근질거리는 지금, 놓쳐서는 안 될 기회입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary01_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 탐사선
+[ICON=Shiprange_Icon] 긴 사거리
+[ICON=Moves_Icon] 빠름</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary04_Name</Label>
+    <String>안타르제아의 예슈아</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary04_Dec</Label>
+    <String>조용히 말하지만 그 목소리는 멀리까지 닿는 안타르제아의 예슈아는, 이미 그의 말을 들으려 모여드는 추종자들을 여럿 거느리고 있습니다. 공정한 통치자든 폭군이든, 그와 그의 건설선을 자기 영토에 초청해 그의 추종자들을 자기 사람으로 만드는 것이 현명할 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary04_ShortDec</Label>
+    <String>[ICON=StarbaseSupport] 건설 즉시 영향력 100점.
+[ICON=InfluenceGrowth_Icon] 이후 턴당 영향력 100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary05_Name</Label>
+    <String>피트리오스 폼파도스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary05_Dec</Label>
+    <String>이름난 피트리오스 폼파도스는 은하계 역사상 가장 큰 거래와 가장 악명 높은 사기 몇 건을 성사시켰습니다. 타고난 생존자인 그는 계략과 술수가 무너질 때조차, 그의 함선 트라이림과 함께 언제나 아무 탈 없이 빠져나오는 것 같습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary05_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon] 산출량이 평소의 두 배인 교역로를 개설합니다.
+[ICON=Stat_Special_Icon] 파괴되면 고향 행성에서 다시 나타납니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary06_Name</Label>
+    <String>존디 이언스 박사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary06_Dec</Label>
+    <String>선조 고고학 교수인 존디 이언스 박사는 현장 조사를 너무 좋아해 강의를 소홀히 하는 바람에 종신 교수직을 잃을 위기에 처해 있습니다. 그의 함선 코로나도는 선조 유물과 승천 관문을 분석하는 데 남다르게 잘 갖춰져 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary06_ShortDec</Label>
+    <String>[ICON=AscensionPointsStatIcon] 스타베이스에 주둔하면 선조 연구로 얻는 보너스가 두 배가 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary07_Name</Label>
+    <String>심문관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary07_Dec</Label>
+    <String>말 한마디 하지 않아도, 모든 종족의 외계인들이 심문관 앞에서는 무너져 가장 소중히 여기는 비밀까지 기꺼이 털어놓습니다. 심문관이 어떻게 그러는지 감히 묻는 사람은 없습니다. 그의 곁에 있는 걸 좋아하는 사람도 거의 없습니다. 하지만 오합지졸을 휘어잡는 데는 정말 탁월합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary07_ShortDec</Label>
+    <String>[ICON=ApprovalStatIcon] 함선이 주둔한 행성에 지지율 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary08_Name</Label>
+    <String>칼리 다툰</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary08_Dec</Label>
+    <String>대부분의 동족처럼 극도로 인구가 과밀한 행성 출신인 칼리 다툰은 자라서 효율의 전문가가 되었습니다. 은하계가 훨씬 낭비가 심한 사람들로 가득하다는 걸 알게 된 그녀는 이제 감당할 수 있는 이들에게 자신의 전문성을 팔며, 주둔하는 행성의 경제 산출을 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary08_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon] 함선이 주둔한 행성에 턴당 크레딧 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary09_Name</Label>
+    <String>멜키우르 사반테</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary09_Dec</Label>
+    <String>지성을 지닌 자들을 육식 식물의 먹이로 바치는, 육식 식물이 지배하는 행성에서 탈출한 멜키우르 사반테는 자신의 과거에 대해 거의 말하지 않습니다. 탈출 과정에서 사랑하는 이를 잃었다는 소문도 있습니다. 그는 자신을 육식 식물의 먹이로 주지 않겠다고 약속하는 이들에게 서비스를 팔며 어느 정도 평화를 찾았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary09_ShortDec</Label>
+    <String>[ICON=Stat_Research_Icon] 함선이 주둔한 행성에 연구 점수 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary10_Name</Label>
+    <String>그흐흐흐흐스크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary10_Dec</Label>
+    <String>그흐흐흐흐흐스크는 정말 멋집니다. 모두가 그걸 알고, 모두가 그의 곁에 있고 싶어 합니다. 그흐흐흐흐흐스크 곁에 있는 사람은 누구나 그 덕분에 더 멋져지지만, 그가 떠나기로 마음먹는 날을 늘 두려워합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary10_ShortDec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 함선이 주둔한 행성의 턴당 영향력 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary11_Name</Label>
+    <String>언어의 달인</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary11_Dec</Label>
+    <String>언어의 달인은 단순한 서비스를 제공합니다. 그는 당신에게 말하는 법을 가르쳐 줄 것입니다. 당신이 아는 단어가 아니라, 더 나은 단어로. 사람들이 귀 기울이는 단어로. 그는 수수료를 받고 이 일을 하며, 그 수수료는 백 배가 되어 당신에게 돌아올 것입니다. 이걸 하지 않는다면 바보일 겁니다. 그래서. 당신은 바보입니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary11_ShortDec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 함선이 주둔하는 동안 식민지의 기본 영향력 +150점.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary12_Name</Label>
+    <String>LL-88</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary12_Dec</Label>
+    <String>LL-88은 전투에서 쓰는 잔혹한 방식으로 유명한 무자비한 암살 로봇입니다. 자신을 만든 발명가와 자신을 고용한 사람 중 상당수를 죽였다는 소문이 있어, 정말 절박한 이들만 LL-88을 고용합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary12_ShortDec</Label>
+    <String>[ICON=Malevolent_Icon] 함선 또는 소속 함대가 전투에서 이길 때마다 악의 이념 점수 +5.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary13_Name</Label>
+    <String>키프리아트의 채찍</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary13_Dec</Label>
+    <String>폭군 키프리아트 여왕의 오른팔인 채찍은 주인의 명으로 비밀 임무를 떠났다가, 돌아와 보니 여왕은 살해당했고 고향은 파괴되어 있었습니다. 채찍은 별로 달아나 용병 일을 하며, 언젠가 복수할 때 필요할 무기로 함선을 무장하고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary13_ShortDec</Label>
+    <String>[ICON=BeamRangeIcon] 빔 사거리 +50%
+[ICON=BeamAccuracyIcon] 빔 명중률 +50%
+[ICON=Stat_Military_Power_Icon] 회피 +50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary14_Name</Label>
+    <String>바실리스크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary14_Dec</Label>
+    <String>은하계에서 가장 위험한 살인자 중 하나로 꼽히는, 바실리스크라고만 알려진 존재는 모든 지성체 종족의 피를 손에 묻혔다고 주장합니다. 그 말을 믿는 이는 드물지만, 면전에서 따져 묻는 이는 아무도 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary14_ShortDec</Label>
+    <String>[ICON=KineticAugmentIcon] 시제 매스 드라이버
+[ICON=Moves_Icon] 빠름
+[ICON=Shiprange_Icon] 사거리가 매우 깁니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary15_Name</Label>
+    <String>스핀</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary15_Dec</Label>
+    <String>장애를 안고 태어난 스핀은 자기 종족이 기본적인 사회적 인정을 받는 데 필요한 팔다리가 많이 부족했습니다. 은둔자가 된 그는 두 가지 열정, 즉 드론 조종과 원한 품기에 몰두했습니다. 이 두 기술은 그가 지금 몸담은 용병 세계에서 놀라울 만큼 쓸모가 있었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary15_ShortDec</Label>
+    <String>[ICON=FightersCap_Icon] 요격 드론 5기를 싣고 다닙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary16_Name</Label>
+    <String>와로 제독</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary16_Dec</Label>
+    <String>우테의 와로 제독의 개인 기함 퍼슈트는 레페쿨라이 III 전투에서 살아남은 우티니즈 함대의 유일한 전력이었습니다. 동족의 수치가 된 와로와 그의 승무원들은 우티니즈 영역을 떠나 용병 일로 근근이 생계를 꾸리고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary16_ShortDec</Label>
+    <String>[ICON=MissileAugmentIcon] 강력한 시제 미사일 무기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary17_Name</Label>
+    <String>밤의 주먹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary17_Dec</Label>
+    <String>은하계에서 가장 유명한 해적 중 하나인 밤의 주먹은 최근 무법자의 삶을 버리고 그럭저럭 존중받는 용병 세계에 들어서기로 했습니다. 이 유명한 악당이 왜 자유를 버렸는지는 알려지지 않았지만, 사랑을 찾았다는 소문도 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary17_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 강력한 시제 빔 무기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary18_Name</Label>
+    <String>워터슨 비테</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary18_Dec</Label>
+    <String>워터슨 비테는 자기 이름이 붙은 함선을 발명했는지, 아니면 그냥 훔쳤는지 말하지 않습니다. 설명할 필요도 없는 것은 함대 전체에 초공간 도약 거품을 펼칠 수 있는 능력 덕분에 용병 시장에서 인기가 높다는 점입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary18_ShortDec</Label>
+    <String>[ICON=Moves_Icon] 함대 내 모든 함선의 이동력 +50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary19_Name</Label>
+    <String>크뢰거 폰 트란트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary19_Dec</Label>
+    <String>부유하게 태어나 게으름을 즐기는 크뢰거 폰 트란트는 최근 용병으로서 좀 놀아 보기로 했습니다. 부모를 졸라 거대한 실드를 갖춘 함선을 얻어 낸 그는 새 친구들 사이에서 인기를 높이려고 시제 실드 투사기까지 달았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary19_ShortDec</Label>
+    <String>[ICON=ShieldStrengthIcon] 함대 내 모든 함선이 실드 방어력 10점을 무료로 받습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary20_Name</Label>
+    <String>홀로파이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary20_Dec</Label>
+    <String>특이한 말투와 뒤통수에서 늘어진 전선 때문에, 많은 이들이 홀로파이가 반쯤 컴퓨터가 아닐까 궁금해합니다. 확실한 것은 그의 함선 조준 컴퓨터가 매우 효과적이어서, 홀로파이와 함께하는 함대는 전투 효율이 높아진다는 점입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary20_ShortDec</Label>
+    <String>[ICON=AllWeaponsIcon] 함대 내 모든 무기의 사거리 +30%
+[ICON=AllWeaponsIcon] 함대 내 모든 무기의 발사 속도 +30%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary21_Name</Label>
+    <String>스트래퍼드 리트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary21_Dec</Label>
+    <String>세 명의 컴퓨터 전문가의 영혼이 깃든 생체 기계인 스트래퍼드 리트는 괴물 같은 존재입니다. 그의/그녀의/그들의 함선 게슈탈트는 회피와 조준 모듈이 효과적이기로 악명 높으며, 함대 전체의 전투 효율을 높일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary21_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon]  함대 내 모든 함선의 회피 +30% 
+[ICON=BeamAugmentIcon]  함대 내 모든 무기의 명중률 +30%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary22_Name</Label>
+    <String>일리아의 반 쇠르트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary22_Dec</Label>
+    <String>십여 년 전, 일리아 식민지는 매스 드라이버로 무장한 용병 함대에 의해 우주에서 전멸했습니다. 복수를 맹세한 반 쇠르트는 시제 관성 감쇠장을 함선에 달고, 악당들을 추적하기 위해 용병 세계에 잠입했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary22_ShortDec</Label>
+    <String>[ICON=KineticAttackIcon] 함대 내 모든 함선이 매스 드라이버 피해의 75%를 무시합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary23_Name</Label>
+    <String>이이즈 지이이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary23_Dec</Label>
+    <String>시민들이 지도자가 무기에 얼마나 쓰는지 안다면, 그 지도자는 오래 자리를 지키지 못할 것입니다. 무기 계약업자 이이즈 지이이에게는 이 문제의 해결책이 있습니다. 그는 기록을 아주, 아주 엉망으로 관리합니다. 그래서 그를 고용하는 정치인들에게 큰 인기를 끌고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary23_ShortDec</Label>
+    <String>[ICON=StatTooltipBreakdown_Military_Icon] 함선이 주둔한 행성에 군사 생산 +100%.
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary24_Name</Label>
+    <String>에벨론 마샤</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary24_Dec</Label>
+    <String>지금 이야기하는 상대가 진짜 에벨론 마샤인지 알기 어렵습니다. 변장의 달인이며 미끼, 대역, 드론을 대신 내세우는 것으로 알려진 마샤의 신중함은, 무모한 공격성으로 더 유명한 용병 세계에서 그녀를 특이한 인물로 만들었습니다. 그래도 인기는 높은데, 그녀의 함선 스카우가 전투 잔해를 회수할 수 있기 때문입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary24_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon]  함대 회피 +50%, 전투에서 살아남을 때마다 250 크레딧을 회수합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary01_Name</Label>
+    <String>라크트 리처</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary01_Dec</Label>
+    <String>라크트 리처는 용병이라기보다는 프리랜서 행정가에 가깝습니다. 아주 작은 몸짓 하나로 사람의 충성을 얻어 내는 능력이 있어, 그의 주변 사람들은 갑자기 훨씬, 훨씬 더 열심히 일하고 싶어집니다. 스타베이스에 주둔하면 그 효과가 눈에 띄지 않을 수 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary01_ShortDec</Label>
+    <String>[ICON=AreaofEffectIcon] 함선이 주둔한 스타베이스의 효과 범위 +100%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary02_Name</Label>
+    <String>마지막 보야르</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary02_Dec</Label>
+    <String>오래전 전쟁으로 종족 전체가 멸망한 마지막 보야르는 놀라운 능력을 지니고 있습니다. 죽은 행성에 생명을 불어넣는 능력입니다. 하지만 그곳에 살 다른 보야르가 남아 있지 않기에 이 능력은 선물인 동시에 저주이며, 그는 가장 높은 값을 부르는 이에게 서비스를 제공하고 그 돈으로 동족의 기념비를 세우겠다고 맹세했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary02_ShortDec</Label>
+    <String>[ICON=CanColonizeIcon] 죽은 행성 하나를 16등급 거주 가능 행성으로 바꿉니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary03_Name</Label>
+    <String>루이레 포다크 누</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary03_Dec</Label>
+    <String>조용한 인물인 루이레 포다크 누는 흥미로운 이야기를 들려줍니다. 그녀는 먼 거리에 있는 존재들의 마음을 흔들 수 있는 강력한 선조 건설선을 발견했습니다. 그리고 그것을 당신이 쓰게 해 줄 생각이 있습니다. 물론 비용은 천문학적이어서 아직 아무도 그 제안을 받아들이지 않았습니다. 하지만 잠재적인 보상은 어마어마합니다...</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary03_ShortDec</Label>
+    <String>[ICON=AreaofEffectIcon] 효과 범위 안의 수도가 아닌 행성을 즉시 전향시킵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary04_Name</Label>
+    <String>닥-탓-섬</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary04_Dec</Label>
+    <String>닥-탓-섬은 지각을 지닌 공장선 에이펙스를 대리한다고 주장하지만, 둘의 진짜 관계가 무엇인지는 아무도 확실히 모릅니다. 에이펙스는 돈을 벌고 싶어 하는 듯하며, 그러기 위해 일할 의향도 있습니다. 함선의 능력은 타의 추종을 불허하지만, 아직은 둘을 믿고 승낙한 고객이 거의 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary04_ShortDec</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 함선이 주둔한 행성에 생산 +25%.
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary05_Name</Label>
+    <String>맨셀 슬레이더</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary05_Dec</Label>
+    <String>맨셀 슬레이더는 짧은 거리만큼 미래로 여행할 수 있게 해 주는 선조 아티팩트를 발견했다고 주장합니다. 그게 사실인지는 논란의 여지가 있지만, 그가 함선 시드랫 깊숙한 곳에서 정기적으로 들고 나오는 특이한 장치들은 논란의 여지가 없습니다. 그가 있으면 행성의 연구 활동 효율이 극적으로 높아질 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary05_ShortDec</Label>
+    <String>[ICON=Stat_Research_Icon] 함선이 주둔한 행성에 연구 +25%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary06_Name</Label>
+    <String>벨룸의 선제후</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary06_Dec</Label>
+    <String>벨룸의 선제후는 일을 처리하는 법을 압니다. 재능 있는 정치인 가문의 최신 후계자인 그녀가 차분하게 몇 마디만 건네면 거의 어떤 당사자들이든 서로에게 이로운 합의에 이릅니다. 적어도 그녀에게 이로운 합의에는요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary06_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon] 함선이 주둔한 행성에 턴당 크레딧 +25%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary07_Name</Label>
+    <String>LK 시스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary07_Dec</Label>
+    <String>고대 선조 나노 기술을 쓰는 강력한 생산 모듈을 갖춘 함선 스트레이저와 그 함장 LK 시스는, 더 많은 것이 지금 당장, 아무것도 묻지 않고 필요한 은하계 곳곳에서 인기 상품입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary07_ShortDec</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 함선이 주둔한 행성에 기본 생산력 +10%.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary08_Name</Label>
+    <String>아치 세인그레이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary08_Dec</Label>
+    <String>아치 세인그레이브에게는 조용한 대화 말고는 어떤 무기도 필요 없습니다. 은하계 곳곳에 빚진 사람이 있어서, 그의 함선이 성계에 도착하기만 해도 정치인, 사업가, 그 밖의 출세주의자들이 자리다툼을 벌이며 아래 사회에 엄청난 파장이 입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary08_ShortDec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 함선이 주둔한 행성에 기본 영향력 +250점, 턴당 영향력 +100%.
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary09_Name</Label>
+    <String>무리 지도자 잣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary09_Dec</Label>
+    <String>잣은 공생 네트워크 연결 장치를 스스로 장착한 용병 부족의 명목상 지도자입니다. 이 시술은 그들을 엄청나게 유능한 전투기 조종사로 만들어 줄 뿐 아니라 서로 꽤 잘 지내게 해 주어서, 무리 지도자 잣은 항공모함 링크드 에어리에 더 많은 인원을 태울 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary09_ShortDec</Label>
+    <String>[ICON=FightersCap_Icon] 강습 드론 4기
+[ICON=FightersCap_Icon] 호위 드론 4기
+[ICON=FightersCap_Icon] 강습 전투기 5기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary10_Name</Label>
+    <String>리제트 드 우르트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary10_Dec</Label>
+    <String>전쟁으로 얼룩진 켄타우루스 팔 출신의 군벌인 리제트 드 우르트는 평생 수십억 명의 목숨이 꺼지는 것을 보았고, 그중 절반이 훨씬 넘는 죽음의 원인이었습니다. 그녀의 전함 엑스크루시에이터는 균형이 잘 잡혀 있으며 강력한 공격·방어 체계를 갖추고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary10_ShortDec</Label>
+    <String>[ICON=KineticAugmentIcon] 강력한 시제 매스 드라이버
+[ICON=Stat_Planetary_Defense_Icon] 모든 종류의 높은 방어력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary11_Name</Label>
+    <String>얼 스트라테고</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary11_Dec</Label>
+    <String>어린 시절 해적에게 붙잡힌 얼 스트라테고는 평생을 암흑가에서 보냈고, 그들 사이에서 출세해 은하계에서 가장 두려운 용병 중 하나가 되었습니다. 용병 생활이 얼마나 빠듯할 수 있는지 뼈저리게 아는 그의 함선 피셔는 놀라울 만큼 효율적이며 최소한의 군수 지원만 있으면 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary11_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 강력한 빔 무기
+[ICON=ShipLogistics_Icon] 군수 점수를 2점만 차지합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary12_Name</Label>
+    <String>라즈 플리트슨</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary12_Dec</Label>
+    <String>라즈 플리트슨은 협약이라는 사회주의 공동체의 대변인입니다. 놀라울 만큼 유능한 용병인 그들은 활동으로 얻은 모든 수익을 갈등 없이 똑같이 나눕니다. 그들의 함선 시클은 신속한 타격 능력으로 유명합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary12_ShortDec</Label>
+    <String>[ICON=MissileAugmentIcon] 강력한 미사일 무기
+[ICON=Shiprange_Icon] 긴 사거리
+[ICON=Moves_Icon] 빠름</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary13_Name</Label>
+    <String>포엘라카</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary13_Dec</Label>
+    <String>컬렉티브는 포엘라카라는 존재의 복제인간들로만 승무원이 채워진 함선입니다. 그중 누가 원조 포엘라카인지, 심지어 원조가 아직 살아 있는지도 아무도 모릅니다. 그들은 그런 질문을 좀 무례하다고 여깁니다. 하지만 기원에 대한 의문이 그들의 효율을 제한하지는 않는 듯하며, 그들의 함선은 모든 형태의 전투에서 위험하기로 악명 높습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary13_ShortDec</Label>
+    <String>[ICON=AllWeaponsIcon] 모든 종류의 강력한 무기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary14_Name</Label>
+    <String>XRT80-DEF</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary14_Dec</Label>
+    <String>XRT80-DEF는 거대한 항공모함 헬름더 안에 있는 강력한 컴퓨터의 아바타입니다. 승무원은 전원 생물체인데, 그중 누구도 왜 AI의 명령을 주저 없이 따르는지 설명하지 않습니다. 헬름더는 은하계의 별종이지만 엄청나게 위험한 존재로, 거대한 전투기 편대와 그들의 공격을 엄호할 회피 모듈을 운용할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary14_ShortDec</Label>
+    <String>[ICON=FightersCap_Icon] 호위 드론 6기
+[ICON=FightersCap_Icon] 강습 전투기 10기
+[ICON=JammingIcon] 함대 내 모든 함선 회피 50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary15_Name</Label>
+    <String>에노프리움타 쉬</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary15_Dec</Label>
+    <String>함선 샤우트의 무자비한 지도자 에노프리움타 쉬는 승무원 전원의 가족을 인질로 잡아 완벽한 충성을 보장받습니다. 이 동기 부여 방식의 장기적인 효과는 차치하고, 샤우트는 공격과 방어의 균형이 잡힌 무시무시하게 유능한 드레드노트입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary15_ShortDec</Label>
+    <String>[ICON=KineticAugmentIcon]  강력한 매스 드라이버
+[ICON=KineticRangeIcon] 매스 드라이버 사거리 +100%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary16_Name</Label>
+    <String>장로 크리앗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary16_Dec</Label>
+    <String>종교적 금욕주의 수도회의 장로인 크리앗은 여성으로만 이루어진 은둔처호의 승무원들을 지휘합니다. 부정한 외부인과는 종교에 대해 이야기하지 않는 그들의 신앙에서 가장 눈에 띄는 특징은, 돈을 받으면 기꺼이 살인을 한다는 점인 듯합니다. 덧붙이자면, 그들은 그 일을 아주, 아주 잘합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary16_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 강력한 빔 무기
+[ICON=BeamAugmentIcon] 빔 피해의 75%를 무시합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary17_Name</Label>
+    <String>레스먼 신부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary17_Dec</Label>
+    <String>레스먼 신부는 분쟁으로 얼룩진 이 은하계에서 가족을 잃은 아이들을 돌보는 것으로 암흑가에서 유명한 인물입니다. 다만 그가 완전히 이타적인 목적으로 이 일을 하는 건 아니라고 해야겠습니다. 그는 아이들을 시켜 함선 윌로의 함대 실드 생성기를 관리하게 합니다. 용병으로 일하는 그들은 전쟁을 끝낼 수는 없어도, 적어도 부모 없이 자라는 아이들이 더 늘지 않게 하려고 애씁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary17_ShortDec</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] 함대 내 모든 방어력 +50%
+[ICON=JammingIcon] 회피 75%
+[ICON=BeamAugmentIcon] 빠름</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary18_Name</Label>
+    <String>혼 말퇴즈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary18_Dec</Label>
+    <String>다작하는 발명가 혼 말퇴즈는 최신 발명품인 군함 식스마를 살 구매자를 찾지 못했습니다. 그 효과를 직접 은하계에 보여 주겠다고 맹세한 그는, 원하는 장기 무기 계약을 따낼 때까지 공개 시장에 서비스를 내놓고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary18_ShortDec</Label>
+    <String>[ICON=AllWeaponsIcon] 강력한 시제 무기
+[ICON=Shiprange_Icon] 긴 사거리
+[ICON=Moves_Icon] 빠름</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary19_Name</Label>
+    <String>켈피 위트크</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary19_Dec</Label>
+    <String>다른 이들이 지루함을 볼 때, 켈피 위트크는 기회를 봅니다. 뾰족한 이빨의 살인자들로 가득한 시장에서 그녀는 함대 지원의 수익성을 알아보았습니다. 그녀의 함선 캐러밴은 함대 내 모든 함선의 속도와 사거리를 높여 주는 강력한 초공간장 증폭 장치를 갖추고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary19_ShortDec</Label>
+    <String>[ICON=Moves_Icon] 함대 내 모든 함선의 이동력 +50%
+[ICON=Shiprange_Icon] 함대 전체에 사거리 350칸 부여</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary20_Name</Label>
+    <String>브루투스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary20_Dec</Label>
+    <String>브루투스는 똑똑하지 않습니다. 그래서 그가 어떻게 전방위 방어장 투사 모듈을 손에 넣었는지 아무도 확실히 모릅니다. 폭력이 쓰였을 가능성이 높습니다. 어쨌든 그 모듈을 함선 데르에 쑤셔 넣은 덕분에, 그는 함대 내 모든 함선의 생존력을 높여 주는 아주 귀중한 존재가 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary20_ShortDec</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] 함대 내 모든 방어력 +10
+[ICON=Stat_Special_Icon] 모든 피해의 75%를 무시합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary21_Name</Label>
+    <String>그림자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary21_Dec</Label>
+    <String>그림자라고 알려진 수수께끼의 인물은 시제 무기와 피해 복구 장치를 갖춘, 설계를 전혀 알 수 없는 함선을 지니고 있습니다. 레이스라 불리며 어딘가의 무기 연구소에서 훔쳤을 가능성이 높은 이 함선을, 그림자는 진짜 주인들에게서 끊임없이 도망치며 용병 일에 쓰고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary21_ShortDec</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon]  강력한 매스 드라이버
+[ICON=Stat_Ship_Maintenance_Icon] 함대 전체의 전략·전술 수리가 늘어납니다.</String>
+  </StringTable>
+ 
+</StringTableList>

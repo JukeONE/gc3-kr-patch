@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+     <!-- Tywom -->	
+<StringTable><Label>PlanetAlphaRepeculaeI_Name</Label><String>알파 레페쿨라이 I</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeII_Name</Label><String>알파 레페쿨라이 II</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeIII_Name</Label><String>알파 레페쿨라이 III</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeIV_Name</Label><String>알파 레페쿨라이 IV</String></StringTable>
+<StringTable><Label>PlanetTywomia_Name</Label><String>타이워미아</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeVI_Name</Label><String>알파 레페쿨라이 VI</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeVII_Name</Label><String>알파 레페쿨라이 VII</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeVIII_Name</Label><String>알파 레페쿨라이 VIII</String></StringTable>
+	
+	
+     <!-- Mukay -->	
+<StringTable><Label>PlanetBetaPavoI_Name</Label><String>베타 파보 I</String></StringTable>
+<StringTable><Label>PlanetMuKayaan_Name</Label><String>무케이안</String></StringTable>
+<StringTable><Label>PlanetBetaPavoIII_Name</Label><String>베타 파보 III</String></StringTable>
+<StringTable><Label>PlanetBetaPavoIV_Name</Label><String>베타 파보 IV</String></StringTable>
+<StringTable><Label>PlanetBetaPavoV_Name</Label><String>베타 파보 V</String></StringTable>
+<StringTable><Label>PlanetPiRala_Name</Label><String>피랄라</String></StringTable>
+	
+	
+	
+	    <!-- Mowlings -->
+		<StringTable><Label>PlanetMoop_Name</Label><String>무프</String></StringTable>
+		<StringTable><Label>PlanetDeltaXiphiosII_Name</Label><String>델타 크시피오스 B II</String></StringTable>
+		<StringTable><Label>PlanetDeltaXiphiosIII_Name</Label><String>델타 크시피오스 B III</String></StringTable>
+		<StringTable><Label>PlanetBloop_Name</Label><String>블룹</String></StringTable>
+		<StringTable><Label>PlanetIshara_Name</Label><String>이샤라</String></StringTable>
+		<StringTable><Label>PlanetPloop_Name</Label><String>플룹</String></StringTable>
+		<StringTable><Label>PlanetBurrrr_Name</Label><String>부르르르</String></StringTable>
+	
+	
+	<StringTable><Label>PlanetAlphaAcroixI</Label><String>알파 아크로익스 I</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixII</Label><String>알파 아크로익스 II</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixIII</Label><String>알파 아크로익스 III</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixIV</Label><String>알파 아크로익스 IV</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixV</Label><String>알파 아크로익스 V</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixVI</Label><String>알파 아크로익스 VI</String></StringTable>
+	
+	
+		  <!-- Free Trandals -->
+		  
+<StringTable><Label>PlanetDeltaGladiusI_Name</Label><String>델타 글라디우스 I</String></StringTable>
+<StringTable><Label>PlanetDeltaGladiusII_Name</Label><String>델타 글라디우스 II</String></StringTable>
+<StringTable><Label>PlanetVillsy_Name</Label><String>빌시</String></StringTable>
+<StringTable><Label>PlanetEmalsa_Name</Label><String>에말사</String></StringTable>
+<StringTable><Label>PlanetHilx_Name</Label><String>힐크스</String></StringTable>
+
+</StringTableList>

@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- AbilityText.xml -->
+ 
+  <StringTable>
+    <Label>ColonizersAbility_Name</Label>
+    <String>개척자</String>
+  </StringTable>
+  <StringTable>
+    <Label>ColonizersAbility_ShortName</Label>
+    <String>개척자</String>
+  </StringTable>
+  <StringTable>
+    <Label>ColonizersAbility_Dec</Label>
+    <String>모든 새 식민지의 첫 시설이 무료</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DevoutAbility_Name</Label>
+    <String>독실함</String>
+  </StringTable>
+  <StringTable>
+    <Label>DevoutAbility_ShortName</Label>
+    <String>독실함</String>
+  </StringTable>
+  <StringTable>
+    <Label>DevoutAbility_Dec</Label>
+    <String>이념을 추가할 때마다 문화가 성장합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EngineersAbility_Name</Label>
+    <String>기술자</String>
+  </StringTable>
+  <StringTable>
+    <Label>EngineersAbility_ShortName</Label>
+    <String>기술자</String>
+  </StringTable>
+  <StringTable>
+    <Label>EngineersAbility_Dec</Label>
+    <String>조선소와 소행성 생산이 평소의 절반 속도로 감소합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenophobicAbility_Name</Label>
+    <String>외계인 혐오</String>
+  </StringTable>
+  <StringTable>
+    <Label>XenophobicAbility_ShortName</Label>
+    <String>외계인 혐오</String>
+  </StringTable>
+  <StringTable>
+    <Label>XenophobicAbility_Dec</Label>
+    <String>모든 식민지에서 경제, 연구, 사회 건설이 크게 증가하고, 군사 건설과 관광은 75%, 영향력은 50% 감소하며, 꿈의 비밀회의 업적을 건설할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TimeTravelersAbility_Name</Label>
+    <String>시간 여행자</String>
+  </StringTable>
+  <StringTable>
+    <Label>TimeTravelersAbility_ShortName</Label>
+    <String>시간 여행자</String>
+  </StringTable>
+  <StringTable>
+    <Label>TimeTravelersAbility_Dec</Label>
+    <String>미래에서 이 시대로 거슬러 왔습니다. 뛰어난 기술, 기반 시설 없음.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeroicAbility_Name</Label>
+    <String>영웅적</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeroicAbility_ShortName</Label>
+    <String>영웅적</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeroicAbility_Dec</Label>
+    <String>전쟁 대학 기술을 보유하고 시작하며, 행성을 방어하는 군단에 보너스.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZealotsAbility_Name</Label>
+    <String>광신도</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZealotsAbility_ShortName</Label>
+    <String>광신도</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZealotsAbility_Dec</Label>
+    <String>행성을 정복할 때마다 이념 점수를 추가로 얻습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnrelentingAbility_Name</Label>
+    <String>불굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnrelentingAbility_ShortName</Label>
+    <String>불굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnrelentingAbility_Dec</Label>
+    <String>침공에 크레딧이 들지 않습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientAbility_Name</Label>
+    <String>고대</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientAbility_ShortName</Label>
+    <String>고대</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientAbility_Dec</Label>
+    <String>선조 아티팩트와 이상 현상에서 연구를 얻습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnwaveringAbility_Name</Label>
+    <String>불굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnwaveringAbility_ShortName</Label>
+    <String>불굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnwaveringAbility_Dec</Label>
+    <String>식민지가 문화 전향되기 훨씬 어렵습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntrepreneursAbility_Name</Label>
+    <String>상인</String>
+  </StringTable>
+  <StringTable>
+    <Label>EntrepreneursAbility_ShortName</Label>
+    <String>상인</String>
+  </StringTable>
+  <StringTable>
+    <Label>EntrepreneursAbility_Dec</Label>
+    <String>교역로가 양측 모두에 지지율 보너스를 주며, 교역로 2개 추가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealthyAbility_Name</Label>
+    <String>부유함</String>
+  </StringTable>
+  <StringTable>
+    <Label>WealthyAbility_ShortName</Label>
+    <String>부유함</String>
+  </StringTable>
+  <StringTable>
+    <Label>WealthyAbility_Dec</Label>
+    <String>관광이 활성화된 상태로, 추가 크레딧을 갖고 시작</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PatrioticAbility_Name</Label>
+    <String>관료</String>
+  </StringTable>
+  <StringTable>
+    <Label>PatrioticAbility_ShortName</Label>
+    <String>관료</String>
+  </StringTable>
+  <StringTable>
+    <Label>PatrioticAbility_Dec</Label>
+    <String>행성의 생산 배분을 직접 조정할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProlificAbility_Name</Label>
+    <String>다산</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProlificAbility_ShortName</Label>
+    <String>다산</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProlificAbility_Dec</Label>
+    <String>행성이 식민선이 싣고 온 인구보다 50% 많은 인구로 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdaptableAbility_Name</Label>
+    <String>적응력</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdaptableAbility_ShortName</Label>
+    <String>적응력</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdaptableAbility_Dec</Label>
+    <String>수중, 동토, 불모 행성을 식민지로 삼을 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeterminedAbility_Name</Label>
+    <String>결연함</String>
+  </StringTable>
+  <StringTable>
+    <Label>DeterminedAbility_ShortName</Label>
+    <String>결연함</String>
+  </StringTable>
+  <StringTable>
+    <Label>DeterminedAbility_Dec</Label>
+    <String>함선 사거리 +5칸.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AngryAbility_Name</Label>
+    <String>분노</String>
+  </StringTable>
+  <StringTable>
+    <Label>AngryAbility_ShortName</Label>
+    <String>분노</String>
+  </StringTable>
+  <StringTable>
+    <Label>AngryAbility_Dec</Label>
+    <String>그냥 엄청 화가 나 있습니다. 군함 한 척을 갖고 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticAbility_Name</Label>
+    <String>외교적</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiplomaticAbility_ShortName</Label>
+    <String>외교적</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiplomaticAbility_Dec</Label>
+    <String>모든 종족과 외교 보너스를 갖고 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConquerorAbility_Name</Label>
+    <String>정복자</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConquerorAbility_ShortName</Label>
+    <String>정복자</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConquerorAbility_Dec</Label>
+    <String>행성 침공 효율이 두 배. 행성을 정복하면 2,500bc를 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HopefulAbility_Name</Label>
+    <String>희망적</String>
+  </StringTable>
+  <StringTable>
+    <Label>HopefulAbility_ShortName</Label>
+    <String>희망적</String>
+  </StringTable>
+  <StringTable>
+    <Label>HopefulAbility_Dec</Label>
+    <String>우주 여행이 가능한 문명이라면 모두 잠재적 친구라고 믿습니다. 행성 사기가 더 높습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CertainAbility_Name</Label>
+    <String>확신</String>
+  </StringTable>
+  <StringTable>
+    <Label>CertainAbility_ShortName</Label>
+    <String>확신</String>
+  </StringTable>
+  <StringTable>
+    <Label>CertainAbility_Dec</Label>
+    <String>자신들의 철학이 보편적이어야 한다고 믿습니다. 영향력 증가(+2), 특수 행성 시설. 이념 특성을 해금할 때마다 행성이 연구 100을 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarfaringAbility_Name</Label>
+    <String>우주 항해</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarfaringAbility_ShortName</Label>
+    <String>우주 항해</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarfaringAbility_Dec</Label>
+    <String>모든 스타베이스의 첫 모듈이 무료. 모든 함선과 스타베이스가 성운 효과에 면역.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ParanoidAbility_Name</Label>
+    <String>편집증</String>
+  </StringTable>
+  <StringTable>
+    <Label>ParanoidAbility_ShortName</Label>
+    <String>편집증</String>
+  </StringTable>
+  <StringTable>
+    <Label>ParanoidAbility_Dec</Label>
+    <String>무료 드론이 행성, 조선소, 스타베이스를 방어합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntuitiveAbility_Name</Label>
+    <String>직관적</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntuitiveAbility_ShortName</Label>
+    <String>직관적</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntuitiveAbility_Dec</Label>
+    <String>무료 연구를 갖고 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KnowledgeableAbility_Name</Label>
+    <String>박식함</String>
+  </StringTable>
+  <StringTable>
+    <Label>KnowledgeableAbility_ShortName</Label>
+    <String>박식함</String>
+  </StringTable>
+  <StringTable>
+    <Label>KnowledgeableAbility_Dec</Label>
+    <String>다른 고향 행성의 위치를 알고 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CyberneticAbility_Name</Label>
+    <String>사이버네틱</String>
+  </StringTable>
+  <StringTable>
+    <Label>CyberneticAbility_ShortName</Label>
+    <String>사이버네틱</String>
+  </StringTable>
+  <StringTable>
+    <Label>CyberneticAbility_Dec</Label>
+    <String>우월한 기술과 연결되기를 두려워하지 않는 종족에게 더 강력한 기술과 시설을 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SneakyAbility_Name</Label>
+    <String>교활함</String>
+  </StringTable>
+  <StringTable>
+    <Label>SneakyAbility_ShortName</Label>
+    <String>교활함</String>
+  </StringTable>
+  <StringTable>
+    <Label>SneakyAbility_Dec</Label>
+    <String>첩보 기술을 갖고 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InventiveAbility_Name</Label>
+    <String>창의적</String>
+  </StringTable>
+  <StringTable>
+    <Label>InventiveAbility_ShortName</Label>
+    <String>창의적</String>
+  </StringTable>
+  <StringTable>
+    <Label>InventiveAbility_Dec</Label>
+    <String>기술자 시민 유형과 건설선을 갖고 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResourcefulAbility_Name</Label>
+    <String>수완</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResourcefulAbility_ShortName</Label>
+    <String>수완</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResourcefulAbility_Dec</Label>
+    <String>유용한 자원을 약간 갖고 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AeroponicsAbility_Name</Label>
+    <String>공중 재배</String>
+  </StringTable>
+  <StringTable>
+    <Label>AeroponicsAbility_ShortName</Label>
+    <String>공중 재배</String>
+  </StringTable>
+  <StringTable>
+    <Label>AeroponicsAbility_Dec</Label>
+    <String>흙 없이 식물을 기르는 전통 덕분에, 외계 적응 기술로 어떤 지형에서든 공중 재배 농장을 지을 수 있습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

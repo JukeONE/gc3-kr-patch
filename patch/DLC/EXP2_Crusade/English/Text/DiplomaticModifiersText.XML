@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade Editor -->
+<!-- DiplomaticModifiersText.XML -->
+
+ 
+  <StringTable>
+    <Label>DiplomacyStat_Dec</Label>
+    <String>당신의 외교 수완</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomacyStatBenevolent_Dec</Label>
+    <String>자애 성향 문명이 당신에게 받는 인상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomacyStatNeutral_Dec</Label>
+    <String>실용 성향 문명이 당신에게 받는 인상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomacyStatMerciless_Dec</Label>
+    <String>악의 성향 문명이 당신에게 받는 인상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HaveDiplomats_Dec</Label>
+    <String>당신의 외교관들이 당신을 보증했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Alliance_Dec</Label>
+    <String>우리는 동맹입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SameCulture_Dec</Label>
+    <String>이념이 같습니다</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SameGovernment_Dec</Label>
+    <String>정부 형태가 같습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarWithOpposingCulture_Dec</Label>
+    <String>적대 이념과 전쟁 중입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommonEnemy_Dec</Label>
+    <String>공동의 적이 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OpenBorders_Dec</Label>
+    <String>국경 개방 조약을 맺었습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ActiveTradeResource_Dec</Label>
+    <String>교역 자원을 공유하고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutsideOfRange_Dec</Label>
+    <String>우리 이동 범위 밖에 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PayingTribute_Dec</Label>
+    <String>우리에게 조공을 바치고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ActiveCulturalTreaty_Dec</Label>
+    <String>문화 조약을 맺었습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommonAlly_Dec</Label>
+    <String>공동의 동맹이 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeRoute_Dec</Label>
+    <String>서로 교역하고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeakerMilitary_Dec</Label>
+    <String>당신은 위협이 되지 않습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SameVoteInUP_Dec</Label>
+    <String>행성 연합에서 우리와 같은 쪽에 투표했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GaveGift_Dec</Label>
+    <String>우리에게 선물을 주었습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SupportedWarRequest_Dec</Label>
+    <String>우리의 요청에 따라 전쟁을 도왔습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradedTechnology_Dec</Label>
+    <String>우리와 기술을 거래했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradedNonTechItem_Dec</Label>
+    <String>우리와 기술 외의 품목을 거래했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmbargoOnRequest_Dec</Label>
+    <String>우리의 요청에 따라 다른 종족에게 금수 조치를 했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradedAtDiscount_Dec</Label>
+    <String>우리에게 유리한 조건으로 거래했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KilledPirateInZOC_Dec</Label>
+    <String>우리 통제 구역에서 해적을 처치했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarOnOtherOnRequest_Dec</Label>
+    <String>우리의 요청에 따라 참전했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtWar_Dec</Label>
+    <String>우리는 전쟁 중입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OpposingCulture_Dec</Label>
+    <String>이념이 대립합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WithdrewFromUP_Dec</Label>
+    <String>행성 연합에서 탈퇴했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AllianceWithOpposingCulture_Dec</Label>
+    <String>이교도와 동맹을 맺었습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarbaseInZOCWithoutOpenBorders_Dec</Label>
+    <String>우리 통제 구역에 스타베이스가 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultureTreatyWithOpposingCulture_Dec</Label>
+    <String>이교도와 조약을 맺었습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipInZOCWithoutOpenBorders_Dec</Label>
+    <String>우리 통제 구역에 함선을 두고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryShipNearMyPlanet_Dec</Label>
+    <String>당신의 군함이 우리 행성 가까이에 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AllianceOrTradeWithEnemy_Dec</Label>
+    <String>우리의 적과 교역하고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeWithOpposingCulture_Dec</Label>
+    <String>이교도와 교역하고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StrongerMilitary_Dec</Label>
+    <String>당신의 군비 증강이 우려됩니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SharedBorders_Dec</Label>
+    <String>국경을 맞대고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CloseToInfluenceFlip_Dec</Label>
+    <String>우리 행성을 문화로 전향시키려 하고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuiltPlanetKiller_Dec</Label>
+    <String>행성 파괴 무기를 만들었습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarWithWarVictim_Dec</Label>
+    <String>외교적인 종족과 전쟁 중입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OnCrusade_Dec</Label>
+    <String>우리에게 성전을 선포했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EndedCrusade_Dec</Label>
+    <String>우리를 상대로 성전을 벌였습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuccessfulInfluenceFlip_Dec</Label>
+    <String>영향력으로 우리 식민지 하나를 전향시켰습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EndedWar_Dec</Label>
+    <String>우리와 전쟁을 벌였습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BrokeTreaty_Dec</Label>
+    <String>우리와의 조약을 깼습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BrokeAlliance_Dec</Label>
+    <String>우리와의 동맹을 깼습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LargeFleetNearWorldOrStarbase_Dec</Label>
+    <String>우리 근처에 대함대를 두고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedEmbargoRequest_Dec</Label>
+    <String>금수 조치 요청을 거절했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OpposedUPVote_Dec</Label>
+    <String>행성 연합에서 우리에게 반대했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InvadedUPHQ_Dec</Label>
+    <String>행성 연합 본부를 침공했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KilledFriendlyPlayer_Dec</Label>
+    <String>우리의 우방 하나를 멸망시켰습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UsedPlanetKiller_Dec</Label>
+    <String>행성 파괴 무기를 사용했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedWarSupportRequest_Dec</Label>
+    <String>우리 전쟁을 돕기를 거부했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonizedWithinZOC_Dec</Label>
+    <String>우리 통제 구역 안의 행성을 식민지로 삼았습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedTributeRequest_Dec</Label>
+    <String>우리에게 조공 바치기를 거부했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarAgainstFriendlyPlayer_Dec</Label>
+    <String>우리의 우방에게 선전포고했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PriceGougedInTrade_Dec</Label>
+    <String>거래에서 바가지를 씌웠습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlacedAgent_Dec</Label>
+    <String>우리 문명 안에 요원을 심었습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedCreditsDemand_Dec</Label>
+    <String>우리에게 크레딧 제공을 거부했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedTechDemand_Dec</Label>
+    <String>우리에게 기술 제공을 거부했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedWarOnOtherRequest_Dec</Label>
+    <String>우리의 요청에도 참전을 거부했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedRemoveStarbaseDemand_Dec</Label>
+    <String>우리가 없애 달라던 스타베이스 파괴를 거부했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConquestVictoryGoal_Dec</Label>
+    <String>우리는 은하를 정복하고 싶다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CloseToAscensionVictory_Dec</Label>
+    <String>승천 승리를 노리고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CloseToResearchVictory_Dec</Label>
+    <String>연구 승리를 노리고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HasArtifacts_Dec</Label>
+    <String>아티팩트를 보유하고 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EasyTarget_Dec</Label>
+    <String>정복하기 딱 좋은 상대입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarWithFriend_Dec</Label>
+    <String>우리의 우방과 전쟁 중입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YouConqueredOurFriend_Dec</Label>
+    <String>우리의 우방을 정복했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YouAreWarMonger_Dec</Label>
+    <String>당신은 전쟁광입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YourAlrightKid_Dec</Label>
+    <String>우리에게 깊은 인상을 남겼습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DontLikeYourFace_Dec</Label>
+    <String>당신은 위험합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Grudge_Dec</Label>
+    <String>무슨 짓을 했는지 스스로 알 텐데요</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProclaimFriendship_Dec</Label>
+    <String>우리에게 우호를 선언했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProclaimFriendshipWithMyEnemy_Dec</Label>
+    <String>우리의 적에게 우호를 선언했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AskedToGetOffYourLawn_Dec</Label>
+    <String>당신 영토에서 나가라고 요구했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarWithAlly_Dec</Label>
+    <String>우리의 동맹과 전쟁 중입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AskedForMoney_Dec</Label>
+    <String>우리에게 돈을 요구했습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YouTookUnwantedPityOnUs_Dec</Label>
+    <String>원치 않는 동정을 베풀었습니다</String>
+  </StringTable>
+ 
+</StringTableList>

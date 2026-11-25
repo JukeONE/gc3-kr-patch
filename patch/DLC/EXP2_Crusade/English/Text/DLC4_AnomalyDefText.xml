@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AnomalyDefText.xml -->
+ 
+ 
+  <StringTable>
+    <Label>PrecursorAnomaly_Name</Label>
+    <String>선조 이상 현상 [COLOR=WarRed](철통 방어)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProductionAnomaly_Name</Label>
+    <String>선조 생산 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProductionAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]선조 유물을 확보한 뒤, 과학자들이 행성들의 기본 생산력을 크게 높일 신기술을 찾아냈습니다.[/COLOR]
+
+[ICON=Stat_Raw_Productive_Icon] 모든 식민지 기본 생산력 +1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchAnomaly_Name</Label>
+    <String>선조 연구 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]선조 유물을 확보한 뒤, 과학자들이 현재 연구를 손쉽게 앞당길 놀라운 신기술 몇 가지를 발견했습니다.
+[/COLOR]
+[ICON=Stat_Research_Icon] 연구 점수 + 300</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorCreditsAnomaly_Name</Label>
+    <String>선조 부 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorCreditsAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 선조 유물을 연구한 탐사대원들이 크게 들떠 있습니다.  문명 전체의 수입을 늘려 줄 귀중한 유물을 찾았습니다.[/COLOR]
+
+[ICON=Stat_Credits_Icon] 모든 식민지 수입 +10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorInfluenceAnomaly_Name</Label>
+    <String>선조 영향력 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorInfluenceAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]선조 유물을 확보한 뒤, 선조 예술품의 보고를 발견했습니다. 너무나 인상적이어서 은하 전역에서 우리 영향력이 크게 높아졌습니다.[/COLOR]
+
+[ICON=InfluenceGrowth_Icon] 모든 식민지 영향력 +10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorHitPointsAnomaly_Name</Label>
+    <String>선조 내구도 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorHitPointsAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 선조 유물의 잔해 지대에서 우리 함선의 내구성을 크게 높여 줄 놀라운 신합금을 발견했습니다.[/COLOR]
+
+[ICON=Hitpoints_Icon] 모든 함선 내구도 +10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorMoraleAnomaly_Name</Label>
+    <String>선조 사기 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorMoraleAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 선조 유물 깊숙한 곳에서 탐사대원들이 같은 방에 있는 모든 이에게 깊은 평온을 불어넣는 이상한 장치를 발견했습니다. 이 기술을 대량으로 재현할 수 있을 것 같다고 합니다.[/COLOR]
+
+[ICON=Stat_Morale_Icon] 모든 식민지 사기 +1.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorManufacturingAnomaly_Name</Label>
+    <String>선조 생산 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorManufacturingAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 선조 유물은 새롭고 이상한 종류의 동력 전지로 작동했던 것 같습니다. 이를 통해 모든 식민지의 생산 효율을 높이는 법을 배울 수 있을 것 같습니다.[/COLOR]
+
+[ICON=Stat_Manufacturing_Icon] 모든 식민지 생산 +10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRangeAnomaly_Name</Label>
+    <String>선조 항속 거리 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRangeAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]놀랍게도 이 선조 유물 안에서 숨 쉴 수 있는 대기를 발견했습니다. 이를 유지하던 장치는 수천 년을 버텨 왔습니다.  이를 연구한 것은 우리 공학자들에게 꽤 유용한 것으로 드러났습니다.[/COLOR]
+
+[ICON=Stat_Temp_Icon] 모든 함선 항속 거리 +10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEleriumAnomaly_Name</Label>
+    <String>선조 엘레리움 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEleriumAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 선조 유물은 한때 일종의 창고로 쓰였던 것 같습니다.  이미 정제되어 바로 쓸 수 있는 엘레리움을 대량으로 발견했습니다.[/COLOR]
+
+[ICON=Stat_Elerium_Icon] 엘레리움 +5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAntimatterAnomaly_Name</Label>
+    <String>선조 반물질 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAntimatterAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 선조 유물 안에서 멀쩡한 반물질을 담은 거대한 격리장을 발견했습니다. 바로 쓸 수 있고, 적들에게 '나눠 줄' 준비도 되어 있습니다.[/COLOR]
+
+[ICON=Stat_Antimatter_Icon] 반물질 +5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLogisticsAnomaly_Name</Label>
+    <String>선조 군수 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLogisticsAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 선조 유물이 어떻게 수천 년 동안 작동할 수 있었는지 연구하던 중, 대규모 함대를 유지하는 능력을 크게 높여 줄 새 기법을 발견했습니다.[/COLOR]
+
+[ICON=ShipLogistics_Icon] 군수 +5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorMovesAnomaly_Name</Label>
+    <String>선조 속도 이상 현상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorMovesAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]이 선조 유물은 이전에 알려지지 않은 방법으로 하이퍼드라이브장을 가두고 있었던 것 같습니다. 이 방법은 지금 우리가 가진 어떤 것보다 훨씬 효과적입니다. 이 새 기법을 응용해 모든 함선의 속도를 높일 수 있을 것입니다.[/COLOR]
+[ICON=Moves_Icon] 모든 함선 이동력 +10%</String>
+  </StringTable>
+ 
+</StringTableList>

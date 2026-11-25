@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Campaign_Name</Label>
+    <String>귀환</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Arcea_Name</Label>
+    <String>아르케아</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Arcea_Dec</Label>
+    <String>드레드 로드 전쟁이 끝날 무렵 수수께끼의 주머니 우주로 피신했던 테란 제1함대가 돌아왔습니다. 그들은 은하계를 가로질러 길을 뚫고, 지난 10년 동안 지구의 구원이자 감옥이었던 선조 종족의 방어막에서 지구를 해방시키겠다고 맹세합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Arcea_ShortDec</Label>
+    <String>드레드 로드 전쟁이 끝날 무렵 수수께끼의 주머니 우주로 피신했던 테란 제1함대가 돌아왔습니다. 그들은 은하계를 가로질러 길을 뚫고, 지난 10년 동안 지구의 구원이자 감옥이었던 선조 종족의 방어막에서 지구를 해방시키겠다고 맹세합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Arcea_Arcea_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Arcea_Arcea_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+ 
+  <!-- DestoyFlagShip Note - 4) You beat the armada, and killed the drengin flag ship.-->
+  <StringTable>
+    <Label>Campaign_Arcea_DestoyFlagShip_Message</Label>
+    <String>드렝긴 대함대 격파</String>
+  </StringTable>
+ 
+  <!-- CaptureArcea Note - 5) On taking Arcea, Advisor explains that we will have a lot of work to .-->
+  <StringTable>
+    <Label>Campaign_Arcea_CaptureArcea_Message</Label>
+    <String>아르케아 해방</String>
+  </StringTable>
+ 
+  <!-- ColonizeHammer Note - 9a) You colonized Hammer-->
+  <StringTable>
+    <Label>Campaign_Arcea_ColonizeHammer_Message</Label>
+    <String>해머 재식민 (선택)</String>
+  </StringTable>
+ 
+  <!-- ColonizeFarsight Note - 9b) You colonized Farsight-->
+  <StringTable>
+    <Label>Campaign_Arcea_ColonizeFarsight_Message</Label>
+    <String>파사이트 재식민 (선택)</String>
+  </StringTable>
+ 
+  <!-- ColonizeVega Note - 9c) You colonized Vega Prime-->
+  <StringTable>
+    <Label>Campaign_Arcea_ColonizeVega_Message</Label>
+    <String>베가 프라임 재식민 (선택)</String>
+  </StringTable>
+ 
+  <!-- CrusaderLost Note - 10) Failure, T.A.S. Crusader Lost-->
+  <StringTable>
+    <Label>Campaign_Arcea_CrusaderLost_Message</Label>
+    <String>T.A.S. 크루세이더 보호</String>
+  </StringTable>
+ 
+  <!-- WipeOutDrengin Note - 11) Victory, Wipe the Drengin off the map-->
+  <StringTable>
+    <Label>Campaign_Arcea_WipeOutDrengin_Message</Label>
+    <String>아르케아 섹터 확보</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Contingency_Name</Label>
+    <String>비상대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Contingency_Dec</Label>
+    <String>탈란 비상대는 수년 동안 테란 제1함대의 귀환을 은하계에 경고해 왔습니다. 이제 어떻게든 그들을 처리할 때입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Contingency_ShortDec</Label>
+    <String>탈란 비상대는 수년 동안 테란 제1함대의 귀환을 은하계에 경고해 왔습니다. 이제 어떻게든 그들을 처리할 때입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Contingency_Contingency_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Contingency_Contingency_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Contingency_Contingency_FACTION_THALAN_Name</Label>
+    <String>탈란 비상대</String>
+  </StringTable>
+ 
+  <!-- DealWithTheThalan Note - Take care of the Thalan-->
+  <StringTable>
+    <Label>Campaign_Contingency_DealWithTheThalan_Message</Label>
+    <String>탈란 비상대 처리</String>
+  </StringTable>
+ 
+  <!-- WipeOutDrengin Note - Victory, Wipe the Drengin off the map-->
+  <StringTable>
+    <Label>Campaign_Contingency_WipeOutDrengin_Message</Label>
+    <String>탈리스 섹터에서 드렝긴 소탕</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_Name</Label>
+    <String>귀환</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_Dec</Label>
+    <String>테란 제1함대가 돌아와 드렝긴 제국의 심장부를 향해, 지구로 가는 마지막 진격을 시작했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_ShortDec</Label>
+    <String>테란 제1함대가 돌아와 드렝긴 제국의 심장부를 향해, 지구로 가는 마지막 진격을 시작했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_ALTARIAN_Name</Label>
+    <String>알타리안 저항군</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_IRIDIUM_Name</Label>
+    <String>이리디움 기업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_KRYNN_Name</Label>
+    <String>크린 신디케이트</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_YOR_Name</Label>
+    <String>요르 특이체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_TakeBackMars_Message</Label>
+    <String>태양계 해방</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_GetToEarth_Message</Label>
+    <String>선조 방어막 해제</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_CrusaderLost_Message</Label>
+    <String>T.A.S. 크루세이더 보호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_DestroyArmada_Message</Label>
+    <String>드렝긴 격파 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_WipOutYor_Message</Label>
+    <String>요르 격파 (선택)</String>
+  </StringTable>
+ 
+  <!-- CreysFlolly Note - Go get creys folly-->
+  <StringTable>
+    <Label>Campaign_Return_CreysFlolly_Message</Label>
+    <String>크레이의 바보짓 점령 (선택)</String>
+  </StringTable>
+ 
+  <!-- SteppingStones Note - Steping stones-->
+  <StringTable>
+    <Label>Campaign_Return_SteppingStones_Message</Label>
+    <String>디딤돌 확보 (선택)</String>
+  </StringTable>
+ 
+</StringTableList>

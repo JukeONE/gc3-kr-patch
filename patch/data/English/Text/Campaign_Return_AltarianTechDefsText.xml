@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_AltarianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_AltarianTechTree_Name</Label>
+    <String>귀환 알타리안 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianTechTree_ShortDec</Label>
+    <String>연구와 영향력에 집중한 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianIndustrialSpecialization3_ShortDec</Label>
+    <String>생산 및 연구 건물이 저렴해집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianXeonMysticism_Name</Label>
+    <String>외계 신비주의</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianXeonMysticism_ShortDec</Label>
+    <String>사회 매트릭스를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorHistory1_Name</Label>
+    <String>아르노르의 길</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorHistory1_ShortDec</Label>
+    <String>연구와 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorHistory2_Name</Label>
+    <String>드레드 로드의 길</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorHistory2_ShortDec</Label>
+    <String>군사 생산과 병사 훈련이 강화됩니다 </String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianDarkEnergeyReseach_Name</Label>
+    <String>암흑 에너지 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianDarkEnergeyReseach_ShortDec</Label>
+    <String>암흑 에너지 연구소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianParadiseWorlds_Name</Label>
+    <String>낙원 행성</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianParadiseWorlds_ShortDec</Label>
+    <String>궁극의 테라포밍 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianInherentMagic_Name</Label>
+    <String>타고난 재능</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianInherentMagic_ShortDec</Label>
+    <String>명중률이 오르고 적의 조준을 방해합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianOrbitalSpecialization1_ShortDec</Label>
+    <String>우주항 생산력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianLogisticalOptimization3_ShortDec</Label>
+    <String>우주항 노후화 속도가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianWeaponsSpecializationTech2_ShortDec</Label>
+    <String>모든 무기 시스템의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianWeaponsSpecializationTech3_ShortDec</Label>
+    <String>모든 무기 시스템의 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianDefensiveMeditation_Name</Label>
+    <String>방어 명상</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianDefensiveMeditation_ShortDec</Label>
+    <String>챔피언의 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianCommunicationsTech_Name</Label>
+    <String>영향력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianStarFederationTech_ShortDec</Label>
+    <String>항성 연방 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianXenoCommerce_ShortDec</Label>
+    <String>기본 경제 건물과 화물선을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianEnjoymentTech_Name</Label>
+    <String>향유</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianMeditationTech_Name</Label>
+    <String>명상</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianMeditationTech_ShortDec</Label>
+    <String>명상 센터를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPlanetaryRefection_Name</Label>
+    <String>행성 성찰</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPlanetaryRefection_ShortDec</Label>
+    <String>교감 센터를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianSerenityTech_Name</Label>
+    <String>평온</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianSerenityTech_ShortDec</Label>
+    <String>드라스 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorAntiquities_Name</Label>
+    <String>선조 종족의 유물</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorAntiquities_ShortDec</Label>
+    <String>선조 종족 성유물함을 건설할 수 있습니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

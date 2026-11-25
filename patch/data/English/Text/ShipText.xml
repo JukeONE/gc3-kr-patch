@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ShipText.xml -->
+ 
+<!-- Ship Name -->
+  
+  <StringTable>
+    <Label>PirateAttacker_Name</Label>
+    <String>공격선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeFrigate_Name</Label>
+    <String>프리깃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostCutter_Name</Label>
+    <String>실종된 커터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostDefender_Name</Label>
+    <String>실종된 방어선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostGunboat_Name</Label>
+    <String>실종된 포함</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostScout_Name</Label>
+    <String>실종된 정찰선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostColony_Name</Label>
+    <String>실종된 식민선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostConstructor_Name</Label>
+    <String>실종된 건설선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostSurvey_Name</Label>
+    <String>실종된 탐사선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CapturedScout_Name</Label>
+    <String>나포한 정찰선</String>
+  </StringTable>
+ 
+</StringTableList>

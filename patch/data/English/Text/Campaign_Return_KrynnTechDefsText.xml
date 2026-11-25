@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_KrynnTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_KrynnTechTree_Name</Label>
+    <String>귀환 크린 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnCoordinationTempleTech_Name</Label>
+    <String>조정의 신전</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnCoordinationTempleTech_ShortDec</Label>
+    <String>조정의 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnLaborMissionTech_Name</Label>
+    <String>노동 사절단</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnLaborMissionTech_ShortDec</Label>
+    <String>노동 사절단을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnLaborOracleTech_Name</Label>
+    <String>노동 신탁소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnLaborOracleTech_ShortDec</Label>
+    <String>노동 신탁소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadTech_Name</Label>
+    <String>성전</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadTech_ShortDec</Label>
+    <String>성전을 시작할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus1_Name</Label>
+    <String>그림자 전사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus1_ShortDec</Label>
+    <String>병사 능력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus2_Name</Label>
+    <String>독실한 수호자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus2_ShortDec</Label>
+    <String>행성 방어력이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus3_Name</Label>
+    <String>굳건한 신앙</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus3_ShortDec</Label>
+    <String>행성이 문화 전향에 훨씬 오래 저항합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnDevineFleets_Name</Label>
+    <String>신성한 함대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnDevineFleets_ShortDec</Label>
+    <String>신성한 신전 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnUndauntedCrews_Name</Label>
+    <String>불굴의 승무원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnUndauntedCrews_ShortDec</Label>
+    <String>모든 함선의 내구도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnRighteousStrength_Name</Label>
+    <String>의로운 힘</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnRighteousStrength_ShortDec</Label>
+    <String>모든 함선의 방어력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnConversionTech_Name</Label>
+    <String>개종</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnDiplomaticOptimization1_Name</Label>
+    <String>자유 무역 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnDiplomaticOptimization3_Name</Label>
+    <String>노예 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathTech_Name</Label>
+    <String>길</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathTech_ShortDec</Label>
+    <String>크린 영사관과 사역부를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathSpecialization1_Name</Label>
+    <String>지혜의 길</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathSpecialization1_ShortDec</Label>
+    <String>문명 전체의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathSpecialization2_Name</Label>
+    <String>기쁨의 길</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathSpecialization2_ShortDec</Label>
+    <String>문명 전체의 지지율이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingTech_Name</Label>
+    <String>부름</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingTech_ShortDec</Label>
+    <String>크린 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization1_Name</Label>
+    <String>질서의 부름</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization1_ShortDec</Label>
+    <String>문명 전체의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization2_Name</Label>
+    <String>평화의 부름</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization2_ShortDec</Label>
+    <String>문명 전체의 지지율이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization3_Name</Label>
+    <String>행동의 부름</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization3_ShortDec</Label>
+    <String>크린 시설의 유지비와 생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderTech_Name</Label>
+    <String>교단</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderTech_ShortDec</Label>
+    <String>크린 교단과 성역을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus1_Name</Label>
+    <String>영향력의 교단</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus1_ShortDec</Label>
+    <String>문명 전체의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus2_Name</Label>
+    <String>희망의 교단</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus2_ShortDec</Label>
+    <String>문명 전체의 지지율이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus3_Name</Label>
+    <String>봉사의 교단</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus3_ShortDec</Label>
+    <String>크린 시설의 유지비와 생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayTech_Name</Label>
+    <String>도</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayTech_ShortDec</Label>
+    <String>크린 신탁소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayPerfection1_Name</Label>
+    <String>지도력의 도</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayPerfection1_ShortDec</Label>
+    <String>문명 전체의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayPerfection2_Name</Label>
+    <String>지복의 도</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayPerfection2_ShortDec</Label>
+    <String>문명 전체의 지지율이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathofShadows_Name</Label>
+    <String>그림자의 길</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathofShadows_ShortDec</Label>
+    <String>그림자 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnShadowEnforcers_Name</Label>
+    <String>그림자 집행자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnShadowEnforcers_ShortDec</Label>
+    <String>집행의 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnShadowTrade_Name</Label>
+    <String>그림자 무역</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnShadowTrade_ShortDec</Label>
+    <String>수상한 물품의 거래를 허용하여 무역로 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnKrynnTourismTech_Name</Label>
+    <String>천상의 관광</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnKrynnTourismTech_ShortDec</Label>
+    <String>관광 수입을 거두기 시작합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnWondersoftheGalaxy_Name</Label>
+    <String>은하의 경이</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnWondersoftheGalaxy_ShortDec</Label>
+    <String>고급 관광 시설을 건설할 수 있습니다. 관광 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnPilgrimageTech_Name</Label>
+    <String>순례</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnPilgrimageTech_ShortDec</Label>
+    <String>특수 관광 시설을 건설할 수 있습니다. 관광 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnKrynnConversionTech_Name</Label>
+    <String>크린 개종</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnKrynnConversionTech_ShortDec</Label>
+    <String>모든 행성의 관광 수입과 영향력이 증가합니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

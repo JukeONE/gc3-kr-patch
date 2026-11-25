@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- IconianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>IconianTechTree_Name</Label>
+    <String>아이코니안 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianTechTree_ShortDec</Label>
+    <String>확장에 집중한 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianTechTree_Dec</Label>
+    <String>확장에 집중한 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularFabricationTech_Name</Label>
+    <String>분자 제작</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularFabricationTech_ShortDec</Label>
+    <String>분자 제작기를 만들 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularFabricationTech_Dec</Label>
+    <String>분자 제작은 생산을 늘리는 수단 이상으로, 더 효율적인 무기부터 더 영양가 있는 식량까지 무엇이든 만드는 데 쓸 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization1_Name</Label>
+    <String>분자 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization1_ShortDec</Label>
+    <String>식민지의 생산량이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization1_Dec</Label>
+    <String>분자 제작 기술을 이용해 추가 자원이나 비용 없이 공장의 산출량을 크게 늘릴 수 있었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization2_Name</Label>
+    <String>분자 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization2_ShortDec</Label>
+    <String>식민지의 식량 공급이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization2_Dec</Label>
+    <String>분자 제작 기술을 이용해 추가 자원이나 비용 없이 농장의 산출량을 크게 늘릴 수 있었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization3_Name</Label>
+    <String>분자 컴퓨터</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization3_ShortDec</Label>
+    <String>식민지의 연구 산출량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization3_Dec</Label>
+    <String>분자 제작 기술을 이용해 추가 자원이나 비용 없이 연구 시설의 산출량을 크게 늘릴 수 있었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianIndustrialReplicationTech_Name</Label>
+    <String>산업 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianIndustrialReplicationTech_ShortDec</Label>
+    <String>산업 복제기를 만들 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianIndustrialReplicationTech_Dec</Label>
+    <String>분자 제작의 궁극적 진화입니다. 산업 복제로 우리가 가진 무엇으로든 원하는 무엇이든 만들어 낼 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorLegacy_Name</Label>
+    <String>선조 종족의 유산</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorLegacy_ShortDec</Label>
+    <String>선조 기록 보관소 업적을 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorLegacy_Dec</Label>
+    <String>선조 종족의 후계자로서 우리는 모든 집단 지식을 하나의 기록 보관소에 모을 수 있었습니다. 이곳에는 선조 종족의 비밀이 다수 담겨 있으며, 다른 종족들보다 확실한 우위를 안겨 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianRoboticFarming_Name</Label>
+    <String>로봇 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianRoboticFarming_ShortDec</Label>
+    <String>모든 농장과 인구 시설의 레벨이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianRoboticFarming_Dec</Label>
+    <String>순종적이면서도 여전히 도움이 되는 로봇 하인들을 활용하여 농장의 산출량을 크게 늘릴 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianUltimateAdaptability_Name</Label>
+    <String>궁극의 적응력</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianUltimateAdaptability_ShortDec</Label>
+    <String>모든 종류의 극한 행성에서 불이익이 사라지고 생산 보너스를 얻습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianUltimateAdaptability_Dec</Label>
+    <String>고대 종족으로서 우리는 살아남기 위해 적응해 왔고, 가장 적대적인 환경에서도 최대한을 얻어 내는 법을 배웠습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditions_Name</Label>
+    <String>선조 종족의 전통</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditions_ShortDec</Label>
+    <String>조선소의 산출량과 품질이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditions_Dec</Label>
+    <String>선조 종족의 후계자로서 우리는 함선이 단순한 도구가 아니라 충실한 동반자임을 압니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization1_Name</Label>
+    <String>치유하는 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization1_ShortDec</Label>
+    <String>함선이 전투 중에 스스로 수리합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization1_Dec</Label>
+    <String>우리 함선은 여전히 한때 별들을 누비던 위대한 생명체들에 견줄 바가 못 되지만, 전투 중에 스스로 천천히 치유할 수 있을 만큼은 배웠습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization2_Name</Label>
+    <String>지능형 함선</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization2_ShortDec</Label>
+    <String>함선의 군수 요구량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization2_Dec</Label>
+    <String>우리 함선은 우리의 도움 없이도 말 그대로 협력할 수 있습니다. 덕분에 더 적은 군수 부담으로 더 많은 함선을 운용할 수 있어, 선조 종족의 시대 이후 본 적 없는 규모로 함대를 키울 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization3_Name</Label>
+    <String>유기 소재</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization3_ShortDec</Label>
+    <String>함선의 내구도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization3_Dec</Label>
+    <String>함선을 만드는 데 쓰는 유기 소재는 더 아름다울 뿐 아니라 더 강합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorMysteries_Name</Label>
+    <String>선조 종족의 신비</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorMysteries_ShortDec</Label>
+    <String>선조 보호장 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorMysteries_Dec</Label>
+    <String>강력한 선조 종족 아티팩트를 재현하는 방법을 하나 발견했습니다. 만들기는 어렵지만, 거의 어떤 함대든 사실상 파괴 불가능하게 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianLivingShipsTech_Name</Label>
+    <String>살아 있는 함선</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianLivingShipsTech_ShortDec</Label>
+    <String>함선에 더 이상 유지비가 들지 않으며, 스스로 치유합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianLivingShipsTech_Dec</Label>
+    <String>이제 살아 있는 함선을 만들 수 있습니다. 인공 생명에 대한 이전의 시도와 달리, 이들은 충실하고 도움이 되는 동반자임이 입증되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianCommunicationsTech_Name</Label>
+    <String>통신</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianTradeMasters_Dec</Label>
+    <String>우리 문명은 부와 무역의 대명사이며, 모든 지성체는 우리 시장이 상품을 사고팔 최고의, 사실상 유일한 장소임을 압니다. 그리고 물론 그런 독점의 주인에게는 몇 가지 이점이 따라옵니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorSole_Name</Label>
+    <String>선조 종족의 영혼</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorSole_ShortDec</Label>
+    <String>꿈의 비밀회의 업적을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorSole_Dec</Label>
+    <String>선조 종족은 우주를 탐구하는 것이 행복의 열쇠이며, 더 위대한 것들, 그중 일부는 도움이 되는 것들로 우리를 이끌 것이라고 가르쳤습니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>IconianMolecularSpecialization_Name</Label>
+    <String>분자 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization_Dec</Label>
+    <String>분자 제작으로 할 수 있는 일은 놀랍습니다. 특화한다면 더욱 그렇습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization_Name</Label>
+    <String>선조 종족 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization_Dec</Label>
+    <String>선조 종족의 전통에서 배운 교훈 덕분에 우리 함선을 다른 모든 함선보다 우월하게 만들 새로운 방법을 찾아냈습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- CommandComponentText.xml -->
+ 
+  <StringTable>
+    <Label>Basic_Commander_Name</Label>
+    <String>지휘관</String>
+  </StringTable>
+  <StringTable>
+    <Label>Basic_Commander_Dec</Label>
+    <String>[ICON=Moves_Icon] 함대 이동력 두 배
+[ICON=Hitpoints_Icon] 함대 내구도 +50%
+[ICON=ShipLogistics_Icon] 군수 +25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Admiral_Commander_Name</Label>
+    <String>제독</String>
+  </StringTable>
+  <StringTable>
+    <Label>Admiral_Commander_Dec</Label>
+    <String>[ICON=AllWeaponsIcon] 함대 내 모든 무기 25%
+[ICON=ShipsDefendingWorldIcon] 함대 내 모든 방어 25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Navigator_Commander_Name</Label>
+    <String>내비게이터</String>
+  </StringTable>
+  <StringTable>
+    <Label>Navigator_Commander_Dec</Label>
+    <String>기함을 스타 서퍼로 업그레이드합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Martyr_Commander_Name</Label>
+    <String>순교자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Martyr_Commander_Dec</Label>
+    <String>기함을 순교자급으로 업그레이드합니다. 접촉한 적 함대를 모두 파괴합니다 (아군 함대도 파괴됨)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Intimidator_Commander_Name</Label>
+    <String>위압선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Intimidator_Commander_Dec</Label>
+    <String>기함을 위압선급으로 업그레이드합니다. 대상 적 함대의 보너스를 약화시킵니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Sovereign_Commander_Name</Label>
+    <String>소버린</String>
+  </StringTable>
+  <StringTable>
+    <Label>Sovereign_Commander_Dec</Label>
+    <String>기함을 소버린급으로 업그레이드합니다. 대상 적 함대의 소유권이 비동맹 행성 연맹으로 넘어갑니다. 소버린 함선은 희생됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Exterminator_Commander_Name</Label>
+    <String>박멸자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Exterminator_Commander_Dec</Label>
+    <String>지휘함을 무방비 행성의 인구 전체를 쓸어버릴 수 있는 포자선으로 바꿉니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

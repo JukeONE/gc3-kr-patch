@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_CrisisText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Name</Label>
+    <String>위기: 브레인 트러스트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Dec</Label>
+    <String>우리 정보 장교들이 비밀리에 수수께끼의 프로젝트를 진행해 온 과학자 비밀 조직 "브레인 트러스트"를 적발했습니다. 그들이 무엇을 꾸미는지는 아직 알아내지 못했지만, 그 일에 우리의 귀중한 자원을 쓰고 있다는 것만은 확실합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice1Dec</Label>
+    <String>그들의 소소한 프로젝트에 자금을 대겠다고 제안하십시오. 단, 어떤 돌파구든 우리에게 가장 먼저 알린다는 조건입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice1BonusDec</Label>
+    <String>+5 자애, -250 크레딧</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice2Dec</Label>
+    <String>조직에 잠입해 무엇을 꾸미는지 알아내십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice2BonusDec</Label>
+    <String>+5 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice3Dec</Label>
+    <String>그들의 조직을 해산시키고, 우리 목표에만 집중하게 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice3BonusDec</Label>
+    <String>+5 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Name</Label>
+    <String>위기: 브레인 트러스트 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Dec</Label>
+    <String>"브레인 트러스트"에 쏟아부은 크레딧이 마침내 결실을 맺었습니다. 그들은 새로운 유형의 듀란티움 차폐를 만들었으며, 이를 이용하면 건설한 행성의 기본 생산력을 크게 높이는 발전소를 지을 수 있다고 주장합니다.
+
+연구원들에게 그 결과를 검증하게 하고 있지만, 솔직히 그 수학은 연구원들이 이해할 수 있는 수준을 넘어섭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice1Dec</Label>
+    <String>위험해 보입니다. 이 기술로 기존 동력 시스템을 개선할 방법을 찾게 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice2Dec</Label>
+    <String>우려스러운 소식입니다. 안전한지 확인하려면 크레딧을 좀 더 써야 할지도 모릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice2BonusDec</Label>
+    <String>-250 크레딧</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice3Dec</Label>
+    <String>일단 짓고 어떻게 되는지 봅시다. 잘못될 게 뭐 있겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1a_Name</Label>
+    <String>위기: 브레인 트러스트 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1a_Dec</Label>
+    <String>"브레인 트러스트"는 "브레인 허스트"라고 불렀어야 했나 봅니다. 그들의 연구 결과를 더 자세히 검토해 보니, 시험 결과 대부분이 조작된 것이었습니다. 그들은 그저 정부 자금을 받아 모두 함께 우리 국경 밖의 환락 행성에서 은퇴하려던 것이었습니다.
+
+그럼에도 연구 일부를 건져 내어, 기존 동력 시스템의 효율을 조금 높일 수 있었습니다.
+
+[COLOR=UIDefaultHighlight]모든 식민지 기본 생산력 +5%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1b_Name</Label>
+    <String>위기: 브레인 트러스트 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1b_Dec</Label>
+    <String>불행히도 검증팀이 "브레인 트러스트"에게 {PLANETNAME}에서 새 기술을 시험해도 좋다고 허가했습니다.
+
+결과는 예상과 달랐습니다. 사실 시험하던 동력 시스템이 폭발하면서 충격파가 "브레인 트러스트" 전원과 주변 민간인을 모두 분해해 버렸습니다. 
+
+[COLOR=UIDefaultHighlight]10턴 동안 {PLANETNAME} 기본 생산력 -25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1c_Name</Label>
+    <String>위기: 브레인 트러스트 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1c_Dec</Label>
+    <String>"브레인 트러스트"의 새 발전소 시험에 추가로 쏟아부은 크레딧이 효과를 봤습니다. 설계대로 지었다면 아마 작동은 했겠지만, 주변 식민지 주민 모두의 뇌를 진동시켜 회색 푸딩 같은 것으로 만들어 버렸을 것입니다.
+
+어느 정도 손을 본 끝에 문제를 고칠 수 있었습니다. 다만 이 발전소는 뇌를 녹이는 버전만큼 효율적이지는 않습니다.
+
+[COLOR=UIDefaultHighlight]듀란티움 매트릭스 발전소 건설 가능[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1e_Name</Label>
+    <String>위기: 브레인 트러스트 - 불확실</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1e_Dec</Label>
+    <String>"브레인 트러스트"가 혁신적인 새 듀란티움 매트릭스 발전소의 설계를 마쳤습니다. 우리 과학자들이 보기에는 모든 것이 안전해 보입니다.
+
+수치에 우려를 표한 검증팀원은 단 한 명이었는데, 그는 행방불명된 것 같습니다. 동료들은 그저 휴가가 필요했을 거라고 장담합니다.
+
+
+[COLOR=UIDefaultHighlight]듀란티움 매트릭스 발전소 건설 가능[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f_Name</Label>
+    <String>위기: 브레인 트러스트 - 불확실</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f_Dec</Label>
+    <String>"브레인 트러스트"가 혁신적인 새 듀란티움 매트릭스 발전소의 설계를 마쳤습니다. 이를 지으면 식민지 사기에 악영향을 줄 수 있다는 우려가 있지만, 생산력 증가를 생각하면 그만한 가치가 있을 것입니다.
+
+수치에 우려를 표한 검증팀원은 단 한 명이었는데, 그는 행방불명된 것 같습니다. 하지만 동료들은 그저 휴가가 필요했을 거라고 장담합니다.
+
+[COLOR=UIDefaultHighlight]듀란티움 매트릭스 발전소 건설 가능[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f1_Name</Label>
+    <String>위기: 브레인 트러스트 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f1_Dec</Label>
+    <String>듀란티움 매트릭스 발전소가 마침내 완공되었습니다. 우리 최고의 과학자들도 솔직히 "브레인 트러스트"가 약속한 그대로 작동한다는 데 놀라고 있습니다.
+
+브레인 트러스트 구성원들은 이제 모두 유명 인사가 되어, 우리 문명 곳곳을 돌며 수익성 좋은 순회 강연을 시작했습니다.
+
+ [COLOR=UIDefaultHighlight]10턴 동안 모든 식민지 연구 +10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f2_Name</Label>
+    <String>위기: 브레인 트러스트 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f2_Dec</Label>
+    <String>듀란티움 매트릭스 발전소가 마침내 완공되었고, 실제로 기록적인 전력을 생산하고 있습니다. 나쁜 소식은 놀라운 새 듀란티움 차폐가 발전소와 공명해 정신을 마비시키는 초저주파 웅웅거림을 낸다는 것입니다. 이 때문에 발전소를 지은 식민지는 극도로 비참해졌고 미친 듯이 공격적으로 변했습니다.
+
+안타깝게도 문제 해결을 맡기기도 전에, 불만에 찬 식민지 주민들이 브레인 트러스트 구성원들을 찾아내고 말았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Name</Label>
+    <String>위기: 브레인 트러스트 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Dec</Label>
+    <String>우리는 "브레인 트러스트"에 잠입하는 데 성공했습니다. 그들은 듀란티움을 대량으로 빼돌려 온 것으로 보입니다. 그들은 발전 행성용 새로운 유형의 차폐를 만들 수 있다고 생각합니다.
+ 
+우리 요원들은 그들이 연구를 마치면 이 기술을 가장 높은 값을 부르는 쪽에 팔 생각이라고 봅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice1Dec</Label>
+    <String>"브레인 트러스트"와 대면해, 이 새 기술을 우리와 공유한다면 공정하게 대우하겠다고 알리십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice2Dec</Label>
+    <String> "브레인 트러스트"를 체포하십시오. 그들의  연구를  압수하고, 빼돌린 듀란티움을 반환하게 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice3Dec</Label>
+    <String>전원 체포하십시오. 짜낼 수 있는 건 다 짜낸 뒤, 도둑질을 꿈꾸는 자들에게 본보기로 처형하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2a_Name</Label>
+    <String>위기: 브레인 트러스트 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2a_Dec</Label>
+    <String>외교적으로 조금 압박한 끝에 "브레인 트러스트"를 양지로 끌어내는 데 성공했습니다. 그들은 연구를 우리와 공유했고, 빼돌린 듀란티움의 위치까지 알려 주었습니다.
+
+그 대가로 우리는 그들을 함선 없이 우주로 내쏘지 않기로 약속했습니다.
+
+[COLOR=UIDefaultHighlight]모든 식민지 연구 +5%, +5 실용, +5 듀란티움[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2b_Name</Label>
+    <String>위기: 브레인 트러스트 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2b_Dec</Label>
+    <String>"브레인 트러스트"와 외교적으로 대면하려던 시도는 그리 잘 풀리지 않았습니다. 우리 "협상가" 한 명이 그들의 실험 장치 스위치를 건드리는 바람에, 그들이 숨어 있던 건물이 통째로 분해되어 버렸습니다.
+`
+그나마 다행히 지하 2층에 묻혀 있던 사라진 듀란티움을 찾아냈습니다.
+
+[COLOR=UIDefaultHighlight]+5 듀란티움[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2c_Name</Label>
+    <String>위기: 브레인 트러스트 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2c_Dec</Label>
+    <String>"브레인 트러스트"를 일망타진하고 연구 대부분을 압수했습니다. 과학자들은 이 연구가 상당히 유용해서, 기존 동력 시스템의 출력을 크게 높일 수 있다고 봅니다. 하지만 빼돌린 듀란티움은 이미 팔아 치운 것 같습니다.
+
+[COLOR=UIDefaultHighlight]모든 식민지 기본 생산력 +3%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2d_Name</Label>
+    <String>위기: 브레인 트러스트 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2d_Dec</Label>
+    <String>"브레인 트러스트" 구성원 몇 명을 체포했습니다. 안타깝게도 대부분은 사라진 듀란티움과 함께 달아났습니다.
+
+연구 일부는 확보했습니다. 하지만 나머지 구성원을 심문하지 못하면 그들의 프로젝트를 완성할 수 없을 것입니다.
+
+
+[COLOR=UIDefaultHighlight]모든 식민지 연구 +1%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2e_Name</Label>
+    <String>위기: 브레인 트러스트 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2e_Dec</Label>
+    <String>"브레인 트러스트" 본부 급습은 성공했습니다. 사라진 듀란티움까지 찾아냈고, 조금 "창의적인" 면담을 통해 구성원 각자가 말할 능력을 잃기 전에 유용한 정보를 얻어 냈습니다.
+
+연구원들은 결과에 무척 들떠 있으며, 새 듀란티움 차폐 기술을 구현할 방법을 벌써 여럿 찾아냈습니다.
+
+[COLOR=UIDefaultHighlight]모든 식민지 연구 +5%, +10 악의, +5 듀란티움[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2f_Name</Label>
+    <String>위기: 브레인 트러스트 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2f_Dec</Label>
+    <String>안타깝게도 "브레인 트러스트" 본부 급습은 예상대로 되지 않았습니다. 그들이 개발 중이던 실험 장치 하나가 작동하면서, 이상한 충격파가 건물과 그 일대를 분해해 버렸습니다. 우리 병사들과 "브레인 트러스트" 구성원 전원이 즉사했습니다.
+
+다행히 사라진 듀란티움은 찾아냈습니다.
+
+[COLOR=UIDefaultHighlight]+5 듀란티움, +5 악의[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Name</Label>
+    <String>위기: 브레인 트러스트 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Dec</Label>
+    <String>"브레인 트러스트"라는 조직은 원격으로 계속 함께 일해 온 것으로 보입니다. 그들은 조직을 해산시키려던 우리의 시도를 개인적인 공격으로 받아들였고, 이제 노골적으로 적대적으로 변했습니다.
+
+정보 장교들은 그들이 어떤 무기를 개발하고 있을지도 모른다는 의견입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice1Dec</Label>
+    <String>상황이 걷잡을 수 없게 되기 전에 최고의 협상가들을 보내 진정시키십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice2Dec</Label>
+    <String>그들의 통신을 감시하십시오. 무엇을 개발하는지 알아내십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice3Dec</Label>
+    <String>즉시 전원 체포하고, 어떤 수단을 써서라도 무기 프로젝트에 대해 알아낼 수 있는 건 다 알아내십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3a_Name</Label>
+    <String>위기: 브레인 트러스트 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3a_Dec</Label>
+    <String>협상가들은 그들이 어겼을지도 모르는 간첩법에 대한 면책을 제안해, "브레인 트러스트"가 자신들의 연구를 공개하도록 설득했습니다.
+
+더 놀랍게도, 그들은 더 튼튼한 선체를 만들 수 있게 해 주는 새로운 유형의 듀란티움 차폐를 우리에게 넘겨주었습니다.
+
+[COLOR=UIDefaultHighlight]모든 함선 내구도 +20% [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3b_Name</Label>
+    <String>위기: 브레인 트러스트 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3b_Dec</Label>
+    <String>협상가들은 "브레인 트러스트"에게서 어떤 연구도 넘겨받지 못했습니다.
+
+안타깝게도 그 조직은 우리가 접촉을 시도한 직후 자취를 감췄습니다. 그들이 무엇을 꾸미고 있었는지는 전혀 알 수 없습니다. 그저 그것이 적의 손에 들어가지 않기를 바랄 뿐입니다.
+
+[COLOR=UIDefaultHighlight]+10 자애[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3c_Name</Label>
+    <String>위기: 브레인 트러스트 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3c_Dec</Label>
+    <String>"브레인 트러스트" 감시는 꽤 짭짤한 성과를 거두었습니다. 그들이 빼돌린 듀란티움 일부의 위치를 알아냈을 뿐 아니라, 그들이 더 강력한 매스 드라이버 기술을 만드는 데 쓰려던 새로운 유형의 듀란티움 차폐를 개발했다는 사실도 밝혀냈습니다.
+
+[COLOR=UIDefaultHighlight]모든 함선 매스 드라이버 피해 +1, +3 듀란티움[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3d_Name</Label>
+    <String>위기: 브레인 트러스트 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3d_Dec</Label>
+    <String>"브레인 트러스트" 감시 시도는 성과가 없었습니다. 그들은 우리 네트워크에서 완전히 사라져 버렸습니다.  안타깝게도 그들이 무엇을 꾸미고 있었는지는 전혀 알 수 없습니다. 그저 그것이 적의 손에 들어가지 않기를 바랄 뿐입니다. 
+
+유일한 좋은 소식은 그들이 달아나기 전에 보급품 은닉처를 찾아냈다는 것입니다.
+
+[COLOR=UIDefaultHighlight]+2 듀란티움, +500 크레딧[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3e_Name</Label>
+    <String>위기: 브레인 트러스트 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3e_Dec</Label>
+    <String>우리 군이 "브레인 트러스트"가 달아나기 전에 전원을 붙잡았습니다.
+
+그다지 친절하지 않은 심문 끝에, 그들이 새로운 유형의 듀란티움 차폐를 가장 높은 값을 부르는 쪽에 팔 계획이었다는 사실을 알아냈습니다.
+
+[COLOR=UIDefaultHighlight]+10 악의, 모든 함선 내구도 +5% [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3f_Name</Label>
+    <String>위기: 브레인 트러스트 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3f_Dec</Label>
+    <String>방금 군으로부터 "브레인 트러스트" 검거 시도가 실패했다는 보고를 받았습니다. 그들은 우리 감시망에서 사라졌을 뿐 아니라, 우리 네트워크에 악성 바이러스까지 심어 진행 중인 연구 프로젝트를 엉망으로 만들고 있습니다.
+
+안타깝게도 그들이 무엇을 꾸미고 있었는지는 여전히 알 수 없습니다. 그저 그것이 적의 손에 들어가지 않기를 바랄 뿐입니다.
+
+[COLOR=UIDefaultHighlight]10턴 동안 연구 -25%[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

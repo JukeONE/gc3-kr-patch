@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Campaign_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Contingency_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>아르케아와 탈리스 섹터를 확보한 테란 연합은 지구까지 길을 뚫을 준비가 되었음을 증명했고, 이제 그에 필요한 자원도 갖추었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Contingency_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>기적에 가까웠던 테란 제1함대의 귀환은 비극으로 끝났습니다. T.A.S. 크루세이더의 압도적인 힘에도 불구하고, 함대는 끝없이 팽창하는 드렝긴 제국의 발밑에 짓밟혔습니다.
+
+이제 인류에게 남은 것은 선조 방어막 뒤에 갇힌 지구뿐입니다. 어쩌면 영원히.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- NewOrders Note - New orders-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_NewOrders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케아 섹터를 확보했으니 이제 제1함대를 보강하는 데 시간을 좀 들여야 하네. T.A.S. 크루세이더도 혼자 지구까지 가려면 수리가 좀 필요할 거야.
+
+그동안 자네가 처리해 줘야 할 문제가 하나 있네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_NewOrders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다! 무엇이든 명령만 내리십시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- DealWithTheThalan Note - Take care of the Thalan-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>탈란 비상대가 우리가 포켓 우주에 있는 동안 옛 동맹들에게 우리가 지구를 해방하게 둬서는 안 된다고 설득하고 다닌 모양이네. 
+
+소규모 병력을 이끌고 탈리스 성계로 가서 그들을 처리하게. 어떤 식으로든.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇군요. 그들은 1년 전에 우리에게 접근했습니다. 그들의 주장은 아무리 좋게 봐도 믿기 어려웠지요. [COLOR=PragmaticGold](실용)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>필요한 일을 할 수 있도록 도미니언 프라임 행성의 모든 자원을 자네에게 맡기겠네.
+
+우리의 대의가 정당하다고 그들을 설득할 수 있다면 더할 나위 없지. 이성에 귀 기울이지 않는다면, 어떻게 해야 할지는 알 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>작년에 그들이 그 얘기를 들고 왔기에, 우리는 그 전령을 어뢰관에 넣어 돌려보냈습니다. [COLOR=WarRed](악의)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>필요한 일을 할 수 있도록 도미니언 프라임 행성의 모든 자원을 자네에게 맡기겠네. 크루세이더는 수리를 위해 이곳 아르케아에 남을 걸세.
+
+우리의 대의가 정당하다고 그들을 설득할 수 있다면 더할 나위 없지. 이성에 귀 기울이지 않는다면, 어떻게 해야 할지는 알 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ThalanWarning Note - ThalanWarning-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>반갑습니다, 사령관. 그 괴물 같은 테란 함선을 지휘해 보고 그런 함선 하나가 무슨 일을 할 수 있는지 직접 목격했으니, 이제도 우리 예언을 의심합니까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 고향 행성을 해방하려는 것뿐이다. 너희라도 그랬을 거다. 합의점을 찾자.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>너희 예언은 웃음거리다. 계속 우리 길을 막는다면 치워 버릴 수밖에 없다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ThalanWarningResponse1 Note - Let us talk, work toward cooperation-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>당신들이 지금 가는 길을 계속 간다면 우리는 당신들을 막을 수밖에 없습니다.
+
+이 일을 끝낼 방법은 전쟁 말고도 있습니다.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>함께 드렝긴의 침범에 맞서 싸우자. 함께라면 이 섹터에서 그들의 영향력을 몰아낼 수 있다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어쩌면요.
+
+사실 드렝긴에 맞서는 데 도움을 주신다면 환영입니다. 하지만 이 전쟁이 '이전'처럼 끝나게 둘 수는 없습니다. 
+
+하이브와 교감해야 합니다. 곧 연락하겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케아 섹터에서 우리가 한 일을 봤을 거다. 우리가 힘을 합치면 드렝긴은 승산이 없다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>포켓 우주에서 가져온 것이 당신들에게 우위를 주는 건 사실입니다. 
+
+하지만 은하에는 다른 선조 유물도 있습니다. 필요하다면 그것을 써서라도 당신들을 막겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ThalanWarningResponse2 Note - Get out of the way-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리는 당신들이 쉽게 해치울 만큼 약하지 않습니다. 
+
+당신들을 막기 위해 필요한 일을 하겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>옳다고 생각하는 대로 해라. 하지만 이게 마지막 경고다. 이 섹터를 지나가게 해 주지 않는다면 너희를 여기서 치워 버리겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 전쟁은 당신들의 승리로 끝나지 않을 겁니다. 우리는 당신들의 귀환에 대비해 몇 년이나 준비했습니다. 
+
+당신들이 포켓 우주에서 가져온 것 말고도 다른 선조 유물이 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이런 데 쓸 인내심은 없다. 비켜서지 않겠다면 우리가 치워 주지!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>예상대로 당신들은 이성에 귀 기울이지 않는군요. 전쟁을 고집한다면 전쟁을 드리지요!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- WillingToWorkTogether Note - The Hive will try working with you.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>하이브가 교감을 마쳤습니다. 우리는 당신들이 운명을 바꿀 수 있음을 증명할 기회를 주기로 했습니다. 
+
+드렝긴의 물결을 막는 데 우리와 협력한다면, 함께 미래가 무너지는 것을 막을 방법을 찾을 수 있을지도 모릅니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리의 진짜 적은 드렝긴이다. 우리는 우주에 해를 끼칠 생각이 없고, 그걸 증명해 보이겠다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>함께 협력합시다. 너무 늦기 전에 당신들이 우리 경고의 진실을 깨닫기를 바랍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리도 생각할 시간이 있었다. 이런 데 쓸 인내심은 없다. 비켜서지 않겠다면 우리가 치워 주지! </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>예상대로 당신들은 이성에 귀 기울이지 않는군요. 전쟁을 고집한다면 전쟁을 드리지요!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- DrenginSayHi Note - Drengin say hi-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DrenginSayHi_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케아에서의 승리 따윈 아무 의미 없다, 살덩이들아. 그래도 드디어 싸울 가치가 있는 적이 되긴 했군. 
+
+부디 스스로 파멸하는 길을 계속 가 다오. 분명 재미있는 구경이 될 테니.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DrenginSayHi_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>한 번의 기회를 주겠다. 비켜서서 지구로 가는 길을 열어라.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DrenginSayHi_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 기개는 높이 사 주지! 와라, 기다리고 있겠다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DrenginSayHi_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>무엇이 너희를 덮칠지 전혀 모르는군! 우리가 끝낼 때쯤이면 드렝긴 제국은 먼지가 되어 있을 거다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- WipeOutDrengin Note - Victory, Wipe the Drengin off the map-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WipeOutDrengin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>또 한 번 자네의 가치를 증명했군, 사령관. 자네가 우리의 작은 문제를 처리하는 동안 함대를 재건할 수 있었네. 좀 쉬게.
+
+내일 우리는 지구로 출발하네.
+</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WipeOutDrengin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

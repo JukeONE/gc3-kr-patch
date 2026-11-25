@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC3_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_Name</Label>
+    <String>스나시 복수단</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_ShortName</Label>
+    <String>스나시</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_LeaderName</Label>
+    <String>스나키 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_Dec</Label>
+    <String>이미 사악한 종족 가운데서도 가장 사악한 분파인 스나시 복수단은 지난 천 년 동안 선조 종족에 의해 머나먼 행성에 갇혀 있었습니다.  마침내 자유를 얻은 그들은 은하계에 진정한 악의 얼굴을 보여 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_LeaderDec</Label>
+    <String>스나시의 지도자 스나키 경은 그의 이빨만큼이나 날카로운 머리로 유명합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_Callsign</Label>
+    <String>S.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_StartupTitle</Label>
+    <String>복수는 우리의 것이다!</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_StartupDescription</Label>
+    <String>이미 사악한 종족 가운데서도 가장 사-악-한 분파인 스나시 복수단은 지난 천 년 동안 선조 종족에 의해 머나먼 행성에 갇혀 있었습니다. 드레드 로드가 몰락하면서 스나시는 마침내 자유를 얻어, 열등한 존재와 적들로 가득한 은하계를 쑥대밭으로 만들 수 있게 되었습니다. 
+
+창조주 드레드 로드의 이름으로, 스나시는 은하계에 진정한 공포의 얼굴을 보여 줄 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_StartupTraitsDescription</Label>
+    <String>스나시는 궁극의 약탈자 종족입니다. 마주치는 어떤 기술이든 금세 짜 맞추는 법을 익히며, 가장 심하게 부서진 함선도 다른 종족은 들어 보지도 못한 속도로 수리할 수 있습니다. 또한 다른 종족의 기술을 골라 훔쳐 자신들의 사악한 목적에 쓰는 것으로도 유명합니다.</String>
+  </StringTable>
+ 
+</StringTableList>

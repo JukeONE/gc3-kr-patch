@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- WishuponaRelic_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>WishuponaRelic_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 함선 한 척이 인근 성계의 항성 궤도를 도는 놀라운 선조 유물을 발견했습니다. 유물의 이상한 에너지는 줄어들고 있지만, 승무원들은 남아 있는 동안 잘 활용할 수 있을 거라고 봅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>WishuponaRelic_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다. 모든 동력을 연구에 배분합시다. [COLOR=BenevolentBlue](자애 +30, 25턴 동안 연구 +100%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>WishuponaRelic_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 힘을 연구 시설과 생산 시설에 공평하게 나누는 게 최선일 것 같습니다. [COLOR=PragmaticGold](실용 +30, 25턴 동안 생산 및 연구 +50%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>WishuponaRelic_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 힘으로 군사력과 기반 시설을 키웁시다. [COLOR=WarRed](악의 +30, 25턴 동안 생산 +100%)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

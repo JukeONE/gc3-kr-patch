@@ -1,0 +1,778 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FactionText.xml -->
+ 
+  <StringTable>
+    <Label>FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_LeaderName</Label>
+    <String>D.L. 브래들리</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_Dec</Label>
+    <String>테란은 하이퍼드라이브를 발명한 종족이자 은하 무대에서 가장 젊은 종족입니다. 헌신적인 외교관이지만, 테란에게는 많은 이들을 놀라게 한 호전적인 기질이 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_StartupTitle</Label>
+    <String>적대적인 우주의 탐험가</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_StartupDescription</Label>
+    <String>은하계에서 가장 젊은 종족이지만, 테란은 어쩌면 가장 위험한 종족일지도 모릅니다. 무엇보다 그들이 하이퍼드라이브를 발명하고 이를 이웃에게 퍼뜨리기로 결정한 것이 지금 은하계가 처한 군비 경쟁으로 이어졌습니다. 
+
+테란은 스스로를 평화롭고 외교적인 민족으로 내세우지만, 일단 전쟁에 휘말리면 폭력에 대한 직관적인 재능과 이를 행사하려는 극단적인 의지를 드러냅니다. 테란은 이 이중성을 전혀 이상하게 여기지 않지만, 은하계의 많은 동료들은 이를 불안하게, 심지어 표리부동하게 여깁니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>테란은 타고난 모험가이며, 빠르고 항속 거리가 긴 함선을 지녔습니다. 생산 능력과 외교 능력은 높이 평가받습니다. 대규모 함대를 운용하는 능력은 조금 더 경계의 눈길을 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_StartupTitle</Label>
+    <String>정복할 은하계 전체</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_StartupDescription</Label>
+    <String>드렝긴은 은하계에서 오래된 종족 중 하나로, 정복과 유혈로 점철된 역사를 지니고 고향 행성의 열등한 종들을 지배해 왔습니다. 
+
+잔인하지만 창의적인 그들에게 당한 많은 희생자들은, 드렝긴이 생각 없는 멍청이가 아니며 악행을 저지르는 데 있어서는 꽤 창의적일 수도 있다는 사실을 깨달았습니다. 드렝긴이 생각해 내지 못한 노예 잡아먹는 방법은 거의 없지만, 대부분은 그냥 두들겨 패는 편이 보통 경제적으로 더 현명하다고 인정합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_ALTARIAN_Name</Label>
+    <String>알타리안 저항군</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_ShortName</Label>
+    <String>알타리안</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_LeaderName</Label>
+    <String>아카리 말라라</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_Dec</Label>
+    <String>알타리안은 신앙심이 깊은 종족으로, 다소 독선적이긴 하지만 다른 이들을 친절하게 대합니다. 알 수 없는 이유로 테란과 외모가 매우 비슷합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_StartupTitle</Label>
+    <String>계몽된 지도력</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_StartupDescription</Label>
+    <String>알타리안은 신앙심이 깊은 종족이며, 선조 종족이라 불리는 강력한 존재들의 손길이 닿았다고 주장하는 독특한 역사를 지니고 있습니다. 지나칠 만큼 친절하고 너그럽지만, 그 독특한 역사 때문에 다른 열등한 종족을 대할 때 꽤나 독선적으로 굴기 쉽습니다. 
+
+아직 밝혀지지 않은 이유로, 알타리안은 테란과 거의 똑같이 생겼습니다. 알타리안의 예언은 언젠가 사촌들을 만날 날이 오리라고 말해 왔지만, 그다음에 무슨 일이 일어날지에 대해서도 예언이 말했는지는 아는 이가 드뭅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_StartupTraitsDescription</Label>
+    <String>알타리안은 신중한 연구자이며, 대체로 만족하며 살고, 이웃들에게 영향력이 큽니다. 그들의 함선은 빠르지만 약하기로 유명하며, 필요할 때는 대규모 함대를 꾸릴 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_IRIDIUM_Name</Label>
+    <String>이리디움 기업</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_ShortName</Label>
+    <String>이리디움</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_LeaderName</Label>
+    <String>하론딘 골</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_Dec</Label>
+    <String>이리디움은 여러 행성에 걸친 거대 기업들이 다스리는 극도의 자본주의 문명입니다. 자유 시장의 힘을 굳게 믿으며, 경제와 문화 성장에 특화되어 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_Callsign</Label>
+    <String>I.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_StartupTitle</Label>
+    <String>새로운 시장이 기다린다</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_StartupDescription</Label>
+    <String>이리디움 기업은 극도의 자본주의 사회의 정점에 있는 기업체로, 이리디움 민족 전체를 대표해 계약을 맺을 수 있는 유일한 조직입니다. 
+
+이리디움 문화 전체는 자유 시장의 힘에 대한 확고한, 아니 광신적인 믿음에 바탕을 둡니다. 무기에 낯설지는 않지만, 모든 연구는 먼저 상호 협력이라는 관점에서 검토됩니다. 이리디움에게 전쟁의 파괴적인 비용은 진지하게 고려하기엔 너무 큰 경우가 많습니다. 이 철학이 더 편협한 종족들을 만났을 때 얼마나 통할지는 두고 볼 일입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_StartupTraitsDescription</Label>
+    <String>이리디움은 연구 개발에 뛰어나며, 새로운 발견의 경제적 잠재력을 재빨리 극대화합니다. 함선의 항속 거리도 길어 타고난 교역 성향을 더욱 살려 줍니다. 다만 인구 증가가 평균보다 느려 성장 잠재력은 다소 제한됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_KRYNN_Name</Label>
+    <String>크린 신디케이트</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_ShortName</Label>
+    <String>크린</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_LeaderName</Label>
+    <String>인레드 아이든</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_Dec</Label>
+    <String>크린은 공통된 종교로 굳게 뭉친 여러 종족의 연합입니다. 최근 몇 년 사이 그들 신앙의 비밀스러운 분파가 정부를 장악했고, 그 그림자 네트워크는 이제 은하계 전역에 퍼져 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_Callsign</Label>
+    <String>K.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_StartupTitle</Label>
+    <String>믿음으로 하나 되어</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_StartupDescription</Label>
+    <String>크린은 단일 종족이 아니라, 공통된 종교로 뭉친 지성체들의 연합입니다. 그들의 믿음에 따르면 은하계의 모든 지성체가 크린의 길을 따르기 전까지는 구원에 이를 수 없기에, 크린은 기회가 생길 때마다 이웃을 공격적으로 개종시키려 합니다.
+
+최근 몇 년 사이 비밀 범죄 조직이 크린 문명의 권력을 장악했습니다. 신디케이트라 불리는 그들은 평화로운 종교의 언어가 암시하는 것보다 훨씬 음흉한 방식으로 크린의 길을 추구합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_StartupTraitsDescription</Label>
+    <String>크린은 번식이 빠르고 함선이 빠르며 항속 거리도 길어 확장에 아주 적합합니다. 하지만 거침없는 성격 탓에 인기가 없고, 군사 생산력이 제한적이어서 가장 공격적인 개종 활동은 매우 신중하게 고려해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_YOR_Name</Label>
+    <String>요르 특이체</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_ShortName</Label>
+    <String>YOR</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_LeaderName</Label>
+    <String>N-1</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_Dec</Label>
+    <String>요르는 지각을 지닌 인공 생명체 종족입니다. 번식이나 섭취 같은 원시적인 수단이 필요 없으며, 대신 시민을 만들어 행성에 살게 할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_Callsign</Label>
+    <String>Y.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_StartupTitle</Label>
+    <String>아이코니안의 유산</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_StartupDescription</Label>
+    <String>요르는 지각을 지닌 인공 생명체로, 원래 아이코니안이라는 종족의 하인이었습니다. 드레드 로드에게서 지각을 부여받은 요르는 창조주 아이코니안에게 등을 돌렸고, 그들을 은하계에서 쓸어버린 것으로 보입니다. 이후 요르는 지독한 외계인 혐오에 빠져 모든 생물학적 생명체를 경멸합니다. 
+
+장기적인 계획을 세울 줄 알고 놀라울 만큼 교활한 요르는 종종 유기체와 대화하고 협상합니다. 그 상대들은 이것이 단기적인 술책일 뿐이며, 새 친구들이 자신들과 다른 모든 유기 생명체를 파괴하기 전까지는 결코 멈추지 않으리라는 것을 알아야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_StartupTraitsDescription</Label>
+    <String>요르는 생산력이 매우 높고 자가 수리 함선으로 이루어진 대함대를 건조할 수 있습니다. 극도로 인기가 없어 그들과 친구가 되려는 종족은 거의 없습니다. 유기 종족과 달리, 그들의 성장률은 생산 능력에 따라 정해집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_ICONIAN_Name</Label>
+    <String>아이코니안 피난처</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_ShortName</Label>
+    <String>아이코니안</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_LeaderName</Label>
+    <String>현자 이소</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_Dec</Label>
+    <String>선조 종족의 하인이자 가장 먼저 별에 닿은 종족 중 하나인 아이코니안은, 이제 자신들의 창조물인 요르와 처절한 싸움을 벌이고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_Callsign</Label>
+    <String>I.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_StartupTitle</Label>
+    <String>잃어버린 종족의 생존자들</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_StartupDescription</Label>
+    <String>아이코니안은 젊은 종족들 중 가장 오래된 종족으로, 한때 선조 종족의 하인이었습니다. 요르의 창조주인 그들은 드레드 로드가 피조물에게 지각을 부여하면서 거의 멸망할 뻔했습니다. 머나먼 식민지에 숨은 극소수의 아이코니안만이 살아남았습니다.  
+
+이유 있는 신중함이 지나칠 정도인 아이코니안은 강한 숙명론을 지니고 있습니다. 그럼에도 조상의 고향을 되찾겠다는 꿈은 결코 포기하지 않았지만, 신중한 성격 탓에 그 꿈을 실제로 추구한 적은 없었습니다. 어쩌면 지금까지는.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_StartupTraitsDescription</Label>
+    <String>아이코니안은 여러 세대 동안 숨어 산 탓에 지나치게 신중하고 편집증적이기까지 합니다. 그렇긴 해도 부족한 자원으로 살아온 덕분에 뛰어난 농부이자 수리공이며, 놀라울 만큼 정확한 사수이기도 합니다. 그들의 문화 전체가 낭비를 최소화하는 데 맞춰져 있습니다. 그리고 그들이 따르는 엄격한 인구 통제는 번식에 대한 이해를 더욱 깊게 해 주었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_THALAN_Name</Label>
+    <String>탈란 비상대</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_ShortName</Label>
+    <String>탈란</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_LeaderName</Label>
+    <String>히테시우스</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_Dec</Label>
+    <String>탈란 비상대는 그들이 '테란 성전'이라 부르는 것을 막기 위해 다른 우주에서 왔습니다. 그들은 이 성전을 내버려 두면 우주가 파멸할 것이라고 믿습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_StartupTitle</Label>
+    <String>다른 시간에서 온 자들</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_StartupDescription</Label>
+    <String>탈란은 먼 미래에서 왔다고 주장하는 곤충형 종족입니다. 그들이 여기 온 목적은 대부분에게 알려져 있지 않지만, 몇 마디 수수께끼 같은 말로 미루어 보면 테란이 미래의 어느 시점에 우주를 파괴하는 것을 막으려고 과거로 돌아온 듯합니다. 
+
+기술적으로 앞서 있지만, 탈란은 과거로 기술을 거의 가져오지 못했다는 한계가 있습니다. 이제 그들은 익숙하게 다루던 도구나 동력원 없이 기술을 처음부터 다시 만들어야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_StartupTraitsDescription</Label>
+    <String>탈란은 뛰어난 연구자이며, 생산력이 매우 높고, 한결같이 호전적입니다. 하지만 번식력이 낮은데, 낯선 우주에서 사는 탓에 생긴 부작용일지도 모릅니다. 거리를 두는 냉담한 성격 탓에 호감을 사기 매우 어렵습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_DEFAULT_Name</Label>
+    <String>새 종족 이름</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_ShortName</Label>
+    <String>짧은 이름</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_LeaderName</Label>
+    <String>지도자 이름</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_Dec</Label>
+    <String>여기에 세력 설명을 입력하십시오.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_LeaderDec</Label>
+    <String>여기에 지도자 설명을 입력하십시오</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_Callsign</Label>
+    <String>S.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_StartupTitle</Label>
+    <String>탐험의 시간</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_StartupDescription</Label>
+    <String>역사도 구성도 알려지지 않은 외계 종족입니다. 그들이 누구이며 어디서 왔는지 아무도 모르지만, 은하계는 넓습니다. 틈새로 빠져나간 누군가는 언제나 있기 마련이죠. 그들은 공격적일 수도, 예의 바를 수도, 똑똑할 수도, 어리석을 수도, 코가 클 수도, 혹은 이 모든 것의 조합일 수도 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_StartupTraitsDescription</Label>
+    <String>이 종족에게는 많은 특성이 있으며, 그중 일부는 틀림없이 좋거나 나쁠 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_MARAUDER_Name</Label>
+    <String>약탈자</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_ShortName</Label>
+    <String>약탈자</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_LeaderName</Label>
+    <String>잔인한 목스</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_Dec</Label>
+    <String>권력자가 부하들을 서로 싸우게 해 지배권을 유지하는 무정부주의 약탈자 사회입니다. 그들은 (주로 전쟁 선전물과 피 튀기는 스포츠를 보며) 드렝긴을 우상화하지만, 다른 종족은 무시합니다. 단일 종족이 아니라 우주 곳곳에서 모인 전쟁 생존자, 반란군, 범죄자, 해적의 집합입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_HomeworldName</Label>
+    <String>토르툰</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_StartupTraitsDescription</Label>
+    <String>권력자가 부하들을 서로 싸우게 해 지배권을 유지하는 무정부주의 약탈자 사회입니다. 그들은 (주로 전쟁 선전물과 피 튀기는 스포츠를 보며) 드렝긴을 우상화하지만, 다른 종족은 무시합니다. 단일 종족이 아니라 우주 곳곳에서 모인 전쟁 생존자, 반란군, 범죄자, 해적의 집합입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_DARK_YOR_Name</Label>
+    <String>어둠의 요르</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_ShortName</Label>
+    <String>어둠의 요르</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_LeaderName</Label>
+    <String>D-S9</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_Dec</Label>
+    <String>요르는 유기 생명체가 자신들보다 열등하다고 믿습니다. 하지만 어둠의 요르는 그보다 더 공격적이어서, 유기 생명체가 우주의 역병이며 유일한 치료법은 박멸이라고 믿습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_HomeworldName</Label>
+    <String>어셈블리 VI</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_Callsign</Label>
+    <String>Y.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_StartupTraitsDescription</Label>
+    <String>요르는 유기 생명체가 자신들보다 열등하다고 믿습니다. 하지만 어둠의 요르는 그보다 더 공격적이어서, 유기 생명체가 우주의 역병이며 유일한 치료법은 박멸이라고 믿습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_BURRAN_Name</Label>
+    <String>버란</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_ShortName</Label>
+    <String>버란</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_LeaderName</Label>
+    <String>켄포 아다르</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_Dec</Label>
+    <String>일곱 가지 '수행'을 마치면 신과 같은 존재로 고양된다고 믿는 평화로운 종족입니다. 각 수행은 수년이 걸리며 처음 세 가지만 고향 행성에서 할 수 있고, 그 뒤로는 우주를 탐험하며 과업을 이어 갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_HomeworldName</Label>
+    <String>니리우스</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_Callsign</Label>
+    <String>K.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_StartupTraitsDescription</Label>
+    <String>일곱 가지 '수행'을 마치면 신과 같은 존재로 고양된다고 믿는 평화로운 종족입니다. 각 수행은 수년이 걸리며 처음 세 가지만 고향 행성에서 할 수 있고, 그 뒤로는 우주를 탐험하며 과업을 이어 갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_SNATHI_Name</Label>
+    <String>스나시</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_ShortName</Label>
+    <String>스나시</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_LeaderName</Label>
+    <String>스나키</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_Dec</Label>
+    <String>이 녀석들은 사-악-합니다! 소문에 따르면 드레드 로드는 칼리스-유의 장대한 전투에서 아르노르인을 멸망시키려는 최후의 수단으로, 모든 암흑 에너지와 악의와 증오를 쏟아부어 전쟁에 굶주린 악마 군대를 만들었다고 합니다... 그게 바로 스나시입니다! 수십억 년 동안 이른바 '도토리'를 모아 온 스나시는 이제 비유하자면 '나무에서 기어 내려와' '다람쥐 같은 커다란 이빨로 은하계를 갉아 먹으려' 하고 있습니다... 말하자면 그렇습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_HomeworldName</Label>
+    <String>스나시</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_Callsign</Label>
+    <String>S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_StartupTraitsDescription</Label>
+    <String>이 녀석들은 사-악-합니다! 소문에 따르면 드레드 로드는 칼리스-유의 장대한 전투에서 아르노르인을 멸망시키려는 최후의 수단으로, 모든 암흑 에너지와 악의와 증오를 쏟아부어 전쟁에 굶주린 악마 군대를 만들었다고 합니다... 그게 바로 스나시입니다! 수십억 년 동안 이른바 '도토리'를 모아 온 스나시는 이제 비유하자면 '나무에서 기어 내려와' '다람쥐 같은 커다란 이빨로 은하계를 갉아 먹으려' 하고 있습니다... 말하자면 그렇습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_GAULOX_Name</Label>
+    <String>골록스</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_ShortName</Label>
+    <String>골록스</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_LeaderName</Label>
+    <String>위대한 오크스</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_Dec</Label>
+    <String>행성의 방사선으로 불임이 된 뒤, 이 종족은 모든 연구를 수명 연장 기술에 쏟았습니다. 방사선 폭풍이 오기 전 초기 우주 탐사선 한 척이 행성을 떠났는데, 그들은 그 배에 아직 생식 능력이 있는 동족이나 그 후손이 남아 있기를 바라며 배를 찾고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_HomeworldName</Label>
+    <String>보울레아</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_Callsign</Label>
+    <String>T.A.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_StartupTraitsDescription</Label>
+    <String>행성의 방사선으로 불임이 된 뒤, 이 종족은 모든 연구를 수명 연장 기술에 쏟았습니다. 방사선 폭풍이 오기 전 초기 우주 탐사선 한 척이 행성을 떠났는데, 그들은 그 배에 아직 생식 능력이 있는 동족이나 그 후손이 남아 있기를 바라며 배를 찾고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_KAXX_Name</Label>
+    <String>칵스 집단</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_ShortName</Label>
+    <String>칵스</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_LeaderName</Label>
+    <String>수호자 퀸</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_Dec</Label>
+    <String>그들은 고향 행성이 잠든 생명체의 고치이며, 자신들은 그녀를 지키려고 그 행성에 놓였다고 믿습니다. 언젠가 그 생명체가 깨어나 우주에 새 생명을 퍼뜨리거나, 아니면 모두를 죽일 것이라고 믿습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_HomeworldName</Label>
+    <String>잠든 유드라오</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_Callsign</Label>
+    <String>T.C.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_StartupTraitsDescription</Label>
+    <String>그들은 고향 행성이 잠든 생명체의 고치이며, 자신들은 그녀를 지키려고 그 행성에 놓였다고 믿습니다. 언젠가 그 생명체가 깨어나 우주에 새 생명을 퍼뜨리거나, 아니면 모두를 죽일 것이라고 믿습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_ODAIR_Name</Label>
+    <String>오데어 비밀회의</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_ShortName</Label>
+    <String>오데어</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_LeaderName</Label>
+    <String>먼지꾼 콜</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_Dec</Label>
+    <String>우주가 결국 엔트로피에 굴복할 순간을 손꼽아 기다리는 극단적인 허무주의자들입니다. 특히 크린을 (그 신앙 때문에) 가장 어리석다고 여기지만, 사실 누구에게도 열의를 보이기 어려워합니다. 그들 은하의 가장자리에는 '하품하는 신의 입'이라는 블랙홀이 있는데, 그들은 정교한 구조물을 그 안에 던져 넣는 것을 즐깁니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_HomeworldName</Label>
+    <String>오브레론</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_Callsign</Label>
+    <String>T.C.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_StartupTraitsDescription</Label>
+    <String>우주가 결국 엔트로피에 굴복할 순간을 손꼽아 기다리는 극단적인 허무주의자들입니다. 특히 크린을 (그 신앙 때문에) 가장 어리석다고 여기지만, 사실 누구에게도 열의를 보이기 어려워합니다. 그들 은하의 가장자리에는 '하품하는 신의 입'이라는 블랙홀이 있는데, 그들은 정교한 구조물을 그 안에 던져 넣는 것을 즐깁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_EXIS_Name</Label>
+    <String>엑시스 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_ShortName</Label>
+    <String>엑시스</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_LeaderName</Label>
+    <String>고결한 아르티오닥틸라</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_Dec</Label>
+    <String>엑시스에게 모든 활동은 현지 시간으로 17년마다 한 번 성계에 들어오는 '하늘의 눈물' 혜성이 지나가는 시기를 기준으로 가늠됩니다. 그해에 태어난 아이는 재능을 타고났다고 여겨지고, 그해에 죽은 자는 축복받았다고 여겨지는 탓에, 그 밖의 해에는 출생과 사망이 드뭅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_HomeworldName</Label>
+    <String>이슬루나</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_Callsign</Label>
+    <String>I.R.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_StartupTraitsDescription</Label>
+    <String>엑시스에게 모든 활동은 현지 시간으로 17년마다 한 번 성계에 들어오는 '하늘의 눈물' 혜성이 지나가는 시기를 기준으로 가늠됩니다. 그해에 태어난 아이는 재능을 타고났다고 여겨지고, 그해에 죽은 자는 축복받았다고 여겨지는 탓에, 그 밖의 해에는 출생과 사망이 드뭅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_KLEPART_Name</Label>
+    <String>클레파르트</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_ShortName</Label>
+    <String>클레파르트</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_LeaderName</Label>
+    <String>황금의 헬레나</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_Dec</Label>
+    <String> 그들 종족이 처음으로 힘을 합쳐 이룬 기술적 성취는 우주로 신호를 보내는 거대한 신호탑을 세운 것이었습니다. 신호탑을 켠 지 며칠 뒤 응답이 왔습니다. 군함 함대가 그들 행성 궤도에 나타났고, 약탈자들이 내려와 고향 행성의 모든 아이를 데려갔습니다. 그리고 약탈자들은 사라졌습니다. 클레파르트의 한 세대 전체가 사라진 것입니다. 다음 세대는 이제 스스로 우주를 탐험할 만큼 자랐지만, 약탈자들이 돌아올까 두려워하는 한편 언젠가 빼앗긴 아이들을 찾으리라는 희망을 품고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_HomeworldName</Label>
+    <String>코토프</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_Callsign</Label>
+    <String>A.R.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_StartupTraitsDescription</Label>
+    <String>그들 종족이 처음으로 힘을 합쳐 이룬 기술적 성취는 우주로 신호를 보내는 거대한 신호탑을 세운 것이었습니다. 신호탑을 켠 지 며칠 뒤 응답이 왔습니다. 군함 함대가 그들 행성 궤도에 나타났고, 약탈자들이 내려와 고향 행성의 모든 아이를 데려갔습니다. 그리고 약탈자들은 사라졌습니다. 클레파르트의 한 세대 전체가 사라진 것입니다. 다음 세대는 이제 스스로 우주를 탐험할 만큼 자랐지만, 약탈자들이 돌아올까 두려워하는 한편 언젠가 빼앗긴 아이들을 찾으리라는 희망을 품고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_LANTERN_Name</Label>
+    <String>랜턴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_ShortName</Label>
+    <String>랜턴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_LeaderName</Label>
+    <String>아이시스 오드워터</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_Dec</Label>
+    <String>젊지만 유망한 종족이었지만, 초창기 은하 상인들이 다른 종족에게는 즐거움을 주지만 랜턴에게는 극도로 중독성이 강한 황홀경 증기를 들여오면서 모든 것이 바뀌었습니다. 이제 랜턴 사회는 그 약물의 새 공급원을 찾는 데 온통 매달려 있으며, 모든 시민이 늘 그 약물에 취해 지냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_HomeworldName</Label>
+    <String>글루미아</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_Callsign</Label>
+    <String>I.C.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_StartupTraitsDescription</Label>
+    <String>젊지만 유망한 종족이었지만, 초창기 은하 상인들이 다른 종족에게는 즐거움을 주지만 랜턴에게는 극도로 중독성이 강한 황홀경 증기를 들여오면서 모든 것이 바뀌었습니다. 이제 랜턴 사회는 그 약물의 새 공급원을 찾는 데 온통 매달려 있으며, 모든 시민이 늘 그 약물에 취해 지냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_GOSSAMER_Name</Label>
+    <String>고서머</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_ShortName</Label>
+    <String>고서머</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_LeaderName</Label>
+    <String>고결한 아르티오닥틸라</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_Dec</Label>
+    <String>이 종족은 승천 수정에 대한 연구와 소문에 몰두한 나머지, 그 수정과 그것을 다루는 모든 이를 둘러싼 극단적인 (그리고 거의 이해할 수 없는) 신화를 만들어 냈습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_HomeworldName</Label>
+    <String>신성한 욜리아</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_Callsign</Label>
+    <String>I.R.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_StartupTraitsDescription</Label>
+    <String>이 종족은 승천 수정에 대한 연구와 소문에 몰두한 나머지, 그 수정과 그것을 다루는 모든 이를 둘러싼 극단적인 (그리고 거의 이해할 수 없는) 신화를 만들어 냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_ORPHICA_Name</Label>
+    <String>오르피카 고립지</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_ShortName</Label>
+    <String>오르피카</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_LeaderName</Label>
+    <String>오르픽 프라임</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_Dec</Label>
+    <String>오르픽 고립지는 오직 고대의 폭주 슈퍼컴퓨터의 힘을 키우기 위해 존재합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_LeaderDec</Label>
+    <String>오르픽 프라임 유닛은 신과 같은 연산 능력을 지닌 컴퓨터로, 수확한 지성체의 뇌 조직의 도움을 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_HomeworldName</Label>
+    <String>아르켄</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_Callsign</Label>
+    <String>OAV</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_StartupTitle</Label>
+    <String>은하계를 옭아매라</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_StartupDescription</Label>
+    <String>잘 모르는 은하 시민들의 일반적인 추측과 달리, 이른바 '오르픽 고립지'를 조종하는 오르픽 프라임 유닛은 지각을 지닌 인공지능이 아닙니다. 끔찍하게 잘못된 고대의 유전 프로그래밍 알고리즘 실험의 산물로, 오래전 멸종한 오르페우스 주민들의 뇌 조직은 이미 오래전에 용도가 바뀌어 프라임 유닛의 연산 능력을 신에 가까운 수준으로 끌어올렸습니다. 최근 오르픽 프라임 유닛은 은하 관광 산업을 이용하는 법을 익혔습니다. 사람들을 완벽한 가상 현실에 접속시키고, 그동안 그들 정신의 놀고 있는 부분을 프라임 유닛의 힘에 보태는 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_StartupTraitsDescription</Label>
+    <String>오르픽 프라임 유닛이 쓸 수 있는 연산 능력이 많을수록, 오르페우스의 지형에 대한 지배력도 커집니다. 힘이 느리게 자라지만, 시간이 지나면 오르페우스는 은하계의 강자가 될 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_PIRATES_Name</Label>
+    <String>우주 해적</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_PIRATES_ShortName</Label>
+    <String>해적</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_PIRATES_Callsign</Label>
+    <String>해적</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_PIRATES_StartupTraitsDescription</Label>
+    <String>해적 세력은 분권적이고 잔혹합니다. 대부분의 종족만큼 자원이 없어 전력을 늘리는 속도는 느리지만, 내버려 두면 시간이 지나 강력한 위협이 될 수 있습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

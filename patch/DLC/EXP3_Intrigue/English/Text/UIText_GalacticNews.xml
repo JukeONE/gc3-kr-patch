@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_GalacticNews.xml -->
+ 
+<!-- Galactic News Text Strings -->
+ 
+  <StringTable>
+    <Label>TopFivePlanetApproval_InternalName</Label>
+    <String>TopFivePlanetApproval</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetApproval_NewsTitle</Label>
+    <String>벨 연례 삶의 질 조사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetApproval_NewsDescription</Label>
+    <String>벨 연구소가 알려진 은하계에서 가장 만족도가 높은 행성을 찾기 위한 대규모 조사 결과를 발표했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetProduction_InternalName</Label>
+    <String>TopFivePlanetProduction</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetProduction_NewsTitle</Label>
+    <String>포춘 5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetProduction_NewsDescription</Label>
+    <String>우리 경제 편집자들이 알려진 우주에서 가장 생산적인 식민지를 찾아냈습니다. 모든 시민이 영광스러운 기계의 톱니바퀴인 행성들입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetPopulation_InternalName</Label>
+    <String>TopFivePlanetPopulation</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetPopulation_NewsTitle</Label>
+    <String>데이트하기 좋은 곳 5선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetPopulation_NewsDescription</Label>
+    <String>GNN의 라이프스타일·연애 전문가들은 은하계에 물고기가 많다는 걸 압니다. 하지만 이 다섯 행성은 인구가 어마어마해서 물고기가 평소보다 훨씬 더 많습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetResearch_InternalName</Label>
+    <String>TopFivePlanetResearch</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetResearch_NewsTitle</Label>
+    <String>명문 대학 조사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetResearch_NewsDescription</Label>
+    <String>주간지 진토르가 연례 대학 순위를 발표해, 학문과 연구, 음주 문화를 기준으로 은하계 최고의 식민지를 선정했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetFarming_InternalName</Label>
+    <String>TopFivePlanetFarming</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetFarming_NewsTitle</Label>
+    <String>UPFP 곡창 지대 상</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetFarming_NewsDescription</Label>
+    <String>행성 연합 식량 계획이 은하계 기아와의 싸움에 가장 크게 기여한 행성 목록을 발표했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetInfluence_InternalName</Label>
+    <String>TopFivePlanetInfluence</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetInfluence_NewsTitle</Label>
+    <String>행성 오피니언 리더</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetInfluence_NewsDescription</Label>
+    <String>비잉 매거진이 은하계에서 가장 영향력 있는 오피니언 리더 목록을 발표했습니다. 우리 모두의 일을 대신 처리해 줄 능력이 가장 뛰어난 이들입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BottomFivePlanetApproval_InternalName</Label>
+    <String>BottomFivePlanetApproval</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BottomFivePlanetApproval_NewsTitle</Label>
+    <String>부패 감시 상위 5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BottomFivePlanetApproval_NewsDescription</Label>
+    <String>탈윤리 불만 센터 바일랜트가 은하계에서 가장 강압적이고 무능한 정부의 연례 집계를 발표했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveMostPowerfulCivs_InternalName</Label>
+    <String>TopFiveMostPowerfulCivs</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveMostPowerfulCivs_NewsTitle</Label>
+    <String>강력한 5대 문명</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveMostPowerfulCivs_NewsDescription</Label>
+    <String>민간 경비 업체 포스유즈가 은하계의 운명에 가장 큰 영향을 미칠 수 있는, 은하계에서 가장 강력한 문명들을 정리했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivApproval_InternalName</Label>
+    <String>TopFiveCivApproval</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivApproval_NewsTitle</Label>
+    <String>안정성 조사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivApproval_NewsDescription</Label>
+    <String>여행 사이트 갈락시아가 은하계에서 가장 안정적인 문명 목록을 발표했습니다. 가족 휴가지로 이상적인 곳들입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivProduction_InternalName</Label>
+    <String>TopFiveCivProduction</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivProduction_NewsTitle</Label>
+    <String>루크레 리스트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivProduction_NewsDescription</Label>
+    <String>루크레 연구소가 은하계에서 가장 뜨거운 경제권 집계를 발표해, 이용자들에게 더 많은 투자 기회를 제공합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivPopulation_InternalName</Label>
+    <String>TopFiveCivPopulation</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivPopulation_NewsTitle</Label>
+    <String>BIA 은하 인구 조사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivPopulation_NewsDescription</Label>
+    <String>은하 보험 통계 기관 BIA가 은하 인구 조사 집계를 마치고, 인구가 가장 많은 세력을 발표했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivResearch_InternalName</Label>
+    <String>TopFiveCivResearch</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivResearch_NewsTitle</Label>
+    <String>NTOR 지식 감사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivResearch_NewsDescription</Label>
+    <String>연구에 관한 연구를 통해, 가장 많은 연구 논문을 발표하고 첨단 기술 추구에서 가장 앞선 세력들이 밝혀졌습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivFarming_InternalName</Label>
+    <String>TopFiveCivFarming</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivFarming_NewsTitle</Label>
+    <String>식량 리스트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivFarming_NewsDescription</Label>
+    <String>식품 유통업계 전문지 갤럭틱 라더가 은하계에서 가장 잘 먹고 사는 문명에 관한 최신 조사를 발표했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivInfluence_InternalName</Label>
+    <String>TopFiveCivInfluence</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivInfluence_NewsTitle</Label>
+    <String>더스타일! 트렌드세터!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivInfluence_NewsDescription</Label>
+    <String>더스타일! 매거진이 은하계에서 가장 영향력 있는 문명 집계를 발표했습니다. 다른 모든 지성체는 물론 좀 똑똑한 동물들까지 그 스타일을 흉내 내는 문명들입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivBenevolent_InternalName</Label>
+    <String>TopFiveCivBenevolent</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivBenevolent_NewsTitle</Label>
+    <String>베푸는 이들</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivBenevolent_NewsDescription</Label>
+    <String>평소 이런 종류의 순위를 불편해하던 은하계 곳곳의 종교 지도자들이, 지성체의 복지 향상에 가장 크게 기여한 문명들을 기리기로 했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivNeutral_InternalName</Label>
+    <String>TopFiveCivNeutral</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivNeutral_NewsTitle</Label>
+    <String>가장 합리적인 문명</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivNeutral_NewsDescription</Label>
+    <String>비동맹 사상가들의 저널 레이션이 다시 한번 은하계에서 가장 실용적인 문명 목록을 발표했습니다. 어려운 결정을 내리고 끝까지 밀고 나가는 능력이 가장 뛰어난 문명들입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivMerciless_InternalName</Label>
+    <String>TopFiveCivMerciless</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivMerciless_NewsTitle</Label>
+    <String>수치의 명단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivMerciless_NewsDescription</Label>
+    <String>은하 대화 기구가 은하계에서 가장 호전적이고, 무장이 삼엄하며, 그냥 비호감인 문명들을 담은 연례 수치의 명단을 발표했습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>WarWasDeclared_NewsTitle</Label>
+    <String>이건 전쟁이다</String>
+  </StringTable>
+  
+</StringTableList>

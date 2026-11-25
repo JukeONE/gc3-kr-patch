@@ -1,0 +1,3949 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_CrisisText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Name</Label>
+    <String>위기: 영장류</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Dec</Label>
+    <String>우리 식민지 한 곳이 {PLANETNAME}에서 새로 발견된 대륙에 번성하는 지성 영장류 종족을 발견했습니다. 지능은 은하 기준에 못 미치지만, 간단한 소통과 도구 사용은 할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice1Dec</Label>
+    <String>그들의 진화에 간섭해서는 안 된다. 새로 발견한 대륙을 포기하고 그들을 내버려 둬라. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice1BonusDec</Label>
+    <String>+10 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice2Dec</Label>
+    <String>그들을 교육하고 문화를 끌어올려 우리 문명의 생산적인 일원이 되게 하라. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice2BonusDec</Label>
+    <String>+10 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice3Dec</Label>
+    <String>딱 데려다 쓰기 좋은 순진한 노동력이군. 일을 시켜라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice3BonusDec</Label>
+    <String>+10 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Name</Label>
+    <String>위기: 영장류 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Dec</Label>
+    <String>최선을 다했지만 정착민들이 {PLANETNAME}에서 새로 발견된 영장류의 문화에 계속 영향을 주고 있습니다. 이 때문에 치명적인 사고부터 영장류가 우리를 신으로 숭배하기 시작한 징후까지 다양한 부작용이 생겼습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Choice1Dec</Label>
+    <String>정착민들에게 이 행성을 떠나 달라고 요청하라. 원주민은 그들 자신의 운명에 맡기겠다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Choice2Dec</Label>
+    <String>그들을 보호하기 위해 계속 최선을 다해야 한다. 원주민에게 간섭하는 정착민에게는 벌금을 물려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Choice3Dec</Label>
+    <String>우리는 영장류에게 자유를 줬다. 그들은 우리처럼 되기를 택했다. 그걸 적극 활용하자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1a_Name</Label>
+    <String>위기: 영장류 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1a_Dec</Label>
+    <String>거의 모든 정착민이 {PLANETNAME}에서 철수하는 데 찬성표를 던져, 그곳을 온순한 영장류에게 남겨 두었습니다. 분명 경제에 타격이 있겠지만, 이 순간은 쉽지 않았지만 옳은 일을 한 때로 우리 역사에 영원히 기억될 것입니다.
+
+[COLOR=UIDefaultHighlight]+40 자애, {PLANETNAME} 인구 90% 감소, 무료 식민선.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1b_Name</Label>
+    <String>위기: 영장류 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1b_Dec</Label>
+    <String>{PLANETNAME}의 정착민들이 식민지를 포기해 달라는 우리 호소를 거부했습니다. 분노한 그들은 새 대륙으로 몰려가 그곳의 지성 영장류를 사실상 몰살했습니다. 이 일은 분명 우리 문명 역사에서 가장 어두운 날 중 하나로 기억될 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}에 타일 1개 추가, +20 악의[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1c_Name</Label>
+    <String>위기: 영장류 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1c_Dec</Label>
+    <String>불간섭 원칙을 엄격히 시행한 덕분에 {PLANETNAME}의 지성 영장류 상황이 안정되었습니다. 정착민들은 번성하는 원주민 문화를 무척 자랑스러워하게 되었고, 그 결과 식민지의 사기가 크게 올랐습니다.
+
+[COLOR=UIDefaultHighlight]+15 실용, {PLANETNAME} 사기 +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1e_Name</Label>
+    <String>위기: 영장류 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1e_Dec</Label>
+    <String>시간이 흐르며 {PLANETNAME}의 원시 원주민들이 우리 교육 노력을 고마워하기 시작했습니다. 가장 유망한 이들은 우리 사회에 완전히 녹아들기 시작했고, 행성의 천연자원 연구에 큰 도움이 되었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +20%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Name</Label>
+    <String>위기: 영장류 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Dec</Label>
+    <String>새로 발견된 영장류를 교육하는 일은 처음 기대했던 것보다 복잡한 것으로 드러났습니다. 어느 정도 성과는 있었지만, 이제 양측 모두 목숨을 잃는 사건이 여러 번 있었습니다. 더 나쁜 건, 현지인 교육을 맡긴 정착민 상당수가 "자연으로 돌아가겠다"며 영장류처럼 살기 시작했다는 겁니다. 그들에겐 좋겠지만 식민지 전체에는 전혀 도움이 안 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Choice1Dec</Label>
+    <String>교육이 목숨을 대가로 해서는 안 된다. 정착민과 영장류를 보호할 지침을 마련하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Choice2Dec</Label>
+    <String>노력을 배가하라. 영장류를 우리 문화에 빨리 통합할수록 빨리 평화롭게 살 수 있다.  </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Choice3Dec</Label>
+    <String>식민지의 미래를 걸 수는 없다. 정부 외의 모든 영장류 접촉을 금지하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2a_Name</Label>
+    <String>위기: 영장류 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2a_Dec</Label>
+    <String>원시 원주민과의 접촉에 관한 새 지침 덕분에 {PLANETNAME}의 긴장이 크게 줄었습니다. 벌써 일부 영장류가 우리가 몰랐던 행성의 미지의 자원을 많이 알려 주었습니다. 
+
+[COLOR=UIDefaultHighlight]+10 실용, +5 하이퍼 규산염, +5 조화의 수정[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2c_Name</Label>
+    <String>위기: 영장류 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2c_Dec</Label>
+    <String>순탄치 않은 시작 끝에 {PLANETNAME}의 원주민 교육 프로그램이 결실을 맺기 시작했습니다. 원주민들은 전체 주민에 녹아들기 시작했고, 새 식민지에 대해 가르쳐 주는 데 큰 도움이 되었습니다. 또한 그들 고유의 문화와 예술이 소개되면서 우리 문명 전체에 문화 붐이 일었습니다.
+
+[COLOR=UIDefaultHighlight]+20 실용, {PLANETNAME} 식민지 영향력 +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2d_Name</Label>
+    <String>위기: 영장류 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2d_Dec</Label>
+    <String>{PLANETNAME}의 원주민 교육은 거의 불가능한 것으로 드러났습니다. 그들은 우리 간섭에 몹시 분개하며 행성에 우리가 있다는 것 자체에 반발하기 시작했습니다. 아이러니하게도 그들이 재빨리 받아들인 우리 문화의 유일한 요소는 무기 사용입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 사기 -25%, 생산 -10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2e_Name</Label>
+    <String>위기: 영장류 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2e_Dec</Label>
+    <String>민간의 간섭에서 벗어나자 {PLANETNAME}의 영장류 교육 프로그램이 마침내 성과를 내기 시작했습니다. 우리 문화와 기술에 신중하게 노출된 원주민들은 농사나 오락 같은 유용한 일을 많이 맡기 시작했습니다. 연구진은 한두 세대 안에 그들이 우리 문명에 100% 통합될 거라고 봅니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 식량 수입 +50%, 사기 -10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Name</Label>
+    <String>위기: 영장류 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Dec</Label>
+    <String>새로 발견된 영장류에게 일을 시키려던 노력이 기대만큼 순조롭지 않았습니다. 특히 사망률이 천문학적이고, 노역을 피한 이들은 혁명 사상을 퍼뜨리기 시작했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice1Dec</Label>
+    <String>일을 시키라고 했지 죽이라고 한 게 아니다. 원주민도 다른 정착민과 똑같이 대우해야 한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice2Dec</Label>
+    <String>값싼 노동력을 죽여 없애지 마라. 원주민의 최소한의 권리를 정해서 다시 일하게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice3Dec</Label>
+    <String>원주민의 목숨을 낭비하는 고용주를 단속하라. 그들은 귀중한 자원이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3a_Name</Label>
+    <String>위기: 영장류 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3a_Dec</Label>
+    <String>{PLANETNAME}의 원주민에게 시민과 같은 권리를 주려는 노력은 대체로 성공했습니다. 타고난 한계 때문에 잠재력은 제한적이지만, 삶의 질은 크게 나아졌고 반란의 기운도 가라앉은 것 같습니다.
+
+[COLOR=UIDefaultHighlight]+10 자애, {PLANETNAME} 생산 +15%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3b_Name</Label>
+    <String>위기: 영장류 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3b_Dec</Label>
+    <String>{PLANETNAME}의 정착민들은 원주민 노동자에게 자기들과 같은 권리를 주려는 노력에 좋지 않게 반응했습니다. 오히려 원시 주민에 대한 잔혹 행위가 늘었습니다. 이런 대우가 한 세대 더 이어지면 그들이 살아남지 못할 가능성이 높지만, 좋게 보면 반란을 일으킬 원주민도 별로 남지 않을 거라는 뜻이죠.
+
+[COLOR=UIDefaultHighlight]+10 악의[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3c_Name</Label>
+    <String>위기: 영장류 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3c_Dec</Label>
+    <String>우리가 그들을 위해 보여 준 형식적인 조치 덕분에 {PLANETNAME}의 원주민들이 다시 일터로 돌아왔습니다. 사고율은 정상으로 돌아왔고, 그들의 생활 수준도 소폭이나마 실제로 개선되었습니다. 혁명 이야기는 적어도 당분간은 잠잠해졌습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 생산 +15%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3e_Name</Label>
+    <String>위기: 영장류 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}의 원주민 목숨을 낭비하던 정착민들을 단속하자 사고율이 낮아지고 생산성이 크게 개선되었습니다. 정작 원주민들은 우리 노력에 그리 고마워하는 것 같지 않지만, 원래 단순한 족속이니까요.
+
+[COLOR=UIDefaultHighlight]+20 악의, {PLANETNAME} 생산 +20%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3f_Name</Label>
+    <String>위기: 영장류 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3f_Dec</Label>
+    <String>{PLANETNAME}의 원주민 목숨을 낭비하던 정착민들을 단속한 건 그리 효과가 없었습니다. 원주민들이 직접 나서서 말로, 그리고 몸으로 권리를 요구하기 시작했습니다. 아주 짧은 반란이 일어났고, 원주민들에겐 좋지 않게 끝났지만 우리 생산 부문에도 별 도움이 되지 않았습니다.
+
+[COLOR=UIDefaultHighlight]+5 악의, {PLANETNAME} 생산 -15%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Name</Label>
+    <String>위기: 신종 약물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Dec</Label>
+    <String>{PLANETNAME}에서 강한 마약 효과가 있는 새로운 식물이 발견되었습니다. 단기적으로는 사람들을 극도로 만족스럽고 느긋하게 하며 음악 실력도 좀 늘려 줍니다. 하지만 장기적인 건강 영향은 위험할 것으로 보이며, 벌써 행성의 생산량이 줄기 시작했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice1Dec</Label>
+    <String>이대로 둘 순 없다. 약물을 금지하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice2Dec</Label>
+    <String>서두르지 말자. 모든 효과를 알아낼 수 있도록 약물을 연구하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice3Dec</Label>
+    <String>분명한 가치가 있다. 이 신종 약물을 상품화해야 한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Name</Label>
+    <String>위기: 신종 약물 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Dec</Label>
+    <String>{PLANETNAME}에서 신종 약물을 금지하려던 시도는 오히려 그 효능에 대한 관심만 더 키웠습니다. 밀수업자들이 행성 밖으로 수출하기 시작했습니다. 상황을 통제하지 못할 위험이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Choice1Dec</Label>
+    <String>수출업자들을 단속하라. 그리고 식물 자체도 찾아내 없애라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Choice2Dec</Label>
+    <String>최악의 영향을 막을 수 있도록 치료와 위해 감소에 집중해야 한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Choice3Dec</Label>
+    <String>행성을 봉쇄하고, 약물을 거래하다 잡힌 자는 모조리 추적해 처형하라. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1a_Name</Label>
+    <String>위기: 신종 약물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1a_Dec</Label>
+    <String>{PLANETNAME}에서 위험한 신종 중독성 약물을 없애려던 노력이 성공했습니다. 우리 백성은 더 이상 기쁨과 이웃에 대한 선의로 가득한 끝없는 몽롱함에 갇힐까 두려워하지 않아도 됩니다. 
+언젠가는 그들도 이해하겠지요.
+
+[COLOR=UIDefaultHighlight]+20 자애, {PLANETNAME} 10턴 동안 사기 -5%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1c_Name</Label>
+    <String>위기: 신종 약물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1c_Dec</Label>
+    <String>{PLANETNAME}을(를) 덮친 약물의 치료법을 찾았습니다. 약물의 부정적인 면을 상쇄할 뿐 아니라, 중독에서 회복하는 이들을 그 어느 때보다 생산적으로 만들어 줍니다. 다만 좀 까칠해지긴 합니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 25턴 동안 사기 -5%, 100턴 동안 생산 25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1d_Name</Label>
+    <String>위기: 신종 약물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1d_Dec</Label>
+    <String>보건 전문가들이 약물의 최악의 영향은 완화했지만, 안타깝게도 사용을 제한하는 데는 실패했습니다. 이미 행성 밖으로 퍼져 우리 문명 전역의 암시장에서 팔리고 있습니다.
+{PLANETNAME}의 지도자들이 바랐던 유명세는 아니겠지만, 적어도 사기는 올랐습니다.
+
+[COLOR=UIDefaultHighlight]전체 25턴 동안 사기 +5%, 25턴 동안 생산 -5%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1e_Name</Label>
+    <String>위기: 신종 약물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1e_Dec</Label>
+    <String>{PLANETNAME}에서 신종 약물의 유통을 막아 나머지 문명을 그 위험한 영향으로부터 지켜 냈습니다. 하지만 가혹한 단속 조치 때문에 행성 자체의 사기는 떨어졌습니다. 그들이 기억해야 할 교훈이겠지요.
+
+[COLOR=UIDefaultHighlight]+20 악의, 25턴 동안 사기 -5%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Name</Label>
+    <String>위기: 신종 약물 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Dec</Label>
+    <String>{PLANETNAME}의 신종 약물 연구에서 돌파구를 마련했습니다. 이 약물은 유난히 다재다능한 물질이라 뇌 화학을 다양한 방식으로 바꿀 수 있습니다. 앞으로 연구를 어느 방향으로 진행할까요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice1Dec</Label>
+    <String>의료용으로 연구하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice2Dec</Label>
+    <String>약물의 생산성 향상 측면을 연구하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice3Dec</Label>
+    <String>군사용으로 연구하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2a_Name</Label>
+    <String>위기: 신종 약물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2a_Dec</Label>
+    <String>과학자들이 신종 약물의 사기 증진 성분을 분리해 냈습니다. 민간에 맡기면 당연히 사기를 높이는 데 쓰이겠지만, 의학과 생리학 분야에도 이로울 것입니다. 
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 사기 +10%, 연구 +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2b_Name</Label>
+    <String>위기: 신종 약물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2b_Dec</Label>
+    <String>신종 약물 연구가 역효과를 냈습니다. 연구진은 약물의 긍정적인 효과를 증폭하는 방법은 찾았지만, 부정적인 효과를 상쇄할 방법은 전혀 찾지 못했습니다. 오히려 그 어느 때보다 중독성이 강해져 행성 전역에 널리 퍼졌습니다. 좋은 소식은 모두가 너무 행복하고 나른해서 다른 행성으로 수출할 엄두도 못 낸다는 겁니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 50턴 동안 사기 +10%, 생산 -33%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2c_Name</Label>
+    <String>위기: 신종 약물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2c_Dec</Label>
+    <String>안타깝게도 과학자들은 약물의 사기 증진 성분을 분리하지 못했습니다. 대신 그 효과를 뒤집는 방법을 발견했습니다. 이제 약물을 복용하면 매우 불행해지지만, 흥미롭게도 매우 생산적이 됩니다. 당연히 복용하려는 사람은 줄었지만, 여전히 중독된 이들은 경제의 원동력이 되었습니다. 
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 100턴 동안 사기 -5%, 생산 +33%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2d_Name</Label>
+    <String>위기: 신종 약물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2d_Dec</Label>
+    <String>안타깝게도 이 기적의 신약을 상품화하려던 시도는 그리 잘 풀리지 않았습니다. 이 일에 투입한 팀원 대부분이 스스로 중독되었고, 그들의 허술한 노력 탓에 약물이 암시장으로 빠져나가 이제 거의 모든 행성에 유통되고 있습니다.
+
+[COLOR=UIDefaultHighlight]전체 50턴 동안 사기 +5%, 생산 -5%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2e_Name</Label>
+    <String>위기: 신종 약물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2e_Dec</Label>
+    <String>연구진이 약물을 농축해 진정 효과를 안전하게 증폭하는 방법을 찾았습니다. 침공 직전에 행성 주민에게 퍼뜨리면 현지인들이 완전히 무력해져서 우리 침공군을 두 팔 벌려 환영할 거라고 봅니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: +10% 병력, +10% 저항력[/COLOR]
+
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Name</Label>
+    <String>위기: 신종 약물 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Dec</Label>
+    <String>{PLANETNAME}의 신종 약물을 정제해 더 안전하게 만들면서 매력적인 면은 강화하는 데 성공했습니다. 하지만 널리 쓰기엔 중독성이 너무 강해졌다는 우려가 있습니다. 일부 실험 대상자는 약물 없이는 더 이상 아무 기쁨도 느낄 수 없다고 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Choice1Dec</Label>
+    <String>추가 연구를 모두 중단하고, 사용이 더 퍼지기 전에 식물을 없애라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Choice2Dec</Label>
+    <String>민간 사용을 금지하고 의료나 연구 목적으로만 보유하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Choice3Dec</Label>
+    <String>금광이로군. 본격적으로 생산에 들어가자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3a_Name</Label>
+    <String>위기: 신종 약물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3a_Dec</Label>
+    <String>{PLANETNAME}에서 발견된 신종 약물의 원료 식물을 없애는 데 성공했습니다. 게다가 연구진은 중독성이 전혀 없는 합성 약물을 만들어 냈습니다. 효과는 원래보다 훨씬 약하지만요. 지속적인 부작용 없이 일반에 보급할 수 있을 겁니다.
+
+[COLOR=UIDefaultHighlight]+5 자애,  {PLANETNAME} 사기 +15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3c_Name</Label>
+    <String>위기: 신종 약물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3c_Dec</Label>
+    <String>{PLANETNAME}에서 신종 약물의 사용을 의료 분야로 제한하려던 노력이 성공한 것 같습니다. 일반 사용은 거의 사라졌고, 진통제와 치료 보조제라는 분명한 용도는 매우 성공적이었습니다. 
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +25%, 식민지 수입 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3e_Name</Label>
+    <String>위기: 신종 약물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3e_Dec</Label>
+    <String>이 신종 약물은 상업적으로 대히트를 쳤습니다. 은하의 수요가 바닥이 없는 것 같습니다. 부작용이 있다 해도 이 새 사업이 벌어들이는 엄청난 돈으로 분명 상쇄될 것입니다.
+
+[COLOR=UIDefaultHighlight]전체 성장률 -1%, {PLANETNAME} 수입 +50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3f_Name</Label>
+    <String>위기: 신종 약물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3f_Dec</Label>
+    <String>안타깝게도 새로 정제한 약물의 제조법이 유출되어, 범죄자들이 우리 없이도 식물을 정제할 수 있게 되었습니다. 이제 우리 행성에는 걷잡을 수 없는 중독성 약물의 부작용만 퍼졌고, 돈은 한 푼도 못 벌고 있습니다.
+
+[COLOR=UIDefaultHighlight]50턴 동안 전체 사기 +5%, 전체 생산 -2%, 전체 성장률 -1%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Name</Label>
+    <String>위기: 균열</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Dec</Label>
+    <String>{PLANETNAME}의 외딴 섬에 거대한 균열이 열리고, 그곳에서 거대한 괴물들이 나오기 시작했습니다. 균열은 다른 우주로 통하는 관문으로 보이지만, 건너편을 관측하려는 모든 시도는 지금까지 실패했습니다. 괴물들은 섬에 갇혀 있는 동안은 통제되는 것 같지만, 이건 분명 매우 위험한 상황입니다. 섬을 벗어난다면 행성 전역에서 난동을 부리는 걸 막을 방법이 거의 없을 겁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice1Dec</Label>
+    <String>섬에 있는 괴물들을 현장에서 연구해 보자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice1BonusDec</Label>
+    <String>+10 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice2Dec</Label>
+    <String>괴물들을 포획해서 길들여 보자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice2BonusDec</Label>
+    <String>+10 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice3Dec</Label>
+    <String>거대 로봇을 만들어 괴물들과 싸우게 하고, 섬을 벗어나지 못하게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice3BonusDec</Label>
+    <String>+10 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Name</Label>
+    <String>위기: 괴물 균열 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Dec</Label>
+    <String>{PLANETNAME}의 괴물 균열과 거기서 쏟아져 나오는 괴물들에 대한 연구를 시작했습니다. 연구는 순조롭고, 이 생물들에게서 많은 걸 배울 수 있을 것 같습니다.
+안타깝게도 이 "괴물 섬"의 소문이 새어 나가, 허가받지 않은 관광객이 문제가 되기 시작했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Choice1Dec</Label>
+    <String>엄격한 안전 대책을 갖춘 공식 관광 명소로 만들어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Choice2Dec</Label>
+    <String>모든 관광을 금지하라. 괴물에는 연구원만 접근할 수 있게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1a_Name</Label>
+    <String>위기: 괴물 균열 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1a_Dec</Label>
+    <String>괴물 섬은 대성공을 거두었습니다. 사고는 몇 건 없었고, 그마저도 대체로 관광객 잘못으로 여겨졌습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 식민지 수입 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1c_Name</Label>
+    <String>위기: 괴물 균열 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1c_Dec</Label>
+    <String>괴물 섬 출입을 우리 과학팀으로 제한한 덕분에, 그들은 괴물과 균열 자체에 전례 없이 접근할 수 있었고 여러 돌파구를 마련했습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +30%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1d_Name</Label>
+    <String>위기: 괴물 균열 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1d_Dec</Label>
+    <String>안타깝게도 괴물 섬의 연구원들이 부주의해져서 괴물 여러 마리가 본토로 탈출했습니다. 지역 당국은 섬에 핵 공격으로 대응했고, 덕분에 균열은 무너졌지만 가장 귀중한 연구 시설 하나도 함께 파괴되었습니다. 물론 안에 있던 연구원들도요.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 인구 -10%, 50턴 동안 연구 -50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Name</Label>
+    <String>위기: 괴물 균열 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Dec</Label>
+    <String>{PLANETNAME}의 괴물 일부를 통제하는 법을 터득했지만, 다른 괴물들은 우리 노력에 (흔히 폭력적으로) 저항했습니다. 게다가 괴물들은 계속 균열을 통해 나오고 있어서, 연구진은 곧 섬에 공간이 모자랄까 걱정하고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Choice1Dec</Label>
+    <String>이 괴물들을 짐 나르는 짐승으로 써 보자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Choice2Dec</Label>
+    <String>괴물들을 무기로 만들어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2a_Name</Label>
+    <String>위기: 괴물 균열 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2a_Dec</Label>
+    <String>괴물들은 대규모 철거 작업과 테라포밍의 위험한 작업 일부에 꽤 쓸모가 있는 것으로 드러났습니다. 테라포밍을 돕도록 다른 행성에 수출하기까지 시작했습니다. 
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 식민지 수입 +30%, 타일 +1.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2c_Name</Label>
+    <String>위기: 괴물 균열 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2c_Dec</Label>
+    <String>괴물들을 이동식 파괴 플랫폼으로 만드는 데 성공했습니다. 이것들이 있으면 앞으로의 침공에서 엄청난(그리고 영화 같은) 우위를 점할 겁니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 100턴 동안 병력 +10%, 저항력 +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2d_Name</Label>
+    <String>위기: 괴물 균열 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2d_Dec</Label>
+    <String>안타깝게도 괴물을 길들이려던 노력은 실패했고, 오히려 괴물들을 훨씬 더 위험하게 만들었습니다. 많은 괴물이 배운 것을 이용해 섬을 탈출했고, 저지되기 전까지 식민지 상당 부분을 공포로 몰아넣었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 인구 -33%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Name</Label>
+    <String>위기: 괴물 균열 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Dec</Label>
+    <String>{PLANETNAME}에서 거대 로봇으로 괴물을 가두는 데 성공했을 뿐 아니라, 그들의 거대한 사투 영상이 행성 밖으로 유출되어 폭발적인 화제가 되었습니다. 이제 싸움을 보겠다고 고집하며 섬으로 몰려오는 관광객 행렬(대개 아주 부유한 관광객)을 상대해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Choice1Dec</Label>
+    <String>이런 위험은 감수할 수 없다. 무고한 생명이 위험해지지 않도록 균열을 봉인하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Choice2Dec</Label>
+    <String>그럼 괴물 격투를 공식 스포츠로 만들자. 섬을 은하를 위한 가상 경기장으로 만들어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Choice3Dec</Label>
+    <String>섬을 봉쇄하고, 우리 봉쇄 작전의 재방송을 모두 금지하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3a_Name</Label>
+    <String>위기: 괴물 균열 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3a_Dec</Label>
+    <String>연구진이 균열을 봉인하는 데 성공했지만, 대가가 따랐습니다. 거대한 에너지 급증으로 작업하던 대원들이 목숨을 잃었습니다. 그래도 나쁜 소식만 있는 건 아닙니다. 그들의 노력으로 이 균열이 일종의 제어된 웜홀이라는 걸 알게 되었고, 연구진은 이 지식으로 하이퍼드라이브 성능을 높일 수 있다고 봅니다.
+
+[COLOR=UIDefaultHighlight]전체 함선 속도 +1.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3b_Name</Label>
+    <String>위기: 괴물 균열 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3b_Dec</Label>
+    <String>어떤 의미에서는 실패했습니다. {PLANETNAME}의 균열을 봉인하려다 폭발이 일어나 괴물 섬 전체가 다른 우주로 빨려 들어갔습니다. 괴물도 균열도 더는 없지만, 폭발로 식민지 상당 부분도 쑥대밭이 되었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 인구 -33%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3c_Name</Label>
+    <String>위기: 괴물 균열 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3c_Dec</Label>
+    <String>이제 '몬스터 리그'라고 부르는 우리 격투 경기가 대성공을 거두었습니다. 균열도 이 도전에 응답하는지, 거기서 나오는 괴물이 점점 커지고 있습니다. 뭐, 그만큼 크레딧이 더 들어오는 거죠?
+
+[COLOR=UIDefaultHighlight]식민지 수입 +33%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3e_Name</Label>
+    <String>위기: 괴물 균열 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3e_Dec</Label>
+    <String>괴물 격투의 불법 방송을 막은 것 같고, 기존 영상은 대부분 조작된 것으로 치부되고 있습니다.
+또한 괴물 사체를 연구와 상업 양쪽에 쓸 용도를 많이 찾아냈습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 식민지 수입 +33%, 연구 +15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Name</Label>
+    <String>위기: 용병 해적</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Dec</Label>
+    <String>우리 문명 국경 주변에서 활동하기 시작한 규율 잡히고 치명적인 새 해적 무리에 대한 소문이 돌기 시작했습니다. 아직 우리에게 큰 피해를 주지는 않았지만, 높아지는 악명 때문에 외곽 식민지 지도자들이 우려하고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice1Dec</Label>
+    <String>그들이 어디서 오는지 알아내라. 근원에서 막을 수 있도록.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice2Dec</Label>
+    <String>유능한 살인자들이라면 써먹을 수도 있겠지. 이 해적들을 영입해 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice3Dec</Label>
+    <String>어떤 형태의 해적질도 용납하지 않는다. 추적해서 죽여라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Name</Label>
+    <String>위기: 용병 해적 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Dec</Label>
+    <String>수수께끼의 새 해적을 조사하던 중, 그들이 우리 국경 안 어딘가에 숨겨진 행성 기지에서 활동하고 있다는 걸 알게 되었습니다. 
+해적들이 끌어모으는 자원을 보면 그 행성은 등급이 높은 것 같습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Choice1Dec</Label>
+    <String>해적은 추적하되, 그 행성에 머물겠다고 약속하면 행성은 건드리지 마라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Choice2Dec</Label>
+    <String>해적을 찾아서 그들의 행성이 어디 있는지 강제로 알아내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Choice3Dec</Label>
+    <String>너무 강해지기 전에 해적 행성을 찾아 파괴하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1a_Name</Label>
+    <String>위기: 용병 해적 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1a_Dec</Label>
+    <String>지휘관들이 부분적인 성공을 보고합니다. 해적 주력을 생포하고 함선 몇 척도 회수했습니다. 하지만 기지 위치는 알아내지 못했습니다.
+
+[COLOR=UIDefaultHighlight]프리깃 1척, 포함 2척, 배틀 액스 1척.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1c_Name</Label>
+    <String>위기: 용병 해적 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1c_Dec</Label>
+    <String>해적 대부분을 추적해 비밀 기지까지 따라갈 수 있었습니다. 
+큰 어려움 없이 기지를 점령했지만, 일부 해적은 달아났습니다. 꽤 화가 나 있습니다. 
+
+[COLOR=UIDefaultHighlight]새 행성 발견. 영토에 소규모 해적 무리 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1d_Name</Label>
+    <String>위기: 용병 해적 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1d_Dec</Label>
+    <String>해적 기지를 찾아냈지만, 안타깝게도 도착했을 때는 이미 행성을 떠난 뒤였습니다. 그들이 남긴 함정 탓에 행성은 거의 살 수 없게 되었습니다.
+
+[COLOR=UIDefaultHighlight]저등급 행성 발견, 영토에 여러 해적 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1e_Name</Label>
+    <String>위기: 용병 해적 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1e_Dec</Label>
+    <String>해적의 비밀 기지를 찾아내서 소행성 몇 개를 떨어뜨렸습니다. 다시는 거길 쓰지 못할 겁니다. 게다가 도착했을 때 아직 궤도에 있던 함선 여러 척을 나포했습니다.
+
+[COLOR=UIDefaultHighlight]프리깃 2척 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Name</Label>
+    <String>위기: 용병 해적 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Dec</Label>
+    <String>수수께끼의 새 해적을 추적하던 중 그들 대부분이 우리 군 출신이라는 걸 알아냈습니다. 첩보원들의 보고에 따르면 상당수가 돌아올 의향이 있지만, 나머지는 이미 반란보다 훨씬 심각한 죄를 지은 상습범이 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Choice1Dec</Label>
+    <String>더 이상 범죄를 저지르지 않는다면 전원 사면해 주겠다고 제안하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Choice2Dec</Label>
+    <String>최악의 범죄자들을 넘긴다면 정직한 이들은 두 팔 벌려 환영하겠다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Choice3Dec</Label>
+    <String>모두 탈영병이다. 그런 놈들은 필요 없다. 다 죽여라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2c_Name</Label>
+    <String>위기: 용병 해적 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2c_Dec</Label>
+    <String>해적들은 마지못해 가장 악명 높은 자들을 넘겼고, 위기는 거의 피를 흘리지 않고 끝났습니다. 한 척만 달아났지만, 은하에 해적 하나 더 있다고 크게 걱정할 일은 아닙니다.
+
+[COLOR=UIDefaultHighlight]전함 1척과 프리깃 2척 획득, 영토에 해적 1개 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2d_Name</Label>
+    <String>위기: 용병 해적 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2d_Dec</Label>
+    <String>일부 해적은 최악의 범죄자들을 넘길 의향이 있었지만, 그 최악의 범죄자들이 괜히 최악이 아니었습니다. 흉포하고 훨씬 잘 무장된 그들은 배신자들을 순식간에 해치웠습니다. 남은 해적들은 이제 우리에게 몹시 화가 나 있습니다.
+
+[COLOR=UIDefaultHighlight]영토에 여러 해적 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Name</Label>
+    <String>위기: 용병 해적 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Dec</Label>
+    <String>수수께끼의 새 해적과 맞서는 데 비교적 성공했고, 상당수를 생포했습니다. 많은 이가 우리 군 출신으로 보이며, 너무 억압적이라고 느낀 우리 사회 밖에서 새 삶을 꾸리려고 우리 장비와 훈련을 이용하고 있었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Choice1Dec</Label>
+    <String>그들을 다시 군으로 복귀시켜 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Choice2Dec</Label>
+    <String>좋다. 우리 국경 밖에서 한다면 눈감아 주겠다고 알려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Choice3Dec</Label>
+    <String>해적일 뿐 아니라 탈영병에 범죄자라니. 다 죽여라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3a_Name</Label>
+    <String>위기: 용병 해적 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3a_Dec</Label>
+    <String>해적 대부분은 소규모 함대를 이끌고 기꺼이 군으로 돌아왔지만, 다른 이들은 변경 깊숙이 달아났습니다. 앞으로 문제가 될까 걱정됩니다.
+
+[COLOR=UIDefaultHighlight]전함 1척과 프리깃 2척 획득, 영토에 소규모 해적 무리 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3b_Name</Label>
+    <String>위기: 용병 해적 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3b_Dec</Label>
+    <String>해적들은 복귀에 별 관심이 없는 것 같고, 우리가 손을 내밀자 오히려 훨씬 더 경계하게 되었습니다. 다음에 그들을 보게 될 땐 공격하러 올까 걱정됩니다.
+
+[COLOR=UIDefaultHighlight]영토에 여러 해적 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3c_Name</Label>
+    <String>위기: 용병 해적 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3c_Dec</Label>
+    <String>해적들이 눈치를 채고 우리 국경 밖으로 옮겨 간 것 같습니다. 실제로 이제 우리 적들에게 골칫거리가 되고 있는 것 같습니다. 이 정도면 승리라고 하죠.
+
+[COLOR=UIDefaultHighlight]+20 실용[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3e_Name</Label>
+    <String>위기: 용병 해적 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3e_Dec</Label>
+    <String>해적 주력을 생포할 수 있었습니다. 음, 격파했습니다. 그것도 좋죠. 그래도 함선 몇 척은 회수했습니다.
+
+[COLOR=UIDefaultHighlight]프리깃 1척, 포함 2척, 배틀 액스 1척 획득.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Name</Label>
+    <String>위기: 돌연변이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Dec</Label>
+    <String>{PLANETNAME}에서 식민지 내 돌연변이 발생 건수가 예상치 못하게 늘었다고 보고하고 있습니다. 무언가 행성의 생물군을 오염시키고 있다는 건 알아냈지만, 원인은 밝혀내지 못했습니다. 아는 건 그것이 자연적인 현상은 아닌 것 같다는 것뿐입니다.
+이상하게도 이 돌연변이 대부분은 정착민에게 전반적으로 긍정적인 효과를 냈고, 사망률도 매우 낮습니다. 이 때문에 누군가 일부러 일으키고 있다는 현지의 믿음만 굳어졌습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice1Dec</Label>
+    <String>팀을 보내 이 돌연변이의 원인을 찾아 막아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice2Dec</Label>
+    <String>팀을 보내 돌연변이를 연구하고 막아야 하는지 알아보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice3Dec</Label>
+    <String>팀을 보내 이 돌연변이를 일으키는 자를 찾아 일자리를 제안하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Name</Label>
+    <String>위기: 돌연변이 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Dec</Label>
+    <String>{PLANETNAME}의 조사관들이 최근 돌연변이의 원인을 찾았습니다. 우리 소속 연구원 일부가 독자적으로 선조 나노봇을 재프로그래밍해 생물의 유전자를 바꾸는 방법을 찾아낸 것 같습니다. 칭찬할 만한 업적이지만, 이 나노봇을 대중에게 풀어 버린 탓에 빛이 좀 바랬습니다.
+다행히 나노봇은 자가 복제하지 않고, 수량이 한정되어 있어 피해 규모도 제한적이었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Choice1Dec</Label>
+    <String>연구원들을 체포하고 그들이 저지른 일을 되돌리는 데 투입하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Choice2Dec</Label>
+    <String>연구원들을 체포하고 그들이 비축한 선조 나노봇을 압수하라. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Choice3Dec</Label>
+    <String>연구원들을 체포하고 그들의 연구를 군에 넘겨라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1a_Name</Label>
+    <String>위기: 돌연변이 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1a_Dec</Label>
+    <String>연구원들은 자신들의 비밀 실험이 낳은 부작용을 바로잡는 데 큰 도움을 주었습니다.  
+남은 선조 나노봇까지 넘겨주었습니다.
+무엇보다 {PLANETNAME}의 생활이 정상으로 돌아왔습니다.
+
+[COLOR=UIDefaultHighlight]+20 자애, {PLANETNAME} 연구 +5%, 선조 나노봇 +1.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1c_Name</Label>
+    <String>위기: 돌연변이 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1c_Dec</Label>
+    <String>연구원들을 저지해 지역 당국에 넘겼습니다. 게다가 그들이 숨겨 둔 선조 나노봇도 찾아냈습니다.
+
+[COLOR=UIDefaultHighlight]+10 실용, 선조 나노봇 +10[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1d_Name</Label>
+    <String>위기: 돌연변이 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1d_Dec</Label>
+    <String>연구원들을 체포하기 전에 그들이 우리 움직임을 눈치채고 남은 선조 나노봇을 대기 중에 풀어 버렸습니다.
+실험은 막았지만, 그들의 행동이 {PLANETNAME}에 장기적으로 어떤 결과를 낳을지는 알 수 없습니다.
+
+[COLOR=UIDefaultHighlight]50턴 동안 연구 +10%, 생산 -5%, 사기 -10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1e_Name</Label>
+    <String>위기: 돌연변이 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1e_Dec</Label>
+    <String>{PLANETNAME}의 독자 행동 연구원들을 체포해 저지했습니다. 그들의 연구는 우리 군 관계자들에게 큰 깨우침을 주었고, 군은 이를 이용해 병사들의 전투 능력을 상당히, 그리고 대체로 안전하게 강화할 수 있다고 봅니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 100턴 동안 병력 +10%, 저항력 +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Name</Label>
+    <String>위기: 돌연변이 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Dec</Label>
+    <String>{PLANETNAME}의 조사관들이 식민지의 기묘한 돌연변이 물결이 감염된 자의 유전자를 재구성하도록 어떻게인지 프로그래밍된 선조 나노봇 때문이라는 걸 알아냈습니다.
+
+모든 변화가 피해자에게 도움이 되는 건 아니지만 대부분은 그렇고, 식민지 출신 연구원들은 이 돌연변이가 식민지 주민에게 전반적으로 이득이라고 주장합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Choice1Dec</Label>
+    <String>누구도 모르는 새에 유전자를 조작당해선 안 된다. 이 짓을 하는 자를 찾아 막아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Choice2Dec</Label>
+    <String>이 짓을 하는 자를 찾아라. 과정을 더 안전하게 만들 수 있도록.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Choice3Dec</Label>
+    <String>돌연변이에 부작용을 보이는 자는 모두 "처리"되도록 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2a_Name</Label>
+    <String>위기: 돌연변이 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2a_Dec</Label>
+    <String>{PLANETNAME}의 돌연변이를 일으킨 독자 행동 연구원 무리를 찾았습니다. 실험을 자백받은 뒤, 그들의 연구로 그들이 입힌 피해를 되돌리도록 '설득'할 수 있었습니다.
+
+[COLOR=UIDefaultHighlight]+20 실용, {PLANETNAME} 연구 +10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2c_Name</Label>
+    <String>위기: 돌연변이 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2c_Dec</Label>
+    <String>{PLANETNAME}의 돌연변이를 일으킨 독자 행동 연구원 무리를 찾았습니다. 우리와 협력해 과정을 더 안전하게 만든다면 형사 처벌을 면할 수 있다고 설득했습니다.
+도덕적으로는 미심쩍지만 수익성은 매우 높은 합의입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +15%, 생산 +15%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2e_Name</Label>
+    <String>위기: 돌연변이 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2e_Dec</Label>
+    <String>{PLANETNAME}에서 해로운 돌연변이가 나타난 자는 모두 조용히 주민들 사이에서 '제거'되도록 했습니다. 실험하는 자가 누구든 계속 작업 중인 것 같고, 이로운 돌연변이가 식민지 전체에 긍정적인 효과를 내고 있습니다. 생산부터 연구, 오락까지 모든 분야가 눈에 띄게 향상되었습니다. 
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +25%, 사기 +15%, 생산 +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2f_Name</Label>
+    <String>위기: 돌연변이 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2f_Dec</Label>
+    <String>{PLANETNAME}의 일반 주민 중 문제가 되는 돌연변이를 제거하려던 시도가 역효과를 냈습니다. 돌연변이는 계속 발생하는 데다, 이제 사람들은 늘어난 "실종"을 걱정하고 있습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 50턴 동안 사기 -10%, 연구 -5%, 생산 -5%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Name</Label>
+    <String>위기: 돌연변이 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Dec</Label>
+    <String>최근 식민지에서 발생한 돌연변이의 원인인 {PLANETNAME}의 독자 행동 연구원 무리를 찾았습니다. 어떻게인지 그들은 선조 나노봇을 재프로그래밍해 생물의 유전자를 재구성하는 법을 익혔습니다. 
+은밀한 방식에도 불구하고 큰 성공을 거두었고, 선조 나노봇이 떨어지지 않았다면 더 성공했을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice1Dec</Label>
+    <String>연구원들을 지역 당국에 넘기고, 그들의 연구를 모두 압수하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice2Dec</Label>
+    <String>이 연구원들을 고용하고, 그들의 연구 전담 공식 연구소를 세워라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice3Dec</Label>
+    <String>우리 병사들을 강화할 돌연변이에 집중한다면 나노봇을 제공하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3a_Name</Label>
+    <String>위기: 돌연변이 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3a_Dec</Label>
+    <String>연구원들을 저지해 지역 당국에 넘겼습니다. 다행히 남은 선조 나노봇을 포함해 그들의 연구 대부분을 압수했습니다.
+
+[COLOR=UIDefaultHighlight]선조 나노봇 +5, {PLANETNAME} 연구 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3c_Name</Label>
+    <String>위기: 돌연변이 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3c_Dec</Label>
+    <String>{PLANETNAME}의 독자 행동 연구원들은 범죄에 대한 면책과 정부 연구소를 제안하자 기꺼이 양지로 나왔습니다. 
+이 합의가 새어 나가자 일반 주민들은 그다지 기뻐하지 않았습니다. 사기가 좀 떨어질 것 같습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 사기 -10%, 연구 +25%, 식민지 수입 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3d_Name</Label>
+    <String>위기: 돌연변이 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3d_Dec</Label>
+    <String>{PLANETNAME}의 독자 행동 연구원들과의 협상은 순조로웠지만, 지역 언론이 그들이 해 온 일을 알아내고 말았습니다. 폭도들이 연구 시설에 난입해 책임 과학자들을 하나도 남김없이 살해했습니다. 안타깝게도 그들의 연구는 모두 사라졌고, 남아 있던 선조 나노봇도 마찬가지입니다.
+말할 것도 없이, 일반 주민들은 우리가 이 범죄자들과 기꺼이 협력하려 했다는 사실에 몹시 불쾌해하고 있습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 100턴 동안 사기 -33%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3e_Name</Label>
+    <String>위기: 돌연변이 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}의 독자 행동 연구원들과 조용히 협력한 덕분에 우리 과학자들이 훌륭한 성과를 거두었습니다. 다만 연구의 성격을 비밀로 유지하는 데 기대보다 돈이 많이 들었지만, 최종 결과는 그만한 가치가 있을 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +25%, 생산 +15%, 식민지 수입 -10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Name</Label>
+    <String>위기: 진통제</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Dec</Label>
+    <String>우리 식민지 한 곳이 토착 생물군에서 옮아온 미지의 질병에 큰 타격을 입었습니다. 이 병은 정착민들을 33%라는 놀라운 치사율로 죽이고 있습니다. 현재는 한 대륙에 국한되어 있지만, 방치하면 곧 행성 전역의 대유행이 될까 우려됩니다.
+이 병의 기묘한 부작용 하나는 생존자들이 어떤 종류의 고통도 느끼지 못하게 된다는 것입니다. 사람들은 이 병을 "진통제"라고 부르고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice1Dec</Label>
+    <String>이 병이 식민지 전체로 퍼지기 전에 막아야 한다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice2Dec</Label>
+    <String>행성 밖으로 퍼지지 않도록 식민지를 격리하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice3Dec</Label>
+    <String>고통에 면역이라고? 생존자들을 연구하라. 쓸모가 있을지도 모른다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice3BonusDec</Label>
+    <String>+25 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Name</Label>
+    <String>위기: 진통제 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Dec</Label>
+    <String>"진통제" 병의 확산을 막는 건 매우 어려운 것으로 드러났습니다. 최선을 다했지만 병은 식민지 전체로 퍼졌고, 초기 대응팀 상당수가 목숨을 잃었습니다. 인력이 부족해 몇 주 안에 전체 인구가 감염될 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Choice1Dec</Label>
+    <String>병과 싸울 자원자를 모집하고, 식민지를 떠나려는 자는 모두 격리하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Choice2Dec</Label>
+    <String>행성을 봉쇄하되, 갇힌 이들을 돕기 위한 긴급 물자를 보내기 시작하라. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Choice3Dec</Label>
+    <String>행성을 완전히 격리하고, 탈출하려는 함선은 모두 파괴하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1a_Name</Label>
+    <String>위기: 진통제 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1a_Dec</Label>
+    <String>{PLANETNAME}의 자원 구호대가 진통제 병과 싸워 큰 성과를 거두었고, 병이 행성 밖으로 번지는 것을 막아 냈습니다. 
+게다가 병을 연구해 치료법을 찾았을 뿐 아니라 진통 성분을 분리하는 방법까지 알아내, 은하 전역의 환자와 부상자를 달래 줄 신약을 만들어 냈습니다. 
+
+[COLOR=UIDefaultHighlight]+10 실용, 전체 사기 +5%, 전체 연구 +5%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1b_Name</Label>
+    <String>위기: 진통제 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1b_Dec</Label>
+    <String>{PLANETNAME}의 자원 구호대 대부분이 병에 쓰러졌습니다. 더 나쁜 건, 대유행 소식이 퍼지자 폭동이 곳곳에서 일어나 증상이 있다는 의심만 받아도 목숨을 잃었다는 겁니다. 이 비극의 유일한 희망은 병이 마침내 사라진 것 같다는 것뿐입니다.
+
+[COLOR=UIDefaultHighlight]행성 인구 절반 감소, 25턴 동안 사기 -50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1c_Name</Label>
+    <String>위기: 진통제 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1c_Dec</Label>
+    <String>{PLANETNAME}에 대한 물자 투하는 대성공이었습니다. 진통제 병은 완전히 통제되었고, 현지 연구진은 곧 치료법을 찾을 거라고 봅니다.
+
+[COLOR=UIDefaultHighlight]+20 자애, {PLANETNAME} 연구 +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1e_Name</Label>
+    <String>위기: 진통제 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1e_Dec</Label>
+    <String>진통제 병이 {PLANETNAME}에서 한바탕 휩쓸고 지나갔습니다. 안타깝게도 행성 인구는 처참하게 줄었지만, 병이 행성 밖으로 나가는 것은 성공적으로 막았습니다.
+더 도울 수 있었는지는 결코 알 수 없을 겁니다. 하지만 훨씬, 훨씬 더 나빠질 수도 있었다는 건 압니다.
+
+[COLOR=UIDefaultHighlight]+33 실용, 인구 -33%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Name</Label>
+    <String>위기: 진통제 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Dec</Label>
+    <String>{PLANETNAME}의 연구진이 보고해 왔습니다. "진통제" 병이 식민지 전역에 퍼졌지만, 치사율은 상당히 낮춘 것 같습니다. 
+하지만 이런 대책에도 불구하고 병이 행성을 빠져나갈 위험이 여전히 크다고 우려합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Choice1Dec</Label>
+    <String>행성을 봉쇄하되, 갇힌 이들을 돕기 위한 긴급 물자를 보내기 시작하라. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Choice2Dec</Label>
+    <String>행성을 완전히 격리하고, 탈출하려는 함선은 모두 파괴하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Choice3Dec</Label>
+    <String>그들은 절박할 거다. 우리 군이 신병을 모집하고 있다는 걸 확실히 알려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Name</Label>
+    <String>위기: 진통제 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Dec</Label>
+    <String>"진통제" 병으로 우리 식민지가 입은 피해는 엄청났고, 인구가 적어도 3분의 1은 줄었습니다. 하지만 생존자들은 신체적 고통을 더 이상 느끼지 못한다는 것만 빼면 완벽하게 건강해 보입니다.
+하지만 그들은 우리가 행성을 봉쇄하고 자기들을 실험 대상으로 취급한 결정에 전혀 만족하지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Choice1Dec</Label>
+    <String>군을 통해 인도적 물자를 전달하라. 우리가 그들을 지지한다는 걸 알려라. 어쩌면 우리 편에 합류할지도 모른다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Choice2Dec</Label>
+    <String>다 이유가 있었다. 바이러스의 진통 효과를 연구할 연구원들을 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Choice3Dec</Label>
+    <String>그들이 행성을 떠날 유일한 방법은 군인이 되는 것뿐이라고 알려라. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3a_Name</Label>
+    <String>위기: 진통제 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3a_Dec</Label>
+    <String>{PLANETNAME} 지표면으로의 보급은 진통제 병 생존자들에게 환영받았습니다. 그들 대부분은 그저 황폐해진 행성을 떠나고 싶어 합니다. 다행히 그들의 특이한 상태 덕분에 귀중한 신병이 되었습니다.
+
+[COLOR=UIDefaultHighlight]전체 병력 +15%, {PLANETNAME} 저항력 +25%, 인구 -15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3b_Name</Label>
+    <String>위기: 진통제 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3b_Dec</Label>
+    <String>우리의 너그러운 기부에도 불구하고 {PLANETNAME}의 생존자들은 대체로 입대에 관심이 없는 것 같습니다. 사실 정반대입니다. 이 대유행의 피해자들은 기대대로 무자비한 전사로 판명되었지만, 그 칼끝이 우리 모집관들을 향하고 있습니다.
+
+[COLOR=UIDefaultHighlight]인구 -33%, 50턴 동안 사기 -50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3c_Name</Label>
+    <String>위기: 진통제 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3c_Dec</Label>
+    <String>연구진이 "진통제" 병 피해자를 연구하며 흥미로운 돌파구를 마련했습니다. 바이러스의 고통 저항 효과를 분리해 군사와 의료 분야 모두에 크게 활용할 수 있을 거라고 봅니다.
+안타깝게도 {PLANETNAME}의 주민들은 이 지식을 위해 끔찍한 대가를 치렀습니다.
+
+[COLOR=UIDefaultHighlight]전체 연구 +10%, 전체 병력 +5%, {PLANETNAME} 인구 -33%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3e_Name</Label>
+    <String>위기: 진통제 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}의 상황이 너무 절박해지자, 사람들이 병에서 살아남아 행성을 떠날 수 있을 만큼 면역을 얻으려고 일부러 스스로를 감염시키기 시작했습니다.
+덕분에 모집관들은 큰 이득을 봤습니다. 행성을 떠나려고 자원하는, 새로 고통을 잃은 병사가 넘쳐 나니까요.
+
+[COLOR=UIDefaultHighlight]전체 병력 +15%, {PLANETNAME} 인구 -33%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Name</Label>
+    <String>위기: 활개 치는 살인마</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Dec</Label>
+    <String>최근 {PLANETNAME}에서 일어난 연쇄 살인이 우리 눈에 띄었습니다. 지역 당국은 용의자는커녕 범행 동기조차 찾지 못했지만, 피해자마다 뇌가 통째로 제거되었다는 사실과 관련이 있을지도 모른다고 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice1Dec</Label>
+    <String>지역 연구 시설을 조사하라. 그렇게 많은 뇌가 필요한 자가 누구인지 알지도 모른다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice2Dec</Label>
+    <String>지역 당국 자체를 조사하라. 뭔가 은폐하고 있는 게 틀림없다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice3Dec</Label>
+    <String>왜 하필 뇌지? 그걸 설명할 단서를 찾을 수 있는지 연구원들을 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice3BonusDec</Label>
+    <String>+25 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Name</Label>
+    <String>위기: 활개 치는 살인마 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Dec</Label>
+    <String>조사관들이 지역 연구 시설에서 사라진 뇌들을 찾았지만, 살인자의 행방은 찾지 못했습니다. 
+유일한 단서는 이 시설이 최근 여러 돌파구를 마련한 은하 최고의 연구소 중 하나라는 게 우연이 아니라는 익명 제보뿐입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Choice1Dec</Label>
+    <String>그게 무슨 의미가 있나. 무슨 수를 써서라도 살인자를 찾아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Choice2Dec</Label>
+    <String>살인이 멈추면 조사도 멈출지 모른다고 떠들썩하게 알려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Choice3Dec</Label>
+    <String>살인자를 찾아라. 연구를 높이는 데 뇌가 필요하다면 우리가 제공할 수 있다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1a_Name</Label>
+    <String>위기: 활개 치는 살인마 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1a_Dec</Label>
+    <String>{PLANETNAME}의 살인자를 찾았습니다. 안타깝게도 범인은 우리 최고의 연구원 중 한 명으로, 피해자들의 뇌로 새로운 종류의 신경 컴퓨터를 만들고 있었습니다. 실험이 끝났으니 이제 행성의 연구 역량이 떨어질 것 같습니다.
+
+[COLOR=UIDefaultHighlight]+20 실용, {PLANETNAME} 25턴 동안 사기 +10%, 연구 -25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1c_Name</Label>
+    <String>위기: 활개 치는 살인마 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1c_Dec</Label>
+    <String>누군지는 아직 모르지만 우리 메시지가 전달되었습니다. 살인은 갑자기 멈췄고, {PLANETNAME}의 생활은 정상으로 돌아가는 것 같습니다. 흥미롭게도 뇌가 발견된 연구 센터의 산출량이 갑자기 늘었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1e_Name</Label>
+    <String>위기: 활개 치는 살인마 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1e_Dec</Label>
+    <String>조용히 수소문한 끝에 {PLANETNAME}의 살인자를 찾았습니다. 범인은 우리 최고의 연구원 중 한 명으로, 실제로 살아 있는 뇌로 새로운 종류의 신경 컴퓨터를 만들고 있었습니다. 그가 그걸 완성하는 데 필요한 모든 걸 마련해 주는 데는 도시의 험한 동네를 몇 번 다녀오는 것으로 충분했습니다.
+
+[COLOR=UIDefaultHighlight]+20 악의, {PLANETNAME} 연구 +20%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1f_Name</Label>
+    <String>위기: 활개 치는 살인마 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1f_Dec</Label>
+    <String>살인자를 찾았지만, 그는 우리와 연구를 공유할 생각이 없는 것 같았습니다. 그래도 그가 끔찍한 행각으로 조립하던 시제 신경 컴퓨터에서 몇 가지를 배웠고, 그의 뇌는 그 처리 능력에 좋은 보탬이 될 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +1%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Name</Label>
+    <String>위기: 활개 치는 살인마 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Dec</Label>
+    <String>{PLANETNAME}의 조사관들이 정부 내 누군가 식민지의 평판을 지키려고 살인을 은폐하고 있는 것 같다는 사실을 알아냈습니다. {PLANETNAME}은(는) 우리 식민지 중 특히 연구의 질 면에서 가장 성공한 곳 중 하나입니다. 
+최상층이나 그 근처의 누군가가 이 살인 소식이 널리 알려지는 걸 막으려 하고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Choice1Dec</Label>
+    <String>즉시 협조하지 않으면 이 살인 사건이 GNN의 톱뉴스가 될 거라고 정부에 알려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Choice2Dec</Label>
+    <String>이 은폐를 주도하는 자를 찾아 체포하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Choice3Dec</Label>
+    <String>지역 문제 같군. 알아서 처리하게 둬라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2a_Name</Label>
+    <String>위기: 활개 치는 살인마 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2a_Dec</Label>
+    <String>{PLANETNAME}의 살인이 갑자기 멈췄습니다. 흥미롭게도 총독의 형제가 운영하는 식민지의 유명 연구 센터의 산출량도 갑자기 늘었습니다. 무관해 보이지는 않지만, 더 이상 운을 시험하지는 않겠습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2b_Name</Label>
+    <String>위기: 활개 치는 살인마 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2b_Dec</Label>
+    <String>{PLANETNAME}의 살인은 갑자기 멈췄지만, 식민지 총독과 우리 최고 생산성 연구 시설의 책임자가 동시에 갑자기 사라졌습니다.
+아마 우연은 아니었을 겁니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 25턴 동안 사기 -10%, 생산 -10%, 연구 -10%.[/COLOR]
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2c_Name</Label>
+    <String>위기: 활개 치는 살인마 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2c_Dec</Label>
+    <String>놀랍게도 식민지 총독 본인이 살인을 은폐하고 있었다는 사실을 알아냈습니다. 그는 잘못한 게 없다고 부인하며 직위에서 해임되었습니다.
+흥미롭게도 그의 형제가 운영하는 식민지의 유명 연구 센터의 산출량도 갑자기 늘었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2e_Name</Label>
+    <String>위기: 활개 치는 살인마 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2e_Dec</Label>
+    <String>{PLANETNAME}의 살인은 크게 줄었지만 멈추지는 않았습니다. 끊이지 않는 죽음에 민간인들이 겁먹기 시작했습니다. 
+다소 긍정적이고 어쩌면 무관한 소식으로, 총독의 형제가 운영하는 식민지의 유명 연구 센터의 산출량이 갑자기 크게 늘었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +25%, 사기 -5%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Name</Label>
+    <String>위기: 활개 치는 살인마 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Dec</Label>
+    <String>{PLANETNAME}에서 조용히 조사한 결과, 살해된 피해자들의 뇌가 모두 성공하진 못했어도 유난히 지적인 시민들의 것이었고, 저마다 일종의 자유사상가로 알려져 있었다는 걸 알아냈습니다. 예술가, 과학자, 공연가 같은 이들입니다.
+현재 가설은 누군가 이 뇌들의 공통점을 알아내려고 뇌를 적출하고 있다는 것입니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice1Dec</Label>
+    <String>우리의 위대한 두뇌들을 지켜야 한다. 무슨 수를 써서라도 살인자를 찾아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice2Dec</Label>
+    <String>연구원들에게 살인자가 무엇을 찾고 있는지도 알아내 보라고 하라. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice3Dec</Label>
+    <String>살인자를 찾아라. 뇌가 연구를 높인다면 우리가 제공할 수 있다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3c_Name</Label>
+    <String>위기: 활개 치는 살인마 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3c_Dec</Label>
+    <String>피해자들 뇌의 공통점을 조사하다 보니 지역 연구소 한 곳에 닿았습니다. 그곳 과학자들은 새로운 유형의 신경망을 만들려 하고 있었습니다.
+이 팀의 책임자는 살인자 본인이 아니더라도, 적어도 뇌를 모아 오라고 누군가에게 돈을 주고 있었던 것 같습니다. 그를 체포하고 연구를 압수했습니다. 뇌 공급이 없어도 꽤 유망해 보입니다.
+
+[COLOR=UIDefaultHighlight]100턴 동안 전체 연구 +15%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3d_Name</Label>
+    <String>위기: 활개 치는 살인마 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3d_Dec</Label>
+    <String>{PLANETNAME}에서 사라진 뇌를 추적할 팀을 꾸렸다는 사실이 알려지자 살인이 갑자기 멈췄습니다.
+안타깝게도 비슷한 시기에 식민지 총독과 행성 최고 생산성 연구 시설의 책임자도 사라졌습니다. 일단은 우연으로 치고 이 사건을 종결할 생각입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 25턴 동안 사기 -10%, 생산 -10%, 연구 -10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Name</Label>
+    <String>위기: 명망 높은 지휘관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Dec</Label>
+    <String>거의 완성된 오버로드급 함선 한 척이 우리 조선소에서 도난당했습니다.
+
+이상하게도 이 탈영 함선의 지휘관은 우리 최고의 지휘관 중 한 명으로 알려져 있습니다. 실제로 그는 최근 탐사선을 지휘하는 매우 성공적인 임무를 마치고 돌아왔고, 그 기간의 기록도 모범적이었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice1Dec</Label>
+    <String>그가 왜 함선을 훔쳤는지 알아내고, 함선을 돌려주도록 설득해 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice2Dec</Label>
+    <String>탈영병을 추적해 무력으로 함선을 되찾아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice3Dec</Label>
+    <String>탈영병을 추적해 처형하라. 필요하면 함선도 파괴하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Name</Label>
+    <String>위기: 명망 높은 지휘관 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Dec</Label>
+    <String>함선 지휘관은 호출을 거부하고 있지만, 그의 상관들에게서 그가 떠나기 전에 지난 임무 때 탐사한 웜홀로 돌아가야 한다고 말했다는 걸 알아냈습니다. 그의 말로는 '은하의 미래'가 거기 달려 있다고 합니다.
+그가 탈영하기 전에 상관들은 그에게 정신 감정을 받게 할지 고민했지만, 그렇게 존경받는 지휘관의 명성을 망치고 싶지 않아 망설였습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Choice1Dec</Label>
+    <String>다른 누구도 위험에 빠뜨리지 않는 한 지휘관이 웜홀에 도달하게 두어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Choice2Dec</Label>
+    <String>지휘관을 진정시키도록 그의 상관들을 보내라. 그들은 그를 안다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Choice3Dec</Label>
+    <String>웜홀을 봉쇄하고, 무슨 수를 써서라도 지휘관이 들어가지 못하게 막아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1a_Name</Label>
+    <String>위기: 명망 높은 지휘관 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1a_Dec</Label>
+    <String>웜홀에 도착한 직후, 도난당한 오버로드는 그곳에서 나오기 시작한 거대한 우주 생물을 가로막고 교전을 벌였습니다.
+오버로드는 승리했지만 심하게 파손되어 웜홀 속으로 곤두박질쳤습니다. 관측자들이 떠나려던 참에 함선이 다시 나타났습니다.
+
+[COLOR=UIDefaultHighlight]오버로드 확보.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1c_Name</Label>
+    <String>위기: 명망 높은 지휘관 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1c_Dec</Label>
+    <String>도난당한 오버로드의 지휘관은 옛 제독의 승선을 허락했습니다. 하지만 제독이 이탈한 지휘관을 설득하기도 전에 웜홀에 도착했고, 그곳에서 거대한 우주 괴물이 나오기 시작했습니다. 지휘관의 말이 사실이었던 겁니다!
+오버로드는 짐승과 교전해 승리했지만 심하게 파손되어 웜홀 속으로 곤두박질쳤습니다. 관측자들이 떠나려던 참에 함선이 다시 나타났는데, 이번엔 영영 잃은 줄 알았던 우리 탐사선 세 척을 끌고 있었습니다.
+
+[COLOR=UIDefaultHighlight]오버로드 확보, 탐사선 3척 발견.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1d_Name</Label>
+    <String>위기: 명망 높은 지휘관 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1d_Dec</Label>
+    <String>도난당한 오버로드의 지휘관은 옛 제독의 승선을 허락했고, 긴 대화 끝에 지휘권을 넘기는 데 동의했습니다.
+안타깝게도 그사이 웜홀에서 우주 괴물이 나타났습니다. 괴물은 어리둥절한 제독이 지휘하던 오버로드를 순식간에 파괴하고 우리 은하로 빠져나갔습니다.
+
+[COLOR=UIDefaultHighlight]대형 우주 괴물 1마리 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1e_Name</Label>
+    <String>위기: 명망 높은 지휘관 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1e_Dec</Label>
+    <String>웜홀을 봉쇄하고 도난당한 오버로드를 되찾았습니다. 안타깝게도 우리가 탈영병에게 집중하는 사이, 그 현상에서 거대한 우주 괴물이 나오기 시작했습니다.
+공격 중에 탈영한 지휘관은 폭발물을 가득 실은 셔틀을 타고 탈출해 우주 괴물에 들이받았습니다. 그 폭발로 생물이 죽었을 뿐 아니라 웜홀도 영원히 붕괴했습니다.
+
+[COLOR=UIDefaultHighlight]오버로드 확보[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Name</Label>
+    <String>위기: 명망 높은 지휘관 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Dec</Label>
+    <String>함선의 위치를 찾았고, 승무원 한 명과 접촉하는 데 성공했습니다. 그녀는 지휘관이 미쳐서 함선을 반드시 통과시켜야 한다는 웜홀로 그들을 데려가고 있다고 주장합니다. 그의 말로는 우리 문명의 미래가 거기 달려 있다고 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice1Dec</Label>
+    <String>지휘관과 대화하도록 그의 상관들을 보내라. 하지만 필요하면 함선을 막을 준비를 해 둬라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice2Dec</Label>
+    <String>함선이 웜홀에 도달하게 둬라. 아무 일도 없으면 가능한 한 함선과 승무원을 산 채로 나포하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice3Dec</Label>
+    <String>함선을 넘기라고 요구하라. 거부하면 웜홀에 도달하기 전에 파괴하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2e_Name</Label>
+    <String>위기: 명망 높은 지휘관 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2e_Dec</Label>
+    <String>도난당한 오버로드의 지휘관이 함선을 넘기길 거부해 교전할 수밖에 없었습니다. 안타깝게도 전투 중에 웜홀에서 거대한 우주 괴물이 나오기 시작했습니다.
+그러자 탈영한 지휘관은 교전을 중단하고 폭발물을 가득 실은 셔틀을 생물에게 발사했고, 그 폭발로 짐승이 죽었을 뿐 아니라 웜홀도 영원히 붕괴했습니다.
+
+[COLOR=UIDefaultHighlight]오버로드 확보[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2f_Name</Label>
+    <String>위기: 명망 높은 지휘관 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2f_Dec</Label>
+    <String>도난당한 오버로드의 지휘관이 함선을 넘기길 거부했습니다. 교전할 수밖에 없었고, 함선을 격침했습니다. 
+안타깝게도 전투 중에 웜홀에서 대형 우주 괴물 여러 마리가 나와 우리 우주로 빠져나갔습니다. 미친 줄 알았던 지휘관이 뭔가 알고 있었던 모양입니다. 
+
+[COLOR=UIDefaultHighlight]대형 우주 괴물 여러 마리 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Name</Label>
+    <String>위기: 명망 높은 지휘관 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Dec</Label>
+    <String>함선의 위치를 찾았고, 승무원 한 명을 구출했습니다. 그녀는 지휘관이 미쳐서 함선을 반드시 통과시켜야 한다는 웜홀로 그들을 데려가고 있다고 주장합니다. 그의 말로는 우리 문명의 미래가 거기 달려 있다고 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Choice1Dec</Label>
+    <String>웜홀을 봉쇄하고, 무슨 수를 써서라도 함선이 들어가지 못하게 막아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Choice2Dec</Label>
+    <String>함선을 넘기라고 요구하라. 거부하면 웜홀에 도달하기 전에 파괴하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Choice3Dec</Label>
+    <String>함선을 파괴하라. 우리 최고의 인물이라 해도 탈영은 용납할 수 없다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3e_Name</Label>
+    <String>위기: 명망 높은 지휘관 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3e_Dec</Label>
+    <String>도난당한 오버로드를 가로막아 격침했지만, 전투 중에 웜홀에서 모종의 거대한 우주 괴물이 나오기 시작했습니다. 살아남은 함선들이 웜홀을 붕괴시켰지만, 생물 한 마리가 우리 우주로 빠져나갔습니다.
+
+[COLOR=UIDefaultHighlight]대형 우주 괴물 1마리 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Name</Label>
+    <String>위기: 미친 총독</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Dec</Label>
+    <String>{PLANETNAME}의 총독이 매우 기이하게 행동하기 시작했습니다. 그가 식민지에 도시 전체가 파티를 열라는 이상한 칙령을 내리고 있다는 보고가 들어왔습니다. 집단 환각과 시민들이 거리에서 사라진다는 보고도 있습니다.
+이 미친 총독이 무슨 짓을 하든 효과는 있는 것 같습니다. 최근 {PLANETNAME}의 생산량이 놀랍게 늘었으니까요.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 25턴 동안 생산 +10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice1Dec</Label>
+    <String>제정신이 아닌 소리군. 즉시 총독을 교체하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice2Dec</Label>
+    <String>총독의 광기에 나름의 방법이 있는지 알아보도록 조사관을 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice3Dec</Label>
+    <String>총독이 미친 계획을 계속하게 둬라. 효과가 있는 것 같다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Name</Label>
+    <String>위기: 미친 총독 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Dec</Label>
+    <String>{PLANETNAME}의 미친 총독을 교체할 사람을 보냈지만, 그녀는 도착한 지 얼마 안 돼 사라졌습니다.
+기존 총독은 후임자가 범죄자들에게 납치되었다고 발표하며 무슨 수를 써서라도 범인을 찾겠다고 맹세했습니다. 
+그사이 식민지는 이전보다도 높은 생산성을 보고하고 있습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 25턴 동안 생산 추가 +10%, 성장률 -5%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Choice1Dec</Label>
+    <String>실종 배후에 미친 총독이 있는 게 뻔하다. 군을 보내 무력으로 제거하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Choice2Dec</Label>
+    <String>그거 수상하군. 실제로 무슨 일이 벌어지는지 조사관을 보내 알아보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Choice3Dec</Label>
+    <String>생산성이 더 높아졌다고? 그냥 하던 대로 하게 두는 게 좋을지도 모르겠군.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1a_Name</Label>
+    <String>위기: 미친 총독 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1a_Dec</Label>
+    <String>우리 병력이 {PLANETNAME}에 도착해 미친 총독을 체포했습니다. 그가 상수도를 통해 행성 전체 주민에게, 심지어 자기 자신에게도 약물을 투여해 왔다는 사실이 밝혀졌습니다.
+그가 쓴 약물은 사람들에게 "활력을 불어넣도록" 조제된 것으로, 그냥 죽어 버린 소수의 주민을 빼면 실제로 그런 효과가 있었던 것 같습니다.
+상황은 정상으로 돌릴 수 있겠지만, 행성 주민들은 한동안 금단 증상을 겪을 것입니다.
+
+[COLOR=UIDefaultHighlight]+25 자애, {PLANETNAME} 10턴 동안 성장률 -50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1e_Name</Label>
+    <String>위기: 미친 총독 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1e_Dec</Label>
+    <String>{PLANETNAME}의 미친 총독은 독특한 방식으로 행성을 계속 다스리고 있고, 우리가 아는 한 모든 게 잘 돌아가는 것 같습니다. 행성은 그 어느 때보다 생산적이지만, 인구 증가율이 마이너스로 돌아선 걸 보면 언제까지 유지될지는 의문입니다.
+그래도 인구야 언제든 더 보내 주면 되죠.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 생산 +15%, 성장률 -20%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1f_Name</Label>
+    <String>위기: 미친 총독 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1f_Dec</Label>
+    <String>{PLANETNAME}에서 식민지 전체를 덮친 비극 소식이 방금 들어왔습니다.
+알고 보니 그곳 총독은 행성의 생산량을 높이도록 고안된 여러 실험 물질을 한동안 주민들에게 투여해 왔습니다. 한동안은 효과가 있는 듯했지만 결국 도를 넘어, 사람들이 말 그대로 죽도록 일했습니다. 그 뒤 행성 전역에서 폭동이 일어나 총독과 관리 대부분이 살해되었습니다. 
+그 이후로 상황은 진정된 것 같지만, 상당 기간 생산량과 사기가 낮을 것으로 예상됩니다.  
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 50턴 동안 생산 및 사기 -25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Name</Label>
+    <String>위기: 미친 총독 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Dec</Label>
+    <String>조사관들이 {PLANETNAME}에 도착해 미친 총독의 환대를 받았습니다. 
+팀원 대부분은 총독의 행동이 아무리 기이해도 무해하다고 확신하는 것 같습니다. 적어도 아직 남아 있는 팀원들은요. 조사팀원 두 명이 얼마 전 길거리 깡패들에게 습격당해 살해되었거든요. 총독은 범인들을 반드시 잡겠다고 장담합니다. 
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 25턴 동안 생산 +10%, 성장률 -5%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Choice1Dec</Label>
+    <String>남은 조사관들에게 총독을 직무에서 해임하라고 명령하라. 그를 모행성으로 데려와 재판을 받게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Choice2Dec</Label>
+    <String>조사관들이 포섭당했다. 군을 보내 무력으로 총독을 제거하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Choice3Dec</Label>
+    <String>사고는 일어나기 마련이다. 나머지 조사관들이 괜찮다면 하던 대로 하게 둬라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2a_Name</Label>
+    <String>위기: 미친 총독 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2a_Dec</Label>
+    <String>{PLANETNAME}의 조사관들이 그곳 총독을 체포했습니다. 그가 상수도를 통해 행성 전체 주민에게, 심지어 자기 자신에게도 약물을 투여해 왔다는 사실이 밝혀졌습니다.
+그가 쓴 약물은 사람들에게 "활력을 불어넣도록" 조제된 것으로, 그냥 죽어 버린 소수의 주민을 빼면 실제로 그런 효과가 있었던 것 같습니다.
+상황은 정상으로 돌릴 수 있겠지만, 행성 주민들은 한동안 금단 증상을 겪을 것입니다.
+
+[COLOR=UIDefaultHighlight]+25 실용, {PLANETNAME} 10턴 동안 성장률 -50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Name</Label>
+    <String>위기: 미친 총독 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Dec</Label>
+    <String>{PLANETNAME}의 생산성은 계속 치솟고 있지만, 이상한 실종과 집단 환각, 광범위한 기이한 행동에 대한 보고가 여전히 이어지고 있습니다. 
+더 걱정스러운 건 행성의 성장률이 거의 완전히 멈췄다는 겁니다. 
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 25턴 동안 생산 +10%, 성장률 -50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Choice1Dec</Label>
+    <String>미친 총독이 영구적인 피해를 입히고 있지 않은지 확인하도록 조사관을 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Choice2Dec</Label>
+    <String>지금까지는 아무것도 안 하는 게 꽤 효과가 있었던 것 같으니, 그대로 가자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Choice3Dec</Label>
+    <String>이자가 뭘 하는지 알아내서 우리 모든 행성에서 재현해야 한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3a_Name</Label>
+    <String>위기: 미친 총독 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3a_Dec</Label>
+    <String>{PLANETNAME}의 총독이 한동안 식민지 전체에 약물을 투여해 왔다고 시인했습니다. 수많은 실험 끝에 그는 상수도에 넣을 수 있는 간단한 각성제를 발견했고, 이것이 사람들을 훨씬 생산적으로 만듭니다. 
+연구진의 도움으로 이 새 각성제가 섭취해도 안전하다는 걸 확인했고, 실험을 계속할 것입니다. 유일한 단점은 사람들이 너무 바빠서 번식할 틈이 없다는 것 같습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 50턴 동안 생산 +10%, 성장률 -10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3e_Name</Label>
+    <String>위기: 미친 총독 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}의 총독이 한동안 식민지 전체에 약물을 투여해 왔다고 시인했습니다. 수많은 실험 끝에 그는 상수도에 넣을 수 있는 간단한 각성제를 발견했고, 이것이 사람들을 훨씬 생산적으로 만듭니다. 
+최신 버전은 놀라울 만큼 안전한 것으로 드러났고, 관찰된 유일한 단점은 사람들이 너무 바빠서 번식할 틈이 없다는 것뿐입니다.
+조금만 손보면 우리 모든 식민지에 쓸 수 있게 개량할 수 있을 것 같습니다.
+
+[COLOR=UIDefaultHighlight]전체 50턴 동안 생산 +10%, 성장률 -10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Name</Label>
+    <String>위기: 다크 허브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Dec</Label>
+    <String>우리 행성들 사이에서, 그리고 국경 밖에서 들어오는 물품과 관련된 불법 거래가 크게 늘어난 걸 발견했습니다.
+소문에 따르면 다크 허브라는 해적 스타베이스가 세워져 주변 행성들의 일종의 범죄 본부 역할을 하고 있다고 합니다.
+이제야 알아챘다면 꽤 오래전부터 그래 왔을 겁니다. 어떤 위험한 거래가 오가고 있는지, 우리가 놓친 크레딧이 얼마인지 누가 알겠습니까.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice1Dec</Label>
+    <String>이 스타베이스를 찾아 점령하고 범죄자들을 체포하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice2Dec</Label>
+    <String>이 범죄 조직을 추적해 더 알아낼 수 있도록 스타베이스를 찾아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice3Dec</Label>
+    <String>요원들을 침투시켜 기지를 장악하라. 우리 마음대로 쓸 수 있는 암시장이 필요하다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Name</Label>
+    <String>위기: 다크 허브 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Dec</Label>
+    <String>우리 병력이 다크 허브의 위치를 찾았지만, 대부분은 번성하는 민간 스타베이스라는 걸 알게 되었습니다. 범죄 세력의 영향력은 분명하지만, 스타베이스 주민 대부분은 평범한 민간인이고 그 대다수가 우리 행성 출신입니다.
+덕분에 범죄 세력만 골라내 제거하기가 더 쉬울 것으로 기대합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice1Dec</Label>
+    <String>범죄 활동을 즉시 멈추면 합법적인 교역 거점이 될 수 있다고 알려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice2Dec</Label>
+    <String>현지인들을 설득해 범죄 세력을 넘기게 해 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice3Dec</Label>
+    <String>정거장을 장악하고 범죄자를 모두 뿌리 뽑아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1a_Name</Label>
+    <String>위기: 다크 허브 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1a_Dec</Label>
+    <String>다크 허브에 대한 사면 제안은 놀라울 만큼 성공적이었습니다. 악명 높은 범죄 세력 일부는 기지에서 사라진 것 같지만, 나머지는 모두 흔쾌히 동참했습니다.
+이제 앞으로 수익이 더 늘기만 할 번성하는 교역 기지를 갖게 되었습니다.
+
+[COLOR=UIDefaultHighlight]+15 자애, 다크 허브 스타베이스 획득, 50턴 동안 모든 교역 수입 +25%.[/COLOR]
+
+
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1c_Name</Label>
+    <String>위기: 다크 허브 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1c_Dec</Label>
+    <String>다크 허브 스타베이스 주민 대부분을 설득해 그곳에서 활동하던 범죄 조직을 넘기게 했습니다. 
+안타깝게도 우리가 진입하기 전에 많은 범죄자가 잘 무장된 함선을 타고 정거장을 빠져나갔습니다.
+남은 기지 주민들은 이 해적들의 보복을 두려워하며 우리 보호를 요청했습니다. 새 스타베이스를 얻는 대가로는 합리적인 요청 같습니다.
+
+[COLOR=UIDefaultHighlight]다크 허브 스타베이스 획득, 50턴 동안 모든 교역 수입 +25%, 해적 일부 출현.[/COLOR]
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1d_Name</Label>
+    <String>위기: 다크 허브 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1d_Dec</Label>
+    <String>다크 허브 주민 일부는 기지의 위험한 범죄자들을 넘길 의향이 있었지만, 그 범죄자들은 예상보다 잘 무장되어 있었습니다. 짧고 피비린내 나는 충돌로 문제는 금세 정리되었습니다. 우리에게 불리하게요.
+이제 범죄 조직이 기지를 확실히 장악했고, 기지를 지키려고 해적선을 여러 척 더 불러들였습니다.
+
+[COLOR=UIDefaultHighlight]영토에 다크 허브 해적 기지와 해적선 여러 척이 모습을 드러냄.[/COLOR] </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1e_Name</Label>
+    <String>위기: 다크 허브 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1e_Dec</Label>
+    <String>우리 병력이 다크 허브 스타베이스를 장악했지만, 안타깝게도 범죄 조직 지도부는 우리가 도착하기 전에 중무장 함선을 타고 달아났습니다.
+덕분에 기지는 온전히 점령했지만, 그곳을 귀중한 교역 거점으로 만들었던 사람들은 당연히 모두 사라졌습니다.
+
+[COLOR=UIDefaultHighlight]다크 허브 스타베이스 획득, 해적 일부 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1f_Name</Label>
+    <String>위기: 다크 허브 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1f_Dec</Label>
+    <String>우리 병력이 잠시 다크 허브 스타베이스를 장악했지만, 그곳을 운영하던 범죄 조직 지도부는 우리가 도착하기 전에 중무장 함선을 타고 달아났습니다. 이 함선들은 곧장 기지로 방향을 돌려 얼마 뒤 기지를 파괴했습니다. 기지의 민간인 주민은 전부, 우리 병력도 다수 목숨을 잃었습니다. 게다가 달아난 조직의 함선들이 우리 영토를 약탈하기 시작했습니다.
+
+[COLOR=UIDefaultHighlight]영토에 해적선 여러 척 출현.[/COLOR] </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Name</Label>
+    <String>위기: 다크 허브 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Dec</Label>
+    <String>우리 병력이 다크 허브의 위치를 찾았지만, 대부분은 번성하는 민간 스타베이스라는 걸 알게 되었습니다. 범죄 세력의 영향력은 분명하지만, 스타베이스 주민 대부분은 평범한 민간인이고 그 대다수가 우리 행성 출신입니다.
+덕분에 범죄 세력만 골라내 제거하기가 더 쉬울 것으로 기대합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice1Dec</Label>
+    <String>현지인들을 설득해 범죄 세력을 넘기게 해 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice2Dec</Label>
+    <String>정거장을 장악하고 범죄자를 모두 뿌리 뽑아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice3Dec</Label>
+    <String>스타베이스를 장악하고, 범죄자들은 우주로 내던지고, 그들을 지원한 자는 모두 쫓아내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2e_Name</Label>
+    <String>위기: 다크 허브 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2e_Dec</Label>
+    <String>우리 병력이 다크 허브 스타베이스를 장악했습니다. 민간인 주민들은 그곳을 운영하던 범죄 조직에 재빨리 등을 돌렸고, 기지 점령뿐 아니라 그곳에 주둔한 해적선 몇 척을 나포하는 것까지 도와주었습니다.
+유일한 나쁜 소식은 기지를 귀중한 교역 거점으로 만들었던 사람들 대부분이 죽었다는 겁니다. 
+
+[COLOR=UIDefaultHighlight]다크 허브 스타베이스와 프리깃 1척, 배틀 액스 2척 획득.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Name</Label>
+    <String>위기: 다크 허브 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Dec</Label>
+    <String>요원들이 다크 허브 스타베이스를 찾아내 그곳을 운영하는 지역 범죄 조직에 침투하기 시작했습니다. 
+안타깝게도 기지에는 우리 여러 행성과 계속 거래하는 민간인 주민이 많은 것 같습니다. 이 때문에 우리가 개입했다는 말이 일반 대중에게 새어 나가지 않게 작전을 장악하기가 더 어려울 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice1Dec</Label>
+    <String>그래, 일이 너무 많겠군. 범죄자들은 우주로 내던지고, 그들을 지원한 자는 모두 쫓아내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice2Dec</Label>
+    <String>우리만의 범죄 조직망을 계속 완전히 장악할 수 있다면 나쁜 여론 정도는 감수할 가치가 있다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice3Dec</Label>
+    <String>군을 보내 값나가는 건 다 챙기고, 더 커지기 전에 그 쥐 소굴을 파괴하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3c_Name</Label>
+    <String>위기: 다크 허브 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3c_Dec</Label>
+    <String>요원들이 다크 허브 스타베이스에서 활동하던 범죄 조직을 완전히 장악했습니다.
+지저분한 작업이었지만, 이제 그들의 거래망으로 통하는 뒷길을 확보했고 곧 다양한 수익성 높은 거래와 불법 기술에 접근하게 될 것입니다. 
+적어도 비밀을 지키는 한, 이 협정은 매우 큰 수익을 낼 것입니다.
+
+[COLOR=UIDefaultHighlight]다크 허브 스타베이스 획득, 100턴 동안 전체 수입 및 연구 +10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3d_Name</Label>
+    <String>위기: 다크 허브 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3d_Dec</Label>
+    <String>다크 허브 조직을 장악하려던 요원들이 정체를 들켰습니다. 다크 허브를 운영하는 범죄 두목은 그곳을 해적의 성역으로 선포하고 은하 곳곳의 범죄 조직망에 지원군을 요청하고 있습니다. 게다가 우리가 이득만 볼 수 있다면 범죄 활동이 계속되는 것도 기꺼이 지원하려 했다는 사실을 널리 퍼뜨렸습니다.
+은하에서 우리 평판에 좋지 않은 일입니다.
+
+[COLOR=UIDefaultHighlight]외교 -1, 영토에 해적 여럿 출현[/COLOR]
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3e_Name</Label>
+    <String>위기: 다크 허브 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3e_Dec</Label>
+    <String>우리 병력이 다크 허브 스타베이스를 파괴했습니다. 기지의 민간인과 범죄자들이 맹렬히 방어했지만, 결국 우리 함대의 상대가 되지 못했습니다.
+잔해에서 상당한 크레딧과 기지 밖으로 밀반출되던 귀중한 자원 여러 가지를 압수했습니다.
+
+[COLOR=UIDefaultHighlight]+15 악의, 크레딧 +2500, 아르노르 향신료 +10.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3f_Name</Label>
+    <String>위기: 다크 허브 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3f_Dec</Label>
+    <String>우리 병력이 다크 허브 스타베이스를 파괴했습니다. 기지의 민간인과 범죄자들이 맹렬히 방어했지만, 결국 우리 함대의 상대가 되지 못했습니다. 안타깝게도 가장 영리한 범죄자들 대부분이 우리가 도착하기 전에 달아나면서, 기지에 있던 것으로 여겨진 귀중품 대부분도 가져갔습니다.
+
+
+[COLOR=UIDefaultHighlight]영토에 해적 여럿 출현[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Name</Label>
+    <String>위기: 공생체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Dec</Label>
+    <String>{PLANETNAME}의 정착민들이 행성 지표면 아래 묻혀 있던 고대 우주선의 잔해를 발견했습니다. 우리 기술 수준을 훨씬 뛰어넘는 것입니다. 함선 안에는 수천 구의 외계 생물 유해가 있었는데, 모두 복부 깊숙이 기묘한 생물이 박혀 있었습니다. 이상하게도 유해 속 생물들은 일종의 동면 상태인 것 같습니다.
+한 현지 과학자가 이 생물과 유해가 일종의 공생 관계로 살았다는 걸 깨닫고, 공생체 하나를 깨워 봐도 되겠느냐고 허락을 구했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice1Dec</Label>
+    <String>사라진 종족을 되살릴 수 있다면 할 수 있는 건 해야지. 다만 조심하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice2Dec</Label>
+    <String>어떤 생물학적 오염도 감수할 수 없다. 함선 연구에만 집중하라고 해라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice3Dec</Label>
+    <String>공생체 하나를 깨워서 현지 "자원자"와 결합시켜 봐라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Name</Label>
+    <String>위기: 공생체 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Dec</Label>
+    <String>과학자들이 공생체 하나를 깨우는 데 성공했지만, 처음에는 전혀 소통하지 못했습니다.
+그런데 실험실에서 사고가 나 공생체가 과학자 한 명을 감염시켰습니다. 모두가 놀랍게도 그는 살아남아 공생체와 결합했습니다. 
+이제 그 과학자는 자신과 공생체의 의식과 지식을 모두 지니고 있다고 주장합니다. "그들"은 벌써 고대 함선에 잠긴 기술을 설명하는 데 큰 도움을 주고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Choice1Dec</Label>
+    <String>매우 우려스럽군. 과학자에게서 그 생물을 떼어 낼 방법을 찾아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Choice2Dec</Label>
+    <String>흥미롭군. 이 결합에 자원할 연구원을 더 모집하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1a_Name</Label>
+    <String>위기: 공생체 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1a_Dec</Label>
+    <String>과학자에게서 생물을 떼어 내는 데 성공했지만, 안타깝게도 그는 일종의 정신적 금단 증상을 겪기 시작해 이제 거의 긴장증 상태입니다. 
+{PLANETNAME}의 총독은 이에 크게 동요해 남은 공생체를 모두 파괴하라고 명령했습니다. 이 생물들이 사라진 고대 함선 덕분에 연구진은 여러 돌파구를 마련할 수 있었습니다.
+
+[COLOR=UIDefaultHighlight]+15 자애, {PLANETNAME} 연구 및 함선 건조 +15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1c_Name</Label>
+    <String>위기: 공생체 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1c_Dec</Label>
+    <String>이제 공생체로 강화된 과학자들이 고대 함선을 연구하며 놀라운 돌파구를 마련하기 시작했습니다. 게다가 그들의 향상된 지능 덕분에 식민지에서 진행되는 모든 연구가 함께 늘었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1d_Name</Label>
+    <String>위기: 공생체 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1d_Dec</Label>
+    <String>많은 과학자가 공생체와의 결합에 앞다퉈 자원했고, 처음엔 전망이 밝아 보였습니다. 
+안타깝게도 어느 순간 함선에 있던 과학자들과의 모든 통신이 끊겼고, 함선이 다시 가동되었습니다. 과학자들 자신의 손으로 가동한 것 같습니다.
+얼마 뒤 함선은 이륙하면서 식민지에 커다란 구멍을 냈습니다. 우리가 가로막기도 전에 모종의 제어된 웜홀 속으로 사라졌습니다.
+이 참사로 목숨을 잃은 사람은 많지 않았지만, 그때 생긴 먼지 기둥이 몇 년 동안 환경 피해를 줄 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 100턴 동안 생산 및 사기 -15%.[/COLOR]
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Name</Label>
+    <String>위기: 공생체 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Dec</Label>
+    <String>{PLANETNAME}의 고대 함선이 비밀을 드러내기 시작했습니다. 하지만 함선을 연구하는 대원들이 이상하게 행동하기 시작했습니다. 사실 함선 연구에서 진척이 지나치게 빠른 것 같습니다. 
+허무맹랑한 추측성 예측을 내놓는데 그게 늘 정확하다고 판명됩니다. 식민지 정부가 의심을 품었습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Choice1Dec</Label>
+    <String>함선을 연구하는 대원들을 철수시켜라. 그들이 포섭당하지 않았는지 확인하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Choice2Dec</Label>
+    <String>누군가 공생체를 깨우고 있다. 추가 오염을 막도록 현장을 봉쇄하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Choice3Dec</Label>
+    <String>빨리 움직여야 한다. 군을 보내 함선을 소독하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2a_Name</Label>
+    <String>위기: 공생체 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2a_Dec</Label>
+    <String>대원들을 고대 함선에서 무사히 철수시켰고, 실제로 모두 외계 공생체에 감염되었다는 걸 알아냈습니다. 더 나쁜 소식은, 생물을 떼어 내려는 시도는 모두 치명적이라는 겁니다. 
+좋은 점은 공생체가 숙주의 지능을 크게 높여 주는 것 같고, 대원들은 이제 머릿속에 고대의 기억이 있다고 주장한다는 겁니다. 그 밖에는 함선에서 떨어져 있기만 하면 정상인 것 같습니다.
+감염된 대원들은 외딴 연구 센터로 옮겨, 삼엄한 경비 속에서 안전하게 연구를 계속할 수 있게 했습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2c_Name</Label>
+    <String>위기: 공생체 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2c_Dec</Label>
+    <String>고대 함선을 봉쇄한 뒤 연구팀과 연락이 닿았습니다. 그들은 모두 공생체와 결합했다는 걸 인정하며, 이 생물들이 우리에게 해를 끼칠 생각이 없다고 말합니다. 연구원들은 자신들은 여전히 자기 자신이며, 다만 이제 고대 존재의 기억을 품고 있을 뿐이라고 주장합니다.
+지역 정부는 그들이 알아낸 것을 계속 우리와 공유하는 한, 고대 함선을 계속 연구하고 수리하도록 허락하기로 했습니다.
+
+[COLOR=UIDefaultHighlight]+15 실용, {PLANETNAME} 연구 및 함선 건조 +15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2d_Name</Label>
+    <String>위기: 공생체 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2d_Dec</Label>
+    <String>고대 함선 현장을 봉쇄하는 동안, 포섭된 대원들이 모종의 에너지 장벽을 작동시켜 함선과의 통신을 모두 끊었습니다.
+팀과 연락이 끊기고 얼마 뒤 함선 전체가 깨어나 이륙하면서 식민지에 커다란 구멍을 냈습니다. 우리가 가로막기도 전에 모종의 제어된 웜홀 속으로 사라졌습니다. 
+함선과 그 모든 지식을 잃었고, 그때 생긴 먼지 기둥이 몇 년 동안 환경 피해를 줄 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 100턴 동안 생산 및 사기 -15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2e_Name</Label>
+    <String>위기: 공생체 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2e_Dec</Label>
+    <String>연구팀이 함선 주위에 모종의 에너지장을 펼쳐 막으려 했지만, 우리 병사들이 함선을 점령했습니다. 다행히 장이 펼쳐질 때 이미 많은 병력이 함선 안에 들어가 있어서, 감염된 과학자들을 제거하고 장을 해제할 수 있었습니다.
+오염을 우려한 군은 함선에 남은 공생체를 모두 불태웠고, 우리가 연구해 우리 것으로 개량할 수 있도록 하드웨어만 남겼습니다. 
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구 +10%, 함선 건조 25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Name</Label>
+    <String>위기: 공생체 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Dec</Label>
+    <String>공생체 하나를 아무도 아쉬워하지 않을 현지 도둑과 결합시키는 데 성공했습니다.  이상하게도 결합 결과 도둑은 훨씬 강하고 똑똑해졌습니다.
+과학자들은 이 공생체가 두 개체의 기억을 모두 유지한 채 숙주의 재능을 크게 강화한다고 봅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice1Dec</Label>
+    <String>흥미롭군. 우리 연구원 일부에게 자원하라고 해라. 그들이 더 똑똑하고 덜 도둑 같으니까.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice2Dec</Label>
+    <String>식민지 주민 중 가장 뛰어나고 총명한 이들 가운데서 자원자를 모집하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice3Dec</Label>
+    <String>이 공생체들은 낭비하기엔 너무 귀하다. 전부 군에 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3c_Name</Label>
+    <String>위기: 공생체 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3c_Dec</Label>
+    <String>식민지 주민 중 가장 뛰어나고 총명한 이들을 모집해 공생체와 결합시킨 건 매우 효과적이었습니다. 과학적 성향이 강한 자원자들은 잃어버린 함선 연구에 몰두하게 된 반면, 다른 공생체-정착민 쌍들은 다른 무엇이든 하는 데 만족하는 것 같습니다.
+그들이 예전에 결합했던 종족은 기술에 집착했던 모양이라, 이제 다른 일을 하게 되어 무척 기뻐하고 있습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 연구, 사기, 생산 +15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3e_Name</Label>
+    <String>위기: 공생체 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}의 우리 군이 외계 공생체를 잘 활용했습니다. 이제 이 공생체들은 우리 병사와 공학자, 심지어 최고의 지휘관 여럿까지 강화하고 있습니다. 게다가 고대 함선 자체의 기술 덕분에 함선 건조와 전반적인 방어 능력을 크게 높일 수 있었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 저항력 +25%, 함선 건조 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3f_Name</Label>
+    <String>위기: 공생체 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3f_Dec</Label>
+    <String>공생체를 군에 넘긴 직후 {PLANETNAME}에서 거대한 폭발이 일어났습니다.
+새로 결합한 공학자 일부가 고대 함선에서 몰래 실험을 하며 모종의 무기 체계를 다시 가동하려 했던 것으로 밝혀졌습니다.  
+무기는 지나치게 잘 작동해서, 묻혀 있던 함선과 행성의 상당 부분을 날려 버렸습니다. 그때 생긴 먼지 기둥이 몇 년 동안 환경 피해를 줄 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 100턴 동안 생산 및 사기 -15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Name</Label>
+    <String>위기: 노천 채굴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Dec</Label>
+    <String>{PLANETNAME}의 총독이 공학자들이 식민지 지표면 바로 아래에서 얇은 툴리움층을 발견했다고 알려 왔습니다. 행성 전체를 덮고 있는 것 같습니다.
+그들은 이 희귀 자원을 대량으로 회수할 수 있다고 보지만, 지표면을 황폐화하지 않고 채굴할 방법은 찾지 못했습니다. 그렇게 하면 다른 용도로는 거의 쓸 수 없게 됩니다.
+
+{PLANETNAME}에는 번성하는 식민지가 있고 자연의 아름다움으로 유명합니다. 과학자들은 이 자원을 최대한 채굴하면 결국 행성이 황무지로 변할 거라고 경고합니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice1Dec</Label>
+    <String>툴리움은 여러 곳에서 찾을 수 있지만, 성공한 식민지는 그렇지 않다. 툴리움은 그대로 둬라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice2Dec</Label>
+    <String>환경을 지나치게 해치지 않는 선에서 최대한 채굴하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice3Dec</Label>
+    <String>우리에겐 다른 행성들이 있고, 툴리움은 아주 유용하다. 행성을 노천 채굴하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Name</Label>
+    <String>위기: 노천 채굴 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Dec</Label>
+    <String>{PLANETNAME}에서 툴리움 채굴을 금지했지만, 범죄 세력이 행성 곳곳의 외딴곳에 소규모 광산을 세웠습니다. 이 행성의 툴리움이 암시장에 나타나기 시작했습니다.
+이 불법 광산들은 행성에도 악영향을 주고 있어서, 대기 중 툴리움 미립자 농도가 잠재적으로 위험한 수준까지 올라갔습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Choice1Dec</Label>
+    <String>밀수업자들을 단속하라. 채굴을 멈춰야 한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Choice2Dec</Label>
+    <String>우리 기준을 지키고 회수한 툴리움을 우리에게 판다면 밀수업자들을 사면하겠다고 제안하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1a_Name</Label>
+    <String>위기: 노천 채굴 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1a_Dec</Label>
+    <String>{PLANETNAME}의 밀수 조직이 환경에 큰 피해를 주기 전에 막을 수 있었고, 그들이 채굴한 툴리움 일부도 회수했습니다.
+
+[COLOR=UIDefaultHighlight]+20 자애, 툴리움 +5.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1c_Name</Label>
+    <String>위기: 노천 채굴 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1c_Dec</Label>
+    <String>{PLANETNAME}의 밀수업자들에게 합법성을 부여함으로써 작지만 비교적 안전한 툴리움 채굴 길드를 만들 수 있었습니다.
+사실 이제 전직 밀수업자가 된 그들은 독점을 지키려는 의지가 너무 강해서, 다른 누구도 행성에 새 광산을 열지 못하게 하는 데 아주 효과적인 것으로 드러났습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 2턴마다 툴리움 +1, 행성 수입 +10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1d_Name</Label>
+    <String>위기: 노천 채굴 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1d_Dec</Label>
+    <String>밀수업자들에게 합법성을 부여하자는 제안은 효과가 있을 것처럼 보였지만, 안타깝게도 사면을 고려하고 있다는 소문이 새어 나가자 지표면에 수백 개의 새 채굴 작업이 시작되었습니다. 
+군의 도움으로 이 새 광산들을 폐쇄할 수 있었지만, 이미 환경 피해가 상당했습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 사기 -25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Name</Label>
+    <String>위기: 노천 채굴 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Dec</Label>
+    <String>{PLANETNAME}의 공학자들이 새로 발견된 툴리움층을 채굴할 몇 가지 방안을 제시했습니다.
+
+방안 1. 나노봇으로 지하에 벌집 모양으로 채굴해 행성 지표면을 온전히 보존한다.
+
+방안 2. 사람이 살지 않는 외딴 지역에 소규모 광산을 세운다. 
+
+방안 3. 기존 인구 밀집 지역을 돔으로 감싼다. 주민이 계속 살아갈 수 있도록 공기 질과 쓸 수 있는 땅을 충분히 보호한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice1Dec</Label>
+    <String>나노봇을 써라. 방안 1.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice2Dec</Label>
+    <String>외딴 지역 채굴이 유망해 보이는군. 방안 2로 가자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice3Dec</Label>
+    <String>방안 3. 정착민들은 적응할 거고, 툴리움은 그럴 가치가 있을 만큼 희귀하다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2a_Name</Label>
+    <String>위기: 노천 채굴 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2a_Dec</Label>
+    <String>{PLANETNAME}의 나노봇 채굴은 대성공이었습니다. 환경은 영향을 받지 않은 것 같고, 앞으로 몇 년 동안 툴리움을 계속 추출할 수 있을 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 2턴마다 툴리움 +1.[/COLOR]
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2b_Name</Label>
+    <String>위기: 노천 채굴 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2b_Dec</Label>
+    <String>{PLANETNAME}의 나노봇 채굴에 문제가 좀 생겼습니다. 공학자들이 자신들이 만들던 툴리움 공동의 구조적 안정성을 과대평가한 것 같습니다.
+그 결과 지진이 반복되고 화산 활동이 늘었으며, 그로 인해 예상되는 온갖 혼란이 벌어졌습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 10턴마다 툴리움 +1, 생산 -10%, 사기 -10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2c_Name</Label>
+    <String>위기: 노천 채굴 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2c_Dec</Label>
+    <String>{PLANETNAME}의 외딴 광산들이 성과를 내기 시작했습니다. 적절한 안전 및 환경 대책을 갖추면 앞으로 몇 년 동안 계속 운영하지 못할 이유가 없습니다. 
+환경 운동가들과 문제가 좀 있지만, 나머지 주민 대부분은 우리가 안전하게 하고 있다고 믿는 것 같습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 사기 -5%, 5턴마다 툴리움 +1.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2e_Name</Label>
+    <String>위기: 노천 채굴 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2e_Dec</Label>
+    <String>격렬한 논쟁 끝에 {PLANETNAME}의 보안군이 정착민들을 설득해, 대규모 툴리움 채굴을 가능하게 할 돔 체계를 짓도록 허락받았습니다. 행성 사기는 크게 떨어졌지만, 툴리움 광산은 이제 최대 가동 중입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 2턴마다 툴리움 +1, 사기 -10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2f_Name</Label>
+    <String>위기: 노천 채굴 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2f_Dec</Label>
+    <String>{PLANETNAME}의 주민을 돔으로 옮기려던 계획은 잘 풀리지 않았습니다. 주민들은 거의 반란 직전이고, 툴리움을 채굴하려는 자는 누구든 적으로 선포했습니다. 이 때문에 우리 공학자 다수가 대놓고 살해당했습니다. 계엄령을 선포하고 식민지 주민 거의 전부를 체포하는 것까지 포함한 조치 말고는 채굴을 계속할 방법이 보이지 않습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 50턴 동안 생산 -25%, 사기 -50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Name</Label>
+    <String>위기: 노천 채굴 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Dec</Label>
+    <String>{PLANETNAME}의 채굴 노력이 성과를 내기 시작했습니다. 하지만 채굴로 대기 중 툴리움 미립자 농도가 높아지면서 주민들이 불만을 품고 있습니다. 사람들이 병에 걸리기 시작했습니다.
+환경 영향을 줄일 수는 있겠지만, 그럴수록 회수할 수 있는 자원은 줄어들 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Choice1Dec</Label>
+    <String>대기 피해가 너무 크지 않도록 채굴을 외딴 지역으로 제한하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Choice2Dec</Label>
+    <String>기존 정착지 주위에 돔을 지어 보호하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3e_Name</Label>
+    <String>위기: 노천 채굴 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}의 툴리움 생산이 호황입니다. 현지 주민들은 눈치를 챘는지 기록적인 수로 행성을 떠나기 시작했습니다.
+지금 속도라면 몇 년 안에 광부들이 행성 전체를 마음대로 쓸 수 있을 것입니다.
+
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 5턴마다 툴리움 +1, 사기 -10%, 성장률 -50%.[/COLOR]
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Name</Label>
+    <String>위기: 선조 발전소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Dec</Label>
+    <String>우리 탐사선 한 척이 심우주를 떠도는 거대한 선조 유물을 회수했습니다. 조사 끝에 일종의 중력 동력원이라는 걸 알아냈습니다. 작동하려면 행성이 필요한 것 같지만, 만들어 낼 수 있는 잠재 동력은 어마어마합니다. 다만 행성 자체에 어떤 영향이 있을지는 확실하지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice1Dec</Label>
+    <String>위험해 보이니 발견한 곳에 그대로 둬라. 다만 해체할 연구팀은 보내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice2Dec</Label>
+    <String>죽은 행성으로 견인해서 거기서 시험해 볼 수 있게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice3Dec</Label>
+    <String>가장 가까운 식민지로 가져가서 작동시킬 수 있는지 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Name</Label>
+    <String>위기: 선조 발전소 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Dec</Label>
+    <String>선조 발전소를 해체하며 많은 걸 알게 되었습니다. 그 핵심에는 다른 거대한 중력장에 반응하는 작은 특이점이 갇혀 있는 것 같습니다. 특이점을 감싼 보호막은 우리가 본 적 없는 것으로, 우리가 접한 가장 빠른 연산 장치에서 작동하는 인공지능이 제어하고 있습니다.
+나머지 구조물은 사실상 특이점이 만드는 중력을 포착하기 위한 거대한 터빈입니다.
+안타깝게도 유물을 분해하는 건 우리 능력으로 가능했지만, 다시 조립하는 건 불가능해 보입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice1Dec</Label>
+    <String>장치에 동력을 공급하는 현상을 재현하도록 최선을 다해 보자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice2Dec</Label>
+    <String>장치를 제어하는 AI를 연구하라. 그것이 왜 이렇게 강력한지 알려 줄지도 모른다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice3Dec</Label>
+    <String>특이점을 감싼 보호막을 연구해 재현해 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1a_Name</Label>
+    <String>위기: 선조 발전소 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1a_Dec</Label>
+    <String>연구진이 선조 발전소의 기술을 적어도 소규모로 재현하는 데 성공했습니다. 이 새로운 중력 동력 체계는 은하 전역에서 우리 문명의 생산에 큰 도움이 될 것입니다.
+
+[COLOR=UIDefaultHighlight]+15 실용, 전체 생산 +5%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1c_Name</Label>
+    <String>위기: 선조 발전소 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1c_Dec</Label>
+    <String>선조 발전소의 연구진이 장치를 제어하는 인공지능을 분리해 내는 데 성공했습니다. 설득 끝에 AI는 우리 연구를 돕기로 했습니다. 
+안타깝게도 그 순간 AI가 보호막 속 특이점을 근처 항성으로 내던졌습니다. 우리는 AI만 챙겨서 그 지역을 빠져나와야 했습니다. 나머지 유물은 파괴되었습니다.
+
+[COLOR=UIDefaultHighlight]100턴 동안 전체 연구 +15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1d_Name</Label>
+    <String>위기: 선조 발전소 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1d_Dec</Label>
+    <String>선조 발전소를 제어하는 인공지능을 연구하던 중, 연구진이 뭔가 AI를 위협하는 짓을 한 것 같습니다. 통신 조각들을 맞춰 본 바로는, AI가 일부러 특이점 주위의 격리 보호막을 내려 유물과 연구진 전원이 새로 생겨나는 블랙홀로 빨려 들어갔습니다. 
+
+[COLOR=UIDefaultHighlight]10턴 동안 전체 연구 -5%.[/COLOR]
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1e_Name</Label>
+    <String>위기: 선조 발전소 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1e_Dec</Label>
+    <String>선조 발전소의 보호막 기술을 대부분 재현할 수 있었고, 이를 이용해 우리 함선의 보호막 체계를 크게 강화할 수 있을 것입니다.
+안타깝게도 보호막을 제어하던 AI가 우리 의도를 알아채고 특이점 주위의 보호막을 꺼 버린 것 같습니다. 유물과 연구진 대부분은 새로 생긴 블랙홀로 빨려 들어갔습니다. 
+
+[COLOR=UIDefaultHighlight]모든 함선 보호막 강도 +1.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1f_Name</Label>
+    <String>위기: 선조 발전소 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1f_Dec</Label>
+    <String>선조 발전소의 보호막 기술을 재현하려던 중, 보호막을 제어하던 AI가 우리 의도를 알아채고 특이점 주위의 보호막을 꺼 버린 것 같습니다. 유물과 연구진 대부분은 새로 생긴 블랙홀로 빨려 들어갔습니다.
+
+[COLOR=UIDefaultHighlight]10턴 동안 전체 연구 -5%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Name</Label>
+    <String>위기: 선조 발전소 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Dec</Label>
+    <String>선조 발전소를 시험할 죽은 행성을 찾았습니다. 작동시키자 유물은 행성을 감싸는 강력한 역장을 만들어 냈습니다. 이 역장은 뚫을 수 없는 것 같지만, 거의 모든 용도에 끌어다 쓸 수 있는 막대한 동력을 생산합니다.
+안타깝게도 행성과의 결합은 발전소 자체를 파괴하지 않는 한 끊을 수 없는 것 같습니다. 그러니 이 동력을 쓰려면 여기서 써야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice1Dec</Label>
+    <String>행성 근처에 연구 기지를 세우고 그 동력으로 연구를 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice2Dec</Label>
+    <String>그 동력으로 축전지를 충전해 문명 전체의 생산을 높여라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice3Dec</Label>
+    <String>행성 근처에 군수 기지를 짓고 그 동력으로 무기를 만들어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2a_Name</Label>
+    <String>위기: 선조 발전소 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2a_Dec</Label>
+    <String>선조 발전소 근처에 새로 지은 연구 기지가 본격 가동에 들어갔습니다. 외딴 위치에도 불구하고 거의 무한한 동력 덕분에 우리 연구 센터 중 가장 성과가 많은 곳이 되었습니다.
+
+[COLOR=UIDefaultHighlight]100턴 동안 전체 연구 +15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2c_Name</Label>
+    <String>위기: 선조 발전소 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2c_Dec</Label>
+    <String>선조 발전소 근처에 새로 지은 생산 기지가 본격 가동에 들어갔습니다. 유물로 충전한 강력한 동력 전지를 생산하기 시작했고, 이를 문명 전역의 생산 거점으로 보내고 있습니다.
+
+[COLOR=UIDefaultHighlight]100턴 동안 전체 생산 +15%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2d_Name</Label>
+    <String>위기: 선조 발전소 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2d_Dec</Label>
+    <String>선조 발전소 근처의 기지 건설은 순조로웠지만, 발전소 자체가 미지의 방어 체계를 가동하면서 상황이 바뀌었습니다. 그 지역의 우리 병력은 행성 어딘가에 숨겨진 에너지원에서 끌어온 강력한 광선에 즉시 분해되었습니다. 
+그 뒤로 그 성계에 들어갈 수 없게 되었습니다. 
+
+[COLOR=UIDefaultHighlight]25턴 동안 전체 연구 -5%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2e_Name</Label>
+    <String>위기: 선조 발전소 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2e_Dec</Label>
+    <String>선조 발전소 근처에 새로 지은 군수 기지가 본격 가동에 들어가 강력한 폭약과 광선 무기용 동력 전지를 생산하기 시작했습니다. 벌써 함대 전체에 배급하기 시작했습니다. 
+
+[COLOR=UIDefaultHighlight]모든 함선의 미사일 및 광선 무기 +10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Name</Label>
+    <String>위기: 선조 발전소 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Dec</Label>
+    <String>{PLANETNAME} 근처에 도착하자 연구진이 선조 발전소를 작동시켰고, 유물이 즉시 행성을 감싸는 강력한 역장을 만들어 내는 걸 지켜보았습니다. 
+좋은 소식은 이 역장이 거의 모든 용도에 끌어다 쓸 수 있는 막대한 동력을 생산한다는 겁니다.
+나쁜 소식은 역장을 뚫을 수 없어서 {PLANETNAME}의 주민들이 안에 갇혔다는 겁니다. 지금은 다친 데 없이 정상적으로 생활하는 것 같지만, 유물이 작동하는 한 결코 행성을 떠날 수 없을 것입니다.
+안타깝게도 행성과의 결합은 발전소 자체를 파괴하지 않는 한 끊을 수 없는 것 같습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Choice1Dec</Label>
+    <String>유물을 파괴하고 행성 주민들을 해방하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Choice2Dec</Label>
+    <String>모든 동력을 조선소로 돌리고, 주민들에게 그들의 희생이 헛되지 않을 거라고 알려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3a_Name</Label>
+    <String>위기: 선조 발전소 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3a_Dec</Label>
+    <String>운 좋게도 {PLANETNAME}을(를) 봉쇄했던 선조 발전소를 제거할 수 있었습니다. 장치에 사격을 가하자 일종의 봉쇄 모드에 들어가 보호막을 껐습니다. 더 조사하기도 전에 초광속으로 성계를 빠져나가기 시작했습니다.
+
+[COLOR=UIDefaultHighlight]+20 실용, {PLANETNAME} 사기 +30%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3c_Name</Label>
+    <String>위기: 선조 발전소 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3c_Dec</Label>
+    <String>{PLANETNAME}을(를) 감싼 선조 발전소의 동력을 현지 조선소로 돌렸습니다. 덕분에 예상을 훨씬 뛰어넘는 놀라운 생산 증대가 이루어졌습니다.
+안타깝게도 에너지장이 행성 주민들에게 악영향을 주고 있습니다. 말하자면, 그들이 오래 남아 있을 것 같지 않습니다. 
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 함선 건조 +15%, 인구 -50%, 성장률 -50%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3d_Name</Label>
+    <String>위기: 선조 발전소 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3d_Dec</Label>
+    <String>{PLANETNAME}의 시민들은 우리가 선조 발전소가 만든 에너지장 안에 자신들을 가둬 둘 생각이라는 걸 알게 되자, 예상대로 순순히 받아들이지 않았습니다.
+급히 건조한 끝에 그들은 보호막 안쪽에서 유물에 닿을 수 있는 함선을 만들어 핵폭탄으로 폭파하려 했습니다. 그러자 유물은 즉시 일종의 보호 모드에 들어가 역장을 끄고, 행성 대기의 상당 부분을 끌고 초광속으로 성계를 빠져나갔습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 인구 -10%, 50턴 동안 사기 -25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Name</Label>
+    <String>위기: 마음의 변화</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Dec</Label>
+    <String>{PLANETNAME}을(를) 근거지로 하는 악명 높은 밀수업자가 합법적인 운송 사업을 시작하고 싶다고 알려 왔습니다.
+이 밀수업자는 물류의 천재로 알려져 있으며 희귀한 물품과 자원을 구하는 데 기막힌 재주가 있습니다. 
+안타깝게도 범죄 조직과 해적 무리를 포함해 누구와도 손잡는다는 평판도 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice1Dec</Label>
+    <String>예전 고객 중 악명 높은 자들을 체포하는 데 협조한다면 고려해 보겠다고 전하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice2Dec</Label>
+    <String>공개적으로 교역을 시작하게 하되, 아주 면밀히 감시하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice3Dec</Label>
+    <String>값만 맞으면 무엇이든 가능하다는 걸 확실히 알려 줘라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Name</Label>
+    <String>위기: 마음의 변화 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Dec</Label>
+    <String>{PLANETNAME}의 밀수업자는 벌써 번창하는 사업을 꾸렸고, 지금으로선 수상한 일에 손댄 증거가 없습니다. 하지만 그가 준 예전 고객에 대한 정보는 하나도 들어맞지 않았습니다.
+그가 배신하자 범죄자들이 그냥 숨어 버린 건지, 아니면 정보 자체가 거짓이었는지 확실하지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice1Dec</Label>
+    <String>일단은 그의 말을 믿어 주자. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice2Dec</Label>
+    <String>쓸 만한 정보를 내놓지 않으면 감방에서 노후를 보내게 될 거라고 전하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice3Dec</Label>
+    <String>요원을 보내 이 새 사업에 침투시켜 그가 정말 떳떳한지 알아내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1a_Name</Label>
+    <String>위기: 마음의 변화 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1a_Dec</Label>
+    <String>놀랍게도 {PLANETNAME}의 밀수업자는 완전히 합법적인 사업가가 된 것 같습니다. 그 지역의 범죄 활동이 크게 줄었습니다. 식민지의 교역 수입이 급증했고, 행성 경제 전반도 훨씬 나아 보입니다.
+가끔은 정말로 사람이 마음을 바꾸기도 하나 봅니다.
+
+[COLOR=UIDefaultHighlight]+15 자애, 전체 교역 수입 +5%, {PLANETNAME} 식민지 수입 +25%.[/COLOR]
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1b_Name</Label>
+    <String>위기: 마음의 변화 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1b_Dec</Label>
+    <String>놀랍게도 {PLANETNAME}의 밀수업자는 완전히 합법적인 사업가가 된 것 같습니다. 안타깝게도 예전 고객들은 그의 인생 선택이 마음에 들지 않았는지, 새 사업을 시작한 지 며칠 만에 그를 저택에서 잔인하게 살해했습니다. 
+그의 예전 직원들도 다수 실종되었는데, 그들이 함께 희생된 건지 범인인지는 영영 알 수 없을지도 모릅니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 식민지 수입 -25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1c_Name</Label>
+    <String>위기: 마음의 변화 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1c_Dec</Label>
+    <String>약간의 압박을 가하자 {PLANETNAME}의 밀수업자는 최악의 예전 고객들의 신원에 대해 완전히 정확한 정보를 주지 않았다고 시인했습니다. 안전을 보장해 주겠다고 약속하자 정보를 조금 더 털어놓았고, 그 정보로 {PLANETNAME} 안팎의 조직범죄를 사실상 모두 소탕할 수 있었습니다.
+
+[COLOR=UIDefaultHighlight]전체 교역 수입 +5%, {PLANETNAME} 50턴 동안 식민지 수입 및 사기 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1e_Name</Label>
+    <String>위기: 마음의 변화 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1e_Dec</Label>
+    <String>우리 요원들이 {PLANETNAME} 밀수업자의 새 교역 사업 핵심부까지 파고들었습니다. 밀수업자는 정말로 합법적인 사업가가 되려 하고 있지만, 목숨이 걱정돼 예전 고객들에 대한 정보를 숨겨 왔습니다.
+공을 들인 끝에 요원들은 이 범죄자 대부분의 이름과 위치를 알아냈고, 이를 이용해 {PLANETNAME} 안팎의 조직범죄 대부분을 소탕할 수 있었습니다.
+
+[COLOR=UIDefaultHighlight]전체 교역 수입 +5%, {PLANETNAME} 50턴 동안 식민지 수입 및 사기 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1f_Name</Label>
+    <String>위기: 마음의 변화 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1f_Dec</Label>
+    <String>우리 요원들이 {PLANETNAME} 밀수업자의 새 교역 사업 핵심부까지 파고들었습니다. 밀수업자는 정말로 합법적인 사업가가 되려 하고 있지만, 목숨이 걱정돼 예전 고객들에 대한 정보를 숨겨 왔습니다.
+요원들이 이 범죄자들의 이름과 위치를 알아내기 시작했지만, 지역 경찰의 부패한 일원이 악당들에게 귀띔하는 바람에 중단되었습니다. 얼마 뒤 밀수업자의 사무실이 있던 구역 전체가 해적선의 궤도 폭격으로 평지가 되었고, 해적선은 성계를 빠져나갔습니다. 밀수업자도 우리 요원들도 그 먼지구름에서 살아 나오지 못했습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 식민지 수입 -25%, 영토에 해적선 1척 출현.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Name</Label>
+    <String>위기: 마음의 변화 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Dec</Label>
+    <String>{PLANETNAME}의 밀수업자는 벌써 번창하는 사업을 꾸려 식민지에 꽤 많은 돈을 벌어다 주고 있습니다. 
+하지만 그의 부하들이 아직도 식민지 근처에서 해적과 만난다는 보고가 있습니다. 실제 범죄 행위가 확인된 건 아직 없지만요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Choice1Dec</Label>
+    <String>이 해적들에 대해 쓸 만한 정보를 내놓지 않으면 감방에서 노후를 보내게 될 거라고 전하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Choice2Dec</Label>
+    <String>요원을 보내 새 사업에 침투시켜 그가 떳떳한지 알아내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Choice3Dec</Label>
+    <String>우리 사람들을 해적으로 위장시켜 그에게 무기를 사려고 해 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2e_Name</Label>
+    <String>위기: 마음의 변화 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2e_Dec</Label>
+    <String>해적으로 위장한 우리 요원들이 {PLANETNAME}의 밀수업자에게서 무기를 사려 했습니다. 거듭 거절당했지만, 결국 밀수업자의 최측근 한 명이 연락해 와 도와줄 수 있다고 했습니다. 우리 병력은 즉시 그를 체포했고, 그는 혼자 꾸민 일이며 밀수업자를 죽이고 사업을 가로챌 계획이었다고 자백했습니다.
+이제 전직 밀수업자가 된 그는 우리 조치에 무척 기뻐하며 추가 정보를 제공하기로 했고, 덕분에 {PLANETNAME} 안팎에 남은 조직범죄를 사실상 모두 소탕할 수 있었습니다.
+
+[COLOR=UIDefaultHighlight]전체 교역 수입 +5%, {PLANETNAME} 50턴 동안 식민지 수입 및 사기 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Name</Label>
+    <String>위기: 마음의 변화 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Dec</Label>
+    <String>{PLANETNAME}의 밀수업자는 자신의 처신을 보증하는 뜻으로 두둑한 보증금을 냈습니다. 놀랍게도 그는 벌써 합법적이고 번창하는 것으로 보이는 사업을 꾸려 식민지에 꽤 많은 이익을 가져다주고 있습니다.
+하지만 그의 부하들이 식민지 근처에서 해적과 만나 왔다는 보고가 있습니다. 실제 범죄 행위가 확인된 건 아직 없지만요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice1Dec</Label>
+    <String>요원을 보내 새 사업에 침투시켜 그가 정말 떳떳한지 알아내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice2Dec</Label>
+    <String>우리 사람들을 해적으로 위장시켜 그에게 무기를 사려고 해 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice3Dec</Label>
+    <String>우리 몫만 챙길 수 있다면 그가 무슨 짓을 하든 상관없다고 알려 줘라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3e_Name</Label>
+    <String>위기: 마음의 변화 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3e_Dec</Label>
+    <String>밀수업자는 이제 합법적인 사업가라고 맹세하지만, 우린 여전히 상관없습니다. 어쨌든 협정은 잘 돌아가고 있고, 그는 새 교역 사업을 보호해 주는 데 감사하는 뜻으로 정기적으로 작은 선물을 보내옵니다. 
+
+[COLOR=UIDefaultHighlight]10턴마다 아르노르 향신료 +1, {PLANETNAME} 식민지 수입 +10%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3f_Name</Label>
+    <String>위기: 마음의 변화 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3f_Dec</Label>
+    <String>밀수업자는 이제 합법적인 사업가라고 맹세하며, 그가 보호비라고 여기는 돈을 더는 내지 않겠다고 거부했습니다.
+다행히 지역 당국이 기꺼이 그를 과거 혐의로 체포해 주었고, 그가 처형되기 전에 그의 재산에서 쓸 만한 자산을 몇 가지 건질 수 있었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 식민지 수입 -25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Name</Label>
+    <String>위기: 실종된 과학자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Dec</Label>
+    <String>우리 최고의 과학자 중 한 명이 {PLANETNAME}에서 실종되었습니다. 평소라면 지역 당국에 맡기겠지만, 그녀는 대륙, 어쩌면 행성 전체까지 거의 즉시 테라포밍할 수 있는 혁신적인 신기술을 연구하고 있었습니다.
+가장 우려되는 건 이 기술이 잘못된 손에 들어가면 끔찍한 무기가 될 수 있다는 점입니다.
+그녀가 마지막으로 목격된 곳은 현지 조선소로, 함선을 빌리려 하고 있었습니다. 함선을 구했는지, 구했다면 어디로 갔는지는 모릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice1Dec</Label>
+    <String>조사관을 보내 그녀가 실종될 때 어디로 가려 했는지 당국이 알아내도록 도와라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice1BonusDec</Label>
+    <String>+15 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice2Dec</Label>
+    <String>연구원을 보내 조사하라. 이 기술을 무기화할 수 있다면 우리가 가져야 한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice2BonusDec</Label>
+    <String>+15 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice3Dec</Label>
+    <String>현지인들로는 감당 못 한다. 조선소에 사람을 보내 그녀가 어디로 갔는지 알아내라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice3BonusDec</Label>
+    <String>+15 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Name</Label>
+    <String>위기: 실종된 과학자 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Dec</Label>
+    <String>{PLANETNAME}의 지역 당국은 실종된 과학자가 그녀가 신 노릇을 한다고 주장하는 급진 단체에게서 살해 협박을 받아 왔다는 사실을 알아냈습니다. 당국은 그녀가 그들이 행동에 나서기 전에 연구 자료를 들고 행성을 탈출하려 했다고 봅니다. 그 뒤로 그녀의 연구소는 약탈당했고 연구 자료도 파괴되었습니다.
+한편 우리 조사관들은 그녀가 타고 떠난 함선을 찾았습니다. 현재 근처의 죽은 행성 궤도를 돌고 있습니다. 그녀가 승객인지 포로인지는 알 수 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Choice1Dec</Label>
+    <String>함선에 연락해서 그녀가 무사한지 확인하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Choice2Dec</Label>
+    <String>함선에 연락해서 과학자를 넘기지 않으면 우리가 데리러 가겠다고 명령하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Choice3Dec</Label>
+    <String>함선을 나포하고 전원 체포하라. 자세한 건 나중에 가리면 된다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1a_Name</Label>
+    <String>위기: 실종된 과학자 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1a_Dec</Label>
+    <String>실종된 과학자를 태운 함선의 함장과 연락이 닿았습니다. 그는 과학자가 자발적으로 탑승했고, 그저 시제 테라포밍 장치를 시험할 행성을 찾고 있을 뿐이라고 주장했습니다. 
+과학자는 시제 장치와 함께 우리 함선으로 옮겨졌습니다. 그녀는 연구소가 약탈당했다는 소식에 크게 걱정했지만, 모든 연구의 백업을 가지고 있다고 안심시켜 주었습니다.
+
+[COLOR=UIDefaultHighlight]+15 자애, 새 시제 울트라 테라포머 시설 해금, 행성당 1개.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1b_Name</Label>
+    <String>위기: 실종된 과학자 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1b_Dec</Label>
+    <String>실종된 과학자를 태운 함선의 함장과 연락이 닿았습니다. 처음엔 과학자가 자발적으로 탑승했다고 주장했지만, 그녀와 이야기하게 해 달라고 하자 달아나려 했습니다. 우리 병력이 함선을 무력화하려 했지만, 사격을 가하자 그들이 작업하던 무언가가 작동한 게 틀림없습니다. 함선은 거대한 충격파와 함께 폭발해 함선과 우리 병력을 즉시 날려 버렸습니다. 
+생존자를 찾으러 다른 함선을 그 성계에 보내자, 함선이 있던 곳 근처에서 완전히 새로운 거주 가능 행성을 발견했습니다.
+
+[COLOR=UIDefaultHighlight]새 저등급 행성 발견[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1c_Name</Label>
+    <String>위기: 실종된 과학자 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1c_Dec</Label>
+    <String>실종된 과학자를 태운 함선의 함장과 연락이 닿았습니다. 처음엔 과학자가 자발적으로 탑승했다고 주장했지만, 그녀와 이야기하겠다고 고집하자 함선이 달아나려 했습니다. 
+다행히 실종된 과학자가 하이퍼드라이브를 망가뜨려 둔 덕분에 함선을 나포할 수 있었습니다. 
+과학자는 여러 시제 장치와 함께 우리 함선으로 옮겨졌습니다. 그녀의 설명에 따르면 함장은 그녀가 누구이고 무엇을 가졌는지 알게 되자 그녀를 선실에 가둬 버렸습니다. 우리가 도착했을 때 그는 암시장에서 그녀와 그녀의 기술을 두고 입찰을 받고 있었습니다.
+
+[COLOR=UIDefaultHighlight]새 시제 울트라 테라포머 시설 해금, 행성당 1개.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1e_Name</Label>
+    <String>위기: 실종된 과학자 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1e_Dec</Label>
+    <String>실종된 과학자를 태운 함선을 나포할 수 있었습니다. 함선을 무력화한 뒤, 승선팀은 선실에 갇힌 채 승무원 몇 명의 감시를 받고 있던 과학자를 찾았습니다. 
+풀려난 과학자는 시제 테라포밍 장치를 시험할 행성을 탐사하려고 함선을 빌리려 했다고 시인했습니다. 안타깝게도 함장은 그녀가 누구인지 알게 되자 그녀를 선실에 가둬 버렸습니다. 우리가 도착했을 때 그는 암시장에서 그녀와 그녀의 기술을 두고 입찰을 받고 있었습니다.
+
+[COLOR=UIDefaultHighlight]화물선 1척 획득, 새 시제 울트라 테라포머 시설 해금, 행성당 1개.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Name</Label>
+    <String>위기: 실종된 과학자 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Dec</Label>
+    <String>연구원들이 {PLANETNAME}에 도착했습니다. 하지만 그들이 도착하기 전에 실종된 과학자의 연구소가 약탈당했고, 연구 자료도 모두 파괴된 것 같습니다. 그녀는 신 노릇을 한다고 주장하는 급진 단체에게서 살해 협박을 받아 왔던 모양입니다.
+
+다만 비밀 방에 잠겨 있던, 완전히 작동하는 것으로 보이는 그녀의 장치 시제품을 찾았습니다.
+들은 대로 이 장치는 행성 전체를 테라포밍하도록 설계되었습니다. 팀은 시간이 좀 있으면 작동 원리를 알아낼 수 있을 거라고 봅니다.
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Choice1Dec</Label>
+    <String>장치를 파괴하라. 이 기술은 누가 봐도 너무 위험하다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Choice2Dec</Label>
+    <String>장치를 연구해서 잃어버린 연구를 재현해 보라고 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Choice3Dec</Label>
+    <String>근처의 죽은 행성에서 시제 장치를 시험해 보라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2a_Name</Label>
+    <String>위기: 실종된 과학자 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2a_Dec</Label>
+    <String>연구원들이 {PLANETNAME}의 시제 테라포밍 장치를 파괴하는 데 성공했습니다.
+다행히 팀원 중 한 명이 실종된 과학자와 예전에 함께 일한 적이 있어서 안전하게 처리하는 법을 알고 있었습니다. 잘못했다면 안의 실험용 동력 코어가 파열해, 행성 표면의 모든 생명체를 "재프로그래밍"하는 충격파가 퍼졌을 것입니다.
+
+[COLOR=UIDefaultHighlight]+20 자애, {PLANETNAME} 연구 +25%.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2c_Name</Label>
+    <String>위기: 실종된 과학자 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2c_Dec</Label>
+    <String>연구원들이 시제 테라포밍 장치를 연구하며 여러 돌파구를 마련했습니다.
+행성 전체 규모의 효과는 재현하지 못했지만, 작은 대륙 하나를 거의 즉시 테라포밍할 수 있는 국지적인 파동은 만들어 낼 수 있었습니다.
+
+[COLOR=UIDefaultHighlight]새 시제 울트라 테라포머 시설 해금, 행성당 1개.[/COLOR]
+</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2d_Name</Label>
+    <String>위기: 실종된 과학자 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2d_Dec</Label>
+    <String>{PLANETNAME}에서 시제 테라포밍 장치를 분해하려다 연구원들이 끔찍한 사고를 일으킨 것 같습니다.
+장치가 실수로 작동하면서 충격파가 퍼져 행성의 모든 생물을 재프로그래밍했고, 모두가 즉사했습니다.
+이 끔찍한 비극에 위안이 될 만한 게 있다면, 행성 자체는 대부분 온전하고 이제 살 수 있는 땅이 훨씬 넓어졌다는 겁니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}에 타일 5개 추가, 인구 90% 감소.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2e_Name</Label>
+    <String>위기: 실종된 과학자 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2e_Dec</Label>
+    <String>근처 성계의 골디락스 존에서 시제 장치를 시험하기에 딱 좋은 죽은 행성을 찾았습니다. 광고대로 장치는 거의 즉시 작동해 일주일도 안 돼 행성을 살 수 있는 곳으로 바꿔 놓았습니다.
+안타깝게도 장치를 써 버린 탓에 더는 연구할 수 없고, 최고의 과학자들도 여전히 그게 어떻게 작동했는지 전혀 모릅니다.
+
+[COLOR=UIDefaultHighlight]새 고등급 행성 발견[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Name</Label>
+    <String>위기: 실종된 과학자 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Dec</Label>
+    <String>조사관들이 {PLANETNAME}에 도착해 그녀가 조선소에서 타고 떠난 함선을 찾았습니다. 
+문제의 함선은 여러 외국 세력과 연줄이 있는 알려진 무기상의 것으로,
+ 현재 죽은 행성의 궤도를 돌고 있습니다. 그녀가 승객인지 포로인지는 알 수 없습니다.
+한편 지역 당국은 과학자가 실종되기 전에 그녀가 신 노릇을 한다고 주장하는 급진 단체에게서 살해 협박을 받아 왔다고 알려 왔습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Choice1Dec</Label>
+    <String>함선을 무력화하고 즉시 과학자를 넘기라고 명령하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Choice2Dec</Label>
+    <String>함선을 나포하고 전원 체포하라. 자세한 건 나중에 가리면 된다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Choice3Dec</Label>
+    <String>함선을 파괴하라. 후회하는 것보단 안전한 게 낫다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3b_Name</Label>
+    <String>위기: 실종된 과학자 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3b_Dec</Label>
+    <String>우리 병력이 실종된 과학자를 태운 함선을 무력화하려 했지만, 사격을 가하자 그들이 작업하던 무언가가 작동한 게 틀림없습니다. 함선은 거대한 충격파와 함께 폭발해 함선과 우리 병력을 즉시 날려 버렸습니다. 
+생존자를 찾으러 다른 함선을 그 성계에 보내자, 함선이 있던 곳 근처에서 완전히 새로운 거주 가능 행성을 발견했습니다.
+
+[COLOR=UIDefaultHighlight]새 저등급 행성 발견[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3e_Name</Label>
+    <String>위기: 실종된 과학자 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3e_Dec</Label>
+    <String>그들이 좋지 않은 일을 꾸미고 있었던 건 분명해 보입니다. 실종된 과학자를 태운 함선에 사격을 가하자 즉시 거대한 충격파와 함께 폭발해 함선과 우리 병력을 날려 버렸습니다. 
+생존자를 찾으러 다른 함선을 그 성계에 보내자, 함선이 있던 곳 근처에서 완전히 새로운 거주 가능 행성을 발견했습니다.
+
+[COLOR=UIDefaultHighlight]새 저등급 행성 발견[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

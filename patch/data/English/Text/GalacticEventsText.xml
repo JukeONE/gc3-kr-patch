@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- GalacticEventsText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>GoldenAgeEvent_Name</Label>
+    <String>황금기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GoldenAgeEvent_Dec</Label>
+    <String>은하 전체가 새로운 번영의 시대에 들어섰습니다. 기업들은 번창하고, 모든 문명의 생활 수준이 놀라운 속도로 오르며, 곳곳에서 세수가 쏟아져 들어옵니다. 은하의 경제 전문가들은 이렇게 말합니다. "이게 새로운 표준입니다. 잘못될 일은 전혀 없습니다!"</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GoldenAgeEvent_Bonus_Dec</Label>
+    <String>전체 효과: 모든 종족 수입 +20%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GoldenAgeEvent_Title</Label>
+    <String>Colonizing_Event_SolarFlare.png</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GoldenAgeEvent_Target_Bonus_Name</Label>
+    <String>15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GoldenAgeEvent_Target_Bonus_Dec</Label>
+    <String>20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Name</Label>
+    <String>끝없는 적외선의 빛깔</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Dec</Label>
+    <String>고고학자들이 고대 소설 한 편을 발굴했는데, 번역해 보니 수많은 종족에게 강렬하게 관능적인 내용이었습니다. 이 소설이 대중에게 유출되자 순식간에 은하 전역에 퍼졌고, 이제 알려진 모든 언어로 출간되었으며 일부는 아주 화려한 삽화까지 곁들였습니다. 최근의 출생률 급증은 은하 역사상 전례가 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Bonus_Dec</Label>
+    <String>전체 효과: 모든 종족 성장률 +50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Title</Label>
+    <String>Colonizing_Event_Ruins.png</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Target_Bonus_Name</Label>
+    <String>5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Target_Bonus_Dec</Label>
+    <String>10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BooooooooooooEvent_Name</Label>
+    <String>우우</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BooooooooooooEvent_Dec</Label>
+    <String>한 외국 식민지에서 탐험가 무리가 이상한 고대 외계 유물을 작동시켰는데, 알고 보니 강력한 송신기였습니다. 곧 은하 전역의 지성체들이 두통과 이상한 불만감을 호소하기 시작했습니다. 백성이 지도자에게 불만을 품게 하려고 만든 초병기가 실수로 발사되어, 알려진 우주 곳곳에서 폭동이 일어난 모양입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BooooooooooooEvent_Bonus_Dec</Label>
+    <String>전체 효과: 모든 종족 지지율 -20%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BooooooooooooEvent_Title</Label>
+    <String>Colonizing_Event_LeftoverRobots.png</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BooooooooooooEvent_Target_Bonus_Name</Label>
+    <String>5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BooooooooooooEvent_Target_Bonus_Dec</Label>
+    <String>10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HelpfulDustEvent_Name</Label>
+    <String>도움을 주는 먼지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HelpfulDustEvent_Dec</Label>
+    <String>심우주에서 먼지구름이 나타나 마치 모든 행성 주위에 동시에 퍼진 것 같습니다. 먼 은하에서 온 방문자인 반지성 나노봇으로 이루어진 이 구름은 즉시 진행 중인 모든 궤도 건설 프로젝트를 돕기 시작했고, 동기와 상관없이 모든 종족을 똑같이 돕고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HelpfulDustEvent_Bonus_Dec</Label>
+    <String>전체 효과:  조선소 효율 증가.  (군사 지출 +20%), 모든 종족</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HelpfulDustEvent_Title</Label>
+    <String>Galaxtic_Event_Starbase.png</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HelpfulDustEvent_Target_Bonus_Name</Label>
+    <String>5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HelpfulDustEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BloodLustEvent_Name</Label>
+    <String>피의 갈망</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BloodLustEvent_Dec</Label>
+    <String>전염성이 엄청난 질병이 은하 전역에 퍼져 모든 지성체의 뇌를 공격하고 있습니다. 치명적이지는 않지만 감염된 모두를 눈에 띄게 공격적으로 만드는 것 같습니다. 반지능 컴퓨터 체계에 의존하는 우주 전투에는 영향이 미미하지만, 좀 더 밀착된 형태의 전투에는 상당한 영향을 줄 것입니다. 그리고 물론 외교관들은 죄다 고생하고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BloodLustEvent_Bonus_Dec</Label>
+    <String>전체 효과:  모든 종족 병력 +20%, 외교 -2</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BloodLustEvent_Title</Label>
+    <String>Galaxtic_Event_Debris.png</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BloodLustEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BloodLustEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeighborsEvent_Name</Label>
+    <String>이웃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeighborsEvent_Dec</Label>
+    <String>한 동기 부여 강사가 은하의 저명한 목소리로 자리 잡았습니다. 복잡한 문제에 대한 그의 모호한 해법은 듣는 모든 이의 마음을 사로잡습니다. 그의 기법으로 실제로 해결된 문제는 없는 것 같지만, 적어도 모든 업계 사람들이 이웃과 더 잘 지내게 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeighborsEvent_Bonus_Dec</Label>
+    <String>전체 효과:  모든 종족 기존 인접 보너스 +1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeighborsEvent_Title</Label>
+    <String>Colonizing_Event_Animalstotame.png</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeighborsEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeighborsEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Name</Label>
+    <String>평화에 기회를</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Dec</Label>
+    <String>잊힌 종족의 수수께끼 인물이 은하를 떠돌며 전쟁의 끔찍한 대가를 경고하고 있습니다. 평화와 단결에 대한 그의 메시지는 가장 공격적인 이웃들까지 포함해 듣는 모든 이에게 뿌리내리는 것 같습니다. 은하 전역의 외교관들은 이제 노력이 훨씬 잘 먹힌다고 보고합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Bonus_Dec</Label>
+    <String>전체 효과:  모든 종족 외교 +1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Title</Label>
+    <String>Colonizing_Event_Sentient_Planet.png</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TourismBoonEvent_Name</Label>
+    <String>관광 호황</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TourismBoonEvent_Dec</Label>
+    <String>은하가 얼마나 놀라운 곳인지 소문이 은하 전역에 퍼졌습니다. 전쟁이 모든 걸 집어삼키기 전에 보고 싶어서인지, 모든 종족의 여행자들이 은하를 탐험하고 고향으로 돌아가 모험담을 들려주고 있습니다. 우리 관광청은 외부 방문객의 관심이 이렇게 높았던 적이 없다며 이를 활용하도록 최선을 다하라고 촉구합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TourismBoonEvent_Bonus_Dec</Label>
+    <String>전체 효과:  모든 종족 관광 수입 +50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TourismBoonEvent_Title</Label>
+    <String>Colonizing_Event_Disease.png</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TourismBoonEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TourismBoonEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlowdownEvent_Name</Label>
+    <String>감속</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlowdownEvent_Dec</Label>
+    <String>초공간장의 안정적인 형성에 필수적인 차원 중 하나에 수수께끼의 요동이 생겨 우주여행이 크게 어려워졌습니다. 당분간 은하 곳곳의 함선은 최고 속도가 크게 떨어질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlowdownEvent_Bonus_Dec</Label>
+    <String>전체 효과:  모든 종족 함선 속도 -25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlowdownEvent_Title</Label>
+    <String>Galaxtic_Event_World2.png</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlowdownEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlowdownEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+ 
+</StringTableList>

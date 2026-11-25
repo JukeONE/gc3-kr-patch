@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- IStarSystem.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>SolSystem_Name</Label>
+    <String>태양계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolSystem_Dec</Label>
+    <String>인류의 태양계로, 11등급 행성과 5등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrengiSystem_Name</Label>
+    <String>드렝기아</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrengiSystem_Dec</Label>
+    <String>드렝긴의 고향 성계로, 11등급 행성과
+5등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltariaSystem_Name</Label>
+    <String>알타리스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltariaSystem_Dec</Label>
+    <String>알타리안의 고향 성계로, 10등급 행성과
+6등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiaSystem_Name</Label>
+    <String>이리디</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiaSystem_Dec</Label>
+    <String>이리디움의 고향 성계로, 12등급 행성과 4등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconiaSystem_Name</Label>
+    <String>이코스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconiaSystem_Dec</Label>
+    <String>고대 아이코니안의, 그리고 지금은 요르의 고향 성계입니다.
+16등급 행성 하나가 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrysethSystem_Name</Label>
+    <String>크리세스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrysethSystem_Dec</Label>
+    <String>크린의 고향 성계입니다. 8등급 행성 하나와 4등급 행성 두 개가 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconisSystem_Name</Label>
+    <String>아이코니스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconisSystem_Dec</Label>
+    <String>아이코니안 종족의 새 고향 성계로, 13등급 행성과 3등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalisSystem_Name</Label>
+    <String>탈리스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalisSystem_Dec</Label>
+    <String>이 우주에서 탈란 비상대의 본거지입니다.
+16등급 행성 하나가
+있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnathiSystem_Name</Label>
+    <String>스나토스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnathiSystem_Dec</Label>
+    <String>스나시의 고대 고향입니다
+15등급 (곡창 지대) 행성 하나가
+있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MinorSystem_Name</Label>
+    <String>아브 성계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MinorSystem_Dec</Label>
+    <String>군소 종족을 위한 무작위 고향 성계입니다. 16등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeadSystem_Name</Label>
+    <String>아비도스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeadSystem_Dec</Label>
+    <String>폐허가 된 성계입니다. 거주 가능한 행성은 없고, 불타 버린 바위뿐입니다. 용감하고 모험심 강한 자들이 사용합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArceaSystem_Name</Label>
+    <String>아르케아 성계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArceaSystem_Dec</Label>
+    <String>아르케안 제국의 고향 성계로, 11등급 행성과 5등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TorusSystem_Name</Label>
+    <String>토러스 성계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TorusSystem_Dec</Label>
+    <String>토리안 정권의 고향 성계로, 5등급과 11등급 수중 행성이 있습니다. 수중 종족이 아니라면 권장하지 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarterSereneSystem_Name</Label>
+    <String>평온</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarterSereneSystem_Dec</Label>
+    <String>관광과 지지율에 보너스가 있는 아름다운 12등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OnyxSystem_Name</Label>
+    <String>오닉스 성계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OnyxSystem_Dec</Label>
+    <String>소행성이 많은 오닉스의 고향 성계로, 11등급 행성과 5등급 행성이 있으며 둘 다 활성 핵을 지녔습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlyneSystem_Name</Label>
+    <String>슬라인 성계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlyneSystem_Dec</Label>
+    <String>슬라인의 고향 성계로, 11등급 장막 행성과 9등급 동토 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProximaCentauriSystem_Name</Label>
+    <String>프록시마 센타우리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProximaCentauriSystem_Dec</Label>
+    <String>망명한 테란 저항군의 고향 성계입니다. 15등급 차폐 행성 하나가 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KoraSystem_Name</Label>
+    <String>라나고</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KoraSystem_Dec</Label>
+    <String>코라스의 고향 성계입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathaSystem_Name</Label>
+    <String>드라시스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathaSystem_Dec</Label>
+    <String>드라스의 고향 성계입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TywomSystem_Name</Label>
+    <String>알파 레페쿨라이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TywomSystem_Dec</Label>
+    <String>타이웜의 성계로, 11등급 행성과 5등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MukaySystem_Name</Label>
+    <String>베타 파보</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MukaySystem_Dec</Label>
+    <String>무케이의 성계로, 11등급 행성과 5등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MowlingsSystem_Name</Label>
+    <String>델타 크시피오스 </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MowlingsSystem_Dec</Label>
+    <String>모울링의 성계로, 11등급 행성과 5등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeTrandalsSystem_Name</Label>
+    <String>델타 글라디우스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeTrandalsSystem_Dec</Label>
+    <String>자유 트랜달의 성계로, 11등급 행성과 5등급 행성이 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScryveSpace_Name</Label>
+    <String>스크라이브 성계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScryveSpace_Dec</Label>
+    <String>스크라이브 제국의 고향으로 알려진 불의 시련장입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeasuredSystem_Name</Label>
+    <String>델타 도모스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeasuredSystem_Dec</Label>
+    <String>절제자의 고향 행성입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhamyshtSytem_Name</Label>
+    <String>베타 이시카와 A</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhamyshtSytem_Dec</Label>
+    <String>파미시트라는 종족의 배고픈 작은 고향입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XrakiSystem_Name</Label>
+    <String>우르카라카 스크라이치</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XrakiSystem_Dec</Label>
+    <String>완벽하고, 끔찍하며, 공허하고, 이렇게 작은 은하계에 어울리지 않습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,2752 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Snathi_DrenginTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Snathi_DrenginTechTree_Name</Label>
+    <String>스나티 드렝긴 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginImperialismTech_Name</Label>
+    <String>제국주의</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginImperialismTech_ShortDec</Label>
+    <String>새 행성을 식민지로 만드는 건 침공하는 것만큼 재미있진 않아도 더 쌉니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoExpoltation_Name</Label>
+    <String>외계 착취</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoExpoltation_ShortDec</Label>
+    <String>쓸모없는 식민지 주민들을 몽땅 쓸모 있는 일에 부려 먹는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIndustrialSpecialization1_Name</Label>
+    <String>노동 착취</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIndustrialSpecialization1_ShortDec</Label>
+    <String>생산력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIndustrialSpecialization2_Name</Label>
+    <String>정신 착취</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIndustrialSpecialization2_ShortDec</Label>
+    <String>연구력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIndustrialSpecialization3_Name</Label>
+    <String>산업 착취</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIndustrialSpecialization3_ShortDec</Label>
+    <String>생산 및 연구 센터의 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlaveryTech_Name</Label>
+    <String>외계 노예제</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlaveryTech_ShortDec</Label>
+    <String>애송이들을 부려 더 발전된 시설을 짓게 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginConstructionOptimization1_Name</Label>
+    <String>최적화된 사슬 노역대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginConstructionOptimization1_ShortDec</Label>
+    <String>생산력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginConstructionOptimization2_Name</Label>
+    <String>노예 수명 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginConstructionOptimization2_ShortDec</Label>
+    <String>생산 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginConstructionOptimization3_Name</Label>
+    <String>선별적 노예 보존</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginConstructionOptimization3_ShortDec</Label>
+    <String>생산 공장의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMechanizedSlaveryTech_Name</Label>
+    <String>기계화 노예제</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMechanizedSlaveryTech_ShortDec</Label>
+    <String>제대로 된 도구만 있으면 노예 놈들이 더 많이 지을 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginManufacturingFocus1_Name</Label>
+    <String>군수 산업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginManufacturingFocus1_ShortDec</Label>
+    <String>노예들이 총에 관심을 갖도록 장려한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginManufacturingFocus2_Name</Label>
+    <String>사회 산업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginManufacturingFocus2_ShortDec</Label>
+    <String>가장 약한 노예들을 솎아 낸다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginManufacturingFocus3_Name</Label>
+    <String>경쟁적 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginManufacturingFocus3_ShortDec</Label>
+    <String>덜 먹고 더 오래 버티는 노예</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlaveMastersTech_Name</Label>
+    <String>노예 감독관</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlaveMastersTech_ShortDec</Label>
+    <String>노예 생산 기술의 정점.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlavePits_Name</Label>
+    <String>노예 구덩이</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlavePits_ShortDec</Label>
+    <String>쓸 수 있는 노예가 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlaveMills_Name</Label>
+    <String>노예 공장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlaveMills_ShortDec</Label>
+    <String>싼 노예보다 좋은 건 정말 싼 노예뿐이다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArtificialSlaves_Name</Label>
+    <String>인조 노예</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArtificialSlaves_ShortDec</Label>
+    <String>노예를 복제하는 게 다 클 때까지 기다리는 것보다 훨씬 빠르다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPersuasiveResearch_Name</Label>
+    <String>설득식 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPersuasiveResearch_ShortDec</Label>
+    <String>가장 똑똑한 노예들을 더 똑똑해지게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchOptimization1_Name</Label>
+    <String>창의적 동기 부여</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchOptimization1_ShortDec</Label>
+    <String>창의적인 동기 부여 기법으로 연구가 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchOptimization2_Name</Label>
+    <String>창의적 주거</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchOptimization2_ShortDec</Label>
+    <String>같은 공간에 연구 노예를 더 많이 쑤셔 넣는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchOptimization3_Name</Label>
+    <String>창의적 자원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchOptimization3_ShortDec</Label>
+    <String>연구원이 있는데 실험 대상이 왜 필요한가.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchExtraction_Name</Label>
+    <String>연구 추출</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchExtraction_ShortDec</Label>
+    <String>그 똑똑한 작은 뇌에서 아이디어를 뽑아낸다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTechnologicalFocus1_Name</Label>
+    <String>집중 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTechnologicalFocus1_ShortDec</Label>
+    <String>연구력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTechnologicalFocus2_Name</Label>
+    <String>연구 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTechnologicalFocus2_ShortDec</Label>
+    <String>연구 시설의 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTechnologicalFocus3_Name</Label>
+    <String>연구 경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTechnologicalFocus3_ShortDec</Label>
+    <String>연구 시설의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIntelligenceAmplification_Name</Label>
+    <String>지능 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIntelligenceAmplification_ShortDec</Label>
+    <String>노예의 지능을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDeeperKnowledge_Name</Label>
+    <String>신비로운 지식</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDeeperKnowledge_ShortDec</Label>
+    <String>고문을 줄인 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginQuantumUnderstanding_Name</Label>
+    <String>고통 없는 이해</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginQuantumUnderstanding_ShortDec</Label>
+    <String>고문 없는 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeyondMortality_Name</Label>
+    <String>필멸을 넘어서</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeyondMortality_ShortDec</Label>
+    <String>초고문 연구 시설을 건설할 수 있습니다. 문명이 승천을 준비합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchCoordination_Name</Label>
+    <String>노예 조율</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResearchCoordination_ShortDec</Label>
+    <String>노예들끼리 말하게 두는 건 위험하지만 필요하다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginNeroLinking_Name</Label>
+    <String>신경 연결</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginNeroLinking_ShortDec</Label>
+    <String>노예들의 뇌를 서로 연결한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetaryImprovement_Name</Label>
+    <String>행성 착취</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetaryImprovement_ShortDec</Label>
+    <String>이 새 행성들을 채찍질해서 쓸 만하게 만들어야 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetarySpecialization1_Name</Label>
+    <String>토양 개량</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetarySpecialization1_ShortDec</Label>
+    <String>행성이 식량을 더 만들게 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetarySpecialization2_Name</Label>
+    <String>가속 성장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetarySpecialization2_ShortDec</Label>
+    <String>행성이 노예 놈들을 더 만들게 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetarySpecialization3_Name</Label>
+    <String>생산 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetarySpecialization3_ShortDec</Label>
+    <String>행성이 더 생산적이 되게 한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoAgriculturalAdaptation_Name</Label>
+    <String>농업 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoAgriculturalAdaptation_ShortDec</Label>
+    <String>가축을 외계 환경에 적응시킨다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalOptimization1_Name</Label>
+    <String>가속 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalOptimization1_ShortDec</Label>
+    <String>고기 작물을 더 고기답게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalOptimization2_Name</Label>
+    <String>효율적인 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalOptimization2_ShortDec</Label>
+    <String>고기 농장을 더 효율적으로 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalOptimization3_Name</Label>
+    <String>지속 가능한 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalOptimization3_ShortDec</Label>
+    <String>고기 농장의 유지비가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIntensiveFarming_Name</Label>
+    <String>집약 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIntensiveFarming_ShortDec</Label>
+    <String>고밀도 고기 농장을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFarmingFocus1_Name</Label>
+    <String>영양 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFarmingFocus1_ShortDec</Label>
+    <String>고기 작물을 훨씬 더 고기답게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFarmingFocus2_Name</Label>
+    <String>농장 적응성 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFarmingFocus2_ShortDec</Label>
+    <String>고기 농장을 훨씬 더 효율적으로 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFarmingFocus3_Name</Label>
+    <String>농장 관리 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFarmingFocus3_ShortDec</Label>
+    <String>고기 농장의 유지비가 더욱 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLosslessFarming_Name</Label>
+    <String>고기 나무</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLosslessFarming_ShortDec</Label>
+    <String>특수 고기 농장을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalMastery1_Name</Label>
+    <String>농업의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalMastery1_ShortDec</Label>
+    <String>고기 작물 수확량을 극대화한다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalMastery2_Name</Label>
+    <String>흥분 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAgriculturalMastery2_ShortDec</Label>
+    <String>고기 농장이 인구 증가율을 높입니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlaveringRecycling_Name</Label>
+    <String>노예 재활용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSlaveringRecycling_ShortDec</Label>
+    <String>재활용 노예 </String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginProteinResequencing_Name</Label>
+    <String>단백질 재배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginProteinResequencing_ShortDec</Label>
+    <String>단백질 배열 농장을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoBiology_Name</Label>
+    <String>외계 생물학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoBiology_ShortDec</Label>
+    <String>개선된 의료 시설을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPopulationEnhancement_Name</Label>
+    <String>생체 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPopulationEnhancement_ShortDec</Label>
+    <String>인구를 강제로 더 강하고 오래 살게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBioReplication_Name</Label>
+    <String>생체 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBioReplication_ShortDec</Label>
+    <String>쓸모 있는 노예 놈들을 복제하기 시작한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentalEngineering_Name</Label>
+    <String>환경 공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentalEngineering_ShortDec</Label>
+    <String>행성을 두들겨 굴복시킨다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentOptimization1_Name</Label>
+    <String>환경 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentOptimization1_ShortDec</Label>
+    <String>행성을 생산에 더 알맞게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentOptimization2_Name</Label>
+    <String>환경 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentOptimization2_ShortDec</Label>
+    <String>행성을 연구에 더 알맞게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentOptimization3_Name</Label>
+    <String>환경 경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentOptimization3_ShortDec</Label>
+    <String>행성을 경제에 더 알맞게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginExtremeWorldColonization_Name</Label>
+    <String>극한 식민지화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginExtremeWorldColonization_ShortDec</Label>
+    <String>노예 놈들을 극한 행성에 강제로 정착시킨다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginColonizationFocus1_Name</Label>
+    <String>해양 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginColonizationFocus1_ShortDec</Label>
+    <String>해양 행성의 생산량을 정상화하고, 재화와 관광 수입을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginColonizationFocus2_Name</Label>
+    <String>빙결 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginColonizationFocus2_ShortDec</Label>
+    <String>빙결 행성의 생산량을 정상화하고, 연구와 영향력을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginColonizationFocus3_Name</Label>
+    <String>불모 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginColonizationFocus3_ShortDec</Label>
+    <String>불모 행성의 생산량을 정상화하고, 생산과 군사력을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAtmosphericCleansing_Name</Label>
+    <String>대기 정화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAtmosphericCleansing_ShortDec</Label>
+    <String>노예 놈들을 방사능 행성과 유독 행성에서 강제로 살다 죽게 한다. 주로 죽게.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBiospherePerfection1_Name</Label>
+    <String>방사능 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBiospherePerfection1_ShortDec</Label>
+    <String>방사능 행성의 생산량을 정상화하고, 생산 산출량을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBiospherePerfection2_Name</Label>
+    <String>유독 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBiospherePerfection2_ShortDec</Label>
+    <String>유독 행성의 생산량을 정상화하고, 연구 산출량을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTerraformingTech_Name</Label>
+    <String>테라포밍</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTerraformingTech_ShortDec</Label>
+    <String>끔찍한 행성을 덜 끔찍하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHabitatImprovement_Name</Label>
+    <String>거주지 개선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHabitatImprovement_ShortDec</Label>
+    <String>가장 말 안 듣는 땅도 두들겨서 모양을 잡는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSoilReclamation_Name</Label>
+    <String>토양 개간</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSoilReclamation_ShortDec</Label>
+    <String>거의 아무것도 없는 데서 쓸모 있는 흙을 만들어 낸다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentalResequencing_Name</Label>
+    <String>환경 재배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnvironmentalResequencing_ShortDec</Label>
+    <String>아직 존재하지도 않는 대륙을 써먹자.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEngineeringTech_Name</Label>
+    <String>공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEngineeringTech_ShortDec</Label>
+    <String>이제 하이퍼드라이브와 극소형 선체를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarTravel_Name</Label>
+    <String>성간 여행</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarTravel_ShortDec</Label>
+    <String>약골들에게 공기를 더 주고, 센서와 하이퍼드라이브도 개선한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarSpecialization1_Name</Label>
+    <String>하이퍼드라이브 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarSpecialization1_ShortDec</Label>
+    <String>함선을 더 빠르게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarSpecialization2_Name</Label>
+    <String>수송 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarSpecialization2_ShortDec</Label>
+    <String>식민 &amp; 건설 모듈의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarSpecialization3_Name</Label>
+    <String>고급 순환 장치</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarSpecialization3_ShortDec</Label>
+    <String>함선이 더 멀리 가게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIonDriveTech_Name</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIonDriveTech_ShortDec</Label>
+    <String>이제 더 많이 먹는 하이퍼드라이브를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIonOptimization1_Name</Label>
+    <String>고출력 드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIonOptimization1_ShortDec</Label>
+    <String>함선을 더 빠르게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIonOptimization2_Name</Label>
+    <String>드라이브 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIonOptimization2_ShortDec</Label>
+    <String>드라이브를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIonOptimization3_Name</Label>
+    <String>드라이브 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIonOptimization3_ShortDec</Label>
+    <String>드라이브를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarpFieldTheory_Name</Label>
+    <String>워프 필드 이론</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarpFieldTheory_ShortDec</Label>
+    <String>이제 하이퍼필드를 겹겹이 쌓을 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarpFieldFocus1_Name</Label>
+    <String>워프 필드 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarpFieldFocus1_ShortDec</Label>
+    <String>함선을 더 빨리 가게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarpFieldFocus2_Name</Label>
+    <String>필드 발생기 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarpFieldFocus2_ShortDec</Label>
+    <String>드라이브를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarpFieldFocus3_Name</Label>
+    <String>필드 발생기 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarpFieldFocus3_ShortDec</Label>
+    <String>드라이브를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperwarpWaves_Name</Label>
+    <String>하이퍼워프 파동</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperwarpWaves_ShortDec</Label>
+    <String>이제 하이퍼드라이브를 더 하이퍼하게 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperwarpMastery1_Name</Label>
+    <String>드라이브 생산의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperwarpMastery1_ShortDec</Label>
+    <String>드라이브를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperwarpMastery2_Name</Label>
+    <String>드라이브 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperwarpMastery2_ShortDec</Label>
+    <String>드라이브를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStellarFoldingTech_Name</Label>
+    <String>항성 접기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStellarFoldingTech_ShortDec</Label>
+    <String>궁극의 하이퍼드라이브를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperfieldProjection_Name</Label>
+    <String>하이퍼필드 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperfieldProjection_ShortDec</Label>
+    <String>아군 함선을 더 빠르게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGravityFieldManipulation_Name</Label>
+    <String>중력장 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGravityFieldManipulation_ShortDec</Label>
+    <String>함선의 기동성을 높인다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperfieldDisruption_Name</Label>
+    <String>하이퍼필드 교란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHyperfieldDisruption_ShortDec</Label>
+    <String>적 함선을 더 느리게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStellarFieldProjection_Name</Label>
+    <String>항성 필드 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStellarFieldProjection_ShortDec</Label>
+    <String>아군 함선을 훨씬 더 빠르게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarSurvey_Name</Label>
+    <String>성간 탐사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarSurvey_ShortDec</Label>
+    <String>이제 행성을 들여다보는 더 좋은 도구를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorOptimization1_Name</Label>
+    <String>센서 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorOptimization1_ShortDec</Label>
+    <String>센서가 더 멀리 보게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorOptimization2_Name</Label>
+    <String>센서 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorOptimization2_ShortDec</Label>
+    <String>센서를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorOptimization3_Name</Label>
+    <String>센서 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorOptimization3_ShortDec</Label>
+    <String>센서를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyFieldSensors_Name</Label>
+    <String>에너지장 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyFieldSensors_ShortDec</Label>
+    <String>들여다보는 도구가 또 발전했다!</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyFieldFocus1_Name</Label>
+    <String>센서 필드 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyFieldFocus1_ShortDec</Label>
+    <String>센서가 더 멀리 보게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyFieldFocus2_Name</Label>
+    <String>센서 효율 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyFieldFocus2_ShortDec</Label>
+    <String>센서를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyFieldFocus3_Name</Label>
+    <String>고밀도 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyFieldFocus3_ShortDec</Label>
+    <String>센서를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSubspaceSensors_Name</Label>
+    <String>아공간 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSubspaceSensors_ShortDec</Label>
+    <String>이제 들여다보는 도구가 아주 잘 들여다본다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorMastery1_Name</Label>
+    <String>센서 단순화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorMastery1_ShortDec</Label>
+    <String>센서를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorMastery2_Name</Label>
+    <String>센서 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSensorMastery2_ShortDec</Label>
+    <String>센서를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTargetingAssistTech_Name</Label>
+    <String>조준 보조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTargetingAssistTech_ShortDec</Label>
+    <String>조준 및 은폐 모듈을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTargetingSupport_Name</Label>
+    <String>조준 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTargetingSupport_ShortDec</Label>
+    <String>함대 전체용 조준 및 전파 방해 모듈을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoArcheology_Name</Label>
+    <String>외계 고고학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoArcheology_ShortDec</Label>
+    <String>선조 종족 연구를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorStudies_Name</Label>
+    <String>선조 종족 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorStudies_ShortDec</Label>
+    <String>선조 종족 연구를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorRelicFocus1_Name</Label>
+    <String>선조 종족 기술자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorRelicFocus1_ShortDec</Label>
+    <String>선조 종족 유물 연구를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorRelicFocus2_Name</Label>
+    <String>선조 종족 문화 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorRelicFocus2_ShortDec</Label>
+    <String>선조 종족 유물의 문화적 혜택을 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorRelicFocus3_Name</Label>
+    <String>선조 종족 상업화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorRelicFocus3_ShortDec</Label>
+    <String>선조 종족 유물의 경제적 혜택을 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorExploitation_Name</Label>
+    <String>선조 종족 활용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorExploitation_ShortDec</Label>
+    <String>선조 종족 연구를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorEngineering_Name</Label>
+    <String>선조 종족 공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorEngineering_ShortDec</Label>
+    <String>선조 종족 연구를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorUnderstanding_Name</Label>
+    <String>선조 종족 이해</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPrecursorUnderstanding_ShortDec</Label>
+    <String>선조 종족 연구를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupport_Name</Label>
+    <String>생명 유지</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupport_ShortDec</Label>
+    <String>생명 유지 장치가 좋아지면 함선이 더 멀리 간다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportOptimization1_Name</Label>
+    <String>개선된 생명 유지</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportOptimization1_ShortDec</Label>
+    <String>함선이 더 멀리 가게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportOptimization2_Name</Label>
+    <String>생명 유지 장치 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportOptimization2_ShortDec</Label>
+    <String>생명 유지 장치를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportOptimization3_Name</Label>
+    <String>생명 유지 장치 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportOptimization3_ShortDec</Label>
+    <String>생명 유지 장치를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldGeneration_Name</Label>
+    <String>지원 필드 생성</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldGeneration_ShortDec</Label>
+    <String>고급 생명 유지 장치로 승무원들이 더 적은 걸로 더 많은 일을 하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldFocus1_Name</Label>
+    <String>지원 범위 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldFocus1_ShortDec</Label>
+    <String>함선이 더 멀리 가게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldFocus2_Name</Label>
+    <String>지원 장치 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldFocus2_ShortDec</Label>
+    <String>생명 유지 장치를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldFocus3_Name</Label>
+    <String>저질량 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldFocus3_ShortDec</Label>
+    <String>생명 유지 장치를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPromethionSupportSystems_Name</Label>
+    <String>프로메시온 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPromethionSupportSystems_ShortDec</Label>
+    <String>특수 생명 유지 장치는 승무원들을 그 어느 때보다 덜 먹인다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportMastery1_Name</Label>
+    <String>지원 체계 조립</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportMastery1_ShortDec</Label>
+    <String>생명 유지 장치를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportMastery2_Name</Label>
+    <String>지원 장치 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLifeSupportMastery2_ShortDec</Label>
+    <String>생명 유지 장치를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLosslessSupportSystems_Name</Label>
+    <String>무손실 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLosslessSupportSystems_ShortDec</Label>
+    <String>무손실 생명 유지 장치는 승무원들을 그 어느 때보다 굴욕스럽게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldMastery_Name</Label>
+    <String>지원 필드 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSupportFieldMastery_ShortDec</Label>
+    <String>지원 필드로 함대 전체의 사거리를 늘린다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginExplorationExtention_Name</Label>
+    <String>탐사 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginExplorationExtention_ShortDec</Label>
+    <String>고급 지원 필드로 함대의 사거리를 더 늘린다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalManufacturing_Name</Label>
+    <String>궤도 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalManufacturing_ShortDec</Label>
+    <String>궤도에서는 더 크고 더 사나운 함선을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalSpecialization1_Name</Label>
+    <String>숙련된 우주선 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalSpecialization1_ShortDec</Label>
+    <String>우주항이 더 잘 돌아가게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalSpecialization3_Name</Label>
+    <String>개선된 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalSpecialization3_ShortDec</Label>
+    <String>기반 시설을 더 효율적으로 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalSpecialization2_Name</Label>
+    <String>적재 공간 극대화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalSpecialization2_ShortDec</Label>
+    <String>함선에 더 빽빽하게 쑤셔 넣는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroGravityConstruction_Name</Label>
+    <String>무중력 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroGravityConstruction_ShortDec</Label>
+    <String>중형 선체를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroGravityOptimization1_Name</Label>
+    <String>선체 보강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroGravityOptimization1_ShortDec</Label>
+    <String>함선을 더 튼튼하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroGravityOptimization3_Name</Label>
+    <String>조선소 효율</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroGravityOptimization3_ShortDec</Label>
+    <String>함선을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroGravityOptimization2_Name</Label>
+    <String>고용량 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroGravityOptimization2_ShortDec</Label>
+    <String>함선에 더 빽빽하게 쑤셔 넣는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLargeScaleConstruction_Name</Label>
+    <String>대규모 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLargeScaleConstruction_ShortDec</Label>
+    <String>대형 선체를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalConstructionFocus1_Name</Label>
+    <String>강화 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalConstructionFocus1_ShortDec</Label>
+    <String>함선을 더 튼튼하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalConstructionFocus3_Name</Label>
+    <String>우주선 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalConstructionFocus3_ShortDec</Label>
+    <String>함선을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalConstructionFocus2_Name</Label>
+    <String>선체 용량 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalConstructionFocus2_ShortDec</Label>
+    <String>함선에 더 빽빽하게 쑤셔 넣는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMassiveScaleConstruction_Name</Label>
+    <String>초대형 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMassiveScaleConstruction_ShortDec</Label>
+    <String>초대형 선체를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHullMastery2_Name</Label>
+    <String>조선의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHullMastery2_ShortDec</Label>
+    <String>함선을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHullMastery1_Name</Label>
+    <String>선체 극대화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHullMastery1_ShortDec</Label>
+    <String>함선에 더 빽빽하게 쑤셔 넣는다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHullStrengthening_Name</Label>
+    <String>선체 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHullStrengthening_ShortDec</Label>
+    <String>선체를 더 튼튼하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHullRepairSystems_Name</Label>
+    <String>선체 수리 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHullRepairSystems_ShortDec</Label>
+    <String>선체 지원 및 수리 모듈을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSelfHealingHulls_Name</Label>
+    <String>자가 치유 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSelfHealingHulls_ShortDec</Label>
+    <String>전술 수리 모듈을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCarrierTech_Name</Label>
+    <String>항공모함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCarrierTech_ShortDec</Label>
+    <String>항공모함 모듈을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCarrierFocus1_Name</Label>
+    <String>요격 드론</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCarrierFocus1_ShortDec</Label>
+    <String>저렴하고 가벼운 요격 드론을 건조할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCarrierFocus2_Name</Label>
+    <String>수호 드론</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCarrierFocus2_ShortDec</Label>
+    <String> 저렴하고 가벼운 수호 드론을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighCapacityCarriers_Name</Label>
+    <String>고용량 항공모함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighCapacityCarriers_ShortDec</Label>
+    <String>고용량 항공모함 모듈을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarLogistics_Name</Label>
+    <String>성간 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarLogistics_ShortDec</Label>
+    <String>군수를 더 좋게 만든다. 채굴 시설을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLogisticalOptimization1_Name</Label>
+    <String>고급 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLogisticalOptimization1_ShortDec</Label>
+    <String>군수를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLogisticalOptimization2_Name</Label>
+    <String>고출력 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLogisticalOptimization2_ShortDec</Label>
+    <String>광산을 더 생산적으로 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLogisticalOptimization3_Name</Label>
+    <String>지속 가능한 우주항</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLogisticalOptimization3_ShortDec</Label>
+    <String>우주항이 덜 낡게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFleetLogisticsTech_Name</Label>
+    <String>함대 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFleetLogisticsTech_ShortDec</Label>
+    <String>군수를 훨씬 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDeepSpaceLogistics_Name</Label>
+    <String>심우주 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDeepSpaceLogistics_ShortDec</Label>
+    <String>군수를 더더욱 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticLogistics_Name</Label>
+    <String>은하 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticLogistics_ShortDec</Label>
+    <String>군수를 최고로 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarMining_Name</Label>
+    <String>성간 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarMining_ShortDec</Label>
+    <String>채굴 시설을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEfficiencyMining_Name</Label>
+    <String>고효율 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEfficiencyMining_ShortDec</Label>
+    <String>채굴 시설을 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResourceExtraction_Name</Label>
+    <String>자원 추출</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginResourceExtraction_ShortDec</Label>
+    <String>고효율 추출기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLosslessMining_Name</Label>
+    <String>무손실 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginLosslessMining_ShortDec</Label>
+    <String>표적 자원 추출기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarfareTech_Name</Label>
+    <String>전쟁</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarfareTech_ShortDec</Label>
+    <String>우리가 잘하는 게 전쟁만은 아니다. 하지만 전쟁은 정말 잘한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWeaponsSystemsTech_Name</Label>
+    <String>무기 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWeaponsSystemsTech_ShortDec</Label>
+    <String>기본 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWeaponsSpecializationTech1_Name</Label>
+    <String>조준 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWeaponsSpecializationTech1_ShortDec</Label>
+    <String>모든 무기 체계의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWeaponsSpecializationTech2_Name</Label>
+    <String>소형화 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWeaponsSpecializationTech2_ShortDec</Label>
+    <String>모든 무기 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWeaponsSpecializationTech3_Name</Label>
+    <String>생산 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWeaponsSpecializationTech3_ShortDec</Label>
+    <String>모든 무기 체계의 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeapons_Name</Label>
+    <String>빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeapons_ShortDec</Label>
+    <String>더 강한 빔 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponOptimization1_Name</Label>
+    <String>집속 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponOptimization1_ShortDec</Label>
+    <String>빔 무기가 더 큰 피해를 주게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponOptimization2_Name</Label>
+    <String>저비용 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponOptimization2_ShortDec</Label>
+    <String>빔 무기를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponOptimization3_Name</Label>
+    <String>빔 무기 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponOptimization3_ShortDec</Label>
+    <String>빔 무기를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMatterDisruption_Name</Label>
+    <String>물질 붕괴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMatterDisruption_ShortDec</Label>
+    <String>고급 빔 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyFocus1_Name</Label>
+    <String>빔 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyFocus1_ShortDec</Label>
+    <String>빔 무기가 더 큰 피해를 주게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyFocus2_Name</Label>
+    <String>빔 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyFocus2_ShortDec</Label>
+    <String>빔 무기를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyFocus3_Name</Label>
+    <String>저질량 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyFocus3_ShortDec</Label>
+    <String>빔 무기를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlasmaProjection_Name</Label>
+    <String>플라스마 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlasmaProjection_ShortDec</Label>
+    <String>아주 치명적인 빔 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponMastery1_Name</Label>
+    <String>빔 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponMastery1_ShortDec</Label>
+    <String>빔 무기를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponMastery2_Name</Label>
+    <String>고밀도 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponMastery2_ShortDec</Label>
+    <String>빔 무기를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyPhasing_Name</Label>
+    <String>에너지 위상</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEnergyPhasing_ShortDec</Label>
+    <String>얼굴이 녹아내릴 만큼 강력한 빔 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDoomRayTech_Name</Label>
+    <String>파멸 광선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDoomRayTech_ShortDec</Label>
+    <String>궁극의 빔 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponAugmentation_Name</Label>
+    <String>빔 무기 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBeamWeaponAugmentation_ShortDec</Label>
+    <String>함대의 빔 무기를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyTransfer_Name</Label>
+    <String>고에너지 전달</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyTransfer_ShortDec</Label>
+    <String>함대의 빔 무기를 더더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyMagnification_Name</Label>
+    <String>고에너지 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHighEnergyMagnification_ShortDec</Label>
+    <String>함대의 빔 무기를 훨씬 더더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileWeapons_Name</Label>
+    <String>미사일 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileWeapons_ShortDec</Label>
+    <String>더 좋은 미사일을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileOptimization1_Name</Label>
+    <String>속사 미사일</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileOptimization1_ShortDec</Label>
+    <String>미사일 발사기가 더 빨리 쏘게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileOptimization2_Name</Label>
+    <String>저비용 미사일</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileOptimization2_ShortDec</Label>
+    <String>미사일을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileOptimization3_Name</Label>
+    <String>미사일 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileOptimization3_ShortDec</Label>
+    <String>미사일을 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHarpoonTech_Name</Label>
+    <String>하푼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHarpoonTech_ShortDec</Label>
+    <String>더 사나운 미사일을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarheadFocus1_Name</Label>
+    <String>탄두 가속</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarheadFocus1_ShortDec</Label>
+    <String>미사일 발사기가 더 멀리 쏘게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarheadFocus2_Name</Label>
+    <String>탄두 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarheadFocus2_ShortDec</Label>
+    <String>미사일을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarheadFocus3_Name</Label>
+    <String>저질량 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarheadFocus3_ShortDec</Label>
+    <String>미사일을 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPhotonicWarheads_Name</Label>
+    <String>광자 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPhotonicWarheads_ShortDec</Label>
+    <String>특수 미사일을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPayloadMastery1_Name</Label>
+    <String>미사일 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPayloadMastery1_ShortDec</Label>
+    <String>미사일을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPayloadMastery2_Name</Label>
+    <String>고밀도 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPayloadMastery2_ShortDec</Label>
+    <String>미사일을 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPhotonTorpedos_Name</Label>
+    <String>광자 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPhotonTorpedos_ShortDec</Label>
+    <String>미친 듯이 위험한 미사일을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginNightmareTorpedoTech_Name</Label>
+    <String>악몽 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginNightmareTorpedoTech_ShortDec</Label>
+    <String>세상을 끝장낼 미사일을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileAugmentation_Name</Label>
+    <String>미사일 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMissileAugmentation_ShortDec</Label>
+    <String>함대의 미사일 무기를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAdvancedMissileGuidance_Name</Label>
+    <String>고급 미사일 유도</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAdvancedMissileGuidance_ShortDec</Label>
+    <String>함대의 미사일 무기를 더더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIntelligentWarheads_Name</Label>
+    <String>지능형 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginIntelligentWarheads_ShortDec</Label>
+    <String>함대의 미사일 무기를 훨씬 더더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticWeapons_Name</Label>
+    <String>키네틱 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticWeapons_ShortDec</Label>
+    <String>더 좋은 키네틱 무기를 만들 수 있다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticOptimization1_Name</Label>
+    <String>키네틱 사거리 확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticOptimization1_ShortDec</Label>
+    <String>키네틱 무기가 더 멀리 쏘게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticOptimization2_Name</Label>
+    <String>키네틱 무기 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticOptimization2_ShortDec</Label>
+    <String>키네틱 무기를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticOptimization3_Name</Label>
+    <String>키네틱 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticOptimization3_ShortDec</Label>
+    <String>키네틱 무기를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPulseCannonTech_Name</Label>
+    <String>펄스 캐논</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPulseCannonTech_ShortDec</Label>
+    <String>더 치명적인 키네틱 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticAccelerationFocus1_Name</Label>
+    <String>무마찰 가속</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticAccelerationFocus1_ShortDec</Label>
+    <String>키네틱 무기가 더 멀리 쏘게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticAccelerationFocus2_Name</Label>
+    <String>저비용 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticAccelerationFocus2_ShortDec</Label>
+    <String>키네틱 무기를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticAccelerationFocus3_Name</Label>
+    <String>저질량 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticAccelerationFocus3_ShortDec</Label>
+    <String>키네틱 무기를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGravitonThrower_Name</Label>
+    <String>중력자 투척기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGravitonThrower_ShortDec</Label>
+    <String>매우 위험한 키네틱 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticMastery1_Name</Label>
+    <String>가속기 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticMastery1_ShortDec</Label>
+    <String>키네틱 무기를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticMastery2_Name</Label>
+    <String>고밀도 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticMastery2_ShortDec</Label>
+    <String>키네틱 무기를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginQuantumDrivers_Name</Label>
+    <String>양자 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginQuantumDrivers_ShortDec</Label>
+    <String>말도 안 되게 치명적인 키네틱 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSingularityDrivers_Name</Label>
+    <String>특이점 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSingularityDrivers_ShortDec</Label>
+    <String>궁극의 키네틱 무기를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticAugmentation_Name</Label>
+    <String>키네틱 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKineticAugmentation_ShortDec</Label>
+    <String>함대의 키네틱 무기를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMassManipulation_Name</Label>
+    <String>질량 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMassManipulation_ShortDec</Label>
+    <String>함대의 키네틱 무기를 더더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInertialMagnification_Name</Label>
+    <String>관성 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInertialMagnification_ShortDec</Label>
+    <String>함대의 키네틱 무기를 훨씬 더더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMilitarizationTech_Name</Label>
+    <String>군사화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMilitarizationTech_ShortDec</Label>
+    <String>군용 조선소와 방어 플랫폼을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMilitarySpecialization1_Name</Label>
+    <String>강화 훈련</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMilitarySpecialization1_ShortDec</Label>
+    <String>병사들을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMilitarySpecialization2_Name</Label>
+    <String>방어 요새</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMilitarySpecialization2_ShortDec</Label>
+    <String>행성 방어를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMilitarySpecialization3_Name</Label>
+    <String>저항군</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginMilitarySpecialization3_ShortDec</Label>
+    <String>식민지의 침략자 저항 능력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarMachine_Name</Label>
+    <String>전쟁 기계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWarMachine_ShortDec</Label>
+    <String>수비대를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetaryInvasion_Name</Label>
+    <String>행성 침공</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPlanetaryInvasion_ShortDec</Label>
+    <String>행성을 침공할 수송선을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInvasionOptimization1_Name</Label>
+    <String>행성 폭격</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInvasionOptimization1_ShortDec</Label>
+    <String>침공 중 행성 폭격을 실행할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInvasionOptimization2_Name</Label>
+    <String>정보전</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInvasionOptimization2_ShortDec</Label>
+    <String>침공 중 정보전 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInvasionOptimization3_Name</Label>
+    <String>생물학전</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInvasionOptimization3_ShortDec</Label>
+    <String>침공 중 생물학전 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStallerMarines_Name</Label>
+    <String>항성 해병대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStallerMarines_ShortDec</Label>
+    <String>병사의 전투력과 수송 용량이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGravitationalFocus1_Name</Label>
+    <String>조석 교란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGravitationalFocus1_ShortDec</Label>
+    <String>침공 중 조석 교란 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGravitationalFocus2_Name</Label>
+    <String>행성 핵 폭파</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGravitationalFocus2_ShortDec</Label>
+    <String>침공 중 행성 핵 폭파 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDroneSoldiers_Name</Label>
+    <String>드론 병사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDroneSoldiers_ShortDec</Label>
+    <String>병사들을 더 효과적으로, 수송선은 더 많이 싣게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAdvancedInvasionTactics_Name</Label>
+    <String>고급 침공 전술</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAdvancedInvasionTactics_ShortDec</Label>
+    <String>병사들을 더 효과적으로, 수송선은 더 많이 싣게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFortification_Name</Label>
+    <String>폭격 대피소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFortification_ShortDec</Label>
+    <String>행성 폭격에 대한 방어를 강화합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveFocus1_Name</Label>
+    <String>정보 체계 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveFocus1_ShortDec</Label>
+    <String>모든 식민지가 행성 폭격에 면역이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveFocus2_Name</Label>
+    <String>적응형 백신</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveFocus2_ShortDec</Label>
+    <String>모든 식민지가 정보전에 면역이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveFocus3_Name</Label>
+    <String>궤도 방어 플랫폼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveFocus3_ShortDec</Label>
+    <String>모든 식민지가 생물학전에 면역이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalDefencePlatform_Name</Label>
+    <String>궤도 방어 플랫폼 </String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginOrbitalDefencePlatform_ShortDec</Label>
+    <String>행성 방어 돔을 건설할 수 있고, 행성 방어력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefenseSystemTech_Name</Label>
+    <String>방어 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefenseSystemTech_ShortDec</Label>
+    <String>함선용 방어 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveSpecialization1_Name</Label>
+    <String>실드 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveSpecialization1_ShortDec</Label>
+    <String>실드를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveSpecialization2_Name</Label>
+    <String>요격 방어 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveSpecialization2_ShortDec</Label>
+    <String>요격 방어 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveSpecialization3_Name</Label>
+    <String>장갑 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDefensiveSpecialization3_ShortDec</Label>
+    <String>장갑을 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldSystems_Name</Label>
+    <String>실드 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldSystems_ShortDec</Label>
+    <String>더 좋은 실드 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldOptimization1_Name</Label>
+    <String>실드 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldOptimization1_ShortDec</Label>
+    <String>실드를 더 강하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldOptimization2_Name</Label>
+    <String>저비용 실드 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldOptimization2_ShortDec</Label>
+    <String>실드를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldOptimization3_Name</Label>
+    <String>실드 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldOptimization3_ShortDec</Label>
+    <String>실드를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBarrierFieldGeneration_Name</Label>
+    <String>방벽장 생성</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBarrierFieldGeneration_ShortDec</Label>
+    <String>정말 대단한 실드 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBarrierSystemFocus1_Name</Label>
+    <String>고출력 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBarrierSystemFocus1_ShortDec</Label>
+    <String>실드를 더 강하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBarrierSystemFocus2_Name</Label>
+    <String>저비용 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBarrierSystemFocus2_ShortDec</Label>
+    <String>실드를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBarrierSystemFocus3_Name</Label>
+    <String>저질량 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBarrierSystemFocus3_ShortDec</Label>
+    <String>실드를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginForceFieldTech_Name</Label>
+    <String>역장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginForceFieldTech_ShortDec</Label>
+    <String>특수 실드 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldMastery1_Name</Label>
+    <String>실드 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldMastery1_ShortDec</Label>
+    <String>실드를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldMastery2_Name</Label>
+    <String>고밀도 실드 발생기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldMastery2_ShortDec</Label>
+    <String>실드를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInvulnerabilityTech_Name</Label>
+    <String>무적</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInvulnerabilityTech_ShortDec</Label>
+    <String>최고의 실드 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldSupportSystems_Name</Label>
+    <String>실드 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldSupportSystems_ShortDec</Label>
+    <String>실드 지원 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldAugmentation_Name</Label>
+    <String>실드 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginShieldAugmentation_ShortDec</Label>
+    <String>더 좋은 실드 지원 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenses_Name</Label>
+    <String>요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenses_ShortDec</Label>
+    <String>더 좋은 요격 방어 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseOptimization1_Name</Label>
+    <String>지능형 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseOptimization1_ShortDec</Label>
+    <String>요격 방어를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseOptimization2_Name</Label>
+    <String>저비용 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseOptimization2_ShortDec</Label>
+    <String>요격 방어를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseOptimization3_Name</Label>
+    <String>요격 방어 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseOptimization3_ShortDec</Label>
+    <String>요격 방어를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCounterMeasures_Name</Label>
+    <String>대응 장비</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCounterMeasures_ShortDec</Label>
+    <String>훨씬 더 좋은 요격 방어를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCounterMeasureFocus1_Name</Label>
+    <String>적응형 대응 장비</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCounterMeasureFocus1_ShortDec</Label>
+    <String>요격 방어를 더 좋게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCounterMeasureFocus2_Name</Label>
+    <String>대응 장비 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCounterMeasureFocus2_ShortDec</Label>
+    <String>요격 방어를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCounterMeasureFocus3_Name</Label>
+    <String>저질량 대응 장비</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCounterMeasureFocus3_ShortDec</Label>
+    <String>요격 방어를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDroneSentrySystems_Name</Label>
+    <String>드론 감시 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDroneSentrySystems_ShortDec</Label>
+    <String>특수 요격 방어를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDroneSystemMastery1_Name</Label>
+    <String>요격 방어 조립의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDroneSystemMastery1_ShortDec</Label>
+    <String>요격 방어를 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDroneSystemMastery2_Name</Label>
+    <String>고밀도 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDroneSystemMastery2_ShortDec</Label>
+    <String>요격 방어를 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArreonMissileDefenseTech_Name</Label>
+    <String>에레온 미사일 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArreonMissileDefenseTech_ShortDec</Label>
+    <String>궁극의 요격 방어를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseSupportSystem_Name</Label>
+    <String>요격 방어 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseSupportSystem_ShortDec</Label>
+    <String>함대 요격 방어 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseAugmentation_Name</Label>
+    <String>요격 방어 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPointDefenseAugmentation_ShortDec</Label>
+    <String>훨씬 더 좋은 함대 요격 방어 체계를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorSystems_Name</Label>
+    <String>장갑 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorSystems_ShortDec</Label>
+    <String>더 튼튼한 장갑을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorOptimization1_Name</Label>
+    <String>강화 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorOptimization1_ShortDec</Label>
+    <String>장갑을 더 강하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorOptimization2_Name</Label>
+    <String>저비용 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorOptimization2_ShortDec</Label>
+    <String>장갑을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorOptimization3_Name</Label>
+    <String>장갑 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorOptimization3_ShortDec</Label>
+    <String>장갑을 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDurantiumCompositeTech_Name</Label>
+    <String>듀란티움 복합재</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDurantiumCompositeTech_ShortDec</Label>
+    <String>훨씬 더 튼튼한 장갑을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorFocus1_Name</Label>
+    <String>장갑 적층</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorFocus1_ShortDec</Label>
+    <String>장갑을 더 강하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorFocus2_Name</Label>
+    <String>장갑 생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorFocus2_ShortDec</Label>
+    <String>장갑을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorFocus3_Name</Label>
+    <String>장갑 질량 감소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorFocus3_ShortDec</Label>
+    <String>장갑을 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKanviumLaminateTech_Name</Label>
+    <String>칸비움 적층재</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginKanviumLaminateTech_ShortDec</Label>
+    <String>특수 장갑을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorMastery1_Name</Label>
+    <String>장갑의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorMastery1_ShortDec</Label>
+    <String>장갑을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorMastery2_Name</Label>
+    <String>고밀도 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorMastery2_ShortDec</Label>
+    <String>장갑을 더 가볍게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroPointArmorTech_Name</Label>
+    <String>영점 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginZeroPointArmorTech_ShortDec</Label>
+    <String>궁극의 장갑을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorSupportSystems_Name</Label>
+    <String>장갑 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorSupportSystems_ShortDec</Label>
+    <String>함대 장갑 지원 필드를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorEnhancement_Name</Label>
+    <String>장갑 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginArmorEnhancement_ShortDec</Label>
+    <String>더 좋은 함대 장갑 지원 필드를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCommunicationsTech_Name</Label>
+    <String>위협</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCommunicationsTech_ShortDec</Label>
+    <String>우리 먹잇감을 위협하는 기술을 연구할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTranslatorTech_Name</Label>
+    <String>만능 번역기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTranslatorTech_ShortDec</Label>
+    <String>우리 먹잇감과 소통할 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticSpecialization1_Name</Label>
+    <String>외교적 추론</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticSpecialization1_ShortDec</Label>
+    <String>외교관을 더 낫게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticSpecialization2_Name</Label>
+    <String>영향력 있는 목소리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticSpecialization2_ShortDec</Label>
+    <String>드렝긴의 영광을 더 멀리 퍼뜨린다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticSpecialization3_Name</Label>
+    <String>열정적인 소통가</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticSpecialization3_ShortDec</Label>
+    <String>다른 종족과 거래할 때 더 좋은 조건을 얻습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarGovernance_Name</Label>
+    <String>성간 통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarGovernance_ShortDec</Label>
+    <String>항성 제국 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalSpecialization1_Name</Label>
+    <String>노예주당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalSpecialization1_ShortDec</Label>
+    <String>노예주당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalSpecialization2_Name</Label>
+    <String>응석받이당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalSpecialization2_ShortDec</Label>
+    <String>응석받이당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalSpecialization3_Name</Label>
+    <String>지배당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalSpecialization3_ShortDec</Label>
+    <String>지배당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticGovernance_Name</Label>
+    <String>은하 통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticGovernance_ShortDec</Label>
+    <String>은하 공화국 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalFocus1_Name</Label>
+    <String>약탈당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalFocus1_ShortDec</Label>
+    <String>약탈당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalFocus2_Name</Label>
+    <String>도둑당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalFocus2_ShortDec</Label>
+    <String>도둑당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalFocus3_Name</Label>
+    <String>똑똑이당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalFocus3_ShortDec</Label>
+    <String>똑똑이당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarDemocracyTech_Name</Label>
+    <String>성간 민주정</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarDemocracyTech_ShortDec</Label>
+    <String>성간 민주정 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalMastery1_Name</Label>
+    <String>전쟁 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalMastery1_ShortDec</Label>
+    <String>전쟁당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalMastery2_Name</Label>
+    <String>전쟁 전야당</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginPoliticalMastery2_ShortDec</Label>
+    <String>전쟁 전야당을 선택할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStarFederationTech_Name</Label>
+    <String>항성 연방</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStarFederationTech_ShortDec</Label>
+    <String>항성 연방 정부 형태를 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomacyTech_Name</Label>
+    <String>외교</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomacyTech_ShortDec</Label>
+    <String>대사관을 짓고 기본 조약을 맺을 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticOptimization1_Name</Label>
+    <String>경제 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticOptimization1_ShortDec</Label>
+    <String>경제 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticOptimization2_Name</Label>
+    <String>문화 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticOptimization2_ShortDec</Label>
+    <String>문화 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticOptimization3_Name</Label>
+    <String>연구 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginDiplomaticOptimization3_ShortDec</Label>
+    <String>연구 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarAlliances_Name</Label>
+    <String>성간 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarAlliances_ShortDec</Label>
+    <String>개선된 외교 건물을 만들 수 있다. 외교가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAllianceFocus1_Name</Label>
+    <String>군사 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAllianceFocus1_ShortDec</Label>
+    <String>군사 동맹을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAllianceFocus2_Name</Label>
+    <String>기술 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAllianceFocus2_ShortDec</Label>
+    <String>기술 동맹을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAllianceFocus3_Name</Label>
+    <String>문화 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginAllianceFocus3_ShortDec</Label>
+    <String>문화 동맹을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEminenceTech_Name</Label>
+    <String>탁월</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEminenceTech_ShortDec</Label>
+    <String>고급 외교 건물을 만들 수 있다. 외교가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginUnitedPlanetsLobbyist_Name</Label>
+    <String>행성 연합 로비스트</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginUnitedPlanetsLobbyist_ShortDec</Label>
+    <String>추가 결의안을 발의할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginUnitedPlanetsClout_Name</Label>
+    <String>행성 연합 영향력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginUnitedPlanetsClout_ShortDec</Label>
+    <String>더 강력한 결의안을 발의할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalInfluence_Name</Label>
+    <String>문화적 영향력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalInfluence_ShortDec</Label>
+    <String>지루한 민간 건물을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalOptimization1_Name</Label>
+    <String>열정적인 대변</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalOptimization1_ShortDec</Label>
+    <String>다른 놈들이 우리를 더 좋아하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalOptimization2_Name</Label>
+    <String>효율적인 대변</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalOptimization2_ShortDec</Label>
+    <String>문화 건물을 더 싸게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalOptimization3_Name</Label>
+    <String>자급자족형 대변</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalOptimization3_ShortDec</Label>
+    <String>문화 건물의 운영비를 줄인다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalOutreach_Name</Label>
+    <String>문화 확산</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalOutreach_ShortDec</Label>
+    <String>개선된 지루한 민간 건물을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalFocus1_Name</Label>
+    <String>연구 중심 문화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalFocus1_ShortDec</Label>
+    <String>연구 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalFocus2_Name</Label>
+    <String>지지율 중심 문화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalFocus2_ShortDec</Label>
+    <String>지지율이 높은 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalFocus3_Name</Label>
+    <String>재화 중심 문화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalFocus3_ShortDec</Label>
+    <String>부유한 행성의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStellarEmigration_Name</Label>
+    <String>항성 이주</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginStellarEmigration_ShortDec</Label>
+    <String>고급 문화 건물을 만들 수 있다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalAssimilation_Name</Label>
+    <String>문화 동화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalAssimilation_ShortDec</Label>
+    <String>특수 문화 건물을 만들 수 있다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalDomination_Name</Label>
+    <String>문화 지배</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalDomination_ShortDec</Label>
+    <String>궁극의 문화 건물을 만들 수 있다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalAffinity_Name</Label>
+    <String>문화적 친화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCulturalAffinity_ShortDec</Label>
+    <String>문명이 승천을 준비합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoCommerce_Name</Label>
+    <String>외계 상업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoCommerce_ShortDec</Label>
+    <String>기본 경제 건물과 화물선을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCommerceSpecialization1_Name</Label>
+    <String>부유한 인구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCommerceSpecialization1_ShortDec</Label>
+    <String>행성을 더 부유하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCommerceSpecialization2_Name</Label>
+    <String>지지하는 인구</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCommerceSpecialization2_ShortDec</Label>
+    <String>행성을 더 행복하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCommerceSpecialization3_Name</Label>
+    <String>지정 교역 상대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginCommerceSpecialization3_ShortDec</Label>
+    <String>행성이 무역을 더 하게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoEconomics_Name</Label>
+    <String>외계 경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginXenoEconomics_ShortDec</Label>
+    <String>개선된 경제 건물을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBlackMarketTech_Name</Label>
+    <String>암시장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginBlackMarketTech_ShortDec</Label>
+    <String>암시장을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarBanking_Name</Label>
+    <String>성간 은행업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarBanking_ShortDec</Label>
+    <String>고급 경제 건물을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEconomicFocus1_Name</Label>
+    <String>무역 경제</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEconomicFocus1_ShortDec</Label>
+    <String>무역로가 돈을 더 벌게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEconomicFocus2_Name</Label>
+    <String>정교한 조약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEconomicFocus2_ShortDec</Label>
+    <String>외교 무역 수입이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEconomicFocus3_Name</Label>
+    <String>관광청</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginEconomicFocus3_ShortDec</Label>
+    <String>관광객이 돈을 더 쓰게 만든다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFinancialSectorsTech_Name</Label>
+    <String>금융 부문</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFinancialSectorsTech_ShortDec</Label>
+    <String>특수 경제 건물을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticStockMarket_Name</Label>
+    <String>은하 증권 거래소</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticStockMarket_ShortDec</Label>
+    <String>궁극의 경제 건물을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarTrade_Name</Label>
+    <String>성간 무역</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginInterstellarTrade_ShortDec</Label>
+    <String>기본 무역 건물을 건설할 수 있습니다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTradeOptimization1_Name</Label>
+    <String>무역로 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTradeOptimization1_ShortDec</Label>
+    <String>무역로의 전체 가치가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTradeOptimization2_Name</Label>
+    <String>무역 확대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTradeOptimization2_ShortDec</Label>
+    <String>무역로를 하나 더 개설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticTrade_Name</Label>
+    <String>시장 갈취</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticTrade_ShortDec</Label>
+    <String>개선된 무역 건물을 만들 수 있다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTradeFocus1_Name</Label>
+    <String>관세 정거장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTradeFocus1_ShortDec</Label>
+    <String>이제 모든 스타베이스가 영향 범위 안 식민지의 무역 수입을 크게 높여 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTradeFocus2_Name</Label>
+    <String>무역로 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTradeFocus2_ShortDec</Label>
+    <String>무역로를 하나 더 개설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticFacilitation_Name</Label>
+    <String>은하 무역 촉진</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticFacilitation_ShortDec</Label>
+    <String>고급 무역 건물을 만들 수 있다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFightingPits_Name</Label>
+    <String>투기장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginFightingPits_ShortDec</Label>
+    <String>투기장을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTournamentTech_Name</Label>
+    <String>토너먼트</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginTournamentTech_ShortDec</Label>
+    <String>원형 경기장을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSaughtertoriumTech_Name</Label>
+    <String>도살장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSaughtertoriumTech_ShortDec</Label>
+    <String>도살장을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginApprovalFocus1_Name</Label>
+    <String>쉽게 만족함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginApprovalFocus1_ShortDec</Label>
+    <String>식민지의 사기가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginApprovalFocus2_Name</Label>
+    <String>쉽게 한눈팖</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginApprovalFocus2_ShortDec</Label>
+    <String>오락 시설의 건설 비용이 크게 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginApprovalFocus3_Name</Label>
+    <String>기꺼이 만족함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginApprovalFocus3_ShortDec</Label>
+    <String>오락 시설의 유지비가 크게 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSuperiorHunting_Name</Label>
+    <String>사냥터</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginSuperiorHunting_ShortDec</Label>
+    <String>사냥터를 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticCruseLines_Name</Label>
+    <String>은하 크루즈 노선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginGalacticCruseLines_ShortDec</Label>
+    <String>관광 시설을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWondersoftheGalaxy_Name</Label>
+    <String>은하의 경이</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginWondersoftheGalaxy_ShortDec</Label>
+    <String>고급 관광 시설을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHomageTech_Name</Label>
+    <String>경배</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DrenginHomageTech_ShortDec</Label>
+    <String>힘의 신전을 만들 수 있다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

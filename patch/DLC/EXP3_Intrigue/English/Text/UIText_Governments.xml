@@ -1,0 +1,980 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_Governments.xml -->
+ 
+<!-- Governments Text Strings -->
+ 
+  <StringTable>
+    <Label>Coalition_DisplayName</Label>
+    <String>연립 정부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_Description</Label>
+    <String>선거에서 지면 연립 정부가 구성되고, 권력은 우리의 정적들 손에 넘어갑니다. 이를 피하려면 백성의 지지를 유지하거나, 무력으로 통치해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_ShortDescription</Label>
+    <String>권력 박탈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_OpponentPartyAName</Label>
+    <String>신권력당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_OpponentPartyBName</Label>
+    <String>인민운동당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CoalitionSpecial_CoalitionManager_PositionName</Label>
+    <String>연정 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_DisplayName</Label>
+    <String>식민 정부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_Description</Label>
+    <String>우리는 우리 행성에 평화와 계몽을 가져왔습니다. 저 너머의 세계에도 이를 전하는 것이 우리의 책임입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_ShortDescription</Label>
+    <String>새로운 세계, 새로운 지도자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_OpponentPartyAName</Label>
+    <String>본국 우선당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_OpponentPartyBName</Label>
+    <String>노동당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialAdvisor_Growth_PositionName</Label>
+    <String>식민 고문</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialAdvisor_Manufacturing_PositionName</Label>
+    <String>생산 고문</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_DisplayName</Label>
+    <String>제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_Description</Label>
+    <String>우리 역사에는 정복을 멈추고 몰락한 한때의 위대한 제국들이 즐비합니다. 우리는 그중 하나가 되지 않을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_ShortDescription</Label>
+    <String>엄격한 위계</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_OpponentPartyAName</Label>
+    <String>교단</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_OpponentPartyBName</Label>
+    <String>철권</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ImperialMinister_MovesCap_PositionName</Label>
+    <String>정복 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ImperialAdvisor_Military_PositionName</Label>
+    <String>군사 고문</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ImperialCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_DisplayName</Label>
+    <String>신정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_Description</Label>
+    <String>우리 국가를 하나로 묶는 것은 종족도, 같은 고향도 아닌 신앙입니다. 다른 정부들은 무너져 가도, 우리 종교는 영원합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_ShortDescription</Label>
+    <String>신앙으로 하나 된</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_OpponentPartyAName</Label>
+    <String>정통파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_OpponentPartyBName</Label>
+    <String>이단파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheocracyMinister_GoodsAndServices_PositionName</Label>
+    <String>진리 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheocracyCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_DisplayName</Label>
+    <String>합일</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_Description</Label>
+    <String>"정부란 결함 있는 사회의 도구다. 모든 시민이 우리가 공유하는 가치를 비추는 거울이라면 정부는 필요 없다." - 아카리 말라라</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_ShortDescription</Label>
+    <String>전통이 우리를 묶는다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_OpponentPartyAName</Label>
+    <String>전통주의자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_OpponentPartyBName</Label>
+    <String>청년파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnityAdvisor_Influence_PositionName</Label>
+    <String>화자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnityCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_DisplayName</Label>
+    <String>성간 공화국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_Description</Label>
+    <String>"자유에는 많은 어려움이 있고 민주주의는 완벽하지 않습니다. 하지만 우리는 시민들을 가둬 두려고 장벽을 세울 필요는 없었습니다." - 존 F. 케네디</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_ShortDescription</Label>
+    <String>선출된 대표가 통치한다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_OpponentPartyAName</Label>
+    <String>구공화당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_OpponentPartyBName</Label>
+    <String>전쟁 동맹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepublicMinister_DiplomacyTradeRouteWeight_PositionName</Label>
+    <String>외무 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepublicAdvisor_Research_PositionName</Label>
+    <String>과학 고문</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepublicAdvisor_ColonyGrossIncome_PositionName</Label>
+    <String>경제 고문</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepublicCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_DisplayName</Label>
+    <String>미디어 동화</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_Description</Label>
+    <String>당신은 우리의 오락을 보고 우리 유명인의 소식에 목말라합니다. 우리 브랜드를 입고, 우리가 알려 주는 문제에 관심을 갖습니다. 당신은 이미 우리 중 하나입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_ShortDescription</Label>
+    <String>우리 집단에 합류하라</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_OpponentPartyAName</Label>
+    <String>글래스팝 제공 시너지</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_OpponentPartyBName</Label>
+    <String>후원 없음</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediaSpecial_Speaker1_PositionName</Label>
+    <String>유명인 후원자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediaSpecial_Speaker2_PositionName</Label>
+    <String>유명인 후원자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediaCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_DisplayName</Label>
+    <String>이상향</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_Description</Label>
+    <String>우리 시민의 건강과 행복은 우리 행성의 건강에서 직접 비롯됩니다. 하나를 돌보며 다른 하나를 외면할 수는 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_ShortDescription</Label>
+    <String>우리 행성의 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_OpponentPartyAName</Label>
+    <String>농업당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_OpponentPartyBName</Label>
+    <String>예산 개혁당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianSecretary_Growth_PositionName</Label>
+    <String>내무 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianMinister_Growth_PositionName</Label>
+    <String>주택 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianSpecial_Fundamentalist_PositionName</Label>
+    <String>전통 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianSpecial_Bliss_PositionName</Label>
+    <String>행복 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_DisplayName</Label>
+    <String>항성 군주국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_Description</Label>
+    <String>나는 이 제국이 세워진 반석이다. 오직 내 혈통을 통해서만 제국은 살아남고 번영할 것이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_ShortDescription</Label>
+    <String>국왕은 절대 권력을 지닌다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_OpponentPartyAName</Label>
+    <String>차남당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_OpponentPartyBName</Label>
+    <String>혁명가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonarchyMinister_Military_PositionName</Label>
+    <String>대공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonarchyCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_DisplayName</Label>
+    <String>정보 과두정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_Description</Label>
+    <String>통신망의 힘을 활용하면서, 우리는 시민을 행복하게 하는 데 완벽한 정부가 필요한 게 아니라는 사실을 깨달았습니다. 완벽한 정부라는 선전만 있으면 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_ShortDescription</Label>
+    <String>미디어는 우리의 무기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_OpponentPartyAName</Label>
+    <String>은행가 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_OpponentPartyBName</Label>
+    <String>목소리 없는 자들</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OligarchyMinister_TradeRoute_PositionName</Label>
+    <String>수석 협상가</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OligarchyAdvisor_Influence_PositionName</Label>
+    <String>미디어 경영자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OligarchyMinister_GoodsAndServices_PositionName</Label>
+    <String>언론 재벌</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OligarchyCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_DisplayName</Label>
+    <String>비상 연합 정부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_Description</Label>
+    <String>위기의 시대에는 정부가 완전한 통제권을 쥐어야 합니다. 위기가 지나면 그 통제권을 내려놓기를 바랄 뿐입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_ShortDescription</Label>
+    <String>어두운 시대의 극단적 조치</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_OpponentPartyAName</Label>
+    <String>감시당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_OpponentPartyBName</Label>
+    <String>규제 반대당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalitionSpecial_EconomicDirector_PositionName</Label>
+    <String>경제 국장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalitionCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_DisplayName</Label>
+    <String>소유주 귀족정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_Description</Label>
+    <String>사회가 시민 하나하나를 믿어야만 살아남는다면 정부는 실패하기 쉽습니다. 이는 자연의 질서에 반합니다. 왕은 제국을 다스리고, 강자는 약자를 노예로 삼아야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_ShortDescription</Label>
+    <String>노예의 등 위에 세운 나라</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_OpponentPartyAName</Label>
+    <String>낙인찍힌 자들</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_OpponentPartyBName</Label>
+    <String>노예 폐지론자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AristocracySecretary_MaxManufacturing_PositionName</Label>
+    <String>동기 부여 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AristocracyMinister_Soldiering_PositionName</Label>
+    <String>징병 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AristocracySpecial_Cruel_PositionName</Label>
+    <String>농노</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AristocracyCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_DisplayName</Label>
+    <String>기술 관료정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_Description</Label>
+    <String>우리는 더 이상 도로와 우주 항로가 아니라 통신망으로 묶여 있습니다. 물리적 세계는 무한한 가상 세계를 세울 토대일 뿐입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_ShortDescription</Label>
+    <String>과학이 우리를 이끈다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_OpponentPartyAName</Label>
+    <String>속박 없는 과학</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_OpponentPartyBName</Label>
+    <String>러다이트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScientificMinister_Research_PositionName</Label>
+    <String>과학 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScientificAdvisor_Research_PositionName</Label>
+    <String>교육 고문</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScientificCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_DisplayName</Label>
+    <String>무한 성전</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_Description</Label>
+    <String>다른 정부들은 돈이나 자원, 혹은 헛된 분쟁 때문에 전쟁을 벌입니다. 하지만 우리는 진리를 전합니다. 우리 선교사의 말을 듣지 않는다면, 우리 병사들은 훨씬 더 설득력 있게 느껴질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_ShortDescription</Label>
+    <String>은하계 정화</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_OpponentPartyAName</Label>
+    <String>횃불을 든 자들</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_OpponentPartyBName</Label>
+    <String>무신론자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JihadSpecial_Keeper_PositionName</Label>
+    <String>말씀의 수호자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JihadMinister_GoodsAndServices_PositionName</Label>
+    <String>진리 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JihadCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_DisplayName</Label>
+    <String>은하 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_Description</Label>
+    <String>우리 정부는 가장 강력한 시민들이 운영할 것입니다. 사회가 성공하느냐에 따라 그들이 얻고 잃을 것이 가장 많기 때문입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_ShortDescription</Label>
+    <String>힘 위에 세운 정부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_OpponentPartyAName</Label>
+    <String>대행진</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_OpponentPartyBName</Label>
+    <String>민생당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmpireSpecial_Legion_PositionName</Label>
+    <String>군단 지휘관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmpireMinister_Military_PositionName</Label>
+    <String>전쟁 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmpireMinister_Soldiering_PositionName</Label>
+    <String>정복 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmpireCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_DisplayName</Label>
+    <String>성간 금권정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_Description</Label>
+    <String>우리는 정치인들을 그들이 대변하던 기업으로 대체했습니다. 시민은 바퀴의 톱니일 뿐입니다. 우리 기업은 영원합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_ShortDescription</Label>
+    <String>기업 감독</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_OpponentPartyAName</Label>
+    <String>정치 활동 기금</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_OpponentPartyBName</Label>
+    <String>노동자 연맹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlutocracySecretary_ColonyGrossIncome_PositionName</Label>
+    <String>최고 재무 책임자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlutocracyMinister_Resistance_PositionName</Label>
+    <String>최고 보안 책임자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlutocracyMinister_Tourism_PositionName</Label>
+    <String>최고 마케팅 책임자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlutocracyCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_DisplayName</Label>
+    <String>특이점</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_Description</Label>
+    <String>우리 사회는 개인의 정신으로 감당하기엔 너무 복잡해졌습니다. 정부를 AI에게 넘기면 관료제 비용이 사라지고, 모든 시민이 정부로부터 직접 돌봄을 받게 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_ShortDescription</Label>
+    <String>진정한 AI가 우리를 이끈다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_OpponentPartyAName</Label>
+    <String>포스트휴먼당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_OpponentPartyBName</Label>
+    <String>인본주의자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularitySpecial_Halee_PositionName</Label>
+    <String>포스트휴먼</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_DisplayName</Label>
+    <String>객관주의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_Description</Label>
+    <String>"대부분은 부패와 탐욕의 악에 맞서 들고일어나지만, 정부에게는 이타심과 희망도 똑같이 해롭다." - 하론딘 골</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_ShortDescription</Label>
+    <String>이상 없는 정부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_OpponentPartyAName</Label>
+    <String>이성당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_OpponentPartyBName</Label>
+    <String>연민당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismSpecial_Advocate_PositionName</Label>
+    <String>개인의 옹호자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismSecretary_MaxManufacturing_PositionName</Label>
+    <String>재산권 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismSecretary_ColonyGrossIncome_PositionName</Label>
+    <String>상무 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismMinister_Research_PositionName</Label>
+    <String>교육 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_DisplayName</Label>
+    <String>항성 연방</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_Description</Label>
+    <String>우리만이 지도자가 될 자격이 있다고 믿을 수는 없습니다. 모든 행성은 존중받아야 하고, 모든 민족은 목소리를 내야 합니다. 정부는 모두를 평등하게 섬겨야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_ShortDescription</Label>
+    <String>하나의 깃발 아래 여러 목소리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_OpponentPartyAName</Label>
+    <String>연합 회원당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_OpponentPartyBName</Label>
+    <String>고립주의당</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationSecretary_GoodsAndServices_PositionName</Label>
+    <String>내무 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationSecretary_Diplomacy_PositionName</Label>
+    <String>국무 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationSecretary_Influence_PositionName</Label>
+    <String>선전 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_DisplayName</Label>
+    <String>은하 공동체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_Description</Label>
+    <String>정부란 지역이 아니라 사람들의 집합입니다. 우리 시민이 있는 곳에 국가가 있습니다. 한 시민이 기뻐하면 우리 모두가 기뻐하고, 한 시민이 고통받으면 우리 모두가 고통받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_ShortDescription</Label>
+    <String>봉사하는 정부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_OpponentPartyAName</Label>
+    <String>파불룸</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_OpponentPartyBName</Label>
+    <String>네펜테</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionSecretary_ShipRange_PositionName</Label>
+    <String>신성한 눈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionSecretary_FoodIncome_PositionName</Label>
+    <String>신성한 손</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionSpecial_DivineSoul_PositionName</Label>
+    <String>신성한 영혼</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_DisplayName</Label>
+    <String>은하 왕국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_Description</Label>
+    <String>내분은 나약한 정부들에게나 맡겨 두십시오. 우리 사회에서는 모든 시민이 더 위대한 누군가를 섬깁니다. 분쟁은 없고, 오직 복종과 정복만이 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_ShortDescription</Label>
+    <String>섬기는 정부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_PlayerPartyName</Label>
+    <String>충성파</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_OpponentPartyAName</Label>
+    <String>귀족원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_OpponentPartyBName</Label>
+    <String>고통받는 자들</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KingdomSpecial_LordProtector_PositionName</Label>
+    <String>호국경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KingdomMinister_Military_PositionName</Label>
+    <String>전쟁 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KingdomMinister_MaxManufacturing_PositionName</Label>
+    <String>산업 장관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KingdomCabinetMember_Crisis_PositionName</Label>
+    <String>위기 관리자</String>
+  </StringTable>
+ 
+</StringTableList>

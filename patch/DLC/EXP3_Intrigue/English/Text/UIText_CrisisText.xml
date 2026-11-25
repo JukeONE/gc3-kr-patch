@@ -1,0 +1,2354 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_CrisisText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Name</Label>
+    <String>위기: 시뮬레이션</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Dec</Label>
+    <String>연구원들이 놀라운 결론에 이르렀습니다. 은하 전체가 그저 시뮬레이션일 뿐이라는 것입니다. 모든 항성계와 행성과 시민은 컴퓨터 프로세스에 불과하며, 우리의 존재 자체가 현실이 아니라고 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice1Dec</Label>
+    <String>이 시뮬레이션을 조종하는 존재와 접촉을 시도하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice1BonusDec</Label>
+    <String>+5 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice2Dec</Label>
+    <String>공황을 막기 위해 이 정보를 대중에게 숨기십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice2BonusDec</Label>
+    <String>+5 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice3Dec</Label>
+    <String>시뮬레이션의 한계를 찾아내 그것을 이용하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice3BonusDec</Label>
+    <String>+5 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Name</Label>
+    <String>위기: 시뮬레이션 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Dec</Label>
+    <String>과학자들이 양자 수준에서 우주를 진동시키려는 거대한 송신기를 개발했습니다. 바깥의 관찰자가 알아챌 만큼 진동이 크고, 아마 현실을 파괴하지는 않을 거라고 합니다. 어떤 메시지를 보내시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice1Dec</Label>
+    <String>"우리에게 새로운 세계, 살 수 있는 낙원을 주십시오."</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice2Dec</Label>
+    <String>"우리는 왜 여기 있습니까?"</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice3Dec</Label>
+    <String>"당신이 존재한다는 것을 증명하라!"</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1a_Name</Label>
+    <String>위기: 시뮬레이션 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1a_Dec</Label>
+    <String>과학자들이 메시지를 송출합니다. "우리에게 새로운 세계, 살 수 있는 낙원을 주십시오."
+
+곧바로 응답은 없고, 누군가 메시지를 들었는지, 아니 들을 누군가가 있기는 한지 의문이 들기 시작합니다. 그때 과학자들이 당신이 다스리는 항성계에서 아무도 살지 않는 행성 하나를 발견합니다. 모든 기록과 측정값은 그 행성이 늘 그곳에 있었다고 말하지만, 전에 그것을 본 기억이 있는 사람은 아무도 없습니다. 메시지가 전달된 모양입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1b_Name</Label>
+    <String>위기: 시뮬레이션 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1b_Dec</Label>
+    <String>과학자들이 송신기를 켜 {PLANETNAME}에서 메시지를 쏘아 보냅니다. 한순간, 겹쳐진 백만 개의 차원이 보입니다. 대부분은 불타고 있거나 차가운 공허뿐입니다. {PLANETNAME}의 모든 산과 건물과 시민, 송신기 자체의 원자까지 뒤틀립니다. 그것이 끝났을 때 많은 시민이 그냥 사라져 있었습니다. 이상하게도 처음 보는 시민도 몇 명 생겼습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}의 인구가 절반으로 줄어듭니다[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1c_Name</Label>
+    <String>위기: 시뮬레이션 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1c_Dec</Label>
+    <String>과학자들이 메시지를 송출합니다. "우리는 왜 여기 있습니까?"
+
+거의 곧바로 답이 옵니다. 다른 차원, 세계, 혹은 현실로 통하는 문이 잠깐 열리고, 그 사이로 지금껏 본 적 없는 함선이 나타납니다. 알려진 우주의 끝, 어쩌면 그 너머까지도 갈 수 있는 함선입니다. 시민들은 그 함선을 메신저라고 부르기 시작합니다.
+
+[COLOR=UIDefaultHighlight]"메신저" 함선 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1d_Name</Label>
+    <String>위기: 시뮬레이션 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1d_Dec</Label>
+    <String>과학자들이 송신기를 켜 {PLANETNAME}에서 메시지를 쏘아 보냅니다. 한순간, 겹쳐진 백만 개의 차원이 보입니다. 대부분은 불타고 있거나 차가운 공허뿐입니다. {PLANETNAME}의 모든 산과 건물과 시민, 송신기 자체의 원자까지 뒤틀립니다. 그것이 끝났을 때 많은 시민이 그냥 사라져 있었습니다. 이상하게도 처음 보는 시민도 몇 명 생겼습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}의 인구가 절반으로 줄어듭니다[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1e_Name</Label>
+    <String>위기: 시뮬레이션 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1e_Dec</Label>
+    <String>과학자들이 메시지를 송출합니다. "당신이 존재한다는 것을 증명하라!"
+
+거의 곧바로 답이 옵니다. 다른 차원, 세계, 혹은 현실로 통하는 문이 잠깐 열리고, 그 사이로 지금껏 본 적 없는 함선이 나타납니다. 홀로 문명을 정복할 수 있는 놀라운 전함입니다. 답은 분명해 보입니다. 이 현실 너머에서 응답한 존재가 당신에게 바라는 것은 바로 정복입니다.
+
+[COLOR=UIDefaultHighlight]"응징" 함선 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1f_Name</Label>
+    <String>위기: 시뮬레이션 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1f_Dec</Label>
+    <String>과학자들이 메시지를 송출합니다. "당신이 존재한다는 것을 증명하라!"
+
+거의 곧바로 답이 옵니다. 누군가 듣고 있는 것은 분명한데, 당신을 증오하거나 유머 감각이 고약한 모양입니다. 응답은 {PLANETNAME}에 쏟아진 유성우였고, 수백만 명이 목숨을 잃었습니다. 적어도 이제 증거는 얻었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}의 인구가 절반으로 줄어듭니다[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Name</Label>
+    <String>위기: 시뮬레이션 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Dec</Label>
+    <String>시민들은 자신이 시뮬레이션의 일부라는 사실을 모른 채 살아갑니다. 한편 과학자들은 독자적인 세계와 가상 시민을 담은 자신들만의 시뮬레이션을 만들기 시작했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice1Dec</Label>
+    <String>이 시뮬레이션을 그 안에 사는 가상 시민들의 낙원으로 만드십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice2Dec</Label>
+    <String>이 시뮬레이션을 시민들이 즐길 게임으로 출시하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice3Dec</Label>
+    <String>이 시뮬레이션으로 군사 기술을 훈련하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2a_Name</Label>
+    <String>위기: 시뮬레이션 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2a_Dec</Label>
+    <String>온갖 노력에도 시뮬레이션에서 고통을 완전히 없앨 수는 없었습니다. 모든 경험이 똑같지 않은 한, 더 나은 것과 더 나쁜 것은 늘 있기 마련입니다. 기쁨과 고통은 언제나 함께합니다. 철학자들이 이 교훈을 깊이 숙고합니다.
+
+[COLOR=UIDefaultHighlight]+20 자애, +20 실용,+20 악의[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2b_Name</Label>
+    <String>위기: 시뮬레이션 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2b_Dec</Label>
+    <String>아무리 완벽한 시뮬레이션이라도 가상 시민들은 우울해지고 타락했습니다. 폭력과 무관심이 모든 실험의 결과이자 삶의 유일한 결론인 것 같습니다. 과학자들은 이 결과에 깊이 동요했습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 -25% 연구[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2c_Name</Label>
+    <String>위기: 시뮬레이션 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2c_Dec</Label>
+    <String>게임은 계속 성장해 은하 전역에서 팬을 끌어모았고, 너무 인기가 많아 많은 사람이 일상을 내팽개치고 게임에 빠졌습니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 50턴 동안 -10% 생산, +25% 영향력[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2d_Name</Label>
+    <String>위기: 시뮬레이션 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2d_Dec</Label>
+    <String>열정적인 기획자, 개발자, 아티스트들이 오랜 시간 고생했지만, 게임은 바라던 초대박을 터뜨리지 못했습니다. 개발에 쓴 만큼 겨우 벌었을 뿐입니다. 게임 업계에 오신 것을 환영합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2e_Name</Label>
+    <String>위기: 시뮬레이션 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2e_Dec</Label>
+    <String>군사 시뮬레이션은 지난 10년, 아니 불과 몇 년 전의 군사 모델조차 얼마나 한심하게 낡았는지 분명히 보여 줍니다. 군사 전략과 역량이 너무 빨리 바뀌어, 지휘관 교육은 졸업할 즈음이면 거의 쓸모가 없을 지경입니다. 다행히 시뮬레이션 덕분에 새로운 변화가 생길 때마다 전략을 고쳐 전장에서 더 효과적으로 싸울 수 있게 되었습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 병력과 저항력 영구 +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2f_Name</Label>
+    <String>위기: 시뮬레이션 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2f_Dec</Label>
+    <String>군사 시뮬레이션은 순조로웠지만, 격리가 실패하면서 시뮬레이션이 우리 생산 시설 하나를 장악했습니다. 겨우 멈췄을 때는 이미 매우 공격적인 전함 함대가 만들어져 있었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Name</Label>
+    <String>위기: 시뮬레이션 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Dec</Label>
+    <String>과학자들은 시간이 우리가 경험하는 만큼만 일정하다는 이론을 세웠습니다. 시뮬레이션의 관점에서는 시간이 간헐적으로 흐른다는 것입니다. 한 구역을 '실시간'으로 격리할 수 있다면 시뮬레이션을 속여, 은하의 나머지가 멈춰 있는 순간을 이용할 수 있을 거라고 추측합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice1Dec</Label>
+    <String>연구용 컴퓨터를 격리해 지역 시간 밖에서도 계속 연산하게 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice2Dec</Label>
+    <String>시간의 제약을 받지 않는, 함선 한 척을 통째로 담을 만한 장을 만드십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice3Dec</Label>
+    <String>이런 시도는 은하 자체를 손상시킬 위험이 있습니다. 중단시키십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3a_Name</Label>
+    <String>위기: 시뮬레이션 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3a_Dec</Label>
+    <String>연구용 컴퓨터를 지역 시간에서 격리하는 데 성공해, 몇 초 만에 몇 년 치 연구를 해낼 수 있게 되었습니다. 그러던 어느 날 격리장 안에서 어두운 형체들이 움직이는 것이 보였습니다. 탈란처럼 생긴 형체였습니다. 하지만 격리장을 열자 그들은 사라졌고, 우리 장비도 함께 없어졌습니다. 실험은 더 이어 갈 수 없지만, 적어도 가동하는 동안 얻은 연구 성과는 남았습니다. 
+
+[COLOR=UIDefaultHighlight]현재 연구 즉시 완료[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3b_Name</Label>
+    <String>위기: 시뮬레이션 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3b_Dec</Label>
+    <String>과학자들이 컴퓨터를 지역 시간에서 격리할 방을 준비합니다. 하지만 계산이 틀렸습니다. 장을 켜자 컴퓨터와 연구실 상당 부분이 어딘가 다른 현실로 완전히 사라져 버립니다. 언젠가 다시 나타날지도 모르지만, 그때까지 많은 연구 성과를 잃었습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 -50% 연구[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3c_Name</Label>
+    <String>위기: 시뮬레이션 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3c_Dec</Label>
+    <String>다른 문명들이 당신의 새 전함을 알아챘습니다. 그들은 물리 법칙을 무시하는 당신 때문에 은하 자체가 손상될 위험이 있다고 믿습니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: -2 외교. "초시간" 함선 획득.[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3d_Name</Label>
+    <String>위기: 시뮬레이션 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3d_Dec</Label>
+    <String>과학자들이 전함 주위에 시간장을 씌우는 데 성공해, 그 전함은 엄청난 속도로 움직일 수 있게 되었습니다. 과학자들이 아직 성공을 자축하는 사이, 군은 함선의 속도를 얕잡아 보는 무능함을 드러내며 첫 비행에서 함선을 달에 그대로 처박아 박살 냈습니다. 군과 과학자들은 서로 이 참사의 책임을 떠넘기며 고성을 주고받았습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 -25% 연구 및 군사 건설[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3e_Name</Label>
+    <String>위기: 시뮬레이션 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3e_Dec</Label>
+    <String>장관들은 당신이 자국의 필요보다 은하의 필요를 앞세운 데 감명받았습니다. 이에 고무되어 다른 세력을 대할 때 당신을 본받기로 합니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: +2 외교[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Name</Label>
+    <String>위기: 혁명</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Dec</Label>
+    <String>규모는 작지만 점점 커지는 복면 혁명가 집단이 시위를 선동하고 정부 건물에 불을 지르고 있습니다. 최근 공격에서는 불이 주거 단지로 번져 두 명이 숨졌습니다. 혁명가들은 자신들이 불을 질렀다고 인정하면서도, 그 죽음이 국가가 불길 하나 막지 못할 만큼 무능하다는 증거라고 주장합니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 -10% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice1Dec</Label>
+    <String>혁명가들을 초대해 정부 개선 방안을 함께 논의하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice1BonusDec</Label>
+    <String>+5 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice2Dec</Label>
+    <String>혁명가들을 범죄자로 규탄하고 경찰에게 재판에 세우라고 지시하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice2BonusDec</Label>
+    <String>+5 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice3Dec</Label>
+    <String>혁명가들을 회담에 초대한 뒤, 멍청하게 나타나는 자는 모조리 처형하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice3BonusDec</Label>
+    <String>+10 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Name</Label>
+    <String>위기: 혁명 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Dec</Label>
+    <String>혁명가들과의 회담은 생산적이었고 몇 가지 새로운 정책도 나왔습니다. 하지만 불행히도 다른 급진 단체들까지 협상 테이블에 앉으려고 폭력을 쓰기 시작했습니다. 그들의 무모함 때문에 사망자가 더 늘고 있습니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 -10% 성장[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice1Dec</Label>
+    <String>누구든 지도자와 직접 대화해 의견을 낼 수 있게 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정, 25턴 동안 -5% 사회 건설</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice2Dec</Label>
+    <String>이 악순환을 끝내십시오. 급진 단체를 강하게 단속해 이런 식으로는 아무것도 얻을 수 없음을 분명히 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice3Dec</Label>
+    <String>실수였습니다. 방금 만난 혁명가들부터 시작해 모조리 감옥에 넣으십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1a_Name</Label>
+    <String>위기: 혁명 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1a_Dec</Label>
+    <String>당신의 정부는 시민을 존중하는 모범이 되었습니다. 특히 한 지도자가 연민과 진정성, 통찰력으로 이름을 떨칩니다.
+
+[COLOR=UIDefaultHighlight]새 위기 관리자 해금 (정부 화면에서 배정)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1b_Name</Label>
+    <String>위기: 혁명 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1b_Dec</Label>
+    <String>폭력적인 급진 단체에 굴복한 탓에 정당한 단체들이 무시당했습니다. 좋은 의견이 많이 묻혔고, 몇몇 평화로운 단체는 순서를 앞당기려고 폭력으로 돌아섰습니다. 시민들은 예전엔 청원서를 썼지만, 이제는 불을 지릅니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 -10% 지지율[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1c_Name</Label>
+    <String>위기: 혁명 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1c_Dec</Label>
+    <String>군이 혁명가들을 강하게 진압합니다. 그들은 금세 일망타진되었고 재산은 압수되어 국고를 두둑이 채워 주었습니다.
+
+[COLOR=UIDefaultHighlight]+350 크레딧[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1d_Name</Label>
+    <String>위기: 혁명 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1d_Dec</Label>
+    <String>급진 단체들은 쉽게 진압되지 않습니다. 조선소를 습격해 군함 몇 척을 손에 넣은 그들은 민간 선박을 공격하기 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1e_Name</Label>
+    <String>위기: 혁명 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1e_Dec</Label>
+    <String>혁명가들을 지지하다가 갑자기 투옥하자 시민들이 혼란에 빠졌습니다. 제국 곳곳에서 폭동이 일어났지만, 시간이 지나면 가라앉을 것입니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 5턴 동안 -50% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Name</Label>
+    <String>위기: 혁명 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Dec</Label>
+    <String>경찰의 노력에도 혁명가들의 공격은 더 잦아지고 과격해집니다. 붙잡힌 몇 명은 조직 전체에 대해 아무것도 모르고, 지도부는 여전히 활개를 치고 있습니다. 많은 사람들이 경찰청장이 무능하거나, 혁명가들과 한통속이라고 주장합니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 -10% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice1Dec</Label>
+    <String>청장의 예산을 늘리십시오. 성공하려면 더 많은 자원이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정, 10턴 동안 -10% 수입</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice2Dec</Label>
+    <String>청장을 몰래 미행해 소문이 사실인지 확인하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice3Dec</Label>
+    <String>경찰은 실패했습니다. 청장을 투옥하고 군이 작전을 넘겨받게 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2a_Name</Label>
+    <String>위기: 혁명 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2a_Dec</Label>
+    <String>추가 자원이 효과를 냈습니다. 경찰이 혁명가들의 공격을 끝냈고, 늘어난 예산으로 모든 행성에 공공 안전 조치를 도입했습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: +10% 저항력[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2b_Name</Label>
+    <String>위기: 혁명 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2b_Dec</Label>
+    <String>몇 주가 지나도 혁명가들을 막는 데 별 진전이 없습니다. 시민들에게는 정부가 얼마나 무능해졌는지 보여 주는 또 하나의 증거일 뿐입니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 -10% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2c_Name</Label>
+    <String>위기: 혁명 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2c_Dec</Label>
+    <String>수상한 리얼리티 방송을 즐겨 보는 것 말고는, 경찰청장은 평범한 시민처럼 보입니다. 그러다 거의 일주일 뒤, 그는 수송선 표를 사 놓고는 타지 않고 근처 창고로 향합니다. 바로 그곳에서 요원들이 다음 공격을 모의하던 그와 혁명 지도부 전원을 붙잡습니다. 공격이 끝나자 시민들은 당신의 성공에 박수를 보냅니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 +10% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2d_Name</Label>
+    <String>위기: 혁명 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2d_Dec</Label>
+    <String>요원들이 청장을 미행하지만, 수상한 리얼리티 방송을 즐겨 보는 것 말고는 평범한 시민처럼 보입니다. 그런데 미행을 눈치챘는지 청장이 사라져 버립니다. 그사이 혁명가들의 공격은 더 거세집니다. 시민들에게는 정부가 얼마나 무능해졌는지 보여 주는 또 하나의 증거일 뿐입니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 -10% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2e_Name</Label>
+    <String>위기: 혁명 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2e_Dec</Label>
+    <String>군사 행동으로 혁명가들의 공격은 끝났지만, 시민들은 지나치게 강경한 대응에 의문을 품습니다. 어쨌든 군을 치안 활동에 동원하면 본연의 임무에 쓸 시간을 빼앗기고, 외부 위협에 대한 행성 방어가 허술해질 수 있다는 점은 분명합니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: -10% 저항력[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Name</Label>
+    <String>위기: 혁명 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Dec</Label>
+    <String>회담에 나타난 혁명가들은 공개 처형되었습니다. 경찰도 똑같이 가혹한 조치를 취하자, 곧 친구와 가족이 당신의 "정의"를 피하려고 서로를 고발하기 시작합니다. 용의자를 모두 잡아들이려 대대적인 심문을 시작하려는 순간, 경찰청장이 나서서 자신이 혁명가들의 우두머리임을 밝히고, 혁명가들에게 자비를 베풀어 준다면 자신을 바치겠다고 제안합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice1Dec</Label>
+    <String>청장의 제안을 받아들이십시오. 혁명은 무너졌으니 그의 추종자들에게 관용을 베푸십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice2Dec</Label>
+    <String>거래는 없다. 각자 자기 행동에 책임을 지고 저지른 대로 심판받을 것이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice3Dec</Label>
+    <String>거래는 없다. 청장과 추종자들, 그리고 확실히 하기 위해 추종자로 의심되는 자들까지 상당수를 잡아 처형하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3a_Name</Label>
+    <String>위기: 혁명 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3a_Dec</Label>
+    <String>혁명가들의 공격은 끝났습니다. 하지만 청장의 희생은 그를 급진 단체들 사이의 순교자로 만들었습니다. 그라피티 작가들이 정부 건물에 그의 얼굴을 그리고, 그의 이야기는 다른 문명에까지 퍼집니다. 어떤 곳에서는 우리에 대해 아는 것이라곤 그 이야기뿐일 정도로 유명해졌습니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 +25% 영향력[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3b_Name</Label>
+    <String>위기: 혁명 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3b_Dec</Label>
+    <String>혁명가들의 공격은 끝났습니다. 하지만 청장의 희생은 그를 급진 단체들 사이의 순교자로 만들었습니다. 그의 본보기는 그들에게 필요하다면 폭력으로라도 저항하라고 부추깁니다. 공격 현장에는 종종 그의 얼굴이 그라피티로 남아 당신에게 맞서는 자들을 하나로 묶는 상징이 됩니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 -10% 지지율[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3c_Name</Label>
+    <String>위기: 혁명 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3c_Dec</Label>
+    <String>반역자 청장이 사라지자 경찰이 혁명가들을 잡아들이기 시작합니다. 그들은 금세 일망타진되었고 재산은 압수되어 국고를 두둑이 채워 주었습니다.
+
+[COLOR=UIDefaultHighlight]+600 크레딧[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3d_Name</Label>
+    <String>위기: 혁명 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3d_Dec</Label>
+    <String>반역자 청장이 사라지자 경찰이 혁명가들을 잡아들이기 시작합니다. 하지만 혁명가들은 쉽게 포기하지 않습니다. 마지막 반격으로 우리 공장에 폭탄을 설치해 생산을 마비시킵니다. 하지만 경찰이 마침내 남은 자들까지 모두 잡아들이면서 그들의 싸움은 짧게 끝납니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 -25% 사회 건설[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3e_Name</Label>
+    <String>위기: 혁명 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3e_Dec</Label>
+    <String>혁명은 폭력으로 진압되었습니다. 공모가 의심되는 자들까지 투옥되거나 처형되었습니다. 시민들이 이 결말을 못마땅해한다는 소문이 들리지만, 감히 면전에서 말하는 자는 없습니다.
+
+[COLOR=UIDefaultHighlight]+30 악의[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3f_Name</Label>
+    <String>위기: 혁명 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3f_Dec</Label>
+    <String>혁명가와 혁명가로 의심되는 자들을 그토록 많이 잡아 처형하자, 오히려 더 많은 시민이 그들 편에 섰습니다. 그들은 함께 조선소를 장악하고, 필요하다면 무력으로 스스로를 지키겠다고 선언합니다. 이제 이것은 군사 작전입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Name</Label>
+    <String>위기: 아포피스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Dec</Label>
+    <String>지름 370미터의 소행성이 {PLANETNAME}을(를) 향해 날아오고 있습니다. 과학자들은 충돌하면 행성의 생명체가 멸종할 것이라고 예측합니다.
+
+아마추어 천문가들이 소행성을 추적하기 시작했고, 언론은 다가오는 종말을 보도하며 공황을 부추기고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice1Dec</Label>
+    <String>생산을 식민선 건조에 집중해 시민들이 행성을 탈출하도록 도우십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice1BonusDec</Label>
+    <String>+5 자애, 10턴 동안 -50% 전체 건설</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice2Dec</Label>
+    <String>과학자들의 반대에도 불구하고, 소행성에 팀을 착륙시켜 폭파를 시도하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice2BonusDec</Label>
+    <String>-10 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice3Dec</Label>
+    <String>소행성을 요격해 파괴할 만큼 강하고 빠른 시제 함선을 만드십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice3BonusDec</Label>
+    <String>+5 악의, 10턴 동안 -50% 전체 건설</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Name</Label>
+    <String>위기: 아포피스 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Dec</Label>
+    <String>제때 식민선을 만들기는 했지만, 모두가 탈출하기에는 턱없이 부족합니다. 탑승자에 끼려고 사람들이 싸우면서 폭동이 일어나고 있습니다. 누가 탈출하고 누가 남을지 어떻게 정하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice1Dec</Label>
+    <String>누구의 목숨도 다른 이보다 더 귀하지 않습니다. 무작위 추첨으로 정하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice2Dec</Label>
+    <String>군을 투입해 질서를 유지하고 가장 뛰어난 시민들을 대피시키십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice3Dec</Label>
+    <String>식민선은 우리가 차지하십시오. 소행성이 떨어진 뒤 행성에 다시 사람을 채우는 데 필요할지도 모릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1a_Name</Label>
+    <String>위기: 아포피스 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1a_Dec</Label>
+    <String>날마다 추첨 당첨자가 더 발표됩니다. 시민들은 대부분이 죽으리라는 것을 알면서도 살아남을 소수에게 마음을 모으고, 당첨자들을 무사히 식민선에 태웁니다. 죽음 앞에서 보여 준 그들의 희생과 연민은 우주 전역에 전해지는 이야기가 됩니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 50턴 동안 +25% 영향력, 식민선 획득, {PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1b_Name</Label>
+    <String>위기: 아포피스 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1b_Dec</Label>
+    <String>날마다 추첨 당첨자가 더 발표됩니다. 소행성이 가까워져 밤하늘에 타오르는 눈물 같은 소행성이 모두의 눈에 보이게 되자, 사회가 무너지기 시작합니다. 식민선이 이륙을 준비할 무렵 폭동은 걷잡을 수 없어집니다. 시민들이 발사대로 몰려들어 떠나는 함선에 무력하게 매달립니다. 그들 때문에 식민선이 크게 손상되어 이륙 직후 추락하고, 탑승자 전원이 사망합니다. 결국 {PLANETNAME}에서는 아무도 탈출하지 못했습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1c_Name</Label>
+    <String>위기: 아포피스 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1c_Dec</Label>
+    <String>자기가 뽑힐 가능성을 높이려고 시민들이 우선권을 받을 것 같은 사람들을 노리면서 {PLANETNAME}에 끔찍한 살인이 휩쓸고 지나갑니다. 군이 개입해 탈출자를 격리하기 전까지 과학자, 발명가, 기업가 수천 명이 목숨을 잃었습니다. 이륙하는 식민선에는 우리의 가장 뛰어난 잠재력이 실려 있습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 +25% 연구, 식민선 획득, {PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1d_Name</Label>
+    <String>위기: 아포피스 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1d_Dec</Label>
+    <String>군은 실패했습니다. 일부는 부패해 뇌물을 받았고, 일부는 나약해서 공포와 절망에 사로잡힌 폭도들에게 압도당했습니다. 결국 {PLANETNAME}에서는 아무도 탈출하지 못했습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1e_Name</Label>
+    <String>위기: 아포피스 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1e_Dec</Label>
+    <String>식민선이 소행성이 {PLANETNAME}에 충돌하는 장면을 지켜봅니다. 탈출 수단을 대기시켜 놓고도 쓰지 않은 당신의 결정에 가장 놀란 사람들은, 이제는 증발해 버린 {PLANETNAME}의 시민들을 빼면, 아직도 불타며 방사능을 내뿜는 행성에 다시 사람을 채우려고 식민선에 태운 불쌍한 자들입니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: +20 악의, 식민선 획득, {PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Name</Label>
+    <String>위기: 아포피스 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Dec</Label>
+    <String>엄청난 위험과 거의 불가능한 확률에도 불구하고, 구조팀은 다가오는 소행성에 착륙해 폭약을 터뜨리는 데 성공했습니다. 이제 작은 소행성 다섯 개가 {PLANETNAME}을(를) 향해 날아오고 있습니다. 여전히 우리는 끝장입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice1Dec</Label>
+    <String>소행성을 종교적 사건으로 숭배하는 교단을 만드십시오. 사람들을 진정시키는 데 도움이 될지도 모릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice2Dec</Label>
+    <String>좋은 출발입니다. 남은 소행성마다 하나씩, 구조팀 다섯 개를 보내십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice3Dec</Label>
+    <String>곧 닥칠 일에 대비해 다른 문명들에게 구호를 요청하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2a_Name</Label>
+    <String>위기: 아포피스 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2a_Dec</Label>
+    <String>놀랍게도 교단은 여러 행성에서 엄청난 추종자를 얻습니다. 은하는 소행성이 {PLANETNAME}에 떨어지는 모습을 성스러운 사건처럼 지켜봅니다. {PLANETNAME}의 생명에게는 재앙이었지만, 많은 이들이 폐허가 된 행성을 성지로 떠받들고, 소행성 충돌 이야기는 은하 전역에서 전설이 됩니다.
+
+[COLOR=UIDefaultHighlight]새 위기 관리자 해금 (정부 화면에서 배정), {PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2b_Name</Label>
+    <String>위기: 아포피스 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2b_Dec</Label>
+    <String>놀랍게도 교단은 여러 행성에서 엄청난 추종자를 얻습니다. 하지만 불행히도 그들은 소행성이 일으킨 막대한 죽음에 지나치게 열광한 나머지, 그 본보기를 따라 당신의 행성에서 사람들을 죽이기 시작합니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 50턴 동안 -10% 성장, {PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2c_Name</Label>
+    <String>위기: 아포피스 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2c_Dec</Label>
+    <String>구조팀이 저마다 소행성 조각을 {PLANETNAME}에 큰 피해를 주지 못할 만큼 잘게 폭파하는 데 성공하자, 은하 전체가 깜짝 놀랍니다. 너무나 일어나기 힘든 결과라서 다른 문명들은 당신이 우주 계획을 홍보하려고 지어낸 선전이라고 믿습니다. 하지만 {PLANETNAME}의 시민들은 그것이 사실임을 알고, 결코 당신을 잊지 않을 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 사기 영구 +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2d_Name</Label>
+    <String>위기: 아포피스 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2d_Dec</Label>
+    <String>이것은 역사상 가장 형편없는 계획이었을지도 모릅니다. 구조팀 둘은 소행성 조각을 아예 놓쳤고, 하나는 폭약에 스스로 날아갔으며, 마지막 둘은 소행성이 {PLANETNAME}에 충돌할 때까지 그 위에서 폭약을 설치하고 있었습니다. 그래도 모두가 이 터무니없는 계획에 바빠서 다가오는 종말을 걱정할 겨를은 별로 없었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2e_Name</Label>
+    <String>위기: 아포피스 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2e_Dec</Label>
+    <String>소행성이 {PLANETNAME}에 떨어지자 다른 문명들이 위로를 건넵니다. 안타깝게도 위로 말고는 거의 아무것도 건네지 않습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: +2 외교, {PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Name</Label>
+    <String>위기: 아포피스 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Dec</Label>
+    <String>갖은 노력에도 소행성 요격용 시제 함선의 생산이 일정보다 늦어졌습니다. 모든 시스템을 완전히 시험하지 못한 채 발진해야 합니다. 어떤 시스템에 집중하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice1Dec</Label>
+    <String>무기. 소행성을 작은 조각으로 쪼개는 게 아니라 완전히 분해해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice2Dec</Label>
+    <String>엔진. 소행성을 따라잡지 못하면 나머지는 아무 소용이 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice3Dec</Label>
+    <String>실드. 전속력으로 소행성에 들이받아 궤도를 틀어 봅시다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3a_Name</Label>
+    <String>위기: 아포피스 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3a_Dec</Label>
+    <String>골리앗이라는 암호명의 시제 함선이 다가오는 소행성을 요격하러 발진합니다. 엔진을 묶어 놓은 거대한 레이저포나 다름없는 함선이 소행성에 다가가는 모습을 은하가 심우주에서 지켜봅니다. 과학자들은 무기로 부족하면 함선의 충돌이라도 도움이 되리라 보고 골리앗이 소행성으로 돌진하게 설정했습니다. 마침내 충분히 가까워지자 골리앗이 발사하고, 은하는 숨죽인 채 결과를 기다립니다. 센서가 갱신되자 소행성은 먼지나 다름없었고, 골리앗은 잔해 사이를 거의 다치지 않고 빠져나갑니다. 골리앗은 다음 임무를 기다립니다. {PLANETNAME}은(는) 무사합니다.
+
+[COLOR=UIDefaultHighlight]골리앗 함선 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3b_Name</Label>
+    <String>위기: 아포피스 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3b_Dec</Label>
+    <String>골리앗이라는 암호명의 시제 함선이 다가오는 소행성을 요격하러 발진합니다. 엔진을 묶어 놓은 거대한 레이저포나 다름없는 함선이 소행성에 다가가는 모습을 은하가 심우주에서 지켜봅니다. 과학자들은 무기로 부족하면 함선의 충돌이라도 도움이 되리라 보고 골리앗이 소행성으로 돌진하게 설정했습니다. 마침내 충분히 가까워지자 골리앗이 발사하고, 은하는 숨죽인 채 결과를 기다립니다. 센서가 갱신되자, 소행성이 {PLANETNAME}에 직접 충돌하지는 않겠지만 막대한 피해를 줄 만큼 가까이 지나간다는 사실이 드러납니다. 소행성이 스쳐 가면서 지진과 토네이도와 화산이 행성을 뒤흔듭니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}의 인구가 절반으로 줄어듭니다[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3c_Name</Label>
+    <String>위기: 아포피스 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3c_Dec</Label>
+    <String>아크엔젤이라는 암호명의 시제 함선이 다가오는 소행성을 요격하러 발진합니다. 함선이 무기 사거리까지 다가가는 모습을 은하가 지켜보는데, 무기가 발사되지 않습니다. 당황한 과학자들은 필사적인 계획을 세웁니다. 아크엔젤은 소행성에 착륙해 단단히 자리를 잡은 뒤 강력한 엔진을 최대 출력으로 가동합니다. 은하는 길고 조용한 몇 분 동안 결과를 기다립니다. 마침내 센서가 갱신되고, 소행성의 궤도가 바뀌어 더는 {PLANETNAME}에 충돌하지 않는다는 사실이 드러납니다. 아크엔젤이 분리되어 다음 임무를 기다리자 시민들이 환호합니다.
+
+[COLOR=UIDefaultHighlight]아크엔젤 함선 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3d_Name</Label>
+    <String>위기: 아포피스 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3d_Dec</Label>
+    <String>아크엔젤이라는 암호명의 시제 함선이 다가오는 소행성을 요격하러 발진합니다. 함선이 무기 사거리까지 다가가는 모습을 은하가 지켜보는데, 무기가 발사되지 않습니다. 당황한 과학자들은 필사적인 계획을 세웁니다. 아크엔젤은 소행성에 착륙해 단단히 자리를 잡은 뒤 강력한 엔진을 최대 출력으로 가동합니다. 은하는 길고 조용한 몇 분 동안 결과를 기다립니다. 센서가 갱신되자 진실이 드러납니다. 아크엔젤 덕분에 소행성이 {PLANETNAME}에 직접 충돌하지는 않게 되었지만, 여전히 가까이 지나가며 잠시 동안 {PLANETNAME}을(를) 지옥으로 만들 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}의 인구가 절반으로 줄어듭니다[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3e_Name</Label>
+    <String>위기: 아포피스 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3e_Dec</Label>
+    <String>계획이 성공했습니다. 시제 함선이 들이받자 소행성의 궤도가 틀어졌습니다. 함선 조종사들은 {PLANETNAME}을(를) 구하려고 목숨을 바쳤습니다. 당신의 모든 행성에서 시민들이 이 성공에 환호합니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 +25% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Name</Label>
+    <String>위기: 분리 독립</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Dec</Label>
+    <String>수백만 명의 시민이 '어스파이어 공동체'에 합류했습니다. 여러 세대가 살아갈 집으로 설계된 민간 소유 스타베이스들의 모임입니다. 이제 어스파이어 공동체는 주권을 선언하고 있습니다. 전통적인 법은 땅의 소유를 근거로 주권을 인정하는데, 자신들은 오롯이 우주에만 존재하므로 그런 법이 적용되지 않는다는 주장입니다. 고문들은 그들의 스타베이스가 있는 공간은 우리가 통제하고 있으며, 이렇게 많은 우수 시민이 빠져나가면 우리가 약해지고 위험한 선례가 될 것이라고 반박합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice1Dec</Label>
+    <String>독립을 허락하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice1BonusDec</Label>
+    <String>+5 자애, 25턴 동안 -10% 성장</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice2Dec</Label>
+    <String>독립은 허락하되, 우리 국경 안에 있는 대가로 조공을 바치게 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice2BonusDec</Label>
+    <String>+5 실용, +10% 수입</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice3Dec</Label>
+    <String>그들은 국가에 속해 있습니다. 병사를 보내 그 점을 확실히 알려 주십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice3BonusDec</Label>
+    <String>+5 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Name</Label>
+    <String>위기: 분리 독립 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Dec</Label>
+    <String>어스파이어 공동체에서 격렬한 내분이 벌어지고 있다는 보고가 들어오고 있습니다. 해적들이 기지에서 거래한다는 소문이 돌고, 자원이 부족해지자 많은 이들이 우리 제국을 떠난 결정을 후회하고 있습니다. 일부는 재통합 운동을 벌이며 우리에게 지원을 요청했지만, 어스파이어는 이를 반역으로 여깁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice1Dec</Label>
+    <String>우리를 지지하는 이들에게 대사와 의료 지원을 보내십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice1BonusDec</Label>
+    <String>+5 자애, -50 크레딧, {STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice2Dec</Label>
+    <String>이 상황은 평화롭게 끝나지 않을 것입니다. 우리를 지지하는 이들에게 무기를 대 주십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice2BonusDec</Label>
+    <String>+5 악의, {STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice3Dec</Label>
+    <String>그들의 내정에 끼어들지 마십시오. 이제 우리가 신경 쓸 일이 아닙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1a_Name</Label>
+    <String>위기: 분리 독립 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1a_Dec</Label>
+    <String>우리 대사는 재통합을 요구하며 시위하는 이들과 함께합니다. 그는 어스파이어 경찰에게 구타당하고 체포됩니다. 풀려날 때 그는 우리 행성으로 돌아가지 않으면 죽이겠다는 경고를 받습니다. 하지만 그는 어스파이어 스타베이스에 남습니다. 그는 언론에 나와, 어스파이어가 자유를 원했을 때 우리는 그것을 주었지만 정작 그들의 국민이 목소리를 내자 어스파이어는 폭력으로 답했다고 말합니다. 그의 이야기는 스타베이스 주민들을 움직였고, 어스파이어 지도부가 그를 죽이라고 명령하자 어스파이어 병사들은 명령을 거부합니다.
+
+어스파이어 지도부는 무너지고, 스타베이스는 우리 제국으로 돌아오겠다고 요청합니다. 우리 대사는 연민과 결단력으로 이름을 떨칩니다.
+
+[COLOR=UIDefaultHighlight]스타베이스 획득, 새 위기 관리자 해금 (정부 화면에서 배정)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1b_Name</Label>
+    <String>위기: 분리 독립 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1b_Dec</Label>
+    <String>우리의 지원에도 불구하고 재합류 운동을 벌이던 이들은 반역죄로 체포됩니다. 우리는 시민들이 자유롭게 어스파이어에 합류하도록 허락했는데, 어스파이어는 돌아오고 싶다고 말한 바로 그 시민들을 감옥에 가뒀다는 비판이 쏟아집니다. 우리의 자애에도 불구하고 어스파이어는 권위주의로 치닫고 있으며, 시민들은 여전히 우리 행성을 떠나 그들에게 합류하고 있습니다.
+
+[COLOR=UIDefaultHighlight]해적 스타베이스 출현[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1c_Name</Label>
+    <String>위기: 분리 독립 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1c_Dec</Label>
+    <String>어스파이어 스타베이스의 갈등이 폭력으로 번져 양쪽에서 시민들이 목숨을 잃습니다. 당신이 준 무기로 재통합 지지자들이 스타베이스를 장악합니다. 하지만 그 전에 어스파이어 군이 함선 몇 척을 빼앗아 달아납니다.
+
+[COLOR=UIDefaultHighlight]해적 함선 출현, 스타베이스 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1d_Name</Label>
+    <String>위기: 분리 독립 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1d_Dec</Label>
+    <String>어스파이어 스타베이스의 갈등이 폭력으로 번져 양쪽에서 시민들이 목숨을 잃습니다. 수적으로 밀렸지만, 재통합 지지자들은 함선 한 척을 빼앗아 탈출하는 데 성공합니다. 하지만 스타베이스는 그대로 남아 근처 행성의 시민들을 계속 끌어들입니다.
+
+[COLOR=UIDefaultHighlight]해적 스타베이스 출현, 프리깃 함선 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1e_Name</Label>
+    <String>위기: 분리 독립 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1e_Dec</Label>
+    <String>우리 제국에 재합류하자는 운동은 폭력적으로 진압됩니다. 우리는 그들이 제 갈 길을 가도록 내버려 두었지만, 해적들은 그렇게 무심하지 않았습니다. 이제 해적들은 어스파이어 스타베이스에서 공공연히 거래하며 근처 식민지를 약탈합니다.
+
+[COLOR=UIDefaultHighlight]해적 스타베이스 출현, 해적 함선 출현[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Name</Label>
+    <String>위기: 분리 독립 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Dec</Label>
+    <String>한동안 어스파이어 공동체와의 합의는 잘 굴러갔습니다. 그들은 꼬박꼬박 분담금을 내며 자기들끼리 조용히 지냈습니다. 하지만 이제 그곳 시민들은 자원이 부족하다고 불평하며, 분담금 때문에 자기 시민을 부양할 수 없다고 탓합니다. 결국 납부가 밀렸고, 가까운 시일 안에 낼 수 있을 것 같지도 않습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice1Dec</Label>
+    <String>분담금이 너무 높습니다. 그들이 감당할 수 있는 수준으로 낮추십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice1BonusDec</Label>
+    <String>+5 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice2Dec</Label>
+    <String>분담금을 없애고 대신 어스파이어가 정부 계약을 맡게 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice2BonusDec</Label>
+    <String>+5 실용, {STATCHANCE}% 실용 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice3Dec</Label>
+    <String>빚을 메우도록 자산을 강제로 압류하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice3BonusDec</Label>
+    <String>+5 악의, {STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2a_Name</Label>
+    <String>위기: 분리 독립 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2a_Dec</Label>
+    <String>분담금이 높다는 불평은 계속되지만, 금액을 줄여 준 덕분에 어스파이어는 재정을 맞추고 시민들에게 서비스를 제공하기 시작했습니다. 당분간은 안정적으로 우리에게 계속 돈을 낼 수 있을 것입니다. 그리고 근처 행성에서 계속 시민을 끌어모읍니다.
+
+[COLOR=UIDefaultHighlight]수입 스타베이스 출현[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2b_Name</Label>
+    <String>위기: 분리 독립 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2b_Dec</Label>
+    <String>우리는 소규모 제조 일감을 어스파이어에 넘기기 시작했고, 그들은 우리 국경 안에 머무는 대가로 기꺼이 원가에 일을 해 줍니다. 덕분에 근처 모든 조선소와 행성의 효율과 생산량이 높아졌습니다.
+
+[COLOR=UIDefaultHighlight]생산 스타베이스 출현[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2c_Name</Label>
+    <String>위기: 분리 독립 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2c_Dec</Label>
+    <String>우리는 소규모 제조 일감을 어스파이어에 넘기기 시작했고, 그들은 우리 국경 안에 머무는 대가로 원가에 일을 해 줍니다. 덕분에 생산성이 크게 높아졌지만, 어스파이어가 납품한 부품의 품질이 낮아 군함에 쓰면 나중에 문제가 생길 수 있다는 우려가 많습니다.
+
+[COLOR=UIDefaultHighlight]생산 스타베이스 출현, 100턴 동안 함선 내구도 -10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2d_Name</Label>
+    <String>위기: 분리 독립 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2d_Dec</Label>
+    <String>어스파이어가 빚을 받아 내려는 우리 군을 잠시 막아 보지만, 곧바로 진압됩니다. 우리 병사들이 빚을 갚을 만큼의 화물을 들고 나가는 동안 그들이 할 수 있는 일은 거의 없습니다. 당장은 빚을 갚았지만, 그들은 우리가 한 일을 잊지 않을 것이며 앞으로 골칫거리가 될 것입니다.
+
+[COLOR=UIDefaultHighlight]해적 스타베이스 출현, +300 크레딧[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2e_Name</Label>
+    <String>위기: 분리 독립 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2e_Dec</Label>
+    <String>어스파이어가 저항하려고 우리 함선 한 척에 발포해 격침시킵니다. 그들은 과대망상에 빠졌으며, 진압해야 합니다.
+
+[COLOR=UIDefaultHighlight]해적 스타베이스 출현[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Name</Label>
+    <String>위기: 분리 독립 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Dec</Label>
+    <String>병사들이 몇 주 동안은 통제를 유지합니다. 하지만 새로 무장한 어스파이어 병력이 갑자기 봉기하자 허를 찔립니다. 미처 대응하기도 전에 병사들은 투옥됩니다. 이제 어스파이어는 당신이 그들의 주권을 인정하기 전까지 병사들을 풀어 주지 않겠다고 위협합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice1Dec</Label>
+    <String>병사들을 풀어 주는 대가로 독립을 인정하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice1BonusDec</Label>
+    <String>+5 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice2Dec</Label>
+    <String>대사를 보내 어스파이어 지도부를 설득하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice3Dec</Label>
+    <String>팀을 보내 스타베이스에 진입하고 갇힌 병사들을 무력으로 구출하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3a_Name</Label>
+    <String>위기: 분리 독립 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3a_Dec</Label>
+    <String>어스파이어는 아무 사고 없이 병사들을 풀어 주고 독립을 자축합니다. 언론은 우리 제국에 맞서 굴복시켰다고 승리감에 젖어 떠드는 어스파이어 지도자들의 인터뷰로 넘쳐납니다. 당신이 아기, 비둘기, 푸딩 그릇에게 굽실거리는 풍자 만화가 유행합니다. 이 때문에 더 많은 시민이 우리 행성을 떠나 어스파이어에 합류합니다.
+
+[COLOR=UIDefaultHighlight]해적 스타베이스 출현, 25턴 동안 -10% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3b_Name</Label>
+    <String>위기: 분리 독립 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3b_Dec</Label>
+    <String>우리 대사는 어스파이어 지도부에 단 하나의 선택지만 내놓습니다. 붙잡은 병사들을 풀어 주지 않으면 더 이상 대화는 없다는 것입니다. 그렇게 하기 전까지 어스파이어는 선전포고를 한 것이며, 그에 대한 대응은 군사 행동뿐이라고 못 박습니다. 며칠 뒤 어스파이어 지도부가 마음을 돌려 병사들을 풀어 주고, 진짜 협상이 시작됩니다. 그들과 긴밀히 협력한 끝에, 대사는 근처 행성에서 물자를 사들이는 조건으로 그들이 남아 있도록 하는 합의를 끌어냅니다. 어스파이어는 동의하고, 대사는 단호한 태도와 협상력으로 칭송받습니다.
+
+[COLOR=UIDefaultHighlight]수입 스타베이스 출현, 새 위기 관리자 해금 (정부 화면에서 배정)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3c_Name</Label>
+    <String>위기: 분리 독립 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3c_Dec</Label>
+    <String>며칠간의 대화는 아무 진전이 없습니다. 어스파이어 지도부는 요구를 들어주지 않으면 붙잡은 병사 한 명을 에어록 밖으로 내보내겠다고 위협합니다. 우리 대사가 물러서지 않자 그들은 위협을 실행에 옮깁니다. 우리는 서둘러 대사를 불러들였고, 병사 한 명이 목숨을 잃었습니다. 이제 이것은 외교로 풀 문제가 아닙니다.
+
+[COLOR=UIDefaultHighlight]해적 스타베이스 출현, 25턴 동안 -25% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3d_Name</Label>
+    <String>위기: 분리 독립 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3d_Dec</Label>
+    <String>우리 장군은 병사들이 허를 찔린 것을 수치스럽게 여겼습니다. 이제 그 빚을 갚습니다. 함선들이 모든 도킹 포트에 달라붙고, 중무장한 병사들이 스타베이스로 쏟아져 들어가는 동안 육중한 군함이 조선소 위에 떠서 움직임을 감시합니다. 몇 발의 총성이 오가지만, 당신의 병사들이 순식간에 제압하고 스타베이스를 점령해 사상자는 없습니다. 장군이 스타베이스에 발을 들이자 어스파이어 지도자들이 체포됩니다. 스타베이스는 완전히 우리 손에 들어왔습니다.
+
+[COLOR=UIDefaultHighlight]스타베이스 획득, 새 위기 관리자 해금 (정부 화면에서 배정)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3e_Name</Label>
+    <String>위기: 분리 독립 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3e_Dec</Label>
+    <String>우리 군은 병사들이 허를 찔린 것을 수치스럽게 여겼습니다. 이제 그 빚을 갚습니다. 함선들이 도킹 포트에 달라붙고, 중무장한 병사들이 스타베이스로 쏟아져 들어갑니다. 몇 발의 총성이 오가고 사상자도 조금 나오지만, 당신의 병사들이 제압하고 스타베이스를 점령합니다. 하지만 그 전에 어스파이어 지도자들이 함선을 타고 달아납니다.
+
+[COLOR=UIDefaultHighlight]스타베이스 획득, 해적 함선 출현[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Name</Label>
+    <String>위기: 우주 괴물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Dec</Label>
+    <String>지금껏 본 어떤 함선보다도 거대한 무시무시한 우주 괴수가 알려진 우주의 변두리에 나타나 우리 쪽으로 다가오고 있습니다. 그것이 무엇을 원하는지, 아니 무언가를 원하기는 하는지조차 아무도 모릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice1Dec</Label>
+    <String>괴물과 접촉을 시도하십시오. 평화롭게 공존할 수 있을지 알아봅시다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice1BonusDec</Label>
+    <String>+5 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice2Dec</Label>
+    <String>함대를 모아 괴물을 겁주어 (아니면 싸워서) 쫓아내십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice2BonusDec</Label>
+    <String>+5 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice3Dec</Label>
+    <String>괴수를 포획해 보십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice3BonusDec</Label>
+    <String>+5 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Name</Label>
+    <String>위기: 우주 괴물 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Dec</Label>
+    <String>괴수는 기존의 어떤 통신 규약에도 응답하지 않지만, 통신이 그의 관심을 끌기는 합니다. 괴물은 곧 진로를 바꿔 우리 행성들을 향해 곧장 다가옵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice1Dec</Label>
+    <String>괴물과 소통하려는 노력을 배로 늘리십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice2Dec</Label>
+    <String>괴물과 싸울 계획을 세우십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice3Dec</Label>
+    <String>식민지를 대피시키십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1a_Name</Label>
+    <String>위기: 우주 괴물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1a_Dec</Label>
+    <String>마지막 순간, 과학자 한 명이 괴수가 중성미자 방출에 반응한다는 사실을 알아냅니다. 당신은 이를 이용해 괴수를 식민지에서 멀리 떨어진 깊은 우주로 유인합니다. 그 과학자는 괴물로부터 당신의 행성들을 구한 인물로 이름을 떨칩니다.
+
+[COLOR=UIDefaultHighlight]새 위기 관리자 해금 (정부 화면에서 배정)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1b_Name</Label>
+    <String>위기: 우주 괴물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1b_Dec</Label>
+    <String>괴물과 소통하려는 모든 시도가 실패합니다. 괴물은 {PLANETNAME}에 이르자 손쉽게 행성을 파괴한 뒤 다시 깊은 우주로 돌아갑니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 황폐화[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1c_Name</Label>
+    <String>위기: 우주 괴물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1c_Dec</Label>
+    <String>기적적으로 막판 방어가 통합니다. 괴수에게 피해를 주지는 못했지만, 깜짝 놀라게 해서 더 쉬운 먹잇감을 찾아 다른 곳으로 가게 만들었습니다. 전투에 참여한 모두가 값진 교훈을 얻습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: +3 함선 사거리[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1d_Name</Label>
+    <String>위기: 우주 괴물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1d_Dec</Label>
+    <String>방어를 준비할 시간이 너무 부족해 함대는 승산이 없습니다. 괴물은 식민지 방어선을 손쉽게 무너뜨렸고, 이제 우리 함선에 맛을 들였습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1e_Name</Label>
+    <String>위기: 우주 괴물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1e_Dec</Label>
+    <String>{PLANETNAME}의 시민 전원을 무사히 대피시켰습니다. 괴수는 정체 모를 에너지 무기로 식민지를 순식간에 처참하게 파괴합니다. 그리고 깊은 우주로 돌아가 다시는 모습을 드러내지 않습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 황폐화, 식민선 2척 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Name</Label>
+    <String>위기: 우주 괴물 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Dec</Label>
+    <String>괴수에 맞서려고 함대를 모으지만, 괴수는 아랑곳하지 않고 계속 다가옵니다. 마침내 당신은 보유한 가장 강력한 무기로 괴수를 쏩니다. 그제야 괴수의 관심을 끌었습니다. 괴수가 진로를 틀어 당신의 함대로 다가옵니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice1Dec</Label>
+    <String>괴물과 소통을 시도하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice2Dec</Label>
+    <String>다시 쏘십시오. 더 세게.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice3Dec</Label>
+    <String>도망치십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2a_Name</Label>
+    <String>위기: 우주 괴물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2a_Dec</Label>
+    <String>당신이 필사적으로 통신을 연결하려는 사이, 괴수가 다가와 함선 한 척을 파괴하면서 중성미자 폭발이 일어납니다. 이것이 괴수의 관심을 끕니다. 재빨리 머리를 굴린 장군 한 명이 통제된 중성미자 폭발로 괴수를 함대에서 조심스럽게 떼어 놓습니다. 이 장군의 기지는 당신의 모든 행성에 이름을 떨칩니다.
+
+[COLOR=UIDefaultHighlight]새 위기 관리자 해금 (정부 화면에서 배정)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2b_Name</Label>
+    <String>위기: 우주 괴물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2b_Dec</Label>
+    <String>모든 소통 시도가 실패합니다. 괴수는 방어 함대를 압도한 뒤, 더 쉬운 먹잇감을 찾아 떠나갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2c_Name</Label>
+    <String>위기: 우주 괴물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2c_Dec</Label>
+    <String>무기가 큰 피해를 주지는 못했지만, 괴수의 기를 꺾은 것 같습니다. 괴수는 진로를 바꿔 더 쉬운 먹잇감을 찾아 당신의 문명에서 멀어집니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 +25% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2d_Name</Label>
+    <String>위기: 우주 괴물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2d_Dec</Label>
+    <String>괴수를 쫓아내려는 모든 시도가 실패합니다. 괴수는 식민지 함대를 압도했고, 이제 우리 함선에 맛을 들였습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2e_Name</Label>
+    <String>위기: 우주 괴물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2e_Dec</Label>
+    <String>모든 함선에 후퇴를 명령해 흩어지게 합니다. 괴수는 그중 한 척을 쫓아가다가 곧 흥미를 잃고, 당신의 문명에서 멀리 떠나갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Name</Label>
+    <String>위기: 우주 괴물 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Dec</Label>
+    <String>연구선 한 척이 다가가 폭약과 전기 충격으로 숱한 실험을 한 끝에, 괴수가 중성미자 방출기에 끌린다는 사실을 알아냅니다. 포획했다고 하기는 어렵지만, 이제 빵 부스러기를 뿌리듯 괴수를 이리저리 이끌 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice1Dec</Label>
+    <String>중성미자 굴레를 만들어 괴물을 조종하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice2Dec</Label>
+    <String>순수한 무력으로 괴물을 굴복시키십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice3Dec</Label>
+    <String>너무 위험합니다. 괴물을 멀리 유인하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3a_Name</Label>
+    <String>위기: 우주 괴물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3a_Dec</Label>
+    <String>중성미자 흔적이 괴물을 새로 개발한 굴레로 이끕니다. 굴레가 괴물에게 단단히 채워지고, 문명 전체가 지켜보는 가운데 과학자들이 괴물에게 첫 명령을 내립니다. 모두가 지켜보는 앞에서 괴물은 명령을 따라, 과학자들이 가리키는 곳이면 어디든 신나게 날아가 공격합니다.
+
+[COLOR=UIDefaultHighlight]우주 괴물 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3b_Name</Label>
+    <String>위기: 우주 괴물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3b_Dec</Label>
+    <String>중성미자 흔적이 괴물을 새로 개발한 굴레로 이끕니다. 굴레가 괴물에게 단단히 채워지고, 문명 전체가 지켜보는 가운데 과학자들이 괴물에게 첫 명령을 내립니다. 그런데 굴레 어딘가가 고장 난 모양입니다. 괴물은 예상대로 끌려가기는커녕 날뛰며 눈에 보이는 모든 것을 공격합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3c_Name</Label>
+    <String>위기: 우주 괴물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3c_Dec</Label>
+    <String>함대가 가진 모든 것을 괴물에게 퍼붓습니다. 우주는 폭발과 레이저, 파편으로 가득한 총천연색 악몽으로 변합니다. 괴물은 포격을 버텨 내지만, 결국 굴복해 지치고 다친 채 우주를 떠다닙니다. 또 한 번 일제 사격을 하겠다고 위협하자 괴물은 반응을 보이고, 함대에 떠밀려 움직입니다.
+
+[COLOR=UIDefaultHighlight]우주 괴물 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3d_Name</Label>
+    <String>위기: 우주 괴물 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3d_Dec</Label>
+    <String>함대가 가진 모든 것을 괴물에게 퍼붓습니다. 우주는 폭발과 레이저, 파편으로 가득한 총천연색 악몽으로 변합니다. 불꽃놀이가 걷히자 괴물은 여전히 그 자리에 있고, 잔뜩 화가 나 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3e_Name</Label>
+    <String>위기: 우주 괴물 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3e_Dec</Label>
+    <String>중성미자 빵 부스러기로 괴수를 알려진 우주의 끝자락까지 유인합니다. 괴수는 그대로 떠나갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Name</Label>
+    <String>위기: 반역 장군</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Dec</Label>
+    <String>가장 존경받는 장군 중 한 명이 당신의 통치에 반대하는 은밀한 여론전을 시작했습니다. 그는 외계 문명의 위협을 생각하면 군비 지출이 턱없이 낮다며 분노하고 있습니다. 지지 세력이 빠르게 불어나고 있어, 쿠데타가 임박했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice1Dec</Label>
+    <String>장군을 설득하십시오. 은하 제국이라는 당신의 비전을 지지하도록 납득시키십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice1BonusDec</Label>
+    <String>+5 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice2Dec</Label>
+    <String>내버려 두십시오. 당신의 백성은 결코 당신을 배신하지 않을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice2BonusDec</Label>
+    <String>+5 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice3Dec</Label>
+    <String>그 어리석은 자를 처형하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice3BonusDec</Label>
+    <String>+5 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Name</Label>
+    <String>위기: 반역 장군 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Dec</Label>
+    <String>반역 장군을 집무실로 불러 자신을 둘러싼 소문에 대해 해명하게 합니다. 그는 아무것도 부인하지 않으며, 갖은 노력에도 그를 설득하기는 어려워 보입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice1Dec</Label>
+    <String>내버려 두십시오. 당신의 백성은 결코 당신을 배신하지 않을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice2Dec</Label>
+    <String>장군을 매수하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정, -50 크레딧</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice3Dec</Label>
+    <String>그 어리석은 자를 처형하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1a_Name</Label>
+    <String>위기: 반역 장군 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1a_Dec</Label>
+    <String>과연 당신의 판단이 옳았습니다. 며칠 만에 장군이 사라집니다. 충성스러운 백성 누군가가 처리했음이 틀림없습니다. 사정을 아는 이들은 모두 당신이 이 일을 처리한 방식에 조용히 감탄합니다.
+
+[COLOR=UIDefaultHighlight]50턴 동안 +10% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1b_Name</Label>
+    <String>위기: 반역 장군 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1b_Dec</Label>
+    <String>당신의 판단은 절반만 맞았습니다. 제멋대로 내버려 두자 장군은 당신의 통치에 대해 숱한 의심을 퍼뜨립니다. 얼마 뒤 그는 자기 사람에게 살해당합니다. 반역자에게 충성이란 없는 법이니까요. 하지만 피해는 이미 벌어졌습니다.
+
+[COLOR=UIDefaultHighlight]50턴 동안 -10% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1c_Name</Label>
+    <String>위기: 반역 장군 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1c_Dec</Label>
+    <String>장군은 허영심이 강하고 현대 생활의 호사를 무척 즐기는 사람입니다. 그는 쉽게 돈에 넘어갔고, 곧 당신의 가장 강력한 지지자가 됩니다.
+
+[COLOR=UIDefaultHighlight]새 위기 관리자 해금 (정부 화면에서 배정)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1d_Name</Label>
+    <String>위기: 반역 장군 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1d_Dec</Label>
+    <String>장군은 돈을 받지만, 이를 약점으로 여기고 선동을 조금 줄일 뿐입니다. 당신의 지지 기반은 날이 갈수록 깎여 나갑니다.
+
+[COLOR=UIDefaultHighlight]50턴 동안 -10% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1e_Name</Label>
+    <String>위기: 반역 장군 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1e_Dec</Label>
+    <String>당신을 거스르면 어떻게 되는지 모두가 알도록 반역자를 처형하라고 명령합니다. 교훈은 확실히 전달되었습니다. 덤으로 그의 재산을 정리하면서 국고도 조금 불어납니다.
+
+[COLOR=UIDefaultHighlight]+350 크레딧[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Name</Label>
+    <String>위기: 반역 장군 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Dec</Label>
+    <String>장군이 쿠데타를 일으킵니다. 예상대로 당신의 부하 대다수는 충성을 지킵니다. 하지만 전부는 아닙니다. 일부는 장군의 말에 넘어가 군함 몇 척을 장악하고 권력을 빼앗으려 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice1Dec</Label>
+    <String>내버려 두십시오. 백성들은 곧 정신을 차릴 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 자애 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice2Dec</Label>
+    <String>군대를 보내 반란을 진압하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice3Dec</Label>
+    <String>장군의 요구를 들어주고 군비 지출을 늘리십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice3BonusDec</Label>
+    <String>-10% 수입, +5% 군사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2a_Name</Label>
+    <String>위기: 반역 장군 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2a_Dec</Label>
+    <String>당신의 백성은 바라던 대로 충성스러웠고, 곧 장군을 제국 국경 밖으로 완전히 추방합니다. 오히려 이 일을 겪으며 당신에 대한 지지는 더욱 굳건해집니다.
+
+[COLOR=UIDefaultHighlight]25턴 동안 +10% 사기, +20 자애[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2b_Name</Label>
+    <String>위기: 반역 장군 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2b_Dec</Label>
+    <String>{PLANETNAME}의 백성들이 반역자의 달콤한 말에 넘어갑니다. 식민지는 여전히 우리 것이지만, 그들은 영원히 우리에게 반감을 품을 것입니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 영구 -25% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2c_Name</Label>
+    <String>위기: 반역 장군 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2c_Dec</Label>
+    <String>당신의 군대는 {PLANETNAME}의 반란군을 손쉽게 진압하며, 그 과정에서 사상자도 미미합니다. 제국 전역의 모두가 당신을 거스른 대가가 무엇인지 깨닫습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 +25% 사기 및 영향력[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2d_Name</Label>
+    <String>위기: 반역 장군 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2d_Dec</Label>
+    <String>군대가 반란군을 진압하지만, 상당한 민간인 사상자가 발생합니다. 언론은 파괴된 학교, 환자와 사망자를 감당하지 못해 허덕이는 병원의 모습으로 넘쳐납니다. 파괴의 현장은 제국 전역에서 좋지 않은 반응을 얻습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 -25% 사기 및 영향력[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2e_Name</Label>
+    <String>위기: 반역 장군 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2e_Dec</Label>
+    <String>장군은 당신의 제안을 받아들이고 추종자들과 함께 성공을 자축합니다. 당장의 위기는 피했지만, 시민들은 반역 장군 한 명이 정책을 좌지우지하게 둔 정부라면 틀림없이 나약할 것이라고 수군댑니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 -5% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Name</Label>
+    <String>위기: 반역 장군 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Dec</Label>
+    <String>반역 장군은 몇 주에 걸쳐 치열한 군사 재판을 받습니다. 그는 무죄를 주장하고, 일부 증인은 증언을 바꾸며, 또 다른 증인들은 그냥 사라져 버립니다. 판결 발표 전날, 대다수가 그가 쿠데타를 적극적으로 모의했다고 믿고 있음에도 군사 재판부가 유죄를 선고할 증거를 확보하지 못했다는 보고를 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice1Dec</Label>
+    <String>군사 재판부와 이야기할 사람을 보내십시오. 설득할 수 있을지도 모릅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice2Dec</Label>
+    <String>과학자들이 장군의 통신 시스템을 조사하게 하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice3Dec</Label>
+    <String>제국 정부에 증거 따위는 필요 없습니다. 어쨌든 유죄 판결을 내리고 처형하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3a_Name</Label>
+    <String>위기: 반역 장군 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3a_Dec</Label>
+    <String>당신의 자문관이 군사 재판부 위원 한 명 한 명을 만나 모든 증거를 함께 검토합니다. 그는 결정적인 증거 하나는 없어도, 수상한 회합과 사라진 메시지, 의심스러운 여행이 산더미처럼 쌓여 설득력 있는 논거가 된다고 주장합니다.
+
+판결이 발표되자, 자문관이 재판부를 설득해 유죄 판결을 이끌어 내는 데 성공했음을 알게 됩니다. 장군은 부당하다고 울부짖지만, 당신은 정의의 저울을 뒤엎지 않았다는 사실에 마음이 편합니다. 저울을 살짝 당신 쪽으로 기울였을지는 몰라도 말이죠.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 식민지당 +5 영향력[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3b_Name</Label>
+    <String>위기: 반역 장군 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3b_Dec</Label>
+    <String>당신의 자문관이 군사 재판부 위원 한 명 한 명을 만나 모든 증거를 함께 검토합니다. 그는 결정적인 증거 하나는 없어도, 수상한 회합과 사라진 메시지, 의심스러운 여행이 산더미처럼 쌓여 설득력 있는 논거가 된다고 주장합니다.
+
+하지만 결국 역부족이었습니다. 재판부는 여전히 장군에게 무죄를 선고하고 그는 풀려납니다. 그가 {PLANETNAME}(으)로 은퇴하자, 그 행성은 즉시 당신에게 반감을 품게 됩니다. 그 어떤 것도 그의 짓이라는 증거는 찾을 수 없지만요.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 영구 -25% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3c_Name</Label>
+    <String>위기: 반역 장군 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3c_Dec</Label>
+    <String>과학자 한 명이 장군이 어느 제조 공장에서 공모자를 만났다는 사실을 밝혀냅니다. 그곳은 용광로에서 금속 막대를 찍어 내는 방이었습니다. 장비가 워낙 정밀해서, 방 안의 목소리만으로도 뜨거운 금속에 미세한 자국이 남았습니다. 과학자는 그 자국을 측정해 방에서 오간 대화를 재생해 냈고, 장군이 쿠데타를 모의한 증거를 들을 수 있었습니다.
+
+이 증거를 바탕으로 장군은 유죄 판결을 받습니다. 시민들은 당신의 공정함과 증거를 찾아낸 과학자의 재능에 박수를 보냅니다.
+
+[COLOR=UIDefaultHighlight]새 위기 관리자 해금 (정부 화면에서 배정)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3d_Name</Label>
+    <String>위기: 반역 장군 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3d_Dec</Label>
+    <String>과학자들이 수집된 모든 자료를 며칠 동안 샅샅이 살펴보다가 그만 녹취록 일부를 실수로 지워 버립니다. 재판부는 지연과 그들의 무능에 짜증을 냅니다. 결국 재판부는 여전히 장군에게 무죄를 선고하고 그는 풀려납니다. 그가 {PLANETNAME}(으)로 은퇴하자, 그 행성은 즉시 당신에게 반감을 품게 됩니다. 그 어떤 것도 그의 짓이라는 증거는 찾을 수 없지만요.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 영구 -25% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3e_Name</Label>
+    <String>위기: 반역 장군 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3e_Dec</Label>
+    <String>군사 재판부의 판결은 끝내 발표되지 않고, 증언은 기밀로 분류됩니다. 하지만 반역 장군의 처형은 당신에게 맞서려는 자들에 대한 경고로 언론에 대대적으로 보도됩니다. 시민 대부분은 재판이 끝나지 않았다는 사실조차 눈치채지 못하지만, 몇몇은 법정이 당신의 술책을 위한 꼭두각시일 뿐이라고 느낍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Name</Label>
+    <String>위기: 뇌 기생충</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Dec</Label>
+    <String>시민 일부가 토착 기생충에게 당해 정신 기능을 빼앗겼습니다. 이 기생충들이 당신의 백성을 대변인 삼아 당신과 이야기를 나누고 싶어 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice1Dec</Label>
+    <String>기생충과 대화하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice1BonusDec</Label>
+    <String>+5 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice2Dec</Label>
+    <String>치료법을 찾으십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice2BonusDec</Label>
+    <String>+5 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice3Dec</Label>
+    <String>이 생물을 무기로 만들어 보십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice3BonusDec</Label>
+    <String>+5 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Name</Label>
+    <String>위기: 뇌 기생충 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Dec</Label>
+    <String>기생충들은 수천 년 동안 살아온 자신들의 세계에 당신의 백성이 침입하고 있다고 알립니다. 그들은 우리를 해칠 생각이 없으며, 오히려 우리와 평화롭게 공존하기를 바랍니다. 이를 받아들이면 동맹을 얻겠지만, 식민지의 통제권을 잃을 수도 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice1Dec</Label>
+    <String>기생충의 조건을 받아들이십시오. 새 동맹은 언제나 환영입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice2Dec</Label>
+    <String>치료법을 찾으십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice3Dec</Label>
+    <String>식민지 전체를 파괴하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice3BonusDec</Label>
+    <String>+10 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1a_Name</Label>
+    <String>위기: 뇌 기생충 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1a_Dec</Label>
+    <String>기생충들은 당신과 합의하고 무역 협정에 서명합니다. 얼마 지나지 않아 그들은 {PLANETNAME}에 퍼졌고, 그 행성의 연구 성과가 크게 늘어납니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 영구 +50% 연구[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1b_Name</Label>
+    <String>위기: 뇌 기생충 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1b_Dec</Label>
+    <String>기생충과의 협상은 순탄치 않습니다. 그들은 예의를 지키기는 하지만, {PLANETNAME} 시민들에 대한 장악을 풀지 않으며 식민지의 목표에도 협조하지 않습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 영구 -25% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1c_Name</Label>
+    <String>위기: 뇌 기생충 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1c_Dec</Label>
+    <String>기생충의 전파 경로에 관한 역학 자료를 연구한 끝에, 과학자 한 명이 {PLANETNAME}에서 뇌 기생충에 독성이 있는 식물을 찾아냅니다. 그는 이 식물로 치료제를 합성해, 식민지 주민들이 지닌 기생충의 독특한 지식은 일부 남긴 채 기생충의 지배에서 풀어 줍니다.
+
+시민들은 과학자의 뛰어난 재능에 박수를 보냅니다.
+
+[COLOR=UIDefaultHighlight]새 위기 관리자 해금 (정부 화면에서 배정)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1d_Name</Label>
+    <String>위기: 뇌 기생충 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1d_Dec</Label>
+    <String>기생충은 연구원들이 지금껏 본 어떤 것과도 달라서 진척이 더딥니다. 마침내 기생충을 치료하는 화학 혼합물을 찾아내지만, 이 때문에 {PLANETNAME}의 식민지 주민도 많이 목숨을 잃습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 인구 -50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1e_Name</Label>
+    <String>위기: 뇌 기생충 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1e_Dec</Label>
+    <String>함선들이 식민지에 무기를 겨눠, 식민지는 물론 기생충이 발견된 모든 주변 지역까지 쓸어버립니다. 극단적인 조치지만, 이제 다시 안전하게 식민지로 삼을 수 있는 행성을 얻었습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 인구 -50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Name</Label>
+    <String>위기: 뇌 기생충 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Dec</Label>
+    <String>기생충은 당신의 고향 행성에서 본 어떤 것과도 달라서 진척이 더딥니다. 하지만 마침내 연구원들이 치료제 후보를 내놓습니다. 유일한 부작용은 명백히 지능과 지각을 갖춘 생명체인 뇌 기생충을 영원히 멸종시킨다는 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice1Dec</Label>
+    <String>증상을 보이는 시민에게만 치료제를 투여하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 과학 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice2Dec</Label>
+    <String>기생충을 위협하십시오. 복종하지 않으면 치료제를 쓰겠다고.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 외교 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice3Dec</Label>
+    <String>만일을 위해 모두를 치료하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2a_Name</Label>
+    <String>위기: 뇌 기생충 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2a_Dec</Label>
+    <String>과학자들은 {PLANETNAME}의 뇌 기생충 감염 사례를 모두 찾아내 시민들을 치료했다고 믿습니다. 일부 시민이 부작용을 겪지만 미미한 수준이며, 시민들은 당신의 판단력과 실행력에 환호합니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 영구 +25% 사기[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2b_Name</Label>
+    <String>위기: 뇌 기생충 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2b_Dec</Label>
+    <String>과학자들은 뇌 기생충 감염 사례를 모두 찾아냈다고 생각했습니다. 하지만 틀렸습니다. 일부가 빠져나가 숨어든 뒤, 천천히 새 숙주로 퍼지며 {PLANETNAME}에서 당신의 노력을 방해하려고 온갖 짓을 다 합니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 영구 -30% 생산[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2c_Name</Label>
+    <String>위기: 뇌 기생충 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2c_Dec</Label>
+    <String>치료제를 상수도나 대기에 퍼뜨릴 수 있습니다. 이를 살짝 시연해 보이자 뇌 기생충들은 즉시 고분고분해집니다. 이제 {PLANETNAME}에 가려는 사람은 거의 없겠지만, 뇌 기생충들은 숙주들에게 우리 연구소에서 오랜 시간 일하도록 명령하고, 이는 우리에게 이득이 됩니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 영구 +25% 연구[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2d_Name</Label>
+    <String>위기: 뇌 기생충 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2d_Dec</Label>
+    <String>뇌 기생충은 숙주를 지배하는 데 익숙할 뿐, 지배당하는 데는 익숙하지 않습니다. 그들은 당신의 위협에 반발해 식민지를 파괴하기 시작합니다. 이에 과학자들이 치료제를 살포해 그들을 제압합니다. 하지만 그 전에 일부가 함선 몇 척을 탈취해 당신을 공격합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2e_Name</Label>
+    <String>위기: 뇌 기생충 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2e_Dec</Label>
+    <String>만일을 위해 {PLANETNAME}의 모든 주민을 치료합니다. 과학자들의 예상대로 일부는 여러 세대에 걸쳐 이어질 심각한 부작용을 겪습니다. 하지만 결국 위협은 사라졌습니다.
+
+[COLOR=UIDefaultHighlight]{PLANETNAME} 영구 -25% 성장[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Name</Label>
+    <String>위기: 뇌 기생충 (2부)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Dec</Label>
+    <String>기생충 표본 몇 개를 포획하는 데 성공합니다. 이것들을 채운 작은 용기 하나면 수천 명을 손쉽게 감염시킬 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice1Dec</Label>
+    <String>은하계에 우리의 새 무기를 알리십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 악의 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice2Dec</Label>
+    <String>적 하나에게 몰래 사용하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 군사 판정</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice3Dec</Label>
+    <String>더 약한 기생충을 만듭시다. 감염자를 행복하게 만들 정도로만.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3a_Name</Label>
+    <String>위기: 뇌 기생충 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3a_Dec</Label>
+    <String>은하계 곳곳의 문명이 당신의 새 무기에 크게 경계합니다. 이제 모두가 우리를 거스르기 전에 두 번 생각할 것입니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: +2 외교[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3b_Name</Label>
+    <String>위기: 뇌 기생충 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3b_Dec</Label>
+    <String>은하계 곳곳의 문명이 당신의 새 무기에 크게 경계합니다. 안타깝게도 이는 두려움보다는 당신의 악행을 막겠다는 결의를 불러일으킵니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: -2 외교[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3c_Name</Label>
+    <String>위기: 뇌 기생충 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3c_Dec</Label>
+    <String>우리 군은 포획한 뇌 기생충에 다른 문명의 구성원들을 서서히 노출시킵니다. 그들은 겉으로는 자기 제국의 충성스러운 시민인 척 살아가지만, 속으로는 당신에게 충성하게 만드는 기생충을 품고 있습니다. 외교관, 상인, 병사 모두가 때가 오면 가면을 벗고 당신을 섬길 준비가 되어 있습니다. 적 행성을 침공하기가 분명 훨씬 쉬워질 것입니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: +25% 병력[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3d_Name</Label>
+    <String>위기: 뇌 기생충 - 실패</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3d_Dec</Label>
+    <String>과학자들은 외계 종족의 생리적 차이를 고려하지 않았습니다. 거의 한 달이 지나자 뇌 기생충이 숙주에 대한 통제력을 잃으면서 숙주들이 살인적인 광기에 빠집니다. 당신이 개입했다는 증거는 끝내 나오지 않지만, 여러 문명이 피해자들 모두 미치기 몇 주 전에 당신의 요원과 접촉했다는 사실에 주목합니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: -2 외교[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3e_Name</Label>
+    <String>위기: 뇌 기생충 - 성공</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3e_Dec</Label>
+    <String>과학자들이 숙주를 지배하지는 못하지만 기분은 조절할 수 있는 약한 변종 기생충을 만들어 냅니다. 이를 관광지에 퍼뜨려 행복감을 불러일으킵니다. 덕분에 당신의 휴양지는 우주 최고가 됩니다. 가끔 살인적인 광기라는 부작용이 나타나지만, 과학자들은 충분히 정상 범위 안이라고 말합니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: +1% 관광[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

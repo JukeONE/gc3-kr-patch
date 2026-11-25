@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetTraitText.XML -->
+
+ 
+  <StringTable>
+    <Label>SterileWorld_Name</Label>
+    <String>[ICON=SterileWorldIcon] 불모 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SterileWorld_Dec</Label>
+    <String>모든 생명체에 적대적인 행성이지만, 통제된 실험을 하기에는 그만입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertileWorld_Name</Label>
+    <String>[ICON=FertileWorldIcon] 비옥한 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertileWorld_Dec</Label>
+    <String>제국 하나를 먹여 살릴 수 있는 행성입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TranquilWorld_Name</Label>
+    <String>[ICON=TranquilWorldIcon] 평온한 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TranquilWorld_Dec</Label>
+    <String>결국 은퇴자들에게 점령당할 것입니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VolcanicWorld_Name</Label>
+    <String>[ICON=ValcanicWorldIcon] 화산 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VolcanicWorld_Dec</Label>
+    <String>풍부한 에너지는 좋지만, 지진은 정말 지긋지긋합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FissuredWorld_Name</Label>
+    <String>[ICON=FissuredWorldIcon] 균열 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FissuredWorld_Dec</Label>
+    <String>지표는 적대적이지만, 비옥한 균열과 채굴할 천연자원이 풍부합니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BombardedWorld_Name</Label>
+    <String>[ICON=BombardedWorldIcon] 폭격당한 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BombardedWorld_Dec</Label>
+    <String>대부분 물이 고인 칼데라로 가득한 땅이며, 지열 에너지가 풍부합니다.</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ArceanTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>ArceanTechTree_Name</Label>
+    <String>아르케안 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTechTree_ShortDec</Label>
+    <String>요새화에 특화된 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTechTree_Dec</Label>
+    <String>요새화에 특화된 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanColonizationTech_Name</Label>
+    <String>재식민화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanColonizationTech_Dec</Label>
+    <String>여러 세대에 걸친 감금 끝에 아르케안 민족은 마침내 자유를 얻었습니다. 이제 정당히 우리 것인 행성들을 되찾기 시작할 때입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoIndustrializationTech_Dec</Label>
+    <String>식민지화에 관해 알던 모든 것을 다시 배워야 했습니다. 다른 행성에서 작동하도록 장비를 개조하는 법까지 포함해서요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanManufacturingFocus1_Dec</Label>
+    <String>생산 센터를 군수 생산 특화로 개조하면 우리를 유심히 지켜보는 이들에게 꽤 적대적인 메시지를 보내게 됩니다. 그래도 적응형 위장복을 입은 장병들은 좋아할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanIndustrialMastery1_Dec</Label>
+    <String>군수 생산 공정에서 마지막 남은 효율까지 짜내는 동안, 우리 문명은 서서히 하나의 전쟁 기계로 변해 가고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPracticalFusion_Dec</Label>
+    <String>테란과의 접촉 덕분에 그들의 핵융합 동력의 비밀을 알게 되었습니다. 그리고 우리의 상당한 지혜 덕분에 이미 그것을 개선했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanQuantumPower_Dec</Label>
+    <String>아르케안 물리학자들이 진공의 양자 영점 에너지를 활용하는 방법을 찾아내, 이 은하의 모든 열등한 종족보다 한참 앞서 막대한 동력원을 손에 넣었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanIntegratedResearch_Dec</Label>
+    <String>우리는 우주에 대한 이해에서 큰 진전을 이루었고, 이제 장막을 더 걷어 내는 데 필요한 학제 간 연구를 위해 더 큰 학술원이 필요합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanResearchCoordination_Name</Label>
+    <String>강제 연구 조정</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanResearchCoordination_Dec</Label>
+    <String>아르케안 민족은 다시는 노예가 되어서는 안 된다는 것을 압니다. 우리 종족이 다른 모든 종족 위에 있는 정당한 자리를 되찾으려면 문명 전체의 협력이 필수입니다. 연구원부터 시작합니다. 그들은 중복된 노력을 최소화하여 인접 시설의 연구 생산성을 높여야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNeroLinking_Name</Label>
+    <String>고착된 신경 연결</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNeroLinking_Dec</Label>
+    <String>아르케안 연구원들에게 연구 조정 능력을 더욱 높이기 위해 뇌를 직접 연결 네트워크에 맡기라는 명령이 내려졌습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoGeology_Name</Label>
+    <String>외계 지질학</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoGeology_ShortDec</Label>
+    <String>모든 식민지의 유지비를 낮추고 사기를 높여 식민지의 질을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoGeology_Dec</Label>
+    <String>오랜 세월 동안 우리는 한 행성을 최대한 활용하려면 그 강점과 약점을 이해해야 한다는 것을 배웠습니다. 개발하기 전에 행성을 연구하면 모든 시민의 전반적인 삶의 질을 높일 수 있다는 것을 알게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlTech_Name</Label>
+    <String>기상 조절</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlTech_ShortDec</Label>
+    <String>아르케안 기상 조절 시설을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlTech_Dec</Label>
+    <String>균형 잡힌 기상 체계를 유지하면 행성의 전반적인 질을 높여, 거의 모든 사업의 전반적인 효용을 끌어올릴 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlZenithTech_Name</Label>
+    <String>기상 조절 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlZenithTech_ShortDec</Label>
+    <String>아르케안 기상 조절 정점을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlZenithTech_Dec</Label>
+    <String>새로운 기상 조절 정점 체계로 식민지의 안정된 기상 패턴을 유지할 뿐 아니라 날씨를 우리 뜻대로 휘게 할 수 있어, 어떤 행성이든 전반적인 생산성을 크게 높일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetaryImprovement_Name</Label>
+    <String>민간 사전 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetaryImprovement_Dec</Label>
+    <String>아르케안은 차지한 행성에서 살 곳이 필요합니다. 하지만 외계 행성에 건물을 짓기는 어렵고, 이에 관한 지식 상당 부분이 사라졌습니다. 이제야 그 도구와 기술을 다시 배우고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetarySpecialization1_Dec</Label>
+    <String>농업 기술이 극적으로 발전했습니다. 곧 작물 수확량이 늘고, 그 결과 비쩍 마른 아르케안도 줄어들 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAgriculturalOptimization2_Dec</Label>
+    <String>외계 행성에서 식량을 재배한 경험이 쌓이면서, 농업 기술자들은 식민지가 세워지기 전에 어떤 농기구가 필요할지 미리 예측할 수 있게 되었고, 그 결과 초기 비용이 낮아졌습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanFarmingFocus1_Dec</Label>
+    <String>외계 토양에 사는 미생물은 우리가 익숙한 것과 다르게 영양분에 반응하기 때문에, 우리 작물에 양분을 주는 비료 기술을 세밀하게 조정하는 데 시간이 걸렸습니다. 하지만 이제 해냈으니 식량 생산량이 더욱 늘어날 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAgriculturalMastery1_Dec</Label>
+    <String>식량 생산 능력이 또 한 단계 발전했습니다. 아르케안 전사와 정착민은 다시는 굶주림을 알지 못할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanFoodDistributionTech_Dec</Label>
+    <String>아르케안은 드렝긴에게 점령당한 긴 시대 동안 굶주림을 겪었습니다. 다시는 그런 일이 없을 것입니다. 개선된 식량 유통 체계와 가혹한 할당량 집행이 이를 보장할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoBiology_Dec</Label>
+    <String>아르케안이 외계 행성의 미생물 환경에 어떻게 적응하는지 이해하는 것은 별을 식민지화할 때 생존 가능성을 좌우할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBioReplication_Name</Label>
+    <String>전사 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBioReplication_Dec</Label>
+    <String>번식에서 재미있는 부분을 전부 빼 버리자 증가율을 극적으로 높일 수 있었습니다. 생체 복제는 은하에 더 필요한 바로 그것, 즉 더 많은 아르케안을 만들어 냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEnvironmentalEngineering_Name</Label>
+    <String>환경 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanExtremeWorldColonization_Dec</Label>
+    <String>오랜 감금도 우리의 타고난 강인함을 꺾지 못했습니다. 우리는 그저 다른 열등한 종족보다 강하며, 우리 정착민은 언제나 더 험난한 행성까지 손에 넣을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanColonizationFocus2_Dec</Label>
+    <String>이제 우리는 눈덩이 같은 행성에서 사는 데 너무 능숙해져서, 많은 정착민이 며칠씩 목도리 없이 지냅니다. 불과 몇 년 전만 해도 무모하기 짝이 없는 짓으로 여겨졌을 일입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAtmosphericCleansing_Dec</Label>
+    <String>이제 가장 지독하고 유독한 행성 환경조차 식민지로 만들 수 있습니다. 그곳으로 가는 용감한 아르케안에게 행운을 빕니다. 그래도 최소한 싸워 볼 기회는 생겼습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTerraformingTech_Dec</Label>
+    <String>우리 제국은 수천 년 동안 겨우 몇 개의 행성에서만 존재했기에, 테라포밍의 비밀을 익힐 시간이 충분했습니다. 땅조차 우리 뜻에 복종하는 법을 배웠습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHabitatImprovement_Dec</Label>
+    <String>생물권을 조작하는 능력이 발전하여 이제 대륙 전체를 하나의 캔버스처럼 다룰 수 있습니다. 우리는 용감하고 신중한 문명의 초상화를 그리게 될까요?</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEnvironmentalResequencing_Dec</Label>
+    <String>우리는 이제 전례 없는 규모로 행성 지형을 조작할 수 있는 강력한 힘을 다루고 있습니다. 이 힘을 현명하게 쓰도록 조심해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEngineeringTech_Dec</Label>
+    <String>여러 세대 동안 우리는 별을 올려다보며 그것이 우리 것이 되리라는 걸 알았습니다. 너무 오래 기다려야 했지만, 이제 테란의 발명품인 하이퍼드라이브 덕분에 별들은 곧 아르케안의 손에 들어올 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHyperwarpMastery1_Dec</Label>
+    <String>은하의 어떤 문명도 드라이브를 만드는 손쉬움과 효율에서 우리를 따라오지 못합니다. 그런데도 아르케안의 독창성은 드라이브를 더 싸게 만들 방법을 찾아냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarNavigation_Name</Label>
+    <String>성간 항법</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarNavigation_ShortDec</Label>
+    <String>항법 센터 업적을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarNavigation_Dec</Label>
+    <String>고향 행성을 떠난 이후로 아르케안 민족은 언제나 위대한 항해자였으며, 하이퍼드라이브가 발명되기 전부터 별들을 누빌 수 있었습니다. 초광속 여행의 등장도 우리의 실력을 조금도 깎아내리지 못했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavagation Network_Name</Label>
+    <String>항법 네트워크</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavagation Network_ShortDec</Label>
+    <String>은하 항법 네트워크를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavagation Network_Dec</Label>
+    <String>우리 성간 항해사들은 은하 전체에 걸친 방대한 네트워크를 구축했습니다. 이 네트워크를 지휘하고 지식을 더 잘 조율할 본부를 세우면 성간 공간에 대한 그들의 숙달이 깊어져, 우리 함선은 열등한 종족들이 꿈도 꾸지 못할 확신을 가지고 은하를 누빌 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavigationalExpertise_Name</Label>
+    <String>항법 전문성</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavigationalExpertise_ShortDec</Label>
+    <String>은하 항해사 길드를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavigationalExpertise_Dec</Label>
+    <String>은하 최고의 항해사들은 전적으로 우리 항법 네트워크에 의존합니다. 그들이 네트워크 이용을 관리하려고 결성한 길드 덕분에 은하 전역의 항법 노하우를 얻게 되어, 우리 제국은 은하 최고의 항법 기술을 갖추었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanSensorOptimization2_Dec</Label>
+    <String>우리 센서에 쓰이는 하이퍼필드 탐지기는 원래 남는 드라이브를 이리저리 짜 맞춰 만든 것이었습니다. 이제 센서 전용 생산 설비를 갖추었으니 비용을 크게 아낄 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEnergyFieldFocus2_Dec</Label>
+    <String>센서 체계에는 중복된 부품이 여럿 있었는데, 이를 걷어 내자 더 저렴하고 효율적인 체계를 생산할 수 있게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTargetingAssistTech_Dec</Label>
+    <String>전투에서 함선들이 보인 성능을 연구한 결과, 전술 조준 체계를 여러 면에서 개선할 수 있었습니다. 동시에 적 센서를 교란할 체계도 고안했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTargetingSupport_Dec</Label>
+    <String>전술 센서 개선 사항을 지원 모듈에 적용해, 함선 한 척이 함대 전체에 센서 정확도와 회피 효과를 제공할 수 있게 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPrecursorRelicFocus3_Dec</Label>
+    <String>우리가 찾아낸 선조 종족 유물 대부분은 수수께끼로, 예쁜 빛의 패턴을 만들어 내는 것 말고는 하는 일이 거의 없습니다. 그런데 알고 보니 예쁜 빛에 대한 소비자 시장이 엄청나게 크다고 하니, 이를 활용해 볼 만합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanLifeSupport_Name</Label>
+    <String>생명 요새화 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellarForgeTech_Name</Label>
+    <String>항성 용광로</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellarForgeTech_ShortDec</Label>
+    <String>항성 용광로 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellarForgeTech_Dec</Label>
+    <String>연구원들이 함선 건조를 최적화할 흥미로운 새 방법을 여럿 연구하고 있습니다. 이 연구원들을 한 시설에 모으면 이런 돌파구가 확실히 나오고, 함선을 건조하는 모든 행성으로 퍼져 나갈 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization1_Name</Label>
+    <String>항성 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization1_ShortDec</Label>
+    <String>모든 함선의 내구도가 약간 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization1_Dec</Label>
+    <String>항성 용광로 연구팀이 내구성에 노력을 집중한 결과, 어디서 건조되든 모든 함선의 내구성을 높이는 기법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization2_Name</Label>
+    <String>항성 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization2_ShortDec</Label>
+    <String>모든 함선의 유지비가 크게 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization2_Dec</Label>
+    <String>항성 용광로 연구팀이 함선 내 모든 핵심 부품의 내구성, 정비 편의성, 건조 비용을 개선했습니다. 이제 함대 전체의 유지비가 크게 줄어들 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanRobustHullConstruction_Name</Label>
+    <String>견고한 선체 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanRobustHullConstruction_ShortDec</Label>
+    <String>고유한 선체 강화 부품을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanRobustHullConstruction_Dec</Label>
+    <String>항성 용광로 연구팀이 함선을 건조할 때 쓰는 구조 보전 필드의 휴대용 버전을 함선 안에 설치하는 방법을 찾아냈습니다. 이로써 함선마다 내구도가 증가하고 수리 속도가 크게 빨라집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHullMastery1_Dec</Label>
+    <String>'빼곡함' 분야의 발전 덕분에 우리 함선은 그 어느 때보다 무기로 빼곡합니다. 다른 것으로도 빼곡할 수 있겠죠, 아마도.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanArceanHullRepairSystems_Dec</Label>
+    <String>함선을 강화하는 데 쓰는 필드 기술로 이제 부분 수리도 할 수 있어, 전투에서 손상된 구조 부재를 바로잡고 보강할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCarrierFocus2_ShortDec</Label>
+    <String>저렴하고 가벼운 수호 드론을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCarrierFocus2_Dec</Label>
+    <String>이 튼튼한 작은 드론들은 지원함과 주력함을 끝까지 지킵니다. 그리고 파괴되더라도 인명 손실은 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHighCapacityCarriers_Dec</Label>
+    <String>더 작고 싣기 쉽게 설계된 최신 세대 전투기와, 이에 맞춰 개선된 수리, 재장전, 회수 시설 덕분에 이제 고용량 항공모함을 배치할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarLogistics_Dec</Label>
+    <String>함선을 만드는 것과 계속 굴러가게 하는 것은 전혀 다른 일입니다. 물론 신나는 일은 하나도 없습니다. 군수 장교는 살면서 만나게 될 아르케안 중 가장 지루한 축에 속합니다. 하지만 필요악입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanLogisticalOptimization3_Dec</Label>
+    <String>조선소는 어떤 기준으로 보면 아르케안이 만든 가장 복잡한 구조물입니다. 이 괴물들의 관리와 운영을 조금만 개선해도 상당한 비용 절감으로 이어질 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarMining_Name</Label>
+    <String>방어적 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHighEfficiencyMining_Dec</Label>
+    <String>우리의 채굴 작업은 그 어느 때보다 광부를 덜 잃으면서 더 많은 자원을 만들어 낼 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWarfareTech_Name</Label>
+    <String>방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWarfareTech_Dec</Label>
+    <String>드렝긴은 아직 저 밖에 있습니다. 그들은 반드시 파멸시켜야 합니다. 그리고 그 너머에는 더 끔찍한 종족이 있을지도 모릅니다. 이제부터 모든 아르케안 함선은 무장해야 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBeamWeaponOptimization3_Dec</Label>
+    <String>탄약을 보관할 필요가 없는 빔 무기는 언제나 질량 효율이 좋았습니다. 그리고 연구소 아르케안들이 열심히 일한 끝에, 이제 조금 더 좋아졌습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEnergyPhasing_Dec</Label>
+    <String>페이저 입자는 고급 학위 몇 개와 어쩌면 여분의 뇌 하나 없이는 이해하기가 거의 불가능합니다. 간단히 말해, 이 입자는 적을 중성미자로 분해하는 연쇄 반응을 일으켜 사실상 증발시켜 버립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNightmareTorpedoTech_Dec</Label>
+    <String>악몽 어뢰에는 주머니 우주에 갇힌 작은 특이점이 들어 있습니다. 이것이 풀려나면, 불행히도 악몽 어뢰라는 걸 맞게 된 이들에게 끔찍한 피해를 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanKineticMastery1_Dec</Label>
+    <String>'우리는 키네틱 무기를 더 빨리 만든다'는 아마 역사상 가장 멍청한 구호일 테지만, 그걸 지어낸 아르케안들이 정말 자랑스러워해서 아무도 차마 말하지 못했습니다. 그리고 공정하게 말하자면, 요즘 정말 빠르고 싸게 만들긴 합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInertialMagnification_Dec</Label>
+    <String>이제 우리 발사체는 장갑을 직접 공격하여 저밀도 균열을 만들어 구조 전체를 산산조각 낼 수 있습니다. 또한 키네틱 증강 체계의 사거리 증가 효과도 다시 한번 커졌습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTempleofValorTech_Name</Label>
+    <String>용맹의 신전</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTempleofValorTech_ShortDec</Label>
+    <String>용맹의 신전 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTempleofValorTech_Dec</Label>
+    <String>과거의 위대한 전사들을 공부하며 우리 아이들은 용맹의 중요성을 배우고, 우러러볼 이상과 공격적인 성향을 다스릴 방법을 얻게 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanMilitarizationTech_Name</Label>
+    <String>은하 수복</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanUnavailable_Name</Label>
+    <String>용맹의 대성당</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanUnavailable_ShortDec</Label>
+    <String>용맹의 대성당을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanUnavailable_Dec</Label>
+    <String>위대한 전사들은 오랫동안 우리 세계의 문화를 빚어 왔습니다. 용맹의 대성당은 젊은 아르케안 병사들이 영광스러운 역사를 배우고, 과거의 영웅들에게서 영감과 가르침을 얻는 곳이 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetaryInvasion_Name</Label>
+    <String>행성 수복</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetaryInvasion_Dec</Label>
+    <String>행성에 상륙해 무력으로 점령하는 데 필요한 장비와 전술을 개발했습니다. 은하는 아르케안의 발소리를 두려워하게 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInvasionOptimization1_Dec</Label>
+    <String>질량의 성질 덕분에, 무언가를 진압하는 가장 쉬운 방법은 그냥 위에다 뭔가를 떨어뜨리는 것이라는 사실이 밝혀졌습니다. 제대로 하려면 연습이 좀 필요하지만, 연습 자체가 재미있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInvasionOptimization3_Dec</Label>
+    <String>드렝긴과 그 같은 자들을 물리치려면 무엇이 필요한지에 대해 환상을 품어서는 안 됩니다. 네, 생물 무기를 쓴 대가를 안고 살아야겠죠. 하지만 적어도 살아남는 쪽은 우리일 겁니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStallerMarines_Dec</Label>
+    <String>효과적인 지상전에 필요한 전술과 훈련을 더 깊이 이해하면서, 적대적인 중력 우물에 교두보를 확보하는 데 특화된 새로운 형태의 군사 부대가 탄생했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanGravitationalFocus1_Dec</Label>
+    <String>적의 지상 방어 시설에 강력한 중력장을 쏘아 홍수는 물론 지각 활동까지 일으킬 수 있습니다. 적의 발, 또는 발에 해당하는 무언가 아래에서 땅이 흔들릴 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanGravitationalFocus2_Dec</Label>
+    <String>행성 전체에 갑작스러운 대규모 화산 활동을 일으키는 건 꽤 극단적인 조치입니다. 그렇긴 해도 적대 세력을 확실히 진압할 수 있습니다. 녹여 버리기도 하고요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanDroneSoldiers_Dec</Label>
+    <String>병력이 우리가 시키는 일을 어김없이 하도록 프로그래밍되어 있으면 부대의 신뢰성과 협동 면에서 엄청난 이점이 있습니다. 게다가 이들을 잃어도 그렇게까지 마음 아프지 않을 겁니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAdvancedInvasionTactics_Dec</Label>
+    <String>신세대 침공 수송선과, 장작처럼 쌓여도 개의치 않는 신세대 병사 덕분에 그 어느 때보다 빠르게 지상에 병력을 투입할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTerritorialReinforcement_Name</Label>
+    <String>영토 증원</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTerritorialReinforcement_ShortDec</Label>
+    <String>어떤 스타베이스에든 건설할 수 있는 특수 군사 스타베이스 모듈을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTerritorialReinforcement_Dec</Label>
+    <String>최근의 경험을 통해, 우리 행성들을 건드리지 못하게 하는 최선의 방법은 적을 아주, 아주 멀리 떼어 놓는 것임을 배웠습니다. 가장 실용적인 용도의 스타베이스에도 군사 역량을 더하면, 우리 군은 언제나 안전하게 집결하고 재보급할 곳을 갖게 될 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization1_Name</Label>
+    <String>스타베이스 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization1_ShortDec</Label>
+    <String>모든 스타베이스의 내구도가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization1_Dec</Label>
+    <String>제국이 확장될수록 스타베이스를 잘 보호하여 가장 공격적인 해적의 습격도 견디게 하는 것이 점점 중요해지고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization2_Name</Label>
+    <String>스타베이스 수호자</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization2_ShortDec</Label>
+    <String>모든 스타베이스가 기존 방어를 보강할 요격 드론 2기를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization2_Dec</Label>
+    <String>아르케안 영토를 지키는 데는 무기 하나하나가 중요합니다. 기존의 모든 스타베이스에 요격 드론을 설치하면 영토와 자원을 더 잘 지킬 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortification_Name</Label>
+    <String>스타베이스 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortification_ShortDec</Label>
+    <String>어떤 스타베이스에든 성간 방어 모듈을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortification_Dec</Label>
+    <String>연구팀이 비군사용 스타베이스에 군용 방어 증강 체계를 설치하는 방법을 찾아냈습니다. 이 돌파구로 국경을 더 단단히 지키고 우리 행성과 자산을 보호할 수 있을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus1_Name</Label>
+    <String>스타베이스 전투 조율</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus1_ShortDec</Label>
+    <String>스타베이스에 있는 모든 무기의 위력이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus1_Dec</Label>
+    <String>최근의 사격 범위 조율 기술 돌파구를 활용해, 기존 무기 체계의 피해량을 높이는 스타베이스 방어 모듈용 펌웨어 업데이트를 설계할 수 있었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus2_Name</Label>
+    <String>스타베이스 방어 조율</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus2_ShortDec</Label>
+    <String>모든 스타베이스의 방어력이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus2_Dec</Label>
+    <String>구조 보전 필드 강화 기술을 확대한 새 버전으로 모든 스타베이스의 전반적인 방어력을 높일 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanZalonDefenseSystemTech_Name</Label>
+    <String>잘론 방어 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanZalonDefenseSystemTech_ShortDec</Label>
+    <String>스타베이스나 함선에 잘론 방어 체계를 건설합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanZalonDefenseSystemTech_Dec</Label>
+    <String>스타베이스 요새화 연구는 상당한 결실을 맺었습니다. 잘론 방어 체계는 알려진 은하에서 가장 발전된 '민간' 스타베이스 방어 체계가 될 뿐 아니라, 함선에도 장착할 수 있을 만큼 작습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanDefenseSystemTech_Dec</Label>
+    <String>아르케안처럼 강인한 존재라도 진공 속에서 움직이는 함선 안에서는 보호하기 어렵습니다. 하지만 뭔가 해야 합니다. 다시 노예가 되지 않으려면 이 함선들이 필요합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCommunicationsTech_Name</Label>
+    <String>지휘</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCommunicationsTech_Dec</Label>
+    <String>우리는 이 은하에 혼자가 아니라는 것을 압니다. 저 밖에 괴물들이 있다는 것도 압니다. 이 괴물들과 소통할 기술을 개발하기 시작해야 합니다. 일부는 시간을 끌고, 일부는 속이고, 심지어 몇몇은 동맹으로 만들기 위해서요.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTranslatorTech_Name</Label>
+    <String>방어용 번역기</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTranslatorTech_Dec</Label>
+    <String>더러운 드렝긴 말과 우리가 손에 넣은 다른 외계 문자 표본을 집중적으로 연구한 끝에, 앞으로 만날 어떤 새로운 종족과도 소통할 수 있는 만능 번역기를 만들었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarGovernance_Name</Label>
+    <String>성간 지휘</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarGovernance_Dec</Label>
+    <String>이 정도 규모의 문명을 다스리는 일은 수천 년 전 우리 세계를 탐험하던 경험과 닮았습니다. 단순한 제국 체제는 아르케안의 힘과 지혜가 이 은하 구석구석까지 퍼지게 할 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanGalacticGovernance_Name</Label>
+    <String>은하 지휘</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPoliticalFocus3_Dec</Label>
+    <String>두 문명이 만날 때마다 기술적으로 뒤처진 쪽이 손해를 봤습니다. 우리도 그런 일을 겪었습니다. 기술주의자들은 결코 그 열등한 문명이 되지 않도록 정부의 모든 자원을 쏟아붓습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarDemocracyTech_Name</Label>
+    <String>민주적 지휘</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAllianceFocus1_Dec</Label>
+    <String>공식 군사 동맹은 적들에게 아르케안 제국과의 전쟁을 한층 버겁게 만들 것입니다. 대신 우리가 원치 않는 전쟁에 휘말릴 위험이 있습니다. 친구는 싸게 사귈 수 있지만, 동맹은 정말 비쌀 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCulturalInfluence_Name</Label>
+    <String>문화 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCulturalInfluence_Dec</Label>
+    <String>우리 행성과 이웃 행성에 아르케안 문화의 존재감을 쌓는다는 전망에는 어느 정도 잠재력이 있습니다. 단순한 전투처럼 뚜렷한 매력은 없지만, 길게 보면 제국의 미래를 지키는 데 훨씬 효과적일지도 모릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellarEmigration_Dec</Label>
+    <String>아르케안은 은하 곳곳에서 존경받고 있으며, 이는 우리 문명의 성공을 보여 줍니다. 이주 절차를 더 쉽게 만들면 영향력을 더욱 넓게 퍼뜨릴 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCulturalAffinity_Dec</Label>
+    <String>다른 우주들도 아르케안의 지혜와 문화의 혜택을 누릴 자격이 있습니다. 사실 그들이 아직 그걸 모른다는 게 좀 불쾌할 정도입니다. 우리 사상가들은 이제 다음 세계, 그리고 그 너머에 우리의 빛을 비출 계획을 준비하기 시작했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoCommerce_Name</Label>
+    <String>경제 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarTrade_Dec</Label>
+    <String>이웃과 물자를 교환하면 이론상 양쪽 모두 부유해지며, 그것만으로도 추구할 가치가 있습니다. 게다가 영리하게 굴면 상대보다 우리가 훨씬 더 부유해질 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTradeOptimization1_Name</Label>
+    <String>무역로 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTradeFocus2_Dec</Label>
+    <String>무역로가 늘면 무역 수입도 늡니다. 관세나 '사치품' 따위가 무슨 필요입니까. 때로는 기본에 충실한 게 최고입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPopulationDiversion_Dec</Label>
+    <String>더 많은 오락! 더 큰 오락! 아르케안은 가끔 덩치만 큰 단순한 바보가 되곤 하는데, 괴롭긴 해도 덕분에 다루기는 꽤 쉽습니다.</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>ArceanBiospherePerfection_Dec</Label>
+    <String>더 이상 정착민들이 이유 없이 죽지 않아도 됩니다. 가장 치명적인 행성조차 이제 우리에게는 완벽하게 살 만한 곳입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization_Name</Label>
+    <String>항성 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization_ShortDec</Label>
+    <String>함선 건조가 개선됩니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization_Dec</Label>
+    <String>항성 용광로에서 일하는 아르케안 연구원들이 연구를 어디에 집중할지 지시를 요청했습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBeamWeaponOptimization_Dec</Label>
+    <String>무기 연구원들은 발명품을 최대한 활용하려면 다른 여러 분야의 발전도 따라잡아야 합니다. 지금은 재료 과학의 최근 발전이 더 효율적인 신세대 무기로 가는 문을 열고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBeamWeaponMastery_Dec</Label>
+    <String>우리 빔 무기는 이제 터무니없이 강력해서, 어리석게도 아르케안 제국의 눈 밖에 난 자들에게는 공포 그 자체입니다. 그런데도 무기 과학자들은 더 잘할 방법을 찾아냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization_Name</Label>
+    <String>증강 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization_ShortDec</Label>
+    <String>스타베이스 방어가 개선됩니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization_Dec</Label>
+    <String>스타베이스 사령관들은 큰 정치적 권력을 지니고 있으며, 방어 역량을 높이는 데 더 많은 자원을 써야 한다고 주장합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus_Name</Label>
+    <String>스타베이스 요새화 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus_ShortDec</Label>
+    <String>스타베이스 요새가 개선됩니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus_Dec</Label>
+    <String>아르케안 민족은 은하가 주는 위협에 불안해하며, 제국의 요새를 강화하는 데 더 많은 자원을 써야 한다고 주장합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBarrierSystemFocus_Dec</Label>
+    <String>방벽장 체계의 초기 구현을 꼼꼼히 설계 검토한 결과, 더 개선할 수 있는 여러 방향이 드러났습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPoliticalFocus_Dec</Label>
+    <String>우리 일을 계속 관리하고, 또 자주 잘못 관리하다 보니, 예전에는 실현 가능성이 없다고 여겼던 여러 정치 이론이 은하 규모에서는 실제로 매우 실용적일 수 있다는 것이 분명해졌습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- SpaceMonsters_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>SpaceMonsters_SpaceMonsters_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>정찰선들이 심우주에서 나타나는 거대한 우주 생물을 목격했다고 보고하고 있습니다. 번식하고 있는 것 같아서, 통제하지 않으면 은하의 모든 문명에 실질적인 위협이 될까 걱정됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>SpaceMonsters_SpaceMonsters_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 장엄한 생물들은 우리 함선이나 행성을 직접 위협하지 않는 한 내버려 둬야 합니다.
+[COLOR=BenevolentBlue](자애 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>SpaceMonsters_SpaceMonsters_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리 우주에 들어오는 괴물은 모두 파괴하겠습니다. [COLOR=PragmaticGold](실용 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>SpaceMonsters_SpaceMonsters_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이 우주 괴물들은 훌륭한 사냥감이 되겠군요. [COLOR=WarRed](악의 +30)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

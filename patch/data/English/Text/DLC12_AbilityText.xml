@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC12_AbilityText.xml -->
+ 
+  <StringTable>
+    <Label>ImperialAbility_Name</Label>
+    <String>제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>ImperialAbility_ShortName</Label>
+    <String>제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>ImperialAbility_Dec</Label>
+    <String>영토 안의 함선이 지배 중인 식민지 하나당 내구도를 추가로 얻습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RavenousAbility_Name</Label>
+    <String>탐욕</String>
+  </StringTable>
+  <StringTable>
+    <Label>RavenousAbility_ShortName</Label>
+    <String>탐욕</String>
+  </StringTable>
+  <StringTable>
+    <Label>RavenousAbility_Dec</Label>
+    <String>전투에서 승리할 때마다 신선한 식량을 얻습니다. (사용하지 않으면 25턴 뒤 상합니다.)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ChaoticAbility_Name</Label>
+    <String>혼돈</String>
+  </StringTable>
+  <StringTable>
+    <Label>ChaoticAbility_ShortName</Label>
+    <String>혼돈</String>
+  </StringTable>
+  <StringTable>
+    <Label>ChaoticAbility_Dec</Label>
+    <String>전쟁의 시대부터 시작해, 기술 시대가 시작될 때마다 무작위 기술 2개를 무료로 얻습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MitoticAbility_Name</Label>
+    <String>유사 분열</String>
+  </StringTable>
+  <StringTable>
+    <Label>MitoticAbility_ShortName</Label>
+    <String>유사 분열</String>
+  </StringTable>
+  <StringTable>
+    <Label>MitoticAbility_Dec</Label>
+    <String>새 행성을 식민지로 삼을 때 근처에 있는 기존 식민지 하나당 행정관 1명을 무료로 받습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

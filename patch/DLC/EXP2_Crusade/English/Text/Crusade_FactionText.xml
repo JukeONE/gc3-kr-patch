@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- Crusade_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Crusade_1_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_LeaderName</Label>
+    <String>레이프 앨런</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_Dec</Label>
+    <String>테란은 하이퍼드라이브를 발명한 종족이자 은하 무대에서 가장 젊은 종족입니다. 헌신적인 외교관이지만, 테란에게는 많은 이들을 놀라게 한 호전적인 기질이 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_StartupTitle</Label>
+    <String>컴백이라고 부르지 마라</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_StartupDescription</Label>
+    <String>10년 넘게 지구는 선조 방어막 뒤에 갇혀 있었습니다. 적들은 인류가 끝났다고 생각했습니다. 그건 오산이었습니다. 고립 속에서 인류는 새로운 목적을 찾았고, 드렝긴 제국의 파괴라는 단 하나의 목표 아래 뭉쳤습니다. 
+
+D.L. 브래들리와 T.A.S. 크루세이더가 돌아오면서 지구는 마침내 선조 방어막의 속박에서 벗어날 수 있었습니다. 이제 은하계에서 제자리를 되찾을 준비가 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_StartupTraitsDescription</Label>
+    <String>레이프 앨런 장군이 이끄는 테란은 인류 역사상 가장 위대한 함대를 지휘하고 있습니다. 하지만 아직 실전 경험이 없으며, 여전히 수백 개의 행성을 지배하는 드렝긴 제국의 본진과 맞서야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_1_Altarian_Name</Label>
+    <String>알타리안 연맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_ShortName</Label>
+    <String>알타리안</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_LeaderName</Label>
+    <String>아카리 말라라</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_Dec</Label>
+    <String>알타리안은 신앙심이 깊은 종족으로, 다소 독선적이긴 하지만 다른 이들을 친절하게 대합니다. 알 수 없는 이유로 테란과 외모가 매우 비슷합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_StartupTraitsDescription</Label>
+    <String>알타리안은 신중한 연구자이며, 대체로 만족하며 살고, 이웃들에게 영향력이 큽니다. 그들의 함선은 빠르지만 약하기로 유명하며, 필요할 때는 대규모 함대를 꾸릴 수 있습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_1_Drengin_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_2_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_LeaderName</Label>
+    <String>제나 케이시</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_Dec</Label>
+    <String>테란은 하이퍼드라이브를 발명한 종족이자 은하 무대에서 가장 젊은 종족입니다. 헌신적인 외교관이지만, 테란에게는 많은 이들을 놀라게 한 호전적인 기질이 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_StartupTitle</Label>
+    <String>토리안의 덫</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_StartupDescription</Label>
+    <String>핵심 성계에 대한 지배권을 굳힌 테란은 옛 동맹인 토리안에게 눈을 돌립니다. 드렝긴이 설치한 초공간 교란기 함대 뒤에 갇힌 토리안을 구하려면, 제나 케이시 대령은 은하계의 이 영역을 아주 조심스럽게 헤쳐 나가야 합니다. 인류가 이 별들을 본 지 오래되었고, 그사이 새로운 세력이 자리를 잡았을지도 모릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_StartupTraitsDescription</Label>
+    <String>제나 케이시 대령이 이끄는 테란은 토리안을 드렝긴의 지배에서 해방시키는 임무를 맡은 소규모 원정 함대를 보냈습니다. 먼저 작전 기지를 세운 뒤, 이 지역을 탐험하고 드렝긴이 토리안 고향 행성 주변에 설치한 초공간 교란기를 뚫을 방법을 찾아야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_2_Drengin_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_2_Slyne_Name</Label>
+    <String>슬라인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_ShortName</Label>
+    <String>슬라인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_LeaderName</Label>
+    <String>라즈-스폰 에르그</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_Dec</Label>
+    <String>슬라인은 기술을 타고난 감각으로 이해하는 젤라틴 형태의 존재로, 다양한 사이버네틱 팔다리와 강화 장치를 이용해 자신의 뜻을 펼칩니다. 변덕스럽고 죽이기 어려우니, 그들과 좋은 관계를 유지하는 편이 좋을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_LeaderDec</Label>
+    <String>지도자 설명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_StartupTraitsDescription</Label>
+    <String>슬라인은 맡은 일에 맞춰 필요할 때마다 교체할 수 있는 사이버네틱 팔다리를 지녀, 타고난 함선 건조 기술자입니다. 또한 젤라틴 같은 몸 덕분에 죽이기가 매우 어렵습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3a_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_LeaderName</Label>
+    <String>제나 케이시</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_Dec</Label>
+    <String>테란은 하이퍼드라이브를 발명한 종족이자 은하 무대에서 가장 젊은 종족입니다. 헌신적인 외교관이지만, 테란에게는 많은 이들을 놀라게 한 호전적인 기질이 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_StartupTitle</Label>
+    <String>텔레난스의 힘</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_StartupDescription</Label>
+    <String>토리안을 구한 제나 케이시는 슬라인이 준 정보를 바탕으로 텔레난스의 파편이 있는 곳으로 향했습니다. 안타깝게도 인류가 일으킬 거대한 재앙을 예견한 탈란이 수십 년 동안 이 지역을 요새화해 왔습니다. 파편을 얻으려면 그들을 뚫고 지나가는 수밖에 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_StartupTraitsDescription</Label>
+    <String>제나 케이시가 이끄는 테란은 텔레난스의 파편을 찾기 위해 가장 강력한 함대를 은하계의 외딴 구석으로 보냈습니다. 기함 크루세이더의 동력인 베인과 파편이 합쳐지면, 이 아티팩트들의 파괴력이 온전히 풀려나 인류를 이웃들의 폭정에서 영원히 해방시킬 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3a_Thalan_Name</Label>
+    <String>탈란 비상대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_ShortName</Label>
+    <String>탈란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_LeaderName</Label>
+    <String>히테시우스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_Dec</Label>
+    <String>탈란 비상대는 그들이 '테란 성전'이라 부르는 것을 막기 위해 다른 우주에서 왔습니다. 그들은 이 성전을 내버려 두면 우주가 파멸할 것이라고 믿습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_StartupTraitsDescription</Label>
+    <String>기술적으로 앞서 있지만, 탈란은 과거로 기술을 거의 가져오지 못했다는 한계가 있습니다. 이제 그들은 익숙하게 다루던 도구나 동력원 없이 기술을 처음부터 다시 만들어야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3b_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_LeaderName</Label>
+    <String>제나 케이시</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_Dec</Label>
+    <String>테란은 하이퍼드라이브를 발명한 종족이자 은하 무대에서 가장 젊은 종족입니다. 헌신적인 외교관이지만, 테란에게는 많은 이들을 놀라게 한 호전적인 기질이 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_StartupTitle</Label>
+    <String>새로운 미래</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_StartupDescription</Label>
+    <String>파편과 그 힘으로 이어지는 길을 거부하기로 한 제나 케이시와 테란에게 탈란 비상대가 연락해 왔습니다. 인류가 텔레난스의 힘을 거부했으니, 탈란은 은하계가 역사의 거대한 분기점에 서 있으며 그들이 오래전부터 경고해 온 재앙을 피하는 새롭고 더 나은 미래가 열렸다고 믿습니다. 
+
+하지만 그 새로운 미래에는 요르 특이체가 일으킬 또 다른 재앙이 도사리고 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_StartupTraitsDescription</Label>
+    <String>제나 케이시가 이끄는 테란은 탈란과 접촉하기 위해 가장 강력한 함대를 이 섹터로 보냈습니다. 탈란에 따르면 요르는 특이점에 도달하기 직전이며, 그렇게 되면 예측할 수 없는 파괴적인 에너지가 은하계 전역에 풀려날 것입니다. 종말 하나를 피했는데, 또 다른 종말로 걸어 들어가려는 걸까요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3b_Thalan_Name</Label>
+    <String>탈란 비상대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_ShortName</Label>
+    <String>탈란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_LeaderName</Label>
+    <String>히테시우스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_Dec</Label>
+    <String>탈란 비상대는 그들이 '테란 성전'이라 부르는 것을 막기 위해 다른 우주에서 왔습니다. 그들은 이 성전을 내버려 두면 우주가 파멸할 것이라고 믿습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_StartupTraitsDescription</Label>
+    <String>기술적으로 앞서 있지만, 탈란은 과거로 기술을 거의 가져오지 못했다는 한계가 있습니다. 이제 그들은 익숙하게 다루던 도구나 동력원 없이 기술을 처음부터 다시 만들어야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3b_Yor_Name</Label>
+    <String>요르 특이체</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_ShortName</Label>
+    <String>YOR</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_LeaderName</Label>
+    <String>N-1</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_Dec</Label>
+    <String>요르는 지각을 지닌 인공 생명체 종족입니다. 번식이나 섭취 같은 원시적인 수단이 필요 없으며, 대신 시민을 만들어 행성에 살게 할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_Callsign</Label>
+    <String>Y.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_StartupTraitsDescription</Label>
+    <String>요르는 생산력이 매우 높고 자가 수리 함선으로 이루어진 대함대를 건조할 수 있습니다. 극도로 인기가 없어 그들과 친구가 되려는 종족은 거의 없습니다. 유기 종족과 달리, 그들의 성장률은 생산 능력에 따라 정해집니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4a_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_LeaderName</Label>
+    <String>D.L. 브래들리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_Dec</Label>
+    <String>테란은 하이퍼드라이브를 발명한 종족이자 은하 무대에서 가장 젊은 종족입니다. 헌신적인 외교관이지만, 테란에게는 많은 이들을 놀라게 한 호전적인 기질이 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_StartupTitle</Label>
+    <String>성전</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_StartupDescription</Label>
+    <String>마침내 파편을 손에 넣은 인류, 이제 D.L. 브래들리는 은하계 최대의 악인 드렝긴과 마침내 맞섭니다. 베인과 텔레난스의 파편을 결합해, 브래들리는 드렝긴이 한 번도 본 적 없는 파괴적인 에너지를 보여 줄 것입니다.
+
+그들은 죄의 대가를 치르게 될 것입니다. 인류가 다시는 위험에 빠지는 일은 없을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_StartupTraitsDescription</Label>
+    <String>D.L. 브래들리 제독이 이끄는 테란은 드렝긴의 위협을 마침내 끝내기 위해 가장 강력한 무기를 보냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4a_Drengin_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4a_Altarian_Name</Label>
+    <String>알타리안 연맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_ShortName</Label>
+    <String>알타리안</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_LeaderName</Label>
+    <String>아카리 말라라</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_Dec</Label>
+    <String>알타리안은 신앙심이 깊은 종족으로, 다소 독선적이긴 하지만 다른 이들을 친절하게 대합니다. 알 수 없는 이유로 테란과 외모가 매우 비슷합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_StartupTraitsDescription</Label>
+    <String>알타리안은 신중한 연구자이며, 대체로 만족하며 살고, 이웃들에게 영향력이 큽니다. 그들의 함선은 빠르지만 약하기로 유명하며, 필요할 때는 대규모 함대를 꾸릴 수 있습니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4b_Terran_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_LeaderName</Label>
+    <String>제나 케이시</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_Dec</Label>
+    <String>테란은 하이퍼드라이브를 발명한 종족이자 은하 무대에서 가장 젊은 종족입니다. 헌신적인 외교관이지만, 테란에게는 많은 이들을 놀라게 한 호전적인 기질이 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_StartupTitle</Label>
+    <String>새로운 균형</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_StartupDescription</Label>
+    <String>불복종과 자신이 제시한 길을 인류가 거부한 데 격분한 D.L. 브래들리는 거대한 함선 크루세이더를 이끌고 더 큰 힘을 찾아 떠났습니다. 이제 제나 케이시와 테란 연합 함대는 스스로 드렝긴에 맞서야 합니다.
+
+크루세이더의 엄청난 힘 없이도, 그들은 드렝긴의 위협을 물리치고 마침내 인류에게 얼마간의 평화를 가져다줄 수 있을까요?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_StartupTraitsDescription</Label>
+    <String>인류의 이성의 목소리인 제나 케이시가 이끄는 테란은 이제 드렝긴과 맞섭니다. 하지만 가장 강력한 무기 없이, 인류는 과연 스스로의, 아니 은하계 전체의 미래를 지켜 낼 수 있을까요?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4b_Drengin_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4b_Thalan_Name</Label>
+    <String>탈란 비상대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_ShortName</Label>
+    <String>탈란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_LeaderName</Label>
+    <String>히테시우스</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_Dec</Label>
+    <String>탈란 비상대는 그들이 '테란 성전'이라 부르는 것을 막기 위해 다른 우주에서 왔습니다. 그들은 이 성전을 내버려 두면 우주가 파멸할 것이라고 믿습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_StartupTitle</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_StartupDescription</Label>
+    <String>캠페인 전용</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_StartupTraitsDescription</Label>
+    <String>기술적으로 앞서 있지만, 탈란은 과거로 기술을 거의 가져오지 못했다는 한계가 있습니다. 이제 그들은 익숙하게 다루던 도구나 동력원 없이 기술을 처음부터 다시 만들어야 합니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

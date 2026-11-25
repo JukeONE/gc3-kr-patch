@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- Tutorial_ShipStyleSetDefsText.xml -->
+ 
+  <StringTable>
+    <Label>TutorialTerranShipStyleSet_Name</Label>
+    <String>테란 함선 양식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TutorialIconianShipStyleSet_Name</Label>
+    <String>아이코니안 함선 양식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TutorialDrenginShipStyleSet_Name</Label>
+    <String>드렝긴 함선 양식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TutorialPirateShipStyleSet_Name</Label>
+    <String>해적 함선 양식</String>
+  </StringTable>
+ 
+</StringTableList>

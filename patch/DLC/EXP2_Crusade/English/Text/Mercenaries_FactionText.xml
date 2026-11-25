@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- Mercenaries_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_LeaderName</Label>
+    <String>D.L. 브래들리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>테란은 타고난 모험가이며, 빠르고 항속 거리가 긴 함선을 지녔습니다. 생산 능력과 외교 능력은 높이 평가받습니다. 대규모 함대를 운용하는 능력은 조금 더 경계의 눈길을 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_Name</Label>
+    <String>토리안 정권</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_ShortName</Label>
+    <String>토리안</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_LeaderName</Label>
+    <String>틀라스 크지엔타</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_StartupTitle</Label>
+    <String>토리아의 혁명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_StartupDescription</Label>
+    <String>테란 제1함대가 주머니 우주에서 돌아와 지구를 향해 길을 뚫고 있습니다. 10년 만에 처음으로 강대한 드렝긴 제국에 두려워할 만한 적이 나타났고, 드렝긴은 너무 늦기 전에 테란을 막으려고 가장 강력한 함선들을 불러들이기 시작했습니다.
+
+토리안 민족은 이 기회를 붙잡아, 약해진 드렝긴 점령군을 다시 한번 고향 행성에서 몰아내고 그들의 함대를 빼앗았습니다. 토리아에는 압제자가 단 한 명도 살아남지 못했습니다.
+
+아르케안 제국과 테란 연합의 사절이 토리안 영역에 도착했습니다. 그들은 토리아가 영원히 자유를 지키는 데 필요한 동맹이 되어 줄까요?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_StartupTraitsDescription</Label>
+    <String>새로 태어난 토리안 정권은 노획한 드렝긴 함선으로 이루어진 소규모 함대와, 거의 누구와도 손잡으려는 의지 말고는 가진 것이 거의 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_Name</Label>
+    <String>아르케안 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_ShortName</Label>
+    <String>아르케안</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_LeaderName</Label>
+    <String>베르가 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_StartupTraitsDescription</Label>
+    <String>아르케안 제국에 남은 것은 많지 않습니다. 고향 행성과 드렝긴에게서 되찾은 몇 안 되는 귀중한 자원뿐입니다. 그들은 벼랑 끝에서 돌아왔으며, 그 어느 때보다 강인하고 끈질겨졌습니다. 
+
+아르케안 민족은 고귀함과 중립의 오랜 역사를 지니고 있지만, 점령을 겪으며 모욕을 용서하거나 자유에 대한 위협을 참는 데 훨씬 인색해졌습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

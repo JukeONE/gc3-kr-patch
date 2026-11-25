@@ -1,0 +1,1360 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ColonizeEventText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>PodsEvent_Name</Label>
+    <String>포드</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PodsEvent_Dec</Label>
+    <String>정찰대의 보고에 따르면 이 행성의 상당 부분에 지각 있는 포드 형태의 생물이 살고 있습니다. 이 포드는 다른 지적 생명체와 결합합니다. 포드와 결합한 자는 늘 심한 육체적 고통을 겪지만, 지능이 크게 높아집니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PodsEvent_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PodsEvent_Benevolent_Bonus_Name</Label>
+    <String>우리 국민을 저것들에게서 떼어 놓으십시오. 누구도 고통 속에 살아서는 안 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PodsEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PodsEvent_Neutral_Bonus_Name</Label>
+    <String>국민들이 포드를 활용하도록 권장하되, 누구에게도 강요하지는 마십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PodsEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +25% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PodsEvent_Merciless_Bonus_Name</Label>
+    <String>훌륭하군! 모든 식민지 주민이 이 포드를 '체험'하도록 의무화하라!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PodsEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +50% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Name</Label>
+    <String>지각 있는 행성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Dec</Label>
+    <String>과학자들이 이 행성에 뭔가 이상한 점이 있다고 합니다. "행성이 우리에게 말을 걸어요." 그들이 설명합니다. "이상한 일이죠. 행성은 그러면 안 되잖아요." 행성은 당신의 일상사에 관심이 없어 보이지만, 더 소통해 볼 수 있을지도 모릅니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Benevolent_Bonus_Name</Label>
+    <String>행성과 소통을 시작합니다. 알고 보니 행성은 정말 지루하고, 이야기는 전부 흙에 관한 것인 데다 끝도 없이 깁니다. 그래도 연구진은 흙에 대해 많은 걸 배웁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +20% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Neutral_Bonus_Name</Label>
+    <String>행성이 누구에게도 폐를 끼치지 않는 한 하고 싶은 대로 하게 둡시다. 사실 이걸 관광 명소로 만들 방법이 있는지 알아봅시다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +20% 관광 수입</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Merciless_Bonus_Name</Label>
+    <String>이게 수십억 년 동안 있었다면 아는 게 많겠지. 소중한 행성의 비밀을 털어놓지 않으면 심층 채굴을 하겠다고 행성을 협박하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +20% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Name</Label>
+    <String>지진</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Dec</Label>
+    <String>지난 한 해 동안 이 행성의 지각 활동이 훨씬 활발해져 지진과 화산 폭발이 잦아졌습니다. 좋은 점은 귀중한 광물이 지표면으로 많이 올라와 채굴하기 훨씬 쉬워졌다는 것입니다. 나쁜 점은 많은 사람이 용암에 목숨을 잃고 있다는 것입니다. 공학자들은 지각을 안정시켜 지진을 멈출 수 있다고 보지만, 실행 여부는 아직 결정되지 않았습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Benevolent_Bonus_Name</Label>
+    <String>백성의 안전에 영향을 주는 일은 할 수 없다. 지각을 안정시켜라. 이곳을 정상으로 되돌려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, 수리 비용 -100 크레딧</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Neutral_Bonus_Name</Label>
+    <String>아무것도 안정시키지 마라. 사람들을 가장 안전한 구조물로 옮기기 시작하라. 그게 끝나면 채굴 작업을 늘려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, -25% 인구 증가율, +10% 경제, +10% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Merciless_Bonus_Name</Label>
+    <String>그걸 왜 묻나? 건물은 다시 지으면 되고, 사람은 번식시키면 된다. 이 식민지는 이제 채굴 기지고, 다들 그냥 적응하면 된다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, -50% 인구 증가율, +20% 경제, +20% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Name</Label>
+    <String>침수</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Dec</Label>
+    <String>이 행성에 착륙하자마자, 이곳에 누군가 살았던 적이 있다는 사실을 곧바로 알게 됩니다. 북쪽 빙하 아래에서 탐사대가 고대 우주선을 발견했습니다. 탐사대는 우주선을 얼음에서 꺼낼 수 있다고 하지만, 그 과정에서 녹은 물이 행성의 경작지 대부분을 덮칠 것이고, 기후 변화로 이곳 고유종 대부분이 멸종할 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Benevolent_Bonus_Name</Label>
+    <String>함선을 묻힌 채로 두고, 쓸 수 있는 타일을 하나 더 얻습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, 행성 타일 획득.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Neutral_Bonus_Name</Label>
+    <String>내륙 땅을 따로 떼어 토착종 보호 구역을 만든다. 함선은 묻힌 채로 두되 그 기술을 연구한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +25% 연구.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Merciless_Bonus_Name</Label>
+    <String>우주에 생명은 이미 넘쳐나고, 공짜 우주선은 쉽게 구할 수 없지.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, -25% 인구 한도, 무료 선조 함선, 행성 상당 부분이 침수됨.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Name</Label>
+    <String>폐허</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Dec</Label>
+    <String>이 행성에 사는 원시 종족은 한때 기술적으로 훨씬 발전했었지만, 수백 년 전 모종의 핵전쟁으로 문명을 실수로 파괴했습니다. 행성 곳곳에 폐허가 된 도시가 있고, 쉽게 재활용할 수 있는 귀중한 자원이 있을 것입니다. 하지만 원주민들은 이 폐허를 신성하게 여기며 우리에게 가까이 오지 말라고 요구합니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Benevolent_Bonus_Name</Label>
+    <String>남의 묘지를 짓밟고 다닐 순 없다. 물론 이들의 죽은 이들을 존중할 것이다. 도시를 개발 금지 구역으로 선포하고, 한두 곳은 야외 박물관으로 지정해 이들의 실수에서 배울 수 있게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +20% 영향력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Neutral_Bonus_Name</Label>
+    <String>현지인들과 협력해 가장 신성한 장소의 경계를 정하되, 나머지는 발굴해서 재활용한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +10% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Merciless_Bonus_Name</Label>
+    <String>정말 안타까운 일이군. 모든 걸 재활용기에 던져 넣을 때 미안해하겠다고 약속하지.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +20% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Name</Label>
+    <String>똑똑한 식물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Dec</Label>
+    <String>이 행성의 식물 대부분이 페로몬으로 서로 소통하고 있으며, 실제로 지성이 있을 수 있다는 상당한 증거가 있습니다. 안타깝게도 가장 지능이 높은 식물들은 가장 비옥한 땅을 좋아하는 것 같은데, 그 땅은 우리가 농사용으로 점찍어 둔 곳입니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Benevolent_Bonus_Name</Label>
+    <String>지성의 기미가 조금이라도 있다면 우리를 위해 학살하지 않겠다. 식물을 피해서 일하고, 그들과 소통을 시도하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -20% 식량 생산, +20% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Neutral_Bonus_Name</Label>
+    <String>정착민의 필요가 먼저다. 식물이 그들을 돌봐 주진 않을 테니까. 그래도 피해는 최소화하고, 식물이 우리 방해 없이 살 수 있는 보호 구역을 마련하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Neutral_Bonus_Dec</Label>
+    <String>+10 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Merciless_Bonus_Name</Label>
+    <String>식물에게 좋은 땅이면 우리에게도 좋다. 뿌리째 뽑아내고, 필요하면 태워라. 그걸 막을 만큼 똑똑한지 보자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +10% 식량 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Name</Label>
+    <String>벌레</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Dec</Label>
+    <String>이 행성의 우리 식민지 위치가 하필 건물만 한 거대 벌레 종의 주요 사냥터인 모양입니다. 이곳은 행성에서 단연 가장 비옥한 땅이라 굳이 옮기고 싶지는 않습니다. 하지만 다른 한편으로는, 건물만 한 거대 벌레입니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Benevolent_Bonus_Name</Label>
+    <String>벌레가 먼저 여기 있었다. 식민지를 좀 더 살기 좋은 곳으로 옮기자. 두꺼운 암반이 좋겠군. 그동안 벌레를 연구하라. 이 정도 규모의 거대 동물은 드무니 배울 게 있을지도 모른다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -10% 식량 생산, +10% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Neutral_Bonus_Name</Label>
+    <String>벌레가 먼저 왔을지 몰라도, 우리에겐 더 큰 총이 있다. 구조물을 가장 노출된 땅에서 옮기고, 벌레의 공격으로부터 우리를 지킬 방어 시설과 경보 체계를 갖추기 시작하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +10% 식량 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Merciless_Bonus_Name</Label>
+    <String>은하에 나가면 벌레보다 훨씬 무시무시한 것들을 만날 테니 수줍어할 것 없다. 벌레에게 선전포고하고 벌레 보물을 빼앗아라. 보물이 없으면 가죽이라도 팔든가.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +10% 식량 생산, +10% 경제</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Name</Label>
+    <String>질병</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Dec</Label>
+    <String>이 행성의 이상한 곰팡이가 정착민들을 수수께끼의 병에 감염시키기 시작했는데, 백신을 만드는 게 불가능해 보입니다. 의사들이 증상은 쉽게 치료할 수 있지만 완치법을 찾을 가망은 없고, 전염 위험도 높습니다. 이 병이 퍼져 있는 한 우리 식민지는 결코 성장 잠재력을 다 발휘하지 못할 것입니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Benevolent_Bonus_Name</Label>
+    <String>누구도 도태시키지 않을 것이다. 계속 증상을 치료하고 병을 연구하라. 완치법을 끝내 못 찾더라도 우리 자신이 괴물이 되지는 않겠다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -10% 인구 증가율, +10% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Neutral_Bonus_Name</Label>
+    <String>병에 걸린 사람들은 격리하고, 안타깝지만 번식하지 못하게 해야 한다. 나머지 식민지는 그대로 지내면 된다. 가족들이 잠깐 재회할 수 있도록 튼튼한 두꺼운 유리벽이 있는 방을 마련하겠다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, -5% 인구 증가율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Merciless_Bonus_Name</Label>
+    <String>어려운 결정은 내리고 나면 늘 쉬워 보이는 법이다. 후손들은 우리가 이렇게 할 용기를 낸 걸 고마워할 거다. 도움이 된다면 먼저 모두에게 술을 먹여라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, -30% 식량 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Name</Label>
+    <String>고중력 동물 경주</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Dec</Label>
+    <String>이 행성의 정착민들이 다리 넷 달린 땅딸막한 현지 동물을 길러 경주시키는 데 빠졌습니다. 하지만 행성의 혹독한 중력 탓에 경주가 특히 고되어, 다친 동물들의 영상을 본 은하 곳곳의 동물 권리 운동가들이 이 야만적인 관행을 멈추라고 요구하고 있습니다. 그런데 이미 지역 문화의 큰 부분이 되어 버려서, 경주를 끝내면 정착민들이 좋아하지 않을 겁니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Benevolent_Bonus_Name</Label>
+    <String>다른 생명체에 대한 잔혹함을 조금이라도 암시하는 일은 당연히 멈춰야 한다. 당장 경주를 중단시켜라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -20% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Neutral_Bonus_Name</Label>
+    <String>아예 취소하지 않아도 될 만큼 이 스포츠의 위험을 최소화할 방법을 분명 찾을 수 있을 거다. 푹신한 경주로나 묵념 시간 같은 것 말이지.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Neutral_Bonus_Dec</Label>
+    <String>+10 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Merciless_Bonus_Name</Label>
+    <String>이 행성 사람들이 뭔가 알고 있는 것 같군. 이 경주 영상을 우리 문명 전역에 수출해서 모두가 그 짜릿함을 즐기게 하자. 지역 관광 산업에도 도움이 될지 모른다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +30% 관광</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Name</Label>
+    <String>외계의 저질 문화</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Dec</Label>
+    <String>이 행성은 천 년 전에 사라진 외계 문명의 고향이었습니다. 그들의 기술 중 새로운 건 없지만, 오락물이 많이 온전하게 남아 있어서 정착민들의 큰 관심을 끌고 있습니다. 안타깝게도 이 쇼와 프로그램은 거의 다 지독하게 유치하고 저속해서 구멍에 관한 농담이 안타까울 만큼 많고, 식민지 일터는 이제 생산성을 갉아먹는 장난으로 가득합니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Benevolent_Bonus_Name</Label>
+    <String>그냥 두어라. 스스로 결정할 수 있는 어른들이고, 적어도 사기는 올라가니까.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +30% 지지율, -10% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Neutral_Bonus_Name</Label>
+    <String>여기서 인기 있다면 다른 곳에서도 인기 있을지 모른다. 적어도 이 쓰레기를 공개 시장에 유통해 보자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +30% 지지율, -10% 생산, +10% 경제</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Merciless_Bonus_Name</Label>
+    <String>생산성을 방해하는 건 무엇도 용납할 수 없다. 화면에서 그 쓰레기를 금지하고, 그다음엔 화면 자체를 전부 금지하라. 모두에게 교훈을 주도록 잠시 웃음도 금지하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, -20% 지지율, +10% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Name</Label>
+    <String>공격적인 원주민</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Dec</Label>
+    <String>공격적인 지성을 가진 네발 종족이 이 행성의 숲과 언덕에 살고 있습니다. 그들은 모든 소통 시도를 거부했고, 당신이 도착한 이후로 식민지를 끈질기게 공격해 왔습니다. 군사적으로는 실질적인 위협이 아니지만, 무방비한 민간인을 괴롭히고 쉽게 학살할 수 있으며, 학살당할 위험이 0이 아닐 때 흔히 그렇듯 정착민들의 사기는 낮습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Benevolent_Bonus_Name</Label>
+    <String>원주민과의 교류 노력을 강화하라. 그 과정에서 몇 사람을 잃더라도, 이 노력으로 우리 식민지는 우리 문화의 친절하고 공감하는 본성을 은하에 알리는 광고가 될 것이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -5% 인구 증가율, +20% 영향력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Neutral_Bonus_Name</Label>
+    <String>정착민들을 항상 방어 요새 안에 머물게 하라. 좋아하진 않겠지만, 즐길 바깥 경치가 없으니 적어도 일은 더 많이 하겠지.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, -10% 지지율, +10% 생산성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Merciless_Bonus_Name</Label>
+    <String>원주민을 쓸어버려라. 음. 숨지 않는 놈들만 쓸어버려라. 어디 숨어 있으면 괜찮다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Merciless_Bonus_Dec</Label>
+    <String>+10 악의</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Name</Label>
+    <String>유령</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Dec</Label>
+    <String>정착민들이 여러 가지 이상한 현상을 보고합니다. 저절로 열리고 닫히는 문. 밤의 이상한 불빛. 비명을 지르는 수수께끼의 땅 구멍. 과학자들은 식민지에 유령이 들렸을지도 모른다고 봅니다. "이전에 실패한 식민지의 폐허 위에 건설한 게 잘못이었을지도 모릅니다." 그들이 말합니다. "그리고 그 식민지 아래에는 또 다른 실패한 식민지가 있었습니다. 묘지 위에 지어진 거였죠." 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Benevolent_Bonus_Name</Label>
+    <String>식민지를 덜 귀신 들린 곳으로 옮기기 시작하라. 비용이 많이 들고 몇 년 동안 생산에 지장이 있겠지만, 달리 어쩌겠나?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -10% 생산, +10% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Neutral_Bonus_Name</Label>
+    <String>유령 같은 건 없다. 문을 고치고, 불빛을 고치고, 비명 지르는 구멍엔 판자를 덮어라. 모두 일하러 돌아가라고 해라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +5% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Merciless_Bonus_Name</Label>
+    <String>적어도 유령을 뭔가에 써먹자. 병사들에게 공포를 다스리는 법을 훈련시키는 데 쓰든가. 아니면 말 안 듣는 일꾼들을 유령이랑 같은 방에 가둬서 겁줘서 더 열심히 일하게 하든가.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +10% 방어 보너스, +10% 생산, -20% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Name</Label>
+    <String>강력한 약물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Dec</Label>
+    <String>이 행성의 특정 식물의 꽃은 갈거나 피우거나 여러 군데 넣으면 강력한 환각제가 됩니다. 이 약물은 복용한 모든 이에게 강렬한 만족감을 주지만, 몇몇은 만족한 나머지 강력한 기계 속으로 곧장 걸어 들어가기도 했습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Benevolent_Bonus_Name</Label>
+    <String>사람들의 행복을 짓밟고 싶진 않지만, 기계 속으로 걸어 들어가는 건 좋지 않다. 원하는 사람에겐 치료 프로그램을 마련해 주고, 사방에 난간을 설치하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +30% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Neutral_Bonus_Name</Label>
+    <String>이런 기회를 아마추어 손에 맡길 이유가 없다. 약물을 불법화하되, 그 약리 효과를 활용하고 시장에서 쓸 용도를 찾는 연구를 시작하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, -5% 지지율, +10% 경제, +10% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Merciless_Bonus_Name</Label>
+    <String>뭐든 만족한다고? 일을 더 해도? 일을 더 열심히 하게 약물을 줘라. 식물은 풍부한가? 그렇다고? 환상적이군.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +30% 생산성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Name</Label>
+    <String>혜성</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Dec</Label>
+    <String>50년 만에 혜성 하나가 다시 성계에 들어와 원시적인 현지 종족을 광란에 빠뜨렸습니다. 그들은 주기적으로 돌아오는 이 방문객을 신으로 숭배하는 모양입니다. 하지만 과학자들의 보고에 따르면 이 혜성은 적어도 부분적으로 인공물이며, 발전된 종족이 오르트 구름에 남긴 유물인 것 같습니다. 회수할 가치가 있을지도 모릅니다. 물론 그걸 얻으려고 신을 죽일 의향이 있다면요. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Benevolent_Bonus_Name</Label>
+    <String>우리 존재만으로도 이미 혼란스러운 이 가엾은 이들을 더 혼란에 빠뜨리지 않겠다. 혜성은 원격으로 연구하되, 물체를 건드리는 일은 하지 마라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +10% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Neutral_Bonus_Name</Label>
+    <String>이번엔 혜성이 성계를 무사히 지나가게 두되, 지상에서 보이지 않게 되면 회수하라. 그다음에 오르트 구름에서 다른 혜성을 끌어와 같은 궤도에 올려놓아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +40% 연구, 크레딧 -100</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Merciless_Bonus_Name</Label>
+    <String>신을 죽이고, 우리가 그랬다고 알려 줘라. 혜성 일부는 식민지 밖에 꼬챙이에 꽂아 걸어 두고.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +40% 연구, -20% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Name</Label>
+    <String>뇌우</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Dec</Label>
+    <String>이 행성은 뇌우 활동이 극심한 시기를 겪고 있습니다. 이 때문에 식민지 근처의 고대 폐허에 에너지가 공급되어, 비활성 돌인 줄 알았던 것이 막대한 에너지를 전달할 수 있는 강력한 외계 유물임이 드러났습니다. 때때로 이 에너지가 근처에 서 있는 사람의 몸으로 흘러들어, 예상대로 끔찍한 결과를 낳습니다. 이 폐허를 연구하면 엄청난 가치가 있겠지만, 그 일을 맡을 사람에겐 위험하기도 합니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Benevolent_Bonus_Name</Label>
+    <String>아무도 그것 근처에 보내지 않겠다. 이 폐허는 무인 탐사기 말고는 출입 금지 구역으로 지정한다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +10% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Neutral_Bonus_Name</Label>
+    <String>연구원들이 자원하는 한 문제없을 거다. 그것 근처에 가는 모든 이가 위험을 충분히 이해하게 하고, 비용이 얼마가 들든 필요한 안전 장비를 모두 제공하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +30% 연구, -5% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Merciless_Bonus_Name</Label>
+    <String>이 사회에 태어날 때부터 무슨 일을 겪을지 알았을 거다. 과학 너드들을 들여보내. 장갑이라도 하나씩 줘.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +50% 연구, -20% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Name</Label>
+    <String>태양 플레어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Dec</Label>
+    <String>태양 활동이 활발해진 시기에 그동안 휴면 상태였던 곤충 종이 갑자기 떼를 지어 날기 시작해 식민지 활동이 크게 제한되고 있습니다. 과학자들이 곤충을 죽일 수 있는 음파 차단막을 개발했는데, 이 기술을 확장해 행성에서 곤충 떼를 영원히 없앨 방법도 있을 거라고 봅니다. 그것이 생태계에 어떤 영향을 줄지는 아직 알 수 없습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Benevolent_Bonus_Name</Label>
+    <String>이 기술이 대량으로 죽인다면 그냥 쓰지 않겠다. 당분간 모든 것을 셔터 뒤에 두어라. 외계 행성에 살다 보면 겪는 일일 뿐이다. 사실 이 기이한 현상을 홍보해서 관광객을 더 끌어 모으는 것도 고려해 봐라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -10% 생산, -10% 지지율, +50% 관광</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Neutral_Bonus_Name</Label>
+    <String>기술을 적용하되, 식민지 운영을 차질 없이 이어 갈 만큼만 쓰라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Neutral_Bonus_Dec</Label>
+    <String>+10 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Merciless_Bonus_Name</Label>
+    <String>벌레를 다 죽여라. 큰 놈도 작은 놈도, 특히 중간 크기 놈들도. 다 죽이고 나서 맛이 어떤지 봐라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +20% 식량 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Name</Label>
+    <String>남겨진 로봇</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Dec</Label>
+    <String>이 행성은 한때 꽤 발전한 외계 종족의 고향이었고, 그들은 수명이 매우 긴 준지성 AI 체계를 만들었습니다. 우리가 한 무언가가 이 체계의 방어 프로토콜을 작동시켰고, 이제 식민지 밖으로 나가는 사람은 누구든 원시적인 로봇 생물에게 공격당할 위험이 있습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Benevolent_Bonus_Name</Label>
+    <String>준지성체라는 게 확실하다면, 식민지 주변의 로봇 수를 줄이는 방어 조치를 해도 문제없다. 다만 약간의 죄책감은 갖고, 로봇을 연구할 박물관이라도 세우자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +20% 연구, +20% 영향력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Neutral_Bonus_Name</Label>
+    <String>수줍어할 것 없다. 해충이니 해충 취급을 하면 된다. 로봇을 다 죽이고 내장을 뜯어 먹어라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +20% 연구, +20% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Merciless_Bonus_Name</Label>
+    <String>그래. 그래! 로봇을 그냥 다 죽이지 말고 스포츠로 만들자. 이 행성을 은하 최고의 트로피 로봇 사냥 명소로 만들자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +100% 관광</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Name</Label>
+    <String>물고기처럼 무리 짓다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Dec</Label>
+    <String>이 행성에는 일종의 집단 지성을 가진 듯한 특정 물고기 종이 있습니다. 이 물고기들은 무리가 클수록 똑똑해지는 것 같고, 가장 큰 무리는 우리와 분명히 소통할 수 있으며 우주여행이나 우리가 어디서 왔는지 같은 고급 개념까지 이해하는 것 같습니다. 그리고 물고기들은 우리 식민지 건설 방식에 대해 몇 가지 우려를 갖고 있습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Benevolent_Bonus_Name</Label>
+    <String>물고기를 배려하기 위해 할 수 있는 모든 걸 하고, 앞으로의 모든 식민지 개발은 먼저 그들의 승인을 받게 하라. 여긴 그들의 집이고, 우리가 정중한 손님이 될수록 이득이다. 그동안 그들의 집단 지성을 최대한 연구하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +20% 연구, -10% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Neutral_Bonus_Name</Label>
+    <String>계속 물고기의 지도와 조언을 구하되, 여기서 우리 위치를 잊지는 말자. 우주여행을 실제로 할 수 있는 건 우리다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +10% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Merciless_Bonus_Name</Label>
+    <String>물고기들에게 우리가 이 우주에서 인기가 없고, 이제 너희도 인기가 없을 거라고 경고해라. 그들을 방어선 보강에 투입하라. 누가 침공하면 물고기 시체로 적의 포를 막게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +20% 방어 보너스</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Name</Label>
+    <String>슈퍼 상어</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Dec</Label>
+    <String>이 행성의 바다는 이빨과 악의로 가득한 괴물처럼 거대한 생물이 순찰하고 있습니다. 이 생물은 당신의 식민지에 특별한 관심을 보이며, 앞서 말한 이빨과 악의로 이미 많은 정착민을 죽였습니다. 과학자들이 이 짐승을 처치할 방법을 생각해 냈지만(정말 큰 총입니다), 최상위 포식자를 없애는 게 생태계나 우리 다시마 농장에 어떤 영향을 줄지는 확신하지 못합니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Benevolent_Bonus_Name</Label>
+    <String>여기서 무모하게 굴 순 없다. 과학자들에게 일종의 수동 방어책을 찾을 때까지 이 생물을 더 연구하라고 하라. 그때까지 모두 실내에 머물게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -20% 식량, +10% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Neutral_Bonus_Name</Label>
+    <String>그 짐승이 우리 백성을 위협한다면 살려 둘 수 없다. 생물을 처치하고 일상으로 돌아가라. 현지 생태계가 엉망이 되면 그때 대처하면 된다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, -10% 식량 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Merciless_Bonus_Name</Label>
+    <String>이 동물의 힘을 써먹을 방법은 없나? 과학자들에게 우리를 발명하라고 해라. 그 우리로 짐승을 가둬 두었다가 우리를 공격하는 놈들에게 풀어 버려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +20 행성 방어, -10% 식량 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Name</Label>
+    <String>길들일 동물</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Dec</Label>
+    <String>이 행성의 지형은 기존 지상 차량으로 다니기에 매우 까다로운 것으로 드러났고, 일부 정착민은 튼튼한 현지 유대류 종을 붙잡아 길들여 건물과 식민지 사이를 깡충깡충 오가는 데 쓰기 시작했습니다. 이 동물들은 이 일에 잘 맞고 고통받는 것 같지도 않지만, 사고가 몇 번 있었고 은하 곳곳의 동물 권리 운동가들이 이 관행을 금지하라고 요구하고 있습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Benevolent_Bonus_Name</Label>
+    <String>이건 충격적일 만큼 원시적이고, 이 짐승들의 고유한 권리를 무시하는 데다 좀 우스꽝스러워 보인다. 당장 이 관행을 끝내라. 야생으로 돌아가기엔 너무 길들여진 동물은 애완동물로 키우면 된다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +10% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Neutral_Bonus_Name</Label>
+    <String>동물들이 지나치게 고통받지 않는다면 뭐가 문제인가? 관행을 계속하게 하되, 적어도 감시하고 규제하기 시작하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +10% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Merciless_Bonus_Name</Label>
+    <String>동물들이 고통받으면 일을 더 열심히 할까? 동물을 고통스럽게 할 방법을 찾아봐라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +15% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Name</Label>
+    <String>무너지는 얼음 다리</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Dec</Label>
+    <String>이 행성의 두 대륙은 거대한 얼음 다리로 이어져 있는데, 이것이 무너지기 시작했습니다. 원시 부족 여럿이 아직 이 다리에서 살고 있으며, 이주시키지 않으면 1년 안에 죽을 위험에 처해 있습니다. 하지만 얼음 다리는 외딴곳에 있어 비용이 만만치 않을 것입니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Benevolent_Bonus_Name</Label>
+    <String>지성체가 죽어 가는데 아무것도 안 할 순 없다. 원주민들이 안전한 곳을 찾도록 필요한 자원을 모두 돌려라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -5% 생산, +20% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Neutral_Bonus_Name</Label>
+    <String>여기선 우리 사람들 목숨 지키기도 버겁다. 게다가 원시 종족에 간섭하면 늘 일이 복잡해진다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Neutral_Bonus_Dec</Label>
+    <String>+10 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Merciless_Bonus_Name</Label>
+    <String>이제 이 원시인들을 우리를 위해 일하게 할 때다. 최대한 많이 구조해서 '안전 수용소'로 옮겨라. 거기서 빚을 다 갚을 때까지 여러 일을 돕게 될 거다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +10% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Name</Label>
+    <String>물 재생</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Dec</Label>
+    <String>새로운 지하 수원이 발견되었는데, 활용할 수 있다면 이 식민지에 큰 도움이 될 겁니다. 이 물로 식량 생산을 늘리거나, 그냥 사람들의 삶의 질을 높일 수도 있습니다. 예를 들면 다시 목욕을 할 수 있게 될지도요. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Benevolent_Bonus_Name</Label>
+    <String>물 일부는 식량 생산에 돌리되, 식민지의 가혹한 급수 제한의 부담을 덜 수 있도록 최대한 많은 물을 사람들이 쓸 수 있게 하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +5% 식량 생산, +20% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Neutral_Bonus_Name</Label>
+    <String>이 은혜를 낭비할 순 없다. 물은 전부 식량 생산에 쓰라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +20% 식량 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Merciless_Bonus_Name</Label>
+    <String>성과급으로 물을 더 주겠다고 하면 사람들이 더 열심히 일할 거다. 그리고 이제 드디어 땀 흘려 일할 여유도 생겼군.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +10% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Name</Label>
+    <String>전갈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Dec</Label>
+    <String>이 행성에는 거대한 지하 곤충 종이 살고 있는데, 다행히 평소엔 우리에게 적대적이지 않습니다. 과학자들은 그들의 둥지 벽이 우리가 발굴할 수 있는 희귀 광물로 덮여 있다는 걸 알아냈습니다. 전갈들이 좋아하지 않을 겁니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Benevolent_Bonus_Name</Label>
+    <String>거대 전갈은 그냥 둬라. 뻔한 이유도 있지만, 그들이 이 식민지의 마스코트나 다름없게 되어서 그들을 건드리는 건 무엇이든 사람들을 불행하게 할 뿐이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +20% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Neutral_Bonus_Name</Label>
+    <String>전갈과 전면전을 벌일 위험은 감수하지 않겠지만, 더 연구할 가치는 있다. 이 짐승들이 왜, 어떻게 이 희귀 광물을 모으거나 만들어 내는지 비침습적인 연구를 계속하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +10% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Merciless_Bonus_Name</Label>
+    <String>곤충들을... 곤충처럼 짓밟아라. 귀중품을 빼앗고, 식민지 밖으로 나가는 사람은 모두 장화를 신으라고 명령하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +20% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Name</Label>
+    <String>수수께끼의 원주민</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Dec</Label>
+    <String>이 행성에는 수수께끼의 유목 원주민 무리가 있는데, 그들은 나머지 기술 수준보다 훨씬 발전된 유물을 지니고 다닙니다. 그들의 구전 역사는 수백 년 전 긴 여정 끝에 이곳에 왔다는 암시를 주며, 과학자들은 그들이 산업화 이전 수준으로 퇴보한 실패한 식민지라는 인상을 받았습니다. 그들의 유물 중 일부는 연구진의 관심을 끌 만하지만, 원주민에게는 매우 소중한 것입니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Benevolent_Bonus_Name</Label>
+    <String>원주민과 그 보물은 그냥 둬라. 다만 그들의 흥미로운 구전 역사를 기록하기 시작하라. 우리 문화의 다른 이들도 관심을 가질 수 있다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +10% 영향력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Neutral_Bonus_Name</Label>
+    <String>원주민과 그 보물은 그냥 둬라. 다만 이 행성에서 살아남는 법에 대해 그들이 아는 다른 비밀을 배울 수 있도록 계속 대화하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +10% 인구 증가율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Merciless_Bonus_Name</Label>
+    <String>이 바보들은 자기들이 가진 장신구의 힘을 모른다. 그들의 안전을 위해, 그리고 뭐, 우리 이익을 위해서도 빼앗아라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +10% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Name</Label>
+    <String>돌연변이</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Dec</Label>
+    <String>이 행성의 막대한 방사선을 막으려고 장비와 규정을 갖췄지만, 이곳 주민에게 돌연변이는 일상입니다. 가장 심하고 위협적인 돌연변이는 수술로 처리하지만, 외모상의 기형은 대개 그대로 두고 정착민들은 그냥 적응해 살아갑니다. 하지만 외부에서 온 방문객에게 이 돌연변이는 꽤 충격적인 광경이라, 교역이 타격을 입기 시작했습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Benevolent_Bonus_Name</Label>
+    <String>정착민들은 그냥 둬라. 나머지 문명이 그냥 적응하는 법을 배워야 할 거다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +20% 지지율, -10% 지역 교역 수입</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Neutral_Bonus_Name</Label>
+    <String>외부인을 상대할 때 정착민들이 옷차림과 행동을 좀 더 조심하도록 권장하라. 누구도 좋아하진 않겠지만, 적어도 모두에게 불이익은 최소화될 거다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, -5% 지역 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Merciless_Bonus_Name</Label>
+    <String>역겹군. 이 괴물들은 문명 세계와 어울리는 법을 배워야 한다. 눈에 띄는 돌연변이가 있는 자는 외부인을 상대하는 직무에서 모두 배제하라. 두건과 망토 산업의 발전을 장려하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, -20% 지역 지지율, +10% 경제</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Name</Label>
+    <String>지성을 가진 방사선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Dec</Label>
+    <String>이 행성의 강렬한 배경 방사선이 가끔 식민지 곳곳의 화면에 이상한 간섭 무늬를 일으키는데, 최근 이 무늬에서 지적인 사고의 징후가 보였습니다. 과학자들은 이 무늬의 근원을 식민지 주변의 수정 노두에서 찾아냈습니다. 이 새로운 형태의 지성을 연구하면 생명에 대한 이해에 놀라운 돌파구가 열릴 수 있습니다. 반면에 그 수정들은 꽤 값나가 보입니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Benevolent_Bonus_Name</Label>
+    <String>지성의 기미가 조금이라도 있는 것에는 당연히 최대한 존중하며 다가갈 것이다. 대화를 열 수 있도록 수정과 방사선을 연구하기 시작하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +10% 연구, +10% 영향력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Neutral_Bonus_Name</Label>
+    <String>정지된 수정 안에 지성이 존재할 것 같지는 않지만, 뭔가 흥미로운 일이 일어나고 있다. 무슨 일인지 알아내도록 수정을 집중적으로 연구하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +20% 연구</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Merciless_Bonus_Name</Label>
+    <String>수정이 값나간다면 결정은 쉽다. 캐서 팔아라. 그게 값을 더 받는다면, 그래, 지성이 있다고 주장해라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +20% 경제</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Name</Label>
+    <String>채굴 사고</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Dec</Label>
+    <String>지질학자들이 이 식민지의 경제 산출량을 극적으로 늘릴 수 있는 엄청나게 풍부한 희귀 광물 광맥을 발견했습니다. 안타깝게도 그곳에 접근하는 건 매우 위험한 작업이며, 자동화 도구를 쓰더라도 결국 식민지 전체가 방사성 원소에 더 많이 노출될 것입니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Benevolent_Bonus_Name</Label>
+    <String>안전하게 할 수 없다면 아예 하지 않는다. 안전하게 모을 수 있는 자원만 모으고 나머지는 그대로 둬라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +10% 경제</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Neutral_Bonus_Name</Label>
+    <String>최대한 많은 자동화 기법을 써서 할 수 있는 만큼 안전하게 추출하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +20% 경제, -5% 인구 증가율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Merciless_Bonus_Name</Label>
+    <String>전부 캐내라. 희귀 광물은 사람과 달리 정말로 희귀하니까.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +50% 경제, -50% 인구 증가율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Name</Label>
+    <String>이상한 맛이 나는 음식</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Dec</Label>
+    <String>이 행성에서 재배한 식량은 행성 곳곳에 스민 미량의 독을 줄이기 위해 강도 높은 처리를 거쳐야 하는데, 이 과정에서 독특한 맛이 납니다. 현지인들은 별다른 걸 느끼지 못하지만, 외부 방문객들은 매우 이상하다고, 심지어 이국적인 맛이라고 느낍니다. 최근 외부 세계에서 이 식민지의 음식이 일시적인 유행이 되면서, 식민지의 식량이 부족해질 정도로 수출 수요가 높아졌습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Benevolent_Bonus_Name</Label>
+    <String>식량은 다른 곳보다 여기서 더 필요하다. 다만 다른 곳에서도 재현할 수 있도록 조리법 정도는 공유할 수 있겠지.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +10% 영향력, +10% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Neutral_Bonus_Name</Label>
+    <String>식민지의 건강을 위협하는 일은 하지 말되, 그 선을 넘지 않는 한 남는 식량을 파는 건 문제없다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +10% 영향력, +10% 경제</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Merciless_Bonus_Name</Label>
+    <String>다른 곳에서 더 값나간다면 다른 곳으로 보낸다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +30% 경제, -10% 지지율, -10% 식량 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Name</Label>
+    <String>새는 밀폐재</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Dec</Label>
+    <String>이 행성의 폭풍 활동이 갑자기 늘면서 식민지 건물 밀폐재의 풍화가 크게 빨라졌습니다. 새로운 자가 치유 밀폐재가 피해를 최소화하는 데 도움이 되겠지만, 전부 교체하려면 비용이 꽤 들 겁니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Benevolent_Bonus_Name</Label>
+    <String>우리가 인색하다는 이유로 정착민들이 고통받게 하지 않겠다. 비용이 얼마가 들든 새 밀폐재를 설치하라.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, -10% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Neutral_Bonus_Name</Label>
+    <String>기존 것이 망가지는 대로 하나씩 새 밀폐재로 교체하기 시작하자. 인색해 보이긴 하겠지만, 그 정도면 모두 충분히 안전할 거다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, -5% 지지율, -5% 생산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Merciless_Bonus_Name</Label>
+    <String>그럴 여유 없다. 있다 해도 이 사람들을 응석받이로 만들고 싶지 않다. 그래서는 독에 대한 내성이 절대 안 생긴다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, -10% 인구 증가율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Name</Label>
+    <String>아름다운 노을</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Dec</Label>
+    <String>독성 미립자로 가득한 이 행성의 대기 덕분에 아름답다 못해 장관인 노을이 생기는데, 그 아름다움이 은하 전역에 소문났습니다. 관광 산업이 급성장하면서 이 행성의 위험을 모르고 콜록거리는 관광객이 넘쳐 나고 있습니다. 정착민들은 그들의 시체를 넘어 다니는 데 지쳐 가고 있습니다. 어떻게 하시겠습니까?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Title</Label>
+    <String>식민지화 이벤트</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Benevolent_Bonus_Name</Label>
+    <String>이 신흥 산업을 엄격히 규제하라. 결국 찾아오는 사람 수가 줄더라도, 손님을 죽이는 곳이라는 평판이 생겨서는 안 된다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Benevolent_Bonus_Dec</Label>
+    <String>+10 자애, +20% 관광</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Neutral_Bonus_Name</Label>
+    <String>도착하는 관광객 모두에게 위험을 알리고, 필요한 사람에게는 교육 과정과 안전 장비를 제공하라. 하지만 그들은 스스로 위험을 감수할 수 있는 어른이다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Neutral_Bonus_Dec</Label>
+    <String>+10 실용, +30% 관광, -5% 지지율</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Merciless_Bonus_Name</Label>
+    <String>그 멍청이들이 노을 보다 숨 막혀 죽고 싶다는데 왜 말리나? 젠장, 더 오라고 광고하고 기침세도 걷기 시작하자.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Merciless_Bonus_Dec</Label>
+    <String>+10 악의, +40% 관광, -10% 지지율</String>
+  </StringTable>
+ 
+</StringTableList>

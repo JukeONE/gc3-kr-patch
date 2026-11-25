@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FACTION_ARCEAN_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>아르케안 기술 트리</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>우리는 우주에 대한 이해에서 큰 진전을 이루었고, 이제 장막을 더 걷어 내는 데 필요한 학제 간 연구를 위해 더 큰 학술원이 필요합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>아르케안 민족은 다시는 노예가 되어서는 안 된다는 것을 압니다. 우리 종족이 다른 모든 종족 위에 있는 정당한 자리를 되찾으려면 문명 전체의 협력이 필수입니다. 연구원부터 시작합니다. 그들은 중복된 노력을 최소화하여 인접 시설의 연구 생산성을 높여야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>NeroLinking_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>아르케안 연구원들에게 연구 조정 능력을 더욱 높이기 위해 뇌를 직접 연결 네트워크에 맡기라는 명령이 내려졌습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryImprovement_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>민간 사전 요새화</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryImprovement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>아르케안은 차지한 행성에서 살 곳이 필요합니다. 하지만 외계 행성에 건물을 짓기는 어렵고, 이에 관한 지식 상당 부분이 사라졌습니다. 이제야 그 도구와 기술을 다시 배우고 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>식량 생산 능력이 또 한 단계 발전했습니다. 아르케안 전사와 정착민은 다시는 굶주림을 알지 못할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FoodDistributionTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>아르케안은 드렝긴에게 점령당한 긴 시대 동안 굶주림을 겪었습니다. 다시는 그런 일이 없을 것입니다. 개선된 식량 유통 체계와 가혹한 할당량 집행이 이를 보장할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoBiology_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>아르케안이 외계 행성의 미생물 환경에 어떻게 적응하는지 이해하는 것은 별을 식민지화할 때 생존 가능성을 좌우할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BioReplication_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>번식에서 재미있는 부분을 전부 빼 버리자 증가율을 극적으로 높일 수 있었습니다. 생체 복제는 은하에 더 필요한 바로 그것, 즉 더 많은 아르케안을 만들어 냅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ExtremeWorldColonization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>오랜 감금도 우리의 타고난 강인함을 꺾지 못했습니다. 우리는 그저 다른 열등한 종족보다 강하며, 우리 정착민은 언제나 더 험난한 행성까지 손에 넣을 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TerraformingTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 제국은 수천 년 동안 겨우 몇 개의 행성에서만 존재했기에, 테라포밍의 비밀을 익힐 시간이 충분했습니다. 땅조차 우리 뜻에 복종하는 법을 배웠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HabitatImprovement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>생물권을 조작하는 능력이 발전하여 이제 대륙 전체를 하나의 캔버스처럼 다룰 수 있습니다. 우리는 용감하고 신중한 문명의 초상화를 그리게 될까요?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnvironmentalResequencing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>우리는 이제 전례 없는 규모로 행성 지형을 조작할 수 있는 강력한 힘을 다루고 있습니다. 이 힘을 현명하게 쓰도록 조심해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>센서 체계에는 중복된 부품이 여럿 있었는데, 이를 걷어 내자 더 저렴하고 효율적인 체계를 생산할 수 있게 되었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEfficiencyMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>우리의 채굴 작업은 그 어느 때보다 광부를 덜 잃으면서 더 많은 자원을 만들어 낼 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>NightmareTorpedoTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>악몽 어뢰에는 주머니 우주에 갇힌 작은 특이점이 들어 있습니다. 이것이 풀려나면, 불행히도 악몽 어뢰라는 걸 맞게 된 이들에게 끔찍한 피해를 줍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryInvasion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>행성에 상륙해 무력으로 점령하는 데 필요한 장비와 전술을 개발했습니다. 은하는 아르케안의 발소리를 두려워하게 될 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Fortification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>아르케안은 다시는 행성을 빼앗기지 않을 것입니다. 최신 세대 방어 요새 덕분에 우리 행성과 스타베이스는 훨씬 더 끈질기게 싸울 수 있을 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefenseSystemTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>아르케안처럼 강인한 존재라도 진공 속에서 움직이는 함선 안에서는 보호하기 어렵습니다. 하지만 뭔가 해야 합니다. 다시 노예가 되지 않으려면 이 함선들이 필요합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommunicationsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>우리는 이 은하에 혼자가 아니라는 것을 압니다. 저 밖에 괴물들이 있다는 것도 압니다. 이 괴물들과 소통할 기술을 개발하기 시작해야 합니다. 일부는 시간을 끌고, 일부는 속이고, 심지어 몇몇은 동맹으로 만들기 위해서요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>이 정도 규모의 문명을 다스리는 일은 수천 년 전 우리 세계를 탐험하던 경험과 닮았습니다. 단순한 제국 체제는 아르케안의 힘과 지혜가 이 은하 구석구석까지 퍼지게 할 것입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalInfluence_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>우리 행성과 이웃 행성에 아르케안 문화의 존재감을 쌓는다는 전망에는 어느 정도 잠재력이 있습니다. 단순한 전투처럼 뚜렷한 매력은 없지만, 길게 보면 제국의 미래를 지키는 데 훨씬 효과적일지도 모릅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarEmigration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>아르케안은 은하 곳곳에서 존경받고 있으며, 이는 우리 문명의 성공을 보여 줍니다. 이주 절차를 더 쉽게 만들면 영향력을 더욱 넓게 퍼뜨릴 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>재식민화</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>여러 세대에 걸친 감금 끝에 아르케안 민족은 마침내 자유를 얻었습니다. 이제 정당히 우리 것인 행성들을 되찾기 시작할 때입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>식민지화에 관해 알던 모든 것을 다시 배워야 했습니다. 다른 행성에서 작동하도록 장비를 개조하는 법까지 포함해서요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>식민지화에 관해 알던 모든 것을 다시 배워야 했습니다. 다른 행성에서 작동하도록 장비를 개조하는 법까지 포함해서요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+</FlavorTextDefs>

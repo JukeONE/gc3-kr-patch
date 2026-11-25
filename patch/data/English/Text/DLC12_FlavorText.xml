@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+		    <Text>너에게는 존재할 허가가 없다, 외계인. 우리가 그 문제를 처리하기 전에 빨리 말해라.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>대화 핸드셰이크 프로토콜을 시작하려면 표준 인사말을 제출하십시오.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>어머, 이렇게 반가울 수가! 신선한 외계인이잖아! 맛있겠다!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>역겹고, 역겹고, 혼돈의 안녕! 너는 곧 먹힌다, 외계인. 굶주린 눈들이 다가온다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		
+		</FlavorTextDef>
+		
+		<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_PEACEFUL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+		    <Text>진정해라. 해칠 생각은 없다.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>평화로이 인사드립니다, 낯선 외계인이여.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>우리는 맛있기도 하고 평화롭기도 해요, 친절한 외계인.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>알았다. 우리는 평화롭게 왔다, 낯선 외계인.</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+		</FlavorTextDef>	
+		
+		<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_NEUTRAL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			 <Text>우리는 존재하는 데 너희 허가 따윈 필요 없다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>그냥 평범하게 인사하면 안 될까, 낯선 외계인.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>말조심해라, 외계인. 입 나머지 부분도 조심하고.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>조심해라, 외계인. 잡아먹히는 건 너희가 아니라 우리 쪽일 수도 있으니.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+      </FlavorTextDef>
+		
+	<FlavorTextDef>
+		<InternalName>GENERIC_GREETING</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>또 한심한 외계인이 내 화면에 나타났군. 무슨 일인지 궁금하군.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+			<Text>표준 인사를 생략하고 간소화 대화 프로토콜로 진행: 잘 지내십니까?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>근사해라! 그 사랑스러운 외계인들이 또 왔네. 무엇을 해 드릴까, 귀염둥이?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>혼란스러운 인사! 안녕 안녕 잘 가 윽. 미안. 여기선 시간이... 다르게 흘러.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>DECLARE_WAR_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>Scryve_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>목줄 끝에 다다랐다, 야만인. 이제 은하에서 너희 문명이라는 얼룩을 지워 주겠다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>표준 전쟁 프로토콜에 의거하여 우리에 의한 귀측의 파괴를 허가하기 위한 모든 서식이 제출되었으며 앞으로도 계속 제출될 것입니다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>푸딩, 파미쉬트 군주단이 잠깐 수다를 떨었는데, 유감스럽게도 너랑 전쟁하기로 했지 뭐야. 깊은 애도를 표하고, 질질 끌지 말자고, 기타 등등.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>너, 질서 있는 존재여, 곧 무질서해질 것이다. 전쟁이 시작됐다. 혼돈이 지배한다 혼돈이 지배한다 혼돈이 지배한다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ASK_FOR_PEACE_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>너는 가치를 증명했다, 외계인. 한때 우리가 그랬듯이. 우리는 이 전쟁을 끝내고 너희를 살려 두기로 했다. 받아들이겠나?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>이 전쟁은 파괴적이며 수많은 기록의 손실을 초래했습니다. 종결되어야 합니다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>좋은 소식이야, 자기! 이 끔찍한 전쟁을 이제 뒤로할 수 있어. 너도 우리처럼 끝내고 싶어 한다면 말이야. 우린 아주아주 끝내고 싶거든.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>질서가 더 오래 남겠군, 젠장. 우리는 평화를 원한다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>AI_CREATED_TRADE_OFFER</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>거의 믿기지 않지만, 너희에게 우리가 필요한 게 있군. 그 대가로 우리도 뭔가를 주겠다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>상호 교환을 위한 상호작용이 저희 측 모든 필요 당국의 승인을 받았습니다. 귀측은 어떻습니까?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>제안을 가져왔어, 맛있는 외계인들. 받아들이는 게 현명할 거야.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>주고 받고, 주고 받고, 받고 받고. 우리가 준다. 너희가 준다. 모두가 받는다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>TRADE_OFFER_ACCEPT</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>Scryve_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>제안을 받아들이마, 야만인.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>수락합니다. 임시 상호 교환 파일을 생성해야 하겠지만, 그것 자체가 기쁨입니다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>이게 웬 횡재야! 기꺼이 조건을 받아들일게.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>그래, 그래. 받아들이면 모든 질서 있는 문명을 더 빨리 집어삼킬 수 있다. 받아들인다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TALK_Scryve_GENERAL</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>잡담할 시간 없다, 야만인. 너희 같은 것들과는.</Text>
+			<Text>건방진 외계인을 굴복시키는 일은 바쁘다, 야만인. 빨리 끝내라.</Text>
+			<Text>우리는 수천 년 동안 이 지역을 다스려 왔다, 외계인. 너희가 사라진 뒤에도 수천 년 더 다스릴 것이다.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+    <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+      </Requirements>
+      <Text>문명 간 대화 프로토콜 개시. 모든 기록을 최대로 설정.</Text>
+      <Text>만나서 반가워! 반갑지 않은 일이 아니라면. 오늘 우리를 멸망시키러 온 거야?</Text>
+      <Text>표준 저성의 인사 배포됨.</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+
+    
+    <FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>안녕, 내 보물! 다시 보니 정말 반가워!</Text>
+		    <Text>자기, 네가 우리 화면에 나타날 때마다 늘 즐거워. 보기만 해도 입맛이 돈다니까.</Text>
+		    <Text>이게 누구야, 가장 소중하고 가장 맛있는 친구들이잖아. 오, 행복한 날이야!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>즐거운 잡담? 혐오스럽군! 하지만 꼭 해야 한다면.</Text>
+		    <Text>분노 분노 분노! 안녕, 잘 지내? 분노 분노 분노.</Text>
+		    <Text>이 질서 있는 지역의 생각들은 끔찍하다. 너무 정돈돼 있어! 말도 거의 마찬가지지만, 그래, 그것도 나누자.</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+	
+	<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_ACCEPT</InternalName>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+      </Requirements>
+      <Text>나도 반갑다, 파미쉬트.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+      </Requirements>
+      <Text>본론으로 들어가자, 파미쉬트.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+      </Requirements>
+      <Text>그럼 본론으로 들어가지.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+      </Requirements>
+      <Text>우리도 너희와 잡담은 사절이다, 스크라이브.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+		<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+      </Requirements>
+      <Text>어어어 그래. 나도 반가워.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+      </Requirements>
+      <Text>진정해라, 즈라키.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+			<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+      </Requirements>
+      <Text>우리도 즐거운 대화를 기대한다.</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+      </Requirements>
+      <Text>너희랑 얘기하는 건 꽤 고역이 되겠군, 그렇지?</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	</FlavorTextDef>
+	
+	
+	
+	
+</FlavorTextDefs>

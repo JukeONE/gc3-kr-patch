@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_EventsText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Event_Aristocracy02_Name</Label>
+    <String>사슬 파괴자</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy02_Dec</Label>
+    <String>탈출한 노예들의 조직이 우리 문명을 노리기 시작했습니다. 그들은 우리 노예들을 해방시켜 경제의 기반을 무너뜨리려 하고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy01_Name</Label>
+    <String>복종의 시대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy01_Dec</Label>
+    <String>마침내 노예들이 꺾여, 우리 문명의 영광 속에서 자신의 역할을 받아들였습니다. 생산력과 지지율, 심지어 연구까지 갑자기 치솟아 모든 것을 휩쓸고, 모든 사슬이 반짝반짝 윤이 납니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 5턴 동안 생산, 지지율, 연구 +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy03_Name</Label>
+    <String>총력 작업</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy03_Dec</Label>
+    <String>여러 마감 기한이 뜻밖에 한꺼번에 겹치자 감독관들이 노예들을 더 혹독하게 부리기 시작했습니다. 덕분에 생산력이 극적으로 늘었지만, 그 과정에서 몇이나 살아남을지는 두고 볼 일입니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 생산 +10%, 성장 -0.1[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial02_Name</Label>
+    <String>바운티호</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial02_Dec</Label>
+    <String>한 반체제 단체가 바운티라는 강력한 군함을 건조해, 그들이 "억압 정권"이라 부르는 우리에 대한 보복으로 우리 행성들을 습격하기 시작했습니다. 그들은 식민지가 스스로의 운명에 더 큰 발언권을 갖도록 식민 정부를 즉시 끝내라고 요구합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial01_Name</Label>
+    <String>건국 기념일</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial01_Dec</Label>
+    <String>우리 문명 곳곳의 식민지가 저마다 식민지의 여러 이정표를 기념하는 기념일을 축하하기 시작했습니다. 덕분에 공휴일 달력은 무척 헷갈리게 되었지만, 문명 전반의 행복도는 높아졌습니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과:  10턴 동안 지지율 +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial03_Name</Label>
+    <String>신속한 재정비</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial03_Dec</Label>
+    <String>당신의 백성은 식민지 개척에 워낙 능숙해서, 아무도 모르는 사이에 남는 부품으로 새 식민선을 뚝딱 만들어 냈습니다. 
+
+[COLOR=UIDefaultHighlight]식민선 획득[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial04_Name</Label>
+    <String>상인들의 소문</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial04_Dec</Label>
+    <String>우리 선장과 지휘관들은 늘 서로 이야기를 나누며, 우주 항해의 지혜를 공유하는 비공식 네트워크를 이루고 있습니다. 최근 이 입소문 네트워크가 일종의 임계점에 도달해, 안전한 항로와 수익성 좋은 교역로에 관한 유용한 정보가 쏟아지고 있습니다.
+
+[COLOR=UIDefaultHighlight]20턴 동안 교역로 수입 +50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency02_Name</Label>
+    <String>불만</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency02_Dec</Label>
+    <String>이 위기를 넘기기 위해 시행한 비상 조치에 백성들이 지쳐 가기 시작했습니다. 많은 이들이 위기는 지나갔거나 예전만큼 심각하지 않다고 주장하며, 옛 방식으로 돌아가기를 갈망합니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과:  10턴 동안 지지율 -25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency01_Name</Label>
+    <String>결속</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency01_Dec</Label>
+    <String>이번 위기의 순간이 시민들 사이에 새로운 애국심을 불어넣어, 우리 군에 대한 관심과 지지가 높아졌습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 20턴 동안 병력 +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency03_Name</Label>
+    <String>묵념</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency03_Dec</Label>
+    <String>잠시 동안 우리 문명의 모든 구성원이 하던 일을 멈추고, 우리 백성을 이 어두운 길로 이끈 사건들을 기억합니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 2턴 동안 생산 -50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Imperial01_Name</Label>
+    <String>황제 즉위</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Imperial01_Dec</Label>
+    <String>황제 폐하 만세! 새 황제의 즉위로 제국 전역에서 성대한 축하가 벌어지고 있으며, 어디서나 시민들은 지난번 황제보다 이번 황제가 훨씬 마음에 들 거라고 확신합니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 지지율 +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Imperial02_Name</Label>
+    <String>시민의 길</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Imperial02_Dec</Label>
+    <String>제국 최전선에서 들려오는 무용담을 백성들이 탐독하며, 이제 병사로서의 삶과 군대 전반에 관한 모든 것에 열광합니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과:  20턴 동안 병력 및 저항력 +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic01_Name</Label>
+    <String>통상 파괴대</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic01_Dec</Label>
+    <String>조직화된 해적 무리가 힘을 합쳐 약탈에 쓸 대형 주력함을 만들었습니다. 그들은 우리의 번영을 노리고 우리를 표적으로 삼았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Name</Label>
+    <String>수상한 원로원 의원</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Dec</Label>
+    <String>원로원 의원 한 명이 해적 조직에게서 뇌물을 받았다는 혐의를 받고 있습니다. 범죄 행위의 증거는 없고 그도 혐의를 부인하지만, 대중은 조치를 요구합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice1Dec</Label>
+    <String>부정의 기미조차 용납할 수 없습니다. 해임하십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice1BonusDec</Label>
+    <String>+5 자애, 10턴 동안 사기 +10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice2Dec</Label>
+    <String>혐의가 입증되기 전까지는 어떤 조치도 취할 수 없습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice2BonusDec</Label>
+    <String>+5 실용</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice3Dec</Label>
+    <String>승진시키십시오.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice3BonusDec</Label>
+    <String>+5 악의, 10턴 동안 수입 +10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02b_Name</Label>
+    <String>수상한 원로원 의원 2부</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02b_Dec</Label>
+    <String>수상한 원로원 의원에 대해 조사해 보니, 그 소문은 정직한 의원을 모함하려고 해적 조직이 퍼뜨린 것이었습니다. 당신이 그를 믿은 것은 옳았고, 백성들의 존경도 커집니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 사기 +5%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Monarchy01_Name</Label>
+    <String>황금기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Monarchy01_Dec</Label>
+    <String>당신의 현명하고 신중한 지도력이 절실했던 안정을 왕국에 가져왔고, 모든 백성이 마음과 노력을 한데 모았습니다. 경제와 연구, 생산력의 호황이 곳곳에서 느껴집니다. 역사는 이 시대를 좋게 기억할 것입니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 연구, 생산, 수입 +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Utopian01_Name</Label>
+    <String>타인을 비추는 등불</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Utopian01_Dec</Label>
+    <String>은하계는 우리가 이곳에 무엇을 세웠는지, 그리고 우리 이상향 정부의 혜택을 보고 있습니다. 이민 신청자가 갑자기 몰려들었고, 초대받지 않고 그냥 나타난 이들도 있습니다. 어딘가에 자리를 마련해 주겠습니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 25턴 동안 성장 +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Jihad01_Name</Label>
+    <String>떨리는 군홧발</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Jihad01_Dec</Label>
+    <String>우리의 새 정부와 적을 파멸시키겠다는 흔들림 없는 결의가 은하계에 퍼지면서, 두려움이 자리 잡기 시작했습니다. 그들은 우리가 자신들을 노리고 있음을 압니다. 그리고 우리를 막을 힘이 없다는 것도 압니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 50턴 동안 병력 +20%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Kingdom01_Name</Label>
+    <String>별들의 향연</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Kingdom01_Dec</Label>
+    <String>올해 우리는 영광스러운 은하 왕국의 건국을 별들의 향연으로 기념합니다. 모든 행성 영주에게 백성을 위해 곳간을 열라고 지시했으니, 모두가 즐겁고 흡족할 것입니다.
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 사기 +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval01_Name</Label>
+    <String>노동자 파업!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval01_Dec</Label>
+    <String>노동자들의 사기가 사상 최저입니다. 우리 행성 곳곳에서 수백만 명의 시위대가 정부가 바뀔 때까지 일하지 않겠다고 거부하고 있습니다. 공장들은 문을 닫았고 건설 현장은 멈춰 섰습니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 5턴 동안 사회 건설 -25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval02_Name</Label>
+    <String>대규모 시위!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval02_Dec</Label>
+    <String>사기와 정부 지지가 계속 떨어지자 시민들이 대규모 시위를 벌이기 시작했습니다. 은하계 곳곳의 언론 매체가 이 시위를 보도하면서 다른 문명들 사이에서 우리의 위상이 흔들리고 있습니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 10턴 동안 영향력 -50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval03_Name</Label>
+    <String>시민 탈출!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval03_Dec</Label>
+    <String>정부 지지율이 너무 떨어져서 많은 시민이 다른 문명의 일원이 되려고 떠나고 있습니다. 수송선은 떠나려는 승객으로 가득 찼고, 다른 문명의 무역선들은 출항할 때 함께 데려가 달라는 시민들에게 시달리고 있습니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 15턴 동안 영향력 -75%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval01_Name</Label>
+    <String>애국 축제!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval01_Dec</Label>
+    <String>높은 정부 지지율에 힘입은 애국심의 물결이 우리 행성들을 휩쓸고 있습니다. 많은 이들이 지금을 우리 문명의 황금기로 꼽으며, 우리 모두가 하나로 뭉쳤던 결정적인 순간으로 기억할 것입니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 침공 저항력 영구 +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval02_Name</Label>
+    <String>역대 최고 지지율!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval02_Dec</Label>
+    <String>우리 정부가 행성들에서 워낙 인기가 높아서, 정부 브랜드와 라이선스 상품이 날개 돋친 듯 팔려 나가고 있습니다. 지난 연휴 시즌에는 존경하는 지도자의 코스튬이 가장 인기였고, 지도자의 유명한 구호들은 옷부터 변기 뚫어뻥까지 온갖 물건에 새겨졌습니다. 이 라이선스 수수료 덕분에 정부 금고에 뜻밖의 횡재가 들어왔습니다.
+
+[COLOR=UIDefaultHighlight]+450 크레딧[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval03_Name</Label>
+    <String>다른 문명들이 부러워합니다!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval03_Dec</Label>
+    <String>우리의 높은 지지율은 다른 문명들 사이에서도 유명합니다. 우리 백성이 누리는 사치와 정부의 지원은 다른 정부의 시민들을 부럽게 만들었습니다. 
+
+[COLOR=UIDefaultHighlight]전체 효과: 15턴 동안 영향력 +100%[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

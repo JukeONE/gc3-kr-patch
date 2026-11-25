@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- UnitSpecializationText.xml -->
+ 
+  <StringTable>
+    <Label>Unit_Citizen_Name</Label>
+    <String>시민</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Citizen_Dec</Label>
+    <String>시민 설명</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Leader_Name</Label>
+    <String>지도자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Leader_Dec</Label>
+    <String>지도자는 정부 화면에서 배정해 문명의 어떤 능력이든 6% 이상 높일 수 있으며, 페널티 없이 재배정할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_General_Name</Label>
+    <String>장군</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_General_Dec</Label>
+    <String>장군은 문명에 군단 5개 규모의 병력을 제공합니다. 또한 문명 전체의 행성 저항력을 3% 높이거나, 특정 식민지에 정착해 그 행성의 저항력을 30% 높일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Administrator_Name</Label>
+    <String>행정관</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Administrator_Dec</Label>
+    <String>행정관은 행정 점수 5를 제공하며, 이 점수는 탐사선, 식민지, 스타베이스가 소모합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Commander_Name</Label>
+    <String>지휘관</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Commander_Dec</Label>
+    <String>지휘관은 우주선에 배정할 수 있으며, 지휘관의 레벨이 오를수록 함선 능력치를 높여 줍니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Spy_Name</Label>
+    <String>첩자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Spy_Dec</Label>
+    <String>첩자는 외국 문명을 상대로 쓸 수 있습니다. 행성을 파괴 공작하고, 중요한 정보를 빼내며, 당신의 행성에 잠입했을지도 모르는 적 첩자를 막아 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Worker_Name</Label>
+    <String>노동자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Worker_Dec</Label>
+    <String>노동자는 문명의 사회 건설을 3% 높이거나, 식민지에 정착해 대신 그곳의 사회 생산을 30% 높일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Defender_Name</Label>
+    <String>방어선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Defender_Dec</Label>
+    <String>행성에 수비대를 제공합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_SlaveMaster_Name</Label>
+    <String>노예 감독관</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_SlaveMaster_Dec</Label>
+    <String>행성에서만 쓸 수 있지만 함선 건설과 사회 건설을 모두 25% 높일 수 있습니다.  (레벨당 +1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Mechanic_Name</Label>
+    <String>정비공</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Mechanic_Dec</Label>
+    <String>이 사이버네틱 존재는 함선 속도를 1 높이고, 레벨당 연구를 +1% 높여 줍니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Scientist_Name</Label>
+    <String>과학자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Scientist_Dec</Label>
+    <String>과학자는 문명의 연구를 3% 높이거나, 식민지에 정착해 대신 그곳의 연구를 30% 높일 수 있습니다.  (레벨당 +1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Engineer_Name</Label>
+    <String>기술자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Engineer_Dec</Label>
+    <String>기술자는 문명의 함선 건설을 3% 높이거나, 식민지에 정착해 대신 그곳의 함선 생산을 30% 높일 수 있습니다.  (레벨당 +1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Entrepreneur_Name</Label>
+    <String>기업가</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Entrepreneur_Dec</Label>
+    <String>기업가는 문명의 경제를 3% 높이거나, 식민지에 정착해 대신 그곳의 경제를 30% 높일 수 있습니다.  (레벨당 +1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Spider_Name</Label>
+    <String>거미</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Spider_Dec</Label>
+    <String>배치한 행성의 시야를 크게 넓혀 줍니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Celebrity_Name</Label>
+    <String>유명인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Celebrity_Dec</Label>
+    <String>유명인은 문명의 사기를 3% 높이거나, 식민지에 정착해 대신 그곳의 사기를 30% 높일 수 있습니다.  (레벨당 +1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Farmer_Name</Label>
+    <String>농부</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Farmer_Dec</Label>
+    <String>농부는 문명의 식량 생산을 3% 높이거나, 특정 식민지에 정착해 대신 그곳의 식량 생산을 30% 높일 수 있습니다.  (레벨당 +1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Cleric_Name</Label>
+    <String>성직자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Cleric_Dec</Label>
+    <String>성직자는 알려진 우주 전역에 당신의 영향력을 퍼뜨립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Diplomat_Name</Label>
+    <String>외교관</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Diplomat_Dec</Label>
+    <String>외교관은 외교 화면에서 외국 문명에 파견하거나, 전체 영향력 생산을 높이는 데 쓰거나, 특정 행성에 보내 그곳의 영향력을 크게 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+ 
+</StringTableList>

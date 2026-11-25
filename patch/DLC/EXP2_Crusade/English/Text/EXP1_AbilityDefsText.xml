@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- AbilityDefsText.xml -->
+
+  <StringTable>
+    <Label>DiscreetAbility_Name</Label>
+    <String>은밀함</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiscreetAbility_ShortName</Label>
+    <String>은밀함</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiscreetAbility_Dec</Label>
+    <String>게임마다 처음 시장과 조우할 때 무작위 1단계 용병을 무료로 받습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

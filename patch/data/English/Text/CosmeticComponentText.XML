@@ -1,0 +1,8299 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CosmeticComponentText.XML -->
+
+ 
+  <StringTable>
+    <Label>TerranModel_01_Name</Label>
+    <String>테란 모델 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_01_Dec</Label>
+    <String>테란 모델 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_02_Name</Label>
+    <String>테란 모델 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_02_Dec</Label>
+    <String>테란 모델 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_03_Name</Label>
+    <String>테란 모델 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_03_Dec</Label>
+    <String>테란 모델 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_04_Name</Label>
+    <String>테란 모델 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_04_Dec</Label>
+    <String>테란 모델 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_05_Name</Label>
+    <String>테란 모델 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_05_Dec</Label>
+    <String>테란 모델 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_06_Name</Label>
+    <String>테란 모델 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_06_Dec</Label>
+    <String>테란 모델 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_07_Name</Label>
+    <String>테란 모델 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_07_Dec</Label>
+    <String>테란 모델 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_08_Name</Label>
+    <String>테란 모델 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_08_Dec</Label>
+    <String>테란 모델 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_09_Name</Label>
+    <String>테란 모델 009</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_09_Dec</Label>
+    <String>테란 모델 009</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_10_Name</Label>
+    <String>테란 모델 010</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_10_Dec</Label>
+    <String>테란 모델 010</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_11_Name</Label>
+    <String>테란 모델 011</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_11_Dec</Label>
+    <String>테란 모델 011</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_12_Name</Label>
+    <String>테란 모델 012</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_12_Dec</Label>
+    <String>테란 모델 012</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_13_Name</Label>
+    <String>테란 모델 013</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_13_Dec</Label>
+    <String>테란 모델 013</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_14_Name</Label>
+    <String>테란 모델 014</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_14_Dec</Label>
+    <String>테란 모델 014</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_15_Name</Label>
+    <String>테란 모델 015</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_15_Dec</Label>
+    <String>테란 모델 015</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_16_Name</Label>
+    <String>테란 모델 016</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_16_Dec</Label>
+    <String>테란 모델 016</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_17_Name</Label>
+    <String>테란 모델 017</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_17_Dec</Label>
+    <String>테란 모델 017</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_18_Name</Label>
+    <String>테란 모델 018</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_18_Dec</Label>
+    <String>테란 모델 018</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_19_Name</Label>
+    <String>테란 모델 019</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_19_Dec</Label>
+    <String>테란 모델 019</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_20_Name</Label>
+    <String>테란 모델 020</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_20_Dec</Label>
+    <String>테란 모델 020</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_21_Name</Label>
+    <String>테란 모델 021</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_21_Dec</Label>
+    <String>테란 모델 021</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_22_Name</Label>
+    <String>테란 모델 022</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_22_Dec</Label>
+    <String>테란 모델 022</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_23_Name</Label>
+    <String>테란 모델 023</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_23_Dec</Label>
+    <String>테란 모델 023</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_24_Name</Label>
+    <String>테란 모델 024</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_24_Dec</Label>
+    <String>테란 모델 024</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_25_Name</Label>
+    <String>테란 모델 025</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_25_Dec</Label>
+    <String>테란 모델 025</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_26_Name</Label>
+    <String>테란 모델 026</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_26_Dec</Label>
+    <String>테란 모델 026</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_27_Name</Label>
+    <String>테란 모델 027</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_27_Dec</Label>
+    <String>테란 모델 027</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_28_Name</Label>
+    <String>테란 모델 028</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_28_Dec</Label>
+    <String>테란 모델 028</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_29_Name</Label>
+    <String>테란 모델 029</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_29_Dec</Label>
+    <String>테란 모델 029</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_30_Name</Label>
+    <String>테란 모델 030</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_30_Dec</Label>
+    <String>테란 모델 030</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_31_Name</Label>
+    <String>테란 모델 031</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_31_Dec</Label>
+    <String>테란 모델 031</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_32_Name</Label>
+    <String>테란 모델 032</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_32_Dec</Label>
+    <String>테란 모델 032</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_33_Name</Label>
+    <String>테란 모델 033</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_33_Dec</Label>
+    <String>테란 모델 033</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_34_Name</Label>
+    <String>테란 모델 034</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_34_Dec</Label>
+    <String>테란 모델 034</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_35_Name</Label>
+    <String>테란 모델 035</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_35_Dec</Label>
+    <String>테란 모델 035</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_36_Name</Label>
+    <String>테란 모델 036</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_36_Dec</Label>
+    <String>테란 모델 036</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_37_Name</Label>
+    <String>테란 모델 037</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_37_Dec</Label>
+    <String>테란 모델 037</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_38_Name</Label>
+    <String>테란 모델 038</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_38_Dec</Label>
+    <String>테란 모델 038</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_39_Name</Label>
+    <String>테란 모델 039</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_39_Dec</Label>
+    <String>테란 모델 039</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_40_Name</Label>
+    <String>테란 모델 040</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_40_Dec</Label>
+    <String>테란 모델 040</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_41_Name</Label>
+    <String>테란 모델 041</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_41_Dec</Label>
+    <String>테란 모델 041</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_42_Name</Label>
+    <String>테란 모델 042</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_42_Dec</Label>
+    <String>테란 모델 042</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_43_Name</Label>
+    <String>테란 모델 043</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_43_Dec</Label>
+    <String>테란 모델 043</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_44_Name</Label>
+    <String>테란 모델 044</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_44_Dec</Label>
+    <String>테란 모델 044</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_45_Name</Label>
+    <String>테란 모델 045</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_45_Dec</Label>
+    <String>테란 모델 045</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_46_Name</Label>
+    <String>테란 모델 046</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_46_Dec</Label>
+    <String>테란 모델 046</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_47_Name</Label>
+    <String>테란 모델 047</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_47_Dec</Label>
+    <String>테란 모델 047</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_48_Name</Label>
+    <String>테란 모델 048</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_48_Dec</Label>
+    <String>테란 모델 048</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_49_Name</Label>
+    <String>테란 모델 049</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_49_Dec</Label>
+    <String>테란 모델 049</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_50_Name</Label>
+    <String>테란 모델 050</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_50_Dec</Label>
+    <String>테란 모델 050</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_51_Name</Label>
+    <String>테란 모델 051</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_51_Dec</Label>
+    <String>테란 모델 051</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_52_Name</Label>
+    <String>테란 모델 052</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_52_Dec</Label>
+    <String>테란 모델 052</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_53_Name</Label>
+    <String>테란 모델 053</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_53_Dec</Label>
+    <String>테란 모델 053</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_54_Name</Label>
+    <String>테란 모델 054</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_54_Dec</Label>
+    <String>테란 모델 054</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_55_Name</Label>
+    <String>테란 모델 055</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_55_Dec</Label>
+    <String>테란 모델 055</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_56_Name</Label>
+    <String>테란 모델 056</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_56_Dec</Label>
+    <String>테란 모델 056</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_57_Name</Label>
+    <String>테란 모델 057</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_57_Dec</Label>
+    <String>테란 모델 057</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_58_Name</Label>
+    <String>테란 모델 058</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_58_Dec</Label>
+    <String>테란 모델 058</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_59_Name</Label>
+    <String>테란 모델 059</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_59_Dec</Label>
+    <String>테란 모델 059</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_60_Name</Label>
+    <String>테란 모델 060</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_60_Dec</Label>
+    <String>테란 모델 060</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_61_Name</Label>
+    <String>테란 모델 061</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_61_Dec</Label>
+    <String>테란 모델 061</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_62_Name</Label>
+    <String>테란 모델 062</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_62_Dec</Label>
+    <String>테란 모델 062</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_63_Name</Label>
+    <String>테란 모델 063</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_63_Dec</Label>
+    <String>테란 모델 063</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_64_Name</Label>
+    <String>테란 모델 064</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_64_Dec</Label>
+    <String>테란 모델 064</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_65_Name</Label>
+    <String>테란 모델 065</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_65_Dec</Label>
+    <String>테란 모델 065</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_66_Name</Label>
+    <String>테란 모델 066</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_66_Dec</Label>
+    <String>테란 모델 066</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_67_Name</Label>
+    <String>테란 모델 067</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_67_Dec</Label>
+    <String>테란 모델 067</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_68_Name</Label>
+    <String>테란 모델 068</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_68_Dec</Label>
+    <String>테란 모델 068</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_69_Name</Label>
+    <String>테란 모델 069</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_69_Dec</Label>
+    <String>테란 모델 069</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_70_Name</Label>
+    <String>테란 모델 070</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_70_Dec</Label>
+    <String>테란 모델 070</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_71_Name</Label>
+    <String>테란 모델 071</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_71_Dec</Label>
+    <String>테란 모델 071</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_72_Name</Label>
+    <String>테란 모델 072</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_72_Dec</Label>
+    <String>테란 모델 072</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_73_Name</Label>
+    <String>테란 모델 073</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_73_Dec</Label>
+    <String>테란 모델 073</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_74_Name</Label>
+    <String>테란 모델 074</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_74_Dec</Label>
+    <String>테란 모델 074</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_75_Name</Label>
+    <String>테란 모델 075</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_75_Dec</Label>
+    <String>테란 모델 075</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_76_Name</Label>
+    <String>테란 모델 076</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_76_Dec</Label>
+    <String>테란 모델 076</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_77_Name</Label>
+    <String>테란 모델 077</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_77_Dec</Label>
+    <String>테란 모델 077</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_78_Name</Label>
+    <String>테란 모델 078</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_78_Dec</Label>
+    <String>테란 모델 078</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_79_Name</Label>
+    <String>테란 모델 079</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_79_Dec</Label>
+    <String>테란 모델 079</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_80_Name</Label>
+    <String>테란 모델 080</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_80_Dec</Label>
+    <String>테란 모델 080</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_81_Name</Label>
+    <String>테란 모델 081</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_81_Dec</Label>
+    <String>테란 모델 081</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_82_Name</Label>
+    <String>테란 모델 082</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_82_Dec</Label>
+    <String>테란 모델 082</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_83_Name</Label>
+    <String>테란 모델 083</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_83_Dec</Label>
+    <String>테란 모델 083</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_84_Name</Label>
+    <String>테란 모델 084</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_84_Dec</Label>
+    <String>테란 모델 084</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_85_Name</Label>
+    <String>테란 모델 085</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_85_Dec</Label>
+    <String>테란 모델 085</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_86_Name</Label>
+    <String>테란 모델 086</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_86_Dec</Label>
+    <String>테란 모델 086</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_87_Name</Label>
+    <String>테란 모델 087</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_87_Dec</Label>
+    <String>테란 모델 087</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_88_Name</Label>
+    <String>테란 모델 088</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_88_Dec</Label>
+    <String>테란 모델 088</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_89_Name</Label>
+    <String>테란 모델 089</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_89_Dec</Label>
+    <String>테란 모델 089</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_90_Name</Label>
+    <String>테란 모델 090</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_90_Dec</Label>
+    <String>테란 모델 090</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_91_Name</Label>
+    <String>테란 모델 091</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_91_Dec</Label>
+    <String>테란 모델 091</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_92_Name</Label>
+    <String>테란 모델 092</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_92_Dec</Label>
+    <String>테란 모델 092</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_93_Name</Label>
+    <String>테란 모델 093</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_93_Dec</Label>
+    <String>테란 모델 093</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_94_Name</Label>
+    <String>테란 모델 094</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_94_Dec</Label>
+    <String>테란 모델 094</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_95_Name</Label>
+    <String>테란 모델 095</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_95_Dec</Label>
+    <String>테란 모델 095</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_96_Name</Label>
+    <String>테란 모델 096</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_96_Dec</Label>
+    <String>테란 모델 096</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_97_Name</Label>
+    <String>테란 모델 097</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_97_Dec</Label>
+    <String>테란 모델 097</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_98_Name</Label>
+    <String>테란 모델 098</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_98_Dec</Label>
+    <String>테란 모델 098</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_99_Name</Label>
+    <String>테란 모델 099</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_99_Dec</Label>
+    <String>테란 모델 099</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_100_Name</Label>
+    <String>테란 모델 100</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_100_Dec</Label>
+    <String>테란 모델 100</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_101_Name</Label>
+    <String>테란 모델 101</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_101_Dec</Label>
+    <String>테란 모델 101</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_102_Name</Label>
+    <String>테란 모델 102</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_102_Dec</Label>
+    <String>테란 모델 102</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_103_Name</Label>
+    <String>테란 모델 103</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_103_Dec</Label>
+    <String>테란 모델 103</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_104_Name</Label>
+    <String>테란 모델 104</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_104_Dec</Label>
+    <String>테란 모델 104</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_105_Name</Label>
+    <String>테란 모델 105</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_105_Dec</Label>
+    <String>테란 모델 105</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_106_Name</Label>
+    <String>테란 모델 106</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_106_Dec</Label>
+    <String>테란 모델 106</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_107_Name</Label>
+    <String>테란 모델 107</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_107_Dec</Label>
+    <String>테란 모델 107</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_108_Name</Label>
+    <String>테란 모델 108</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_108_Dec</Label>
+    <String>테란 모델 108</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_109_Name</Label>
+    <String>테란 모델 109</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_109_Dec</Label>
+    <String>테란 모델 109</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_110_Name</Label>
+    <String>테란 모델 110</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_110_Dec</Label>
+    <String>테란 모델 110</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_111_Name</Label>
+    <String>테란 모델 111</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_111_Dec</Label>
+    <String>테란 모델 111</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_112_Name</Label>
+    <String>테란 모델 112</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_112_Dec</Label>
+    <String>테란 모델 112</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_113_Name</Label>
+    <String>테란 모델 113</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_113_Dec</Label>
+    <String>테란 모델 113</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_114_Name</Label>
+    <String>테란 모델 114</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_114_Dec</Label>
+    <String>테란 모델 114</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_115_Name</Label>
+    <String>테란 모델 115</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_115_Dec</Label>
+    <String>테란 모델 115</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_116_Name</Label>
+    <String>테란 모델 116</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_116_Dec</Label>
+    <String>테란 모델 116</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_117_Name</Label>
+    <String>테란 모델 117</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_117_Dec</Label>
+    <String>테란 모델 117</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_118_Name</Label>
+    <String>테란 모델 118</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_118_Dec</Label>
+    <String>테란 모델 118</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_119_Name</Label>
+    <String>테란 모델 119</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_119_Dec</Label>
+    <String>테란 모델 119</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_120_Name</Label>
+    <String>테란 모델 120</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_120_Dec</Label>
+    <String>테란 모델 120</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_121_Name</Label>
+    <String>테란 모델 121</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_121_Dec</Label>
+    <String>테란 모델 121</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_122_Name</Label>
+    <String>테란 모델 122</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_122_Dec</Label>
+    <String>테란 모델 122</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_123_Name</Label>
+    <String>테란 모델 123</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_123_Dec</Label>
+    <String>테란 모델 123</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_124_Name</Label>
+    <String>테란 모델 124</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_124_Dec</Label>
+    <String>테란 모델 124</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_125_Name</Label>
+    <String>조명 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_125_Dec</Label>
+    <String>조명 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_126_Name</Label>
+    <String>조명 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_126_Dec</Label>
+    <String>조명 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_127_Name</Label>
+    <String>조명 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_127_Dec</Label>
+    <String>조명 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_128_Name</Label>
+    <String>조명 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_128_Dec</Label>
+    <String>조명 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_129_Name</Label>
+    <String>조명 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_129_Dec</Label>
+    <String>조명 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_130_Name</Label>
+    <String>해적 해골</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_130_Dec</Label>
+    <String>해적 해골</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_131_Name</Label>
+    <String>테란 모델 131</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_131_Dec</Label>
+    <String>테란 모델 131</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_132_Name</Label>
+    <String>입자 추진기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_132_Dec</Label>
+    <String>입자 추진기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_133_Name</Label>
+    <String>테란 모델 133</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_133_Dec</Label>
+    <String>테란 모델 133</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_134_Name</Label>
+    <String>테란 모델 134</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_134_Dec</Label>
+    <String>테란 모델 134</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_135_Name</Label>
+    <String>테란 모델 135</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_135_Dec</Label>
+    <String>테란 모델 135</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_136_Name</Label>
+    <String>테란 모델 136</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_136_Dec</Label>
+    <String>테란 모델 136</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_137_Name</Label>
+    <String>테란 모델 137</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_137_Dec</Label>
+    <String>테란 모델 137</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_138_Name</Label>
+    <String>테란 모델 138</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_138_Dec</Label>
+    <String>테란 모델 138</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_139_Name</Label>
+    <String>테란 모델 139</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_139_Dec</Label>
+    <String>테란 모델 139</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_140_Name</Label>
+    <String>테란 모델 140</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_140_Dec</Label>
+    <String>테란 모델 140</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_141_Name</Label>
+    <String>테란 모델 141</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_141_Dec</Label>
+    <String>테란 모델 141</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_142_Name</Label>
+    <String>테란 모델 142</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_142_Dec</Label>
+    <String>테란 모델 142</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_143_Name</Label>
+    <String>테란 모델 143</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_143_Dec</Label>
+    <String>테란 모델 143</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_144_Name</Label>
+    <String>테란 모델 144</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerranModel_144_Dec</Label>
+    <String>테란 모델 144</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CarrierModel_01_Name</Label>
+    <String>CarrierModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CarrierModel_01_Dec</Label>
+    <String>CarrierModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonyModel_01_Name</Label>
+    <String>ColonyModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonyModel_01_Dec</Label>
+    <String>ColonyModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConstructionModel_01_Name</Label>
+    <String>ConstructionModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConstructionModel_01_Dec</Label>
+    <String>ConstructionModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SoldierModel_01_Name</Label>
+    <String>SoldierModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SoldierModel_01_Dec</Label>
+    <String>SoldierModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeModel_01_Name</Label>
+    <String>TradeModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeModel_01_Dec</Label>
+    <String>TradeModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_01_Name</Label>
+    <String>드렝긴 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_01_Dec</Label>
+    <String>드렝긴 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_02_Name</Label>
+    <String>드렝긴 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_02_Dec</Label>
+    <String>드렝긴 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_03_Name</Label>
+    <String>드렝긴 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_03_Dec</Label>
+    <String>드렝긴 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_04_Name</Label>
+    <String>드렝긴 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_04_Dec</Label>
+    <String>드렝긴 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_05_Name</Label>
+    <String>드렝긴 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_05_Dec</Label>
+    <String>드렝긴 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_06_Name</Label>
+    <String>드렝긴 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_06_Dec</Label>
+    <String>드렝긴 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_07_Name</Label>
+    <String>드렝긴 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_07_Dec</Label>
+    <String>드렝긴 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_08_Name</Label>
+    <String>드렝긴 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_08_Dec</Label>
+    <String>드렝긴 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_09_Name</Label>
+    <String>드렝긴 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_09_Dec</Label>
+    <String>드렝긴 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_10_Name</Label>
+    <String>드렝긴 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_10_Dec</Label>
+    <String>드렝긴 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_11_Name</Label>
+    <String>드렝긴 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_11_Dec</Label>
+    <String>드렝긴 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_12_Name</Label>
+    <String>드렝긴 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_12_Dec</Label>
+    <String>드렝긴 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_13_Name</Label>
+    <String>드렝긴 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_13_Dec</Label>
+    <String>드렝긴 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_14_Name</Label>
+    <String>드렝긴 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_14_Dec</Label>
+    <String>드렝긴 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_15_Name</Label>
+    <String>드렝긴 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_15_Dec</Label>
+    <String>드렝긴 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_16_Name</Label>
+    <String>드렝긴 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_16_Dec</Label>
+    <String>드렝긴 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_17_Name</Label>
+    <String>드렝긴 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_17_Dec</Label>
+    <String>드렝긴 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_18_Name</Label>
+    <String>드렝긴 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_18_Dec</Label>
+    <String>드렝긴 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_19_Name</Label>
+    <String>드렝긴 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_19_Dec</Label>
+    <String>드렝긴 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_20_Name</Label>
+    <String>드렝긴 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_20_Dec</Label>
+    <String>드렝긴 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_21_Name</Label>
+    <String>드렝긴 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_21_Dec</Label>
+    <String>드렝긴 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_22_Name</Label>
+    <String>드렝긴 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_22_Dec</Label>
+    <String>드렝긴 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_23_Name</Label>
+    <String>드렝긴 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_23_Dec</Label>
+    <String>드렝긴 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_24_Name</Label>
+    <String>드렝긴 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_24_Dec</Label>
+    <String>드렝긴 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_25_Name</Label>
+    <String>드렝긴 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_25_Dec</Label>
+    <String>드렝긴 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_26_Name</Label>
+    <String>드렝긴 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_26_Dec</Label>
+    <String>드렝긴 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_27_Name</Label>
+    <String>드렝긴 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_27_Dec</Label>
+    <String>드렝긴 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_28_Name</Label>
+    <String>드렝긴 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_28_Dec</Label>
+    <String>드렝긴 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_29_Name</Label>
+    <String>드렝긴 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_29_Dec</Label>
+    <String>드렝긴 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_30_Name</Label>
+    <String>드렝긴 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_30_Dec</Label>
+    <String>드렝긴 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_31_Name</Label>
+    <String>드렝긴 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_31_Dec</Label>
+    <String>드렝긴 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_32_Name</Label>
+    <String>드렝긴 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_32_Dec</Label>
+    <String>드렝긴 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_33_Name</Label>
+    <String>드렝긴 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_33_Dec</Label>
+    <String>드렝긴 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_34_Name</Label>
+    <String>드렝긴 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_34_Dec</Label>
+    <String>드렝긴 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_35_Name</Label>
+    <String>드렝긴 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_35_Dec</Label>
+    <String>드렝긴 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_36_Name</Label>
+    <String>드렝긴 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_36_Dec</Label>
+    <String>드렝긴 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_37_Name</Label>
+    <String>드렝긴 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_37_Dec</Label>
+    <String>드렝긴 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_38_Name</Label>
+    <String>드렝긴 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_38_Dec</Label>
+    <String>드렝긴 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_39_Name</Label>
+    <String>드렝긴 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_39_Dec</Label>
+    <String>드렝긴 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_40_Name</Label>
+    <String>드렝긴 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_40_Dec</Label>
+    <String>드렝긴 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_41_Name</Label>
+    <String>드렝긴 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_41_Dec</Label>
+    <String>드렝긴 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_42_Name</Label>
+    <String>드렝긴 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_42_Dec</Label>
+    <String>드렝긴 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_43_Name</Label>
+    <String>드렝긴 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_43_Dec</Label>
+    <String>드렝긴 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_44_Name</Label>
+    <String>드렝긴 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_44_Dec</Label>
+    <String>드렝긴 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_45_Name</Label>
+    <String>드렝긴 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_45_Dec</Label>
+    <String>드렝긴 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_46_Name</Label>
+    <String>드렝긴 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_46_Dec</Label>
+    <String>드렝긴 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_47_Name</Label>
+    <String>드렝긴 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_47_Dec</Label>
+    <String>드렝긴 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_48_Name</Label>
+    <String>드렝긴 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_48_Dec</Label>
+    <String>드렝긴 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_49_Name</Label>
+    <String>드렝긴 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_49_Dec</Label>
+    <String>드렝긴 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_50_Name</Label>
+    <String>드렝긴 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_50_Dec</Label>
+    <String>드렝긴 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_51_Name</Label>
+    <String>드렝긴 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_51_Dec</Label>
+    <String>드렝긴 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_52_Name</Label>
+    <String>드렝긴 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_52_Dec</Label>
+    <String>드렝긴 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_53_Name</Label>
+    <String>드렝긴 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_53_Dec</Label>
+    <String>드렝긴 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_54_Name</Label>
+    <String>드렝긴 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_54_Dec</Label>
+    <String>드렝긴 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_55_Name</Label>
+    <String>드렝긴 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_55_Dec</Label>
+    <String>드렝긴 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_56_Name</Label>
+    <String>드렝긴 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_56_Dec</Label>
+    <String>드렝긴 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_57_Name</Label>
+    <String>드렝긴 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_57_Dec</Label>
+    <String>드렝긴 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_58_Name</Label>
+    <String>드렝긴 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_58_Dec</Label>
+    <String>드렝긴 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_59_Name</Label>
+    <String>드렝긴 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_59_Dec</Label>
+    <String>드렝긴 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_60_Name</Label>
+    <String>드렝긴 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_60_Dec</Label>
+    <String>드렝긴 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_61_Name</Label>
+    <String>드렝긴 모델 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_61_Dec</Label>
+    <String>드렝긴 모델 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_62_Name</Label>
+    <String>드렝긴 모델 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_62_Dec</Label>
+    <String>드렝긴 모델 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_63_Name</Label>
+    <String>드렝긴 모델 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_63_Dec</Label>
+    <String>드렝긴 모델 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_64_Name</Label>
+    <String>드렝긴 모델 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_64_Dec</Label>
+    <String>드렝긴 모델 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_65_Name</Label>
+    <String>드렝긴 모델 65</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginModel_65_Dec</Label>
+    <String>드렝긴 모델 65</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_01_Name</Label>
+    <String>알타리안 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_01_Dec</Label>
+    <String>알타리안 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_02_Name</Label>
+    <String>알타리안 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_02_Dec</Label>
+    <String>알타리안 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_03_Name</Label>
+    <String>알타리안 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_03_Dec</Label>
+    <String>알타리안 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_04_Name</Label>
+    <String>알타리안 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_04_Dec</Label>
+    <String>알타리안 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_05_Name</Label>
+    <String>알타리안 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_05_Dec</Label>
+    <String>알타리안 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_06_Name</Label>
+    <String>알타리안 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_06_Dec</Label>
+    <String>알타리안 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_07_Name</Label>
+    <String>알타리안 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_07_Dec</Label>
+    <String>알타리안 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_08_Name</Label>
+    <String>알타리안 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_08_Dec</Label>
+    <String>알타리안 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_09_Name</Label>
+    <String>알타리안 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_09_Dec</Label>
+    <String>알타리안 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_10_Name</Label>
+    <String>알타리안 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_10_Dec</Label>
+    <String>알타리안 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_11_Name</Label>
+    <String>알타리안 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_11_Dec</Label>
+    <String>알타리안 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_12_Name</Label>
+    <String>알타리안 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_12_Dec</Label>
+    <String>알타리안 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_13_Name</Label>
+    <String>알타리안 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_13_Dec</Label>
+    <String>알타리안 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_14_Name</Label>
+    <String>알타리안 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_14_Dec</Label>
+    <String>알타리안 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_15_Name</Label>
+    <String>알타리안 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_15_Dec</Label>
+    <String>알타리안 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_16_Name</Label>
+    <String>알타리안 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_16_Dec</Label>
+    <String>알타리안 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_17_Name</Label>
+    <String>알타리안 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_17_Dec</Label>
+    <String>알타리안 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_18_Name</Label>
+    <String>알타리안 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_18_Dec</Label>
+    <String>알타리안 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_19_Name</Label>
+    <String>알타리안 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_19_Dec</Label>
+    <String>알타리안 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_20_Name</Label>
+    <String>알타리안 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_20_Dec</Label>
+    <String>알타리안 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_21_Name</Label>
+    <String>알타리안 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_21_Dec</Label>
+    <String>알타리안 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_22_Name</Label>
+    <String>알타리안 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_22_Dec</Label>
+    <String>알타리안 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_23_Name</Label>
+    <String>알타리안 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_23_Dec</Label>
+    <String>알타리안 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_24_Name</Label>
+    <String>알타리안 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_24_Dec</Label>
+    <String>알타리안 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_25_Name</Label>
+    <String>알타리안 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_25_Dec</Label>
+    <String>알타리안 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_26_Name</Label>
+    <String>알타리안 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_26_Dec</Label>
+    <String>알타리안 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_27_Name</Label>
+    <String>알타리안 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_27_Dec</Label>
+    <String>알타리안 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_28_Name</Label>
+    <String>알타리안 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_28_Dec</Label>
+    <String>알타리안 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_29_Name</Label>
+    <String>알타리안 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_29_Dec</Label>
+    <String>알타리안 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_30_Name</Label>
+    <String>알타리안 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_30_Dec</Label>
+    <String>알타리안 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_31_Name</Label>
+    <String>알타리안 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_31_Dec</Label>
+    <String>알타리안 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_32_Name</Label>
+    <String>알타리안 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_32_Dec</Label>
+    <String>알타리안 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_33_Name</Label>
+    <String>알타리안 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_33_Dec</Label>
+    <String>알타리안 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_34_Name</Label>
+    <String>알타리안 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_34_Dec</Label>
+    <String>알타리안 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_35_Name</Label>
+    <String>알타리안 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_35_Dec</Label>
+    <String>알타리안 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_36_Name</Label>
+    <String>알타리안 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_36_Dec</Label>
+    <String>알타리안 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_37_Name</Label>
+    <String>알타리안 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_37_Dec</Label>
+    <String>알타리안 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_38_Name</Label>
+    <String>알타리안 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_38_Dec</Label>
+    <String>알타리안 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_39_Name</Label>
+    <String>알타리안 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_39_Dec</Label>
+    <String>알타리안 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_40_Name</Label>
+    <String>알타리안 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_40_Dec</Label>
+    <String>알타리안 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_41_Name</Label>
+    <String>알타리안 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_41_Dec</Label>
+    <String>알타리안 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_42_Name</Label>
+    <String>알타리안 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_42_Dec</Label>
+    <String>알타리안 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_43_Name</Label>
+    <String>알타리안 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_43_Dec</Label>
+    <String>알타리안 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_44_Name</Label>
+    <String>알타리안 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_44_Dec</Label>
+    <String>알타리안 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_45_Name</Label>
+    <String>알타리안 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_45_Dec</Label>
+    <String>알타리안 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_46_Name</Label>
+    <String>알타리안 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_46_Dec</Label>
+    <String>알타리안 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_47_Name</Label>
+    <String>알타리안 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_47_Dec</Label>
+    <String>알타리안 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_48_Name</Label>
+    <String>알타리안 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_48_Dec</Label>
+    <String>알타리안 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_49_Name</Label>
+    <String>알타리안 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_49_Dec</Label>
+    <String>알타리안 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_50_Name</Label>
+    <String>알타리안 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_50_Dec</Label>
+    <String>알타리안 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_51_Name</Label>
+    <String>알타리안 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_51_Dec</Label>
+    <String>알타리안 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_52_Name</Label>
+    <String>알타리안 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_52_Dec</Label>
+    <String>알타리안 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_53_Name</Label>
+    <String>알타리안 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_53_Dec</Label>
+    <String>알타리안 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_54_Name</Label>
+    <String>알타리안 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_54_Dec</Label>
+    <String>알타리안 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_55_Name</Label>
+    <String>알타리안 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_55_Dec</Label>
+    <String>알타리안 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_56_Name</Label>
+    <String>알타리안 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_56_Dec</Label>
+    <String>알타리안 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_57_Name</Label>
+    <String>알타리안 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_57_Dec</Label>
+    <String>알타리안 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_58_Name</Label>
+    <String>알타리안 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianModel_58_Dec</Label>
+    <String>알타리안 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_01_Name</Label>
+    <String>이리디움 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_01_Dec</Label>
+    <String>이리디움 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_02_Name</Label>
+    <String>이리디움 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_02_Dec</Label>
+    <String>이리디움 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_03_Name</Label>
+    <String>이리디움 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_03_Dec</Label>
+    <String>이리디움 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_04_Name</Label>
+    <String>이리디움 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_04_Dec</Label>
+    <String>이리디움 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_05_Name</Label>
+    <String>이리디움 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_05_Dec</Label>
+    <String>이리디움 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_06_Name</Label>
+    <String>이리디움 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_06_Dec</Label>
+    <String>이리디움 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_07_Name</Label>
+    <String>이리디움 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_07_Dec</Label>
+    <String>이리디움 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_08_Name</Label>
+    <String>이리디움 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_08_Dec</Label>
+    <String>이리디움 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_09_Name</Label>
+    <String>이리디움 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_09_Dec</Label>
+    <String>이리디움 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_10_Name</Label>
+    <String>이리디움 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_10_Dec</Label>
+    <String>이리디움 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_11_Name</Label>
+    <String>이리디움 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_11_Dec</Label>
+    <String>이리디움 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_12_Name</Label>
+    <String>이리디움 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_12_Dec</Label>
+    <String>이리디움 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_13_Name</Label>
+    <String>이리디움 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_13_Dec</Label>
+    <String>이리디움 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_14_Name</Label>
+    <String>이리디움 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_14_Dec</Label>
+    <String>이리디움 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_15_Name</Label>
+    <String>이리디움 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_15_Dec</Label>
+    <String>이리디움 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_16_Name</Label>
+    <String>이리디움 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_16_Dec</Label>
+    <String>이리디움 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_17_Name</Label>
+    <String>이리디움 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_17_Dec</Label>
+    <String>이리디움 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_18_Name</Label>
+    <String>이리디움 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_18_Dec</Label>
+    <String>이리디움 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_19_Name</Label>
+    <String>이리디움 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_19_Dec</Label>
+    <String>이리디움 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_20_Name</Label>
+    <String>이리디움 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_20_Dec</Label>
+    <String>이리디움 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_21_Name</Label>
+    <String>이리디움 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_21_Dec</Label>
+    <String>이리디움 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_22_Name</Label>
+    <String>이리디움 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_22_Dec</Label>
+    <String>이리디움 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_23_Name</Label>
+    <String>이리디움 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_23_Dec</Label>
+    <String>이리디움 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_24_Name</Label>
+    <String>이리디움 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_24_Dec</Label>
+    <String>이리디움 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_25_Name</Label>
+    <String>이리디움 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_25_Dec</Label>
+    <String>이리디움 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_26_Name</Label>
+    <String>이리디움 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_26_Dec</Label>
+    <String>이리디움 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_27_Name</Label>
+    <String>이리디움 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_27_Dec</Label>
+    <String>이리디움 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_28_Name</Label>
+    <String>이리디움 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_28_Dec</Label>
+    <String>이리디움 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_29_Name</Label>
+    <String>이리디움 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_29_Dec</Label>
+    <String>이리디움 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_30_Name</Label>
+    <String>이리디움 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_30_Dec</Label>
+    <String>이리디움 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_31_Name</Label>
+    <String>이리디움 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_31_Dec</Label>
+    <String>이리디움 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_32_Name</Label>
+    <String>이리디움 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_32_Dec</Label>
+    <String>이리디움 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_33_Name</Label>
+    <String>이리디움 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_33_Dec</Label>
+    <String>이리디움 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_34_Name</Label>
+    <String>이리디움 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_34_Dec</Label>
+    <String>이리디움 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_35_Name</Label>
+    <String>이리디움 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_35_Dec</Label>
+    <String>이리디움 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_36_Name</Label>
+    <String>이리디움 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_36_Dec</Label>
+    <String>이리디움 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_37_Name</Label>
+    <String>이리디움 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_37_Dec</Label>
+    <String>이리디움 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_38_Name</Label>
+    <String>이리디움 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_38_Dec</Label>
+    <String>이리디움 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_39_Name</Label>
+    <String>이리디움 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_39_Dec</Label>
+    <String>이리디움 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_40_Name</Label>
+    <String>이리디움 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_40_Dec</Label>
+    <String>이리디움 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_41_Name</Label>
+    <String>이리디움 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_41_Dec</Label>
+    <String>이리디움 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_42_Name</Label>
+    <String>이리디움 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_42_Dec</Label>
+    <String>이리디움 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_43_Name</Label>
+    <String>이리디움 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_43_Dec</Label>
+    <String>이리디움 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_44_Name</Label>
+    <String>이리디움 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_44_Dec</Label>
+    <String>이리디움 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_45_Name</Label>
+    <String>이리디움 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_45_Dec</Label>
+    <String>이리디움 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_46_Name</Label>
+    <String>이리디움 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_46_Dec</Label>
+    <String>이리디움 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_47_Name</Label>
+    <String>이리디움 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_47_Dec</Label>
+    <String>이리디움 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_48_Name</Label>
+    <String>이리디움 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_48_Dec</Label>
+    <String>이리디움 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_49_Name</Label>
+    <String>이리디움 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_49_Dec</Label>
+    <String>이리디움 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_50_Name</Label>
+    <String>이리디움 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_50_Dec</Label>
+    <String>이리디움 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_51_Name</Label>
+    <String>이리디움 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_51_Dec</Label>
+    <String>이리디움 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_52_Name</Label>
+    <String>이리디움 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_52_Dec</Label>
+    <String>이리디움 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_53_Name</Label>
+    <String>이리디움 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_53_Dec</Label>
+    <String>이리디움 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_54_Name</Label>
+    <String>이리디움 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_54_Dec</Label>
+    <String>이리디움 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_55_Name</Label>
+    <String>이리디움 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_55_Dec</Label>
+    <String>이리디움 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_56_Name</Label>
+    <String>이리디움 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_56_Dec</Label>
+    <String>이리디움 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_57_Name</Label>
+    <String>이리디움 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_57_Dec</Label>
+    <String>이리디움 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_58_Name</Label>
+    <String>이리디움 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_58_Dec</Label>
+    <String>이리디움 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_59_Name</Label>
+    <String>이리디움 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_59_Dec</Label>
+    <String>이리디움 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_60_Name</Label>
+    <String>이리디움 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumModel_60_Dec</Label>
+    <String>이리디움 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GenericModel_01_Name</Label>
+    <String>육각 템플릿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GenericModel_01_Dec</Label>
+    <String>육각 템플릿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_01_Name</Label>
+    <String>요르 모델 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_01_Dec</Label>
+    <String>요르 모델 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_02_Name</Label>
+    <String>요르 모델 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_02_Dec</Label>
+    <String>요르 모델 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_03_Name</Label>
+    <String>요르 모델 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_03_Dec</Label>
+    <String>요르 모델 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_04_Name</Label>
+    <String>요르 모델 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_04_Dec</Label>
+    <String>요르 모델 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_05_Name</Label>
+    <String>요르 모델 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_05_Dec</Label>
+    <String>요르 모델 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_06_Name</Label>
+    <String>요르 모델 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_06_Dec</Label>
+    <String>요르 모델 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_07_Name</Label>
+    <String>요르 모델 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_07_Dec</Label>
+    <String>요르 모델 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_08_Name</Label>
+    <String>요르 모델 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_08_Dec</Label>
+    <String>요르 모델 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_09_Name</Label>
+    <String>요르 모델 009</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_09_Dec</Label>
+    <String>요르 모델 009</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_10_Name</Label>
+    <String>요르 모델 010</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_10_Dec</Label>
+    <String>요르 모델 010</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_11_Name</Label>
+    <String>요르 모델 011</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_11_Dec</Label>
+    <String>요르 모델 011</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_12_Name</Label>
+    <String>요르 모델 012</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_12_Dec</Label>
+    <String>요르 모델 012</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_13_Name</Label>
+    <String>요르 모델 013</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_13_Dec</Label>
+    <String>요르 모델 013</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_14_Name</Label>
+    <String>요르 모델 014</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_14_Dec</Label>
+    <String>요르 모델 014</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_15_Name</Label>
+    <String>요르 모델 015</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_15_Dec</Label>
+    <String>요르 모델 015</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_16_Name</Label>
+    <String>요르 모델 016</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_16_Dec</Label>
+    <String>요르 모델 016</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_17_Name</Label>
+    <String>요르 모델 017</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_17_Dec</Label>
+    <String>요르 모델 017</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_18_Name</Label>
+    <String>요르 모델 018</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_18_Dec</Label>
+    <String>요르 모델 018</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_19_Name</Label>
+    <String>요르 모델 019</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_19_Dec</Label>
+    <String>요르 모델 019</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_20_Name</Label>
+    <String>요르 모델 020</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_20_Dec</Label>
+    <String>요르 모델 020</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_21_Name</Label>
+    <String>요르 모델 021</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_21_Dec</Label>
+    <String>요르 모델 021</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_22_Name</Label>
+    <String>요르 모델 022</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_22_Dec</Label>
+    <String>요르 모델 022</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_23_Name</Label>
+    <String>요르 모델 023</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_23_Dec</Label>
+    <String>요르 모델 023</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_24_Name</Label>
+    <String>요르 모델 024</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_24_Dec</Label>
+    <String>요르 모델 024</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_25_Name</Label>
+    <String>요르 모델 025</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_25_Dec</Label>
+    <String>요르 모델 025</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_26_Name</Label>
+    <String>요르 모델 026</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_26_Dec</Label>
+    <String>요르 모델 026</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_27_Name</Label>
+    <String>요르 모델 027</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_27_Dec</Label>
+    <String>요르 모델 027</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_28_Name</Label>
+    <String>요르 모델 028</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_28_Dec</Label>
+    <String>요르 모델 028</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_29_Name</Label>
+    <String>요르 모델 029</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_29_Dec</Label>
+    <String>요르 모델 029</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_30_Name</Label>
+    <String>요르 모델 030</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_30_Dec</Label>
+    <String>요르 모델 030</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_31_Name</Label>
+    <String>요르 모델 031</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_31_Dec</Label>
+    <String>요르 모델 031</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_32_Name</Label>
+    <String>요르 모델 032</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_32_Dec</Label>
+    <String>요르 모델 032</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_33_Name</Label>
+    <String>요르 모델 033</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_33_Dec</Label>
+    <String>요르 모델 033</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_34_Name</Label>
+    <String>요르 모델 034</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_34_Dec</Label>
+    <String>요르 모델 034</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_35_Name</Label>
+    <String>요르 모델 035</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_35_Dec</Label>
+    <String>요르 모델 035</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_36_Name</Label>
+    <String>요르 모델 036</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_36_Dec</Label>
+    <String>요르 모델 036</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_37_Name</Label>
+    <String>요르 모델 037</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_37_Dec</Label>
+    <String>요르 모델 037</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_38_Name</Label>
+    <String>요르 모델 038</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_38_Dec</Label>
+    <String>요르 모델 038</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_39_Name</Label>
+    <String>요르 모델 039</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_39_Dec</Label>
+    <String>요르 모델 039</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_40_Name</Label>
+    <String>요르 모델 040</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_40_Dec</Label>
+    <String>요르 모델 040</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_41_Name</Label>
+    <String>요르 모델 041</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_41_Dec</Label>
+    <String>요르 모델 041</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_42_Name</Label>
+    <String>요르 모델 042</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_42_Dec</Label>
+    <String>요르 모델 042</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_43_Name</Label>
+    <String>요르 모델 043</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_43_Dec</Label>
+    <String>요르 모델 043</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_44_Name</Label>
+    <String>요르 모델 044</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_44_Dec</Label>
+    <String>요르 모델 044</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_45_Name</Label>
+    <String>요르 모델 045</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_45_Dec</Label>
+    <String>요르 모델 045</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_46_Name</Label>
+    <String>요르 모델 046</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_46_Dec</Label>
+    <String>요르 모델 046</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_47_Name</Label>
+    <String>요르 모델 047</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_47_Dec</Label>
+    <String>요르 모델 047</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_48_Name</Label>
+    <String>요르 모델 048</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_48_Dec</Label>
+    <String>요르 모델 048</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_49_Name</Label>
+    <String>요르 모델 049</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_49_Dec</Label>
+    <String>요르 모델 049</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_50_Name</Label>
+    <String>요르 모델 050</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_50_Dec</Label>
+    <String>요르 모델 050</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_51_Name</Label>
+    <String>요르 모델 051</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_51_Dec</Label>
+    <String>요르 모델 051</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_52_Name</Label>
+    <String>요르 모델 052</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_52_Dec</Label>
+    <String>요르 모델 052</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_53_Name</Label>
+    <String>요르 모델 053</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_53_Dec</Label>
+    <String>요르 모델 053</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_54_Name</Label>
+    <String>요르 모델 054</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_54_Dec</Label>
+    <String>요르 모델 054</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_55_Name</Label>
+    <String>요르 모델 055</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_55_Dec</Label>
+    <String>요르 모델 055</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_56_Name</Label>
+    <String>요르 모델 056</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_56_Dec</Label>
+    <String>요르 모델 056</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_57_Name</Label>
+    <String>요르 모델 057</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_57_Dec</Label>
+    <String>요르 모델 057</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_58_Name</Label>
+    <String>요르 모델 058</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_58_Dec</Label>
+    <String>요르 모델 058</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_59_Name</Label>
+    <String>요르 모델 059</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_59_Dec</Label>
+    <String>요르 모델 059</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_60_Name</Label>
+    <String>요르 모델 060</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_60_Dec</Label>
+    <String>요르 모델 060</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_61_Name</Label>
+    <String>요르 모델 061</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_61_Dec</Label>
+    <String>요르 모델 061</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_62_Name</Label>
+    <String>요르 모델 062</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_62_Dec</Label>
+    <String>요르 모델 062</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_63_Name</Label>
+    <String>요르 모델 063</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_63_Dec</Label>
+    <String>요르 모델 063</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_64_Name</Label>
+    <String>요르 모델 064</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_64_Dec</Label>
+    <String>요르 모델 064</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_65_Name</Label>
+    <String>요르 모델 065</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_65_Dec</Label>
+    <String>요르 모델 065</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_66_Name</Label>
+    <String>요르 모델 066</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_66_Dec</Label>
+    <String>요르 모델 066</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_67_Name</Label>
+    <String>요르 모델 067</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_67_Dec</Label>
+    <String>요르 모델 067</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_68_Name</Label>
+    <String>요르 모델 068</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_68_Dec</Label>
+    <String>요르 모델 068</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_69_Name</Label>
+    <String>요르 모델 069</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_69_Dec</Label>
+    <String>요르 모델 069</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_70_Name</Label>
+    <String>요르 모델 070</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_70_Dec</Label>
+    <String>요르 모델 070</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_71_Name</Label>
+    <String>요르 모델 071</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_71_Dec</Label>
+    <String>요르 모델 071</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_72_Name</Label>
+    <String>요르 모델 072</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_72_Dec</Label>
+    <String>요르 모델 072</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_73_Name</Label>
+    <String>요르 모델 073</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_73_Dec</Label>
+    <String>요르 모델 073</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_74_Name</Label>
+    <String>요르 모델 074</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_74_Dec</Label>
+    <String>요르 모델 074</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_75_Name</Label>
+    <String>요르 모델 075</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_75_Dec</Label>
+    <String>요르 모델 075</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_76_Name</Label>
+    <String>요르 모델 076</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_76_Dec</Label>
+    <String>요르 모델 076</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_77_Name</Label>
+    <String>요르 모델 077</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_77_Dec</Label>
+    <String>요르 모델 077</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_78_Name</Label>
+    <String>요르 모델 078</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_78_Dec</Label>
+    <String>요르 모델 078</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_79_Name</Label>
+    <String>요르 모델 079</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_79_Dec</Label>
+    <String>요르 모델 079</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_80_Name</Label>
+    <String>요르 모델 080</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_80_Dec</Label>
+    <String>요르 모델 080</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_81_Name</Label>
+    <String>요르 모델 081</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_81_Dec</Label>
+    <String>요르 모델 081</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_82_Name</Label>
+    <String>요르 모델 082</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_82_Dec</Label>
+    <String>요르 모델 082</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_83_Name</Label>
+    <String>요르 모델 083</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_83_Dec</Label>
+    <String>요르 모델 083</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_84_Name</Label>
+    <String>요르 모델 084</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_84_Dec</Label>
+    <String>요르 모델 084</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_85_Name</Label>
+    <String>요르 모델 085</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_85_Dec</Label>
+    <String>요르 모델 085</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_86_Name</Label>
+    <String>요르 모델 086</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_86_Dec</Label>
+    <String>요르 모델 086</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_87_Name</Label>
+    <String>요르 모델 087</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_87_Dec</Label>
+    <String>요르 모델 087</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_88_Name</Label>
+    <String>요르 모델 088</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_88_Dec</Label>
+    <String>요르 모델 088</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_89_Name</Label>
+    <String>요르 모델 089</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_89_Dec</Label>
+    <String>요르 모델 089</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_90_Name</Label>
+    <String>요르 모델 090</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_90_Dec</Label>
+    <String>요르 모델 090</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_91_Name</Label>
+    <String>요르 모델 091</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_91_Dec</Label>
+    <String>요르 모델 091</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_92_Name</Label>
+    <String>요르 모델 092</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_92_Dec</Label>
+    <String>요르 모델 092</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_93_Name</Label>
+    <String>요르 모델 093</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_93_Dec</Label>
+    <String>요르 모델 093</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_94_Name</Label>
+    <String>요르 모델 094</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_94_Dec</Label>
+    <String>요르 모델 094</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_95_Name</Label>
+    <String>요르 모델 095</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_95_Dec</Label>
+    <String>요르 모델 095</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_96_Name</Label>
+    <String>요르 모델 096</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_96_Dec</Label>
+    <String>요르 모델 096</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_97_Name</Label>
+    <String>요르 모델 097</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_97_Dec</Label>
+    <String>요르 모델 097</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_98_Name</Label>
+    <String>요르 모델 098</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_98_Dec</Label>
+    <String>요르 모델 098</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_99_Name</Label>
+    <String>요르 모델 099</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_99_Dec</Label>
+    <String>요르 모델 099</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_100_Name</Label>
+    <String>요르 모델 100</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_100_Dec</Label>
+    <String>요르 모델 100</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_101_Name</Label>
+    <String>요르 모델 101</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_101_Dec</Label>
+    <String>요르 모델 101</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_102_Name</Label>
+    <String>요르 모델 102</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_102_Dec</Label>
+    <String>요르 모델 102</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_103_Name</Label>
+    <String>요르 모델 103</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_103_Dec</Label>
+    <String>요르 모델 103</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_104_Name</Label>
+    <String>요르 모델 104</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_104_Dec</Label>
+    <String>요르 모델 104</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_105_Name</Label>
+    <String>요르 모델 105</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_105_Dec</Label>
+    <String>요르 모델 105</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_106_Name</Label>
+    <String>요르 모델 106</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_106_Dec</Label>
+    <String>요르 모델 106</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_107_Name</Label>
+    <String>요르 모델 107</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_107_Dec</Label>
+    <String>요르 모델 107</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_108_Name</Label>
+    <String>요르 모델 108</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_108_Dec</Label>
+    <String>요르 모델 108</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_109_Name</Label>
+    <String>요르 모델 109</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_109_Dec</Label>
+    <String>요르 모델 109</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_110_Name</Label>
+    <String>요르 모델 110</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_110_Dec</Label>
+    <String>요르 모델 110</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_111_Name</Label>
+    <String>요르 모델 111</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_111_Dec</Label>
+    <String>요르 모델 111</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_112_Name</Label>
+    <String>요르 모델 112</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_112_Dec</Label>
+    <String>요르 모델 112</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_113_Name</Label>
+    <String>요르 모델 113</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_113_Dec</Label>
+    <String>요르 모델 113</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_114_Name</Label>
+    <String>요르 모델 114</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_114_Dec</Label>
+    <String>요르 모델 114</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_115_Name</Label>
+    <String>요르 모델 115</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_115_Dec</Label>
+    <String>요르 모델 115</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_116_Name</Label>
+    <String>요르 모델 116</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_116_Dec</Label>
+    <String>요르 모델 116</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_117_Name</Label>
+    <String>요르 모델 117</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_117_Dec</Label>
+    <String>요르 모델 117</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_118_Name</Label>
+    <String>요르 모델 118</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_118_Dec</Label>
+    <String>요르 모델 118</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_119_Name</Label>
+    <String>요르 모델 119</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_119_Dec</Label>
+    <String>요르 모델 119</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_120_Name</Label>
+    <String>요르 모델 120</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_120_Dec</Label>
+    <String>요르 모델 120</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_121_Name</Label>
+    <String>요르 모델 121</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_121_Dec</Label>
+    <String>요르 모델 121</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_122_Name</Label>
+    <String>요르 모델 122</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_122_Dec</Label>
+    <String>요르 모델 122</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_123_Name</Label>
+    <String>요르 모델 123</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_123_Dec</Label>
+    <String>요르 모델 123</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_124_Name</Label>
+    <String>요르 모델 124</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_124_Dec</Label>
+    <String>요르 모델 124</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_125_Name</Label>
+    <String>요르 모델 125</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_125_Dec</Label>
+    <String>요르 모델 125</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_126_Name</Label>
+    <String>요르 모델 126</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_126_Dec</Label>
+    <String>요르 모델 126</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_127_Name</Label>
+    <String>요르 모델 127</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_127_Dec</Label>
+    <String>요르 모델 127</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_128_Name</Label>
+    <String>요르 모델 128</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_128_Dec</Label>
+    <String>요르 모델 128</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_129_Name</Label>
+    <String>요르 모델 129</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_129_Dec</Label>
+    <String>요르 모델 129</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_130_Name</Label>
+    <String>요르 모델 130</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_130_Dec</Label>
+    <String>요르 모델 130</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_131_Name</Label>
+    <String>요르 모델 131</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_131_Dec</Label>
+    <String>요르 모델 131</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_132_Name</Label>
+    <String>요르 모델 132</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_132_Dec</Label>
+    <String>요르 모델 132</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_133_Name</Label>
+    <String>요르 모델 133</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_133_Dec</Label>
+    <String>요르 모델 133</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_134_Name</Label>
+    <String>요르 모델 134</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_134_Dec</Label>
+    <String>요르 모델 134</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_135_Name</Label>
+    <String>요르 모델 135</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YorModel_135_Dec</Label>
+    <String>요르 모델 135</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_01_Name</Label>
+    <String>크린 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_01_Dec</Label>
+    <String>크린 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_02_Name</Label>
+    <String>크린 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_02_Dec</Label>
+    <String>크린 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_03_Name</Label>
+    <String>크린 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_03_Dec</Label>
+    <String>크린 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_04_Name</Label>
+    <String>크린 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_04_Dec</Label>
+    <String>크린 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_05_Name</Label>
+    <String>크린 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_05_Dec</Label>
+    <String>크린 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_06_Name</Label>
+    <String>크린 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_06_Dec</Label>
+    <String>크린 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_07_Name</Label>
+    <String>크린 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_07_Dec</Label>
+    <String>크린 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_08_Name</Label>
+    <String>크린 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_08_Dec</Label>
+    <String>크린 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_09_Name</Label>
+    <String>크린 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_09_Dec</Label>
+    <String>크린 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_10_Name</Label>
+    <String>크린 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_10_Dec</Label>
+    <String>크린 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_11_Name</Label>
+    <String>크린 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_11_Dec</Label>
+    <String>크린 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_12_Name</Label>
+    <String>크린 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_12_Dec</Label>
+    <String>크린 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_13_Name</Label>
+    <String>크린 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_13_Dec</Label>
+    <String>크린 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_14_Name</Label>
+    <String>크린 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_14_Dec</Label>
+    <String>크린 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_15_Name</Label>
+    <String>크린 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_15_Dec</Label>
+    <String>크린 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_16_Name</Label>
+    <String>크린 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_16_Dec</Label>
+    <String>크린 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_17_Name</Label>
+    <String>크린 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_17_Dec</Label>
+    <String>크린 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_18_Name</Label>
+    <String>크린 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_18_Dec</Label>
+    <String>크린 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_19_Name</Label>
+    <String>크린 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_19_Dec</Label>
+    <String>크린 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_20_Name</Label>
+    <String>크린 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_20_Dec</Label>
+    <String>크린 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_21_Name</Label>
+    <String>크린 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_21_Dec</Label>
+    <String>크린 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_22_Name</Label>
+    <String>크린 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_22_Dec</Label>
+    <String>크린 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_23_Name</Label>
+    <String>크린 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_23_Dec</Label>
+    <String>크린 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_24_Name</Label>
+    <String>크린 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_24_Dec</Label>
+    <String>크린 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_25_Name</Label>
+    <String>크린 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_25_Dec</Label>
+    <String>크린 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_26_Name</Label>
+    <String>크린 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_26_Dec</Label>
+    <String>크린 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_27_Name</Label>
+    <String>크린 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_27_Dec</Label>
+    <String>크린 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_28_Name</Label>
+    <String>크린 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_28_Dec</Label>
+    <String>크린 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_29_Name</Label>
+    <String>크린 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_29_Dec</Label>
+    <String>크린 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_30_Name</Label>
+    <String>크린 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_30_Dec</Label>
+    <String>크린 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_31_Name</Label>
+    <String>크린 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_31_Dec</Label>
+    <String>크린 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_32_Name</Label>
+    <String>크린 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_32_Dec</Label>
+    <String>크린 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_33_Name</Label>
+    <String>크린 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_33_Dec</Label>
+    <String>크린 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_34_Name</Label>
+    <String>크린 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_34_Dec</Label>
+    <String>크린 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_35_Name</Label>
+    <String>크린 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_35_Dec</Label>
+    <String>크린 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_36_Name</Label>
+    <String>크린 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_36_Dec</Label>
+    <String>크린 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_37_Name</Label>
+    <String>크린 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_37_Dec</Label>
+    <String>크린 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_38_Name</Label>
+    <String>크린 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_38_Dec</Label>
+    <String>크린 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_39_Name</Label>
+    <String>크린 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_39_Dec</Label>
+    <String>크린 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_40_Name</Label>
+    <String>크린 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_40_Dec</Label>
+    <String>크린 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_41_Name</Label>
+    <String>크린 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_41_Dec</Label>
+    <String>크린 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_42_Name</Label>
+    <String>크린 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_42_Dec</Label>
+    <String>크린 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_43_Name</Label>
+    <String>크린 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_43_Dec</Label>
+    <String>크린 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_44_Name</Label>
+    <String>크린 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_44_Dec</Label>
+    <String>크린 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_45_Name</Label>
+    <String>크린 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_45_Dec</Label>
+    <String>크린 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_46_Name</Label>
+    <String>크린 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_46_Dec</Label>
+    <String>크린 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_47_Name</Label>
+    <String>크린 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_47_Dec</Label>
+    <String>크린 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_48_Name</Label>
+    <String>크린 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_48_Dec</Label>
+    <String>크린 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_49_Name</Label>
+    <String>크린 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_49_Dec</Label>
+    <String>크린 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_50_Name</Label>
+    <String>크린 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_50_Dec</Label>
+    <String>크린 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_51_Name</Label>
+    <String>크린 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_51_Dec</Label>
+    <String>크린 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_52_Name</Label>
+    <String>크린 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_52_Dec</Label>
+    <String>크린 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_53_Name</Label>
+    <String>크린 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_53_Dec</Label>
+    <String>크린 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_54_Name</Label>
+    <String>크린 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_54_Dec</Label>
+    <String>크린 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_55_Name</Label>
+    <String>크린 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_55_Dec</Label>
+    <String>크린 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_56_Name</Label>
+    <String>크린 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_56_Dec</Label>
+    <String>크린 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_57_Name</Label>
+    <String>크린 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_57_Dec</Label>
+    <String>크린 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_58_Name</Label>
+    <String>크린 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_58_Dec</Label>
+    <String>크린 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_59_Name</Label>
+    <String>크린 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_59_Dec</Label>
+    <String>크린 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_60_Name</Label>
+    <String>크린 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_60_Dec</Label>
+    <String>크린 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_61_Name</Label>
+    <String>크린 모델 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_61_Dec</Label>
+    <String>크린 모델 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_62_Name</Label>
+    <String>크린 모델 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_62_Dec</Label>
+    <String>크린 모델 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_63_Name</Label>
+    <String>크린 모델 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_63_Dec</Label>
+    <String>크린 모델 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_64_Name</Label>
+    <String>크린 모델 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnModel_64_Dec</Label>
+    <String>크린 모델 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_01_Name</Label>
+    <String>탈란 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_01_Dec</Label>
+    <String>탈란 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_02_Name</Label>
+    <String>탈란 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_02_Dec</Label>
+    <String>탈란 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_03_Name</Label>
+    <String>탈란 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_03_Dec</Label>
+    <String>탈란 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_04_Name</Label>
+    <String>탈란 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_04_Dec</Label>
+    <String>탈란 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_05_Name</Label>
+    <String>탈란 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_05_Dec</Label>
+    <String>탈란 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_06_Name</Label>
+    <String>탈란 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_06_Dec</Label>
+    <String>탈란 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_07_Name</Label>
+    <String>탈란 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_07_Dec</Label>
+    <String>탈란 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_08_Name</Label>
+    <String>탈란 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_08_Dec</Label>
+    <String>탈란 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_09_Name</Label>
+    <String>탈란 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_09_Dec</Label>
+    <String>탈란 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_10_Name</Label>
+    <String>탈란 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_10_Dec</Label>
+    <String>탈란 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_11_Name</Label>
+    <String>탈란 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_11_Dec</Label>
+    <String>탈란 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_12_Name</Label>
+    <String>탈란 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_12_Dec</Label>
+    <String>탈란 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_13_Name</Label>
+    <String>탈란 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_13_Dec</Label>
+    <String>탈란 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_14_Name</Label>
+    <String>탈란 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_14_Dec</Label>
+    <String>탈란 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_15_Name</Label>
+    <String>탈란 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_15_Dec</Label>
+    <String>탈란 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_16_Name</Label>
+    <String>탈란 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_16_Dec</Label>
+    <String>탈란 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_17_Name</Label>
+    <String>탈란 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_17_Dec</Label>
+    <String>탈란 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_18_Name</Label>
+    <String>탈란 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_18_Dec</Label>
+    <String>탈란 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_19_Name</Label>
+    <String>탈란 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_19_Dec</Label>
+    <String>탈란 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_20_Name</Label>
+    <String>탈란 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_20_Dec</Label>
+    <String>탈란 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_21_Name</Label>
+    <String>탈란 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_21_Dec</Label>
+    <String>탈란 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_22_Name</Label>
+    <String>탈란 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_22_Dec</Label>
+    <String>탈란 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_23_Name</Label>
+    <String>탈란 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_23_Dec</Label>
+    <String>탈란 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_24_Name</Label>
+    <String>탈란 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_24_Dec</Label>
+    <String>탈란 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_25_Name</Label>
+    <String>탈란 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_25_Dec</Label>
+    <String>탈란 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_26_Name</Label>
+    <String>탈란 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_26_Dec</Label>
+    <String>탈란 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_27_Name</Label>
+    <String>탈란 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_27_Dec</Label>
+    <String>탈란 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_28_Name</Label>
+    <String>탈란 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_28_Dec</Label>
+    <String>탈란 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_29_Name</Label>
+    <String>탈란 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_29_Dec</Label>
+    <String>탈란 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_30_Name</Label>
+    <String>탈란 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_30_Dec</Label>
+    <String>탈란 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_31_Name</Label>
+    <String>탈란 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_31_Dec</Label>
+    <String>탈란 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_32_Name</Label>
+    <String>탈란 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_32_Dec</Label>
+    <String>탈란 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_33_Name</Label>
+    <String>탈란 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_33_Dec</Label>
+    <String>탈란 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_34_Name</Label>
+    <String>탈란 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_34_Dec</Label>
+    <String>탈란 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_35_Name</Label>
+    <String>탈란 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_35_Dec</Label>
+    <String>탈란 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_36_Name</Label>
+    <String>탈란 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_36_Dec</Label>
+    <String>탈란 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_37_Name</Label>
+    <String>탈란 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_37_Dec</Label>
+    <String>탈란 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_38_Name</Label>
+    <String>탈란 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_38_Dec</Label>
+    <String>탈란 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_39_Name</Label>
+    <String>탈란 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_39_Dec</Label>
+    <String>탈란 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_40_Name</Label>
+    <String>탈란 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_40_Dec</Label>
+    <String>탈란 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_41_Name</Label>
+    <String>탈란 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_41_Dec</Label>
+    <String>탈란 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_42_Name</Label>
+    <String>탈란 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_42_Dec</Label>
+    <String>탈란 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_43_Name</Label>
+    <String>탈란 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_43_Dec</Label>
+    <String>탈란 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_44_Name</Label>
+    <String>탈란 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_44_Dec</Label>
+    <String>탈란 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_45_Name</Label>
+    <String>탈란 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_45_Dec</Label>
+    <String>탈란 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_46_Name</Label>
+    <String>탈란 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_46_Dec</Label>
+    <String>탈란 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_47_Name</Label>
+    <String>탈란 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_47_Dec</Label>
+    <String>탈란 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_48_Name</Label>
+    <String>탈란 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_48_Dec</Label>
+    <String>탈란 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_49_Name</Label>
+    <String>탈란 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_49_Dec</Label>
+    <String>탈란 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_50_Name</Label>
+    <String>탈란 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_50_Dec</Label>
+    <String>탈란 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_51_Name</Label>
+    <String>탈란 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_51_Dec</Label>
+    <String>탈란 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_52_Name</Label>
+    <String>탈란 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_52_Dec</Label>
+    <String>탈란 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_53_Name</Label>
+    <String>탈란 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_53_Dec</Label>
+    <String>탈란 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_54_Name</Label>
+    <String>탈란 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_54_Dec</Label>
+    <String>탈란 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_55_Name</Label>
+    <String>탈란 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_55_Dec</Label>
+    <String>탈란 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_56_Name</Label>
+    <String>탈란 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_56_Dec</Label>
+    <String>탈란 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_57_Name</Label>
+    <String>탈란 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_57_Dec</Label>
+    <String>탈란 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_58_Name</Label>
+    <String>탈란 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_58_Dec</Label>
+    <String>탈란 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_59_Name</Label>
+    <String>탈란 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_59_Dec</Label>
+    <String>탈란 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_60_Name</Label>
+    <String>탈란 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_60_Dec</Label>
+    <String>탈란 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_61_Name</Label>
+    <String>탈란 모델 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_61_Dec</Label>
+    <String>탈란 모델 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_62_Name</Label>
+    <String>탈란 모델 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_62_Dec</Label>
+    <String>탈란 모델 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_63_Name</Label>
+    <String>탈란 모델 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_63_Dec</Label>
+    <String>탈란 모델 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_64_Name</Label>
+    <String>탈란 모델 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_64_Dec</Label>
+    <String>탈란 모델 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_65_Name</Label>
+    <String>탈란 모델 65</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_65_Dec</Label>
+    <String>탈란 모델 65</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_66_Name</Label>
+    <String>탈란 모델 66</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_66_Dec</Label>
+    <String>탈란 모델 66</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_67_Name</Label>
+    <String>탈란 모델 67</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_67_Dec</Label>
+    <String>탈란 모델 67</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_68_Name</Label>
+    <String>탈란 모델 68</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_68_Dec</Label>
+    <String>탈란 모델 68</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_69_Name</Label>
+    <String>탈란 모델 69</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_69_Dec</Label>
+    <String>탈란 모델 69</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_70_Name</Label>
+    <String>탈란 모델 70</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_70_Dec</Label>
+    <String>탈란 모델 70</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_71_Name</Label>
+    <String>탈란 모델 71</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_71_Dec</Label>
+    <String>탈란 모델 71</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_72_Name</Label>
+    <String>탈란 모델 72</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_72_Dec</Label>
+    <String>탈란 모델 72</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_73_Name</Label>
+    <String>탈란 모델 73</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_73_Dec</Label>
+    <String>탈란 모델 73</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_74_Name</Label>
+    <String>탈란 모델 74</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_74_Dec</Label>
+    <String>탈란 모델 74</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_75_Name</Label>
+    <String>탈란 모델 75</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_75_Dec</Label>
+    <String>탈란 모델 75</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_76_Name</Label>
+    <String>탈란 모델 76</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_76_Dec</Label>
+    <String>탈란 모델 76</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_77_Name</Label>
+    <String>탈란 모델 77</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_77_Dec</Label>
+    <String>탈란 모델 77</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_78_Name</Label>
+    <String>탈란 모델 78</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_78_Dec</Label>
+    <String>탈란 모델 78</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_79_Name</Label>
+    <String>탈란 모델 79</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_79_Dec</Label>
+    <String>탈란 모델 79</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_80_Name</Label>
+    <String>탈란 모델 80</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_80_Dec</Label>
+    <String>탈란 모델 80</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_81_Name</Label>
+    <String>탈란 모델 81</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_81_Dec</Label>
+    <String>탈란 모델 81</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_82_Name</Label>
+    <String>탈란 모델 82</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_82_Dec</Label>
+    <String>탈란 모델 82</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_83_Name</Label>
+    <String>탈란 모델 83</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_83_Dec</Label>
+    <String>탈란 모델 83</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_84_Name</Label>
+    <String>탈란 모델 84</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_84_Dec</Label>
+    <String>탈란 모델 84</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_85_Name</Label>
+    <String>탈란 모델 85</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_85_Dec</Label>
+    <String>탈란 모델 85</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_86_Name</Label>
+    <String>탈란 모델 86</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_86_Dec</Label>
+    <String>탈란 모델 86</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_87_Name</Label>
+    <String>탈란 모델 87</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_87_Dec</Label>
+    <String>탈란 모델 87</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_88_Name</Label>
+    <String>탈란 모델 88</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_88_Dec</Label>
+    <String>탈란 모델 88</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_89_Name</Label>
+    <String>탈란 모델 89</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_89_Dec</Label>
+    <String>탈란 모델 89</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_90_Name</Label>
+    <String>탈란 모델 90</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_90_Dec</Label>
+    <String>탈란 모델 90</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_91_Name</Label>
+    <String>탈란 모델 91</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_91_Dec</Label>
+    <String>탈란 모델 91</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_92_Name</Label>
+    <String>탈란 모델 92</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_92_Dec</Label>
+    <String>탈란 모델 92</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_93_Name</Label>
+    <String>탈란 모델 93</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_93_Dec</Label>
+    <String>탈란 모델 93</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_94_Name</Label>
+    <String>탈란 모델 94</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_94_Dec</Label>
+    <String>탈란 모델 94</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_95_Name</Label>
+    <String>탈란 모델 95</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_95_Dec</Label>
+    <String>탈란 모델 95</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_96_Name</Label>
+    <String>탈란 모델 96</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalanModel_96_Dec</Label>
+    <String>탈란 모델 96</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_01_Name</Label>
+    <String>아이코니안 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_01_Dec</Label>
+    <String>아이코니안 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_02_Name</Label>
+    <String>아이코니안 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_02_Dec</Label>
+    <String>아이코니안 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_03_Name</Label>
+    <String>아이코니안 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_03_Dec</Label>
+    <String>아이코니안 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_04_Name</Label>
+    <String>아이코니안 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_04_Dec</Label>
+    <String>아이코니안 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_05_Name</Label>
+    <String>아이코니안 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_05_Dec</Label>
+    <String>아이코니안 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_06_Name</Label>
+    <String>아이코니안 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_06_Dec</Label>
+    <String>아이코니안 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_07_Name</Label>
+    <String>아이코니안 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_07_Dec</Label>
+    <String>아이코니안 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_08_Name</Label>
+    <String>아이코니안 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_08_Dec</Label>
+    <String>아이코니안 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_09_Name</Label>
+    <String>아이코니안 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_09_Dec</Label>
+    <String>아이코니안 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_10_Name</Label>
+    <String>아이코니안 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_10_Dec</Label>
+    <String>아이코니안 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_11_Name</Label>
+    <String>아이코니안 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_11_Dec</Label>
+    <String>아이코니안 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_12_Name</Label>
+    <String>아이코니안 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_12_Dec</Label>
+    <String>아이코니안 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_13_Name</Label>
+    <String>아이코니안 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_13_Dec</Label>
+    <String>아이코니안 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_14_Name</Label>
+    <String>아이코니안 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_14_Dec</Label>
+    <String>아이코니안 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_15_Name</Label>
+    <String>아이코니안 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_15_Dec</Label>
+    <String>아이코니안 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_16_Name</Label>
+    <String>아이코니안 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_16_Dec</Label>
+    <String>아이코니안 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_17_Name</Label>
+    <String>아이코니안 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_17_Dec</Label>
+    <String>아이코니안 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_18_Name</Label>
+    <String>아이코니안 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_18_Dec</Label>
+    <String>아이코니안 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_19_Name</Label>
+    <String>아이코니안 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_19_Dec</Label>
+    <String>아이코니안 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_20_Name</Label>
+    <String>아이코니안 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_20_Dec</Label>
+    <String>아이코니안 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_21_Name</Label>
+    <String>아이코니안 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_21_Dec</Label>
+    <String>아이코니안 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_22_Name</Label>
+    <String>아이코니안 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_22_Dec</Label>
+    <String>아이코니안 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_23_Name</Label>
+    <String>아이코니안 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_23_Dec</Label>
+    <String>아이코니안 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_24_Name</Label>
+    <String>아이코니안 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_24_Dec</Label>
+    <String>아이코니안 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_25_Name</Label>
+    <String>아이코니안 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_25_Dec</Label>
+    <String>아이코니안 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_26_Name</Label>
+    <String>아이코니안 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_26_Dec</Label>
+    <String>아이코니안 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_27_Name</Label>
+    <String>아이코니안 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_27_Dec</Label>
+    <String>아이코니안 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_28_Name</Label>
+    <String>아이코니안 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_28_Dec</Label>
+    <String>아이코니안 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_29_Name</Label>
+    <String>아이코니안 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_29_Dec</Label>
+    <String>아이코니안 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_30_Name</Label>
+    <String>아이코니안 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_30_Dec</Label>
+    <String>아이코니안 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_31_Name</Label>
+    <String>아이코니안 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_31_Dec</Label>
+    <String>아이코니안 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_32_Name</Label>
+    <String>아이코니안 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_32_Dec</Label>
+    <String>아이코니안 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_33_Name</Label>
+    <String>아이코니안 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_33_Dec</Label>
+    <String>아이코니안 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_34_Name</Label>
+    <String>아이코니안 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_34_Dec</Label>
+    <String>아이코니안 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_35_Name</Label>
+    <String>아이코니안 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_35_Dec</Label>
+    <String>아이코니안 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_36_Name</Label>
+    <String>아이코니안 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_36_Dec</Label>
+    <String>아이코니안 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_37_Name</Label>
+    <String>아이코니안 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_37_Dec</Label>
+    <String>아이코니안 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_38_Name</Label>
+    <String>아이코니안 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_38_Dec</Label>
+    <String>아이코니안 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_39_Name</Label>
+    <String>아이코니안 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_39_Dec</Label>
+    <String>아이코니안 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_40_Name</Label>
+    <String>아이코니안 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_40_Dec</Label>
+    <String>아이코니안 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_41_Name</Label>
+    <String>아이코니안 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_41_Dec</Label>
+    <String>아이코니안 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_42_Name</Label>
+    <String>아이코니안 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_42_Dec</Label>
+    <String>아이코니안 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_43_Name</Label>
+    <String>아이코니안 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_43_Dec</Label>
+    <String>아이코니안 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_44_Name</Label>
+    <String>아이코니안 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_44_Dec</Label>
+    <String>아이코니안 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_45_Name</Label>
+    <String>아이코니안 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_45_Dec</Label>
+    <String>아이코니안 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_46_Name</Label>
+    <String>아이코니안 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_46_Dec</Label>
+    <String>아이코니안 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_47_Name</Label>
+    <String>아이코니안 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_47_Dec</Label>
+    <String>아이코니안 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_48_Name</Label>
+    <String>아이코니안 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_48_Dec</Label>
+    <String>아이코니안 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_49_Name</Label>
+    <String>아이코니안 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_49_Dec</Label>
+    <String>아이코니안 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_50_Name</Label>
+    <String>아이코니안 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_50_Dec</Label>
+    <String>아이코니안 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_51_Name</Label>
+    <String>아이코니안 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_51_Dec</Label>
+    <String>아이코니안 모델 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_52_Name</Label>
+    <String>아이코니안 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_52_Dec</Label>
+    <String>아이코니안 모델 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_53_Name</Label>
+    <String>아이코니안 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_53_Dec</Label>
+    <String>아이코니안 모델 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_54_Name</Label>
+    <String>아이코니안 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_54_Dec</Label>
+    <String>아이코니안 모델 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_55_Name</Label>
+    <String>아이코니안 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_55_Dec</Label>
+    <String>아이코니안 모델 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_56_Name</Label>
+    <String>아이코니안 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_56_Dec</Label>
+    <String>아이코니안 모델 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_57_Name</Label>
+    <String>아이코니안 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_57_Dec</Label>
+    <String>아이코니안 모델 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_58_Name</Label>
+    <String>아이코니안 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_58_Dec</Label>
+    <String>아이코니안 모델 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_59_Name</Label>
+    <String>아이코니안 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_59_Dec</Label>
+    <String>아이코니안 모델 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_60_Name</Label>
+    <String>아이코니안 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_60_Dec</Label>
+    <String>아이코니안 모델 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_61_Name</Label>
+    <String>아이코니안 모델 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_61_Dec</Label>
+    <String>아이코니안 모델 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_62_Name</Label>
+    <String>아이코니안 모델 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_62_Dec</Label>
+    <String>아이코니안 모델 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_63_Name</Label>
+    <String>아이코니안 모델 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_63_Dec</Label>
+    <String>아이코니안 모델 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_64_Name</Label>
+    <String>아이코니안 모델 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconianModel_64_Dec</Label>
+    <String>아이코니안 모델 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_01_Name</Label>
+    <String>무기 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_01_Dec</Label>
+    <String>무기 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_02_Name</Label>
+    <String>무기 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_02_Dec</Label>
+    <String>무기 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_03_Name</Label>
+    <String>무기 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_03_Dec</Label>
+    <String>무기 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_04_Name</Label>
+    <String>무기 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_04_Dec</Label>
+    <String>무기 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_05_Name</Label>
+    <String>무기 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_05_Dec</Label>
+    <String>무기 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_06_Name</Label>
+    <String>무기 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_06_Dec</Label>
+    <String>무기 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_07_Name</Label>
+    <String>무기 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_07_Dec</Label>
+    <String>무기 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_08_Name</Label>
+    <String>무기 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_08_Dec</Label>
+    <String>무기 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_09_Name</Label>
+    <String>무기 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_09_Dec</Label>
+    <String>무기 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_10_Name</Label>
+    <String>무기 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_10_Dec</Label>
+    <String>무기 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_11_Name</Label>
+    <String>무기 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_11_Dec</Label>
+    <String>무기 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_12_Name</Label>
+    <String>무기 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_12_Dec</Label>
+    <String>무기 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_13_Name</Label>
+    <String>무기 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_13_Dec</Label>
+    <String>무기 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_14_Name</Label>
+    <String>무기 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_14_Dec</Label>
+    <String>무기 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_15_Name</Label>
+    <String>무기 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_15_Dec</Label>
+    <String>무기 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_16_Name</Label>
+    <String>무기 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_16_Dec</Label>
+    <String>무기 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_17_Name</Label>
+    <String>무기 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_17_Dec</Label>
+    <String>무기 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_18_Name</Label>
+    <String>무기 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_18_Dec</Label>
+    <String>무기 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_19_Name</Label>
+    <String>무기 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_19_Dec</Label>
+    <String>무기 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_20_Name</Label>
+    <String>무기 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_20_Dec</Label>
+    <String>무기 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_21_Name</Label>
+    <String>무기 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_21_Dec</Label>
+    <String>무기 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_22_Name</Label>
+    <String>무기 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_22_Dec</Label>
+    <String>무기 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_23_Name</Label>
+    <String>무기 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_23_Dec</Label>
+    <String>무기 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_25_Name</Label>
+    <String>무기 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_25_Dec</Label>
+    <String>무기 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_26_Name</Label>
+    <String>무기 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_26_Dec</Label>
+    <String>무기 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_27_Name</Label>
+    <String>무기 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_27_Dec</Label>
+    <String>무기 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_28_Name</Label>
+    <String>무기 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_28_Dec</Label>
+    <String>무기 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_29_Name</Label>
+    <String>무기 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_29_Dec</Label>
+    <String>무기 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_30_Name</Label>
+    <String>무기 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponModel_30_Dec</Label>
+    <String>무기 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RallyModel_01_Name</Label>
+    <String>집결 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RallyModel_02_Name</Label>
+    <String>집결 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_01_Name</Label>
+    <String>유물 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_01_Dec</Label>
+    <String>유물 모델 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_02_Name</Label>
+    <String>유물 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_02_Dec</Label>
+    <String>유물 모델 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_03_Name</Label>
+    <String>유물 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_03_Dec</Label>
+    <String>유물 모델 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_04_Name</Label>
+    <String>유물 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_04_Dec</Label>
+    <String>유물 모델 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_05_Name</Label>
+    <String>유물 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_05_Dec</Label>
+    <String>유물 모델 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_06_Name</Label>
+    <String>유물 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_06_Dec</Label>
+    <String>유물 모델 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_07_Name</Label>
+    <String>유물 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_07_Dec</Label>
+    <String>유물 모델 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_08_Name</Label>
+    <String>유물 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_08_Dec</Label>
+    <String>유물 모델 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_09_Name</Label>
+    <String>유물 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_09_Dec</Label>
+    <String>유물 모델 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_10_Name</Label>
+    <String>유물 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_10_Dec</Label>
+    <String>유물 모델 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_11_Name</Label>
+    <String>유물 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_11_Dec</Label>
+    <String>유물 모델 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_12_Name</Label>
+    <String>유물 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_12_Dec</Label>
+    <String>유물 모델 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_13_Name</Label>
+    <String>유물 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_13_Dec</Label>
+    <String>유물 모델 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_14_Name</Label>
+    <String>유물 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_14_Dec</Label>
+    <String>유물 모델 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_15_Name</Label>
+    <String>유물 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_15_Dec</Label>
+    <String>유물 모델 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_16_Name</Label>
+    <String>유물 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_16_Dec</Label>
+    <String>유물 모델 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_17_Name</Label>
+    <String>유물 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_17_Dec</Label>
+    <String>유물 모델 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_18_Name</Label>
+    <String>유물 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_18_Dec</Label>
+    <String>유물 모델 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_19_Name</Label>
+    <String>유물 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_19_Dec</Label>
+    <String>유물 모델 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_20_Name</Label>
+    <String>유물 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_20_Dec</Label>
+    <String>유물 모델 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_21_Name</Label>
+    <String>유물 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_21_Dec</Label>
+    <String>유물 모델 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_22_Name</Label>
+    <String>유물 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_22_Dec</Label>
+    <String>유물 모델 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_23_Name</Label>
+    <String>유물 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_23_Dec</Label>
+    <String>유물 모델 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_24_Name</Label>
+    <String>유물 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_24_Dec</Label>
+    <String>유물 모델 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_25_Name</Label>
+    <String>유물 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_25_Dec</Label>
+    <String>유물 모델 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_26_Name</Label>
+    <String>유물 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_26_Dec</Label>
+    <String>유물 모델 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_27_Name</Label>
+    <String>유물 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_27_Dec</Label>
+    <String>유물 모델 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_28_Name</Label>
+    <String>유물 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_28_Dec</Label>
+    <String>유물 모델 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_29_Name</Label>
+    <String>유물 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_29_Dec</Label>
+    <String>유물 모델 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_30_Name</Label>
+    <String>유물 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_30_Dec</Label>
+    <String>유물 모델 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_31_Name</Label>
+    <String>유물 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_31_Dec</Label>
+    <String>유물 모델 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_32_Name</Label>
+    <String>유물 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_32_Dec</Label>
+    <String>유물 모델 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_33_Name</Label>
+    <String>유물 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_33_Dec</Label>
+    <String>유물 모델 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_34_Name</Label>
+    <String>유물 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_34_Dec</Label>
+    <String>유물 모델 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_35_Name</Label>
+    <String>유물 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_35_Dec</Label>
+    <String>유물 모델 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_36_Name</Label>
+    <String>유물 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_36_Dec</Label>
+    <String>유물 모델 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_37_Name</Label>
+    <String>유물 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_37_Dec</Label>
+    <String>유물 모델 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_38_Name</Label>
+    <String>유물 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_38_Dec</Label>
+    <String>유물 모델 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_39_Name</Label>
+    <String>유물 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_39_Dec</Label>
+    <String>유물 모델 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_40_Name</Label>
+    <String>유물 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_40_Dec</Label>
+    <String>유물 모델 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_41_Name</Label>
+    <String>유물 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_41_Dec</Label>
+    <String>유물 모델 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_42_Name</Label>
+    <String>유물 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_42_Dec</Label>
+    <String>유물 모델 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_43_Name</Label>
+    <String>유물 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_43_Dec</Label>
+    <String>유물 모델 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_44_Name</Label>
+    <String>유물 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_44_Dec</Label>
+    <String>유물 모델 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_45_Name</Label>
+    <String>유물 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_45_Dec</Label>
+    <String>유물 모델 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_46_Name</Label>
+    <String>유물 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_46_Dec</Label>
+    <String>유물 모델 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_47_Name</Label>
+    <String>유물 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_47_Dec</Label>
+    <String>유물 모델 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_48_Name</Label>
+    <String>유물 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_48_Dec</Label>
+    <String>유물 모델 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_49_Name</Label>
+    <String>유물 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_49_Dec</Label>
+    <String>유물 모델 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_50_Name</Label>
+    <String>유물 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RelicModel_50_Dec</Label>
+    <String>유물 모델 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_01_Name</Label>
+    <String>듀란티움 소행성 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_01_Dec</Label>
+    <String>듀란티움 소행성 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_02_Name</Label>
+    <String>듀란티움 소행성 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_02_Dec</Label>
+    <String>듀란티움 소행성 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_03_Name</Label>
+    <String>듀란티움 소행성 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_03_Dec</Label>
+    <String>듀란티움 소행성 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_04_Name</Label>
+    <String>듀란티움 소행성 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_04_Dec</Label>
+    <String>듀란티움 소행성 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_05_Name</Label>
+    <String>듀란티움 소행성 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_05_Dec</Label>
+    <String>듀란티움 소행성 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_06_Name</Label>
+    <String>듀란티움 소행성 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_06_Dec</Label>
+    <String>듀란티움 소행성 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_07_Name</Label>
+    <String>듀란티움 소행성 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_07_Dec</Label>
+    <String>듀란티움 소행성 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_08_Name</Label>
+    <String>듀란티움 소행성 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidDurantiumModel_08_Dec</Label>
+    <String>듀란티움 소행성 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_01_Name</Label>
+    <String>대형 소행성 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_01_Dec</Label>
+    <String>대형 소행성 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_02_Name</Label>
+    <String>대형 소행성 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_02_Dec</Label>
+    <String>대형 소행성 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_03_Name</Label>
+    <String>대형 소행성 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_03_Dec</Label>
+    <String>대형 소행성 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_04_Name</Label>
+    <String>대형 소행성 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_04_Dec</Label>
+    <String>대형 소행성 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_05_Name</Label>
+    <String>대형 소행성 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_05_Dec</Label>
+    <String>대형 소행성 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_06_Name</Label>
+    <String>대형 소행성 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_06_Dec</Label>
+    <String>대형 소행성 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_07_Name</Label>
+    <String>대형 소행성 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_07_Dec</Label>
+    <String>대형 소행성 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_08_Name</Label>
+    <String>대형 소행성 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidLargeModel_08_Dec</Label>
+    <String>대형 소행성 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_01_Name</Label>
+    <String>소형 소행성 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_01_Dec</Label>
+    <String>소형 소행성 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_02_Name</Label>
+    <String>소형 소행성 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_02_Dec</Label>
+    <String>소형 소행성 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_03_Name</Label>
+    <String>소형 소행성 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_03_Dec</Label>
+    <String>소형 소행성 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_04_Name</Label>
+    <String>소형 소행성 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_04_Dec</Label>
+    <String>소형 소행성 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_05_Name</Label>
+    <String>소형 소행성 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AsteroidSmallModel_05_Dec</Label>
+    <String>소형 소행성 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumModel_01_Name</Label>
+    <String>ThuliumModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumModel_01_Dec</Label>
+    <String>ThuliumModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionModel_01_Name</Label>
+    <String>PromethionModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionModel_01_Dec</Label>
+    <String>PromethionModel_01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceJunk_01_Name</Label>
+    <String>우주 쓰레기 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceJunk_01_Dec</Label>
+    <String>우주 쓰레기 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceJunk_02_Name</Label>
+    <String>우주 쓰레기 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceJunk_02_Dec</Label>
+    <String>우주 쓰레기 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceJunk_03_Name</Label>
+    <String>우주 쓰레기 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceJunk_03_Dec</Label>
+    <String>우주 쓰레기 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceJunk_04_Name</Label>
+    <String>우주 쓰레기 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceJunk_04_Dec</Label>
+    <String>우주 쓰레기 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HypergateModule_72CE1227E2BD4294A7AB3C985ECDF2DF_Name</Label>
+    <String>하이퍼게이트 모듈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HypergateModule_72CE1227E2BD4294A7AB3C985ECDF2DF_Dec</Label>
+    <String>하이퍼게이트 모듈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GateCore_57EE25B08F50403C9372F899F9FA889E_Name</Label>
+    <String>하이퍼게이트 핵</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GateCore_57EE25B08F50403C9372F899F9FA889E_Dec</Label>
+    <String>하이퍼게이트 핵</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Supply_Module_3FE0897DD6954D0E82342797321FBBD8_Name</Label>
+    <String>보급 모듈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Supply_Module_3FE0897DD6954D0E82342797321FBBD8_Dec</Label>
+    <String>보급 모듈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Survey_01_Name</Label>
+    <String>탐사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Survey_01_Dec</Label>
+    <String>탐사</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Sensor_01_Name</Label>
+    <String>센서 1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Sensor_01_Dec</Label>
+    <String>센서 1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Sensor_02_Name</Label>
+    <String>센서 1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Sensor_02_Dec</Label>
+    <String>센서 1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Support_01_Name</Label>
+    <String>지원 2</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Support_01_Dec</Label>
+    <String>지원 2</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Support_02_Name</Label>
+    <String>지원 2</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Support_02_Dec</Label>
+    <String>지원 2</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Constructor_01_Name</Label>
+    <String>건설선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Constructor_01_Dec</Label>
+    <String>건설선</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Transport_01_Name</Label>
+    <String>수송</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Transport_01_Dec</Label>
+    <String>수송</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colony_01_Name</Label>
+    <String>식민 모듈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colony_01_Dec</Label>
+    <String>식민 모듈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Energy_Accelerator_01_Name</Label>
+    <String>에너지 가속기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Energy_Accelerator_01_Dec</Label>
+    <String>에너지 가속기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Alpha_Linear_Accelerator_01_Name</Label>
+    <String>선형 가속기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Alpha_Linear_Accelerator_01_Dec</Label>
+    <String>선형 가속기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Armor_01_Name</Label>
+    <String>선체 도금</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Armor_01_Dec</Label>
+    <String>선체 도금</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Armor_02_Name</Label>
+    <String>티타늄 도금</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Armor_02_Dec</Label>
+    <String>티타늄 도금</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Point_01_Name</Label>
+    <String>채프</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Point_01_Dec</Label>
+    <String>채프</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Point_02_Name</Label>
+    <String>EMC</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Point_02_Dec</Label>
+    <String>EMC</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Shield_01_Name</Label>
+    <String>디플렉터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Shield_01_Dec</Label>
+    <String>디플렉터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Shield_02_Name</Label>
+    <String>실드 생성기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Shield_02_Dec</Label>
+    <String>실드 생성기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Slingshot_01_Name</Label>
+    <String>슬링샷 부스터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Slingshot_01_Dec</Label>
+    <String>슬링샷 부스터</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hyperdrive_01_Name</Label>
+    <String>하이퍼드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hyperdrive_01_Dec</Label>
+    <String>하이퍼드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperdrivePlus_01_Name</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperdrivePlus_01_Dec</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IonDrive_01_Name</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IonDrive_01_Dec</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarpDrive_01_Name</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarpDrive_01_Dec</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperWarp_01_Name</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperWarp_01_Dec</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellerFolding_01_Name</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellerFolding_01_Dec</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cargo_Pod_01_Name</Label>
+    <String>식민 모듈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cargo_Pod_01_Dec</Label>
+    <String>식민 모듈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thrusters_Module_01_Name</Label>
+    <String>기본 추진기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thrusters_Module_01_Dec</Label>
+    <String>기본 추진기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Carrier_Module_01_Name</Label>
+    <String>기본 추진기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Carrier_Module_01_Dec</Label>
+    <String>기본 추진기</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drone_Carrier_Module_01_Name</Label>
+    <String>드론 항공모함 모듈</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drone_Carrier_Module_01_Dec</Label>
+    <String>드론 항공모함 모듈</String>
+  </StringTable>
+ 
+</StringTableList>

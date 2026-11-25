@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Peacekeepers_Peacekeepers_Name</Label>
+    <String>평화유지군</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Peacekeepers_Peacekeepers_Dec</Label>
+    <String>은하의 모든 전쟁을 멈추러 평화유지군이 도착했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Peacekeepers_Peacekeepers_ShortDec</Label>
+    <String>은하의 모든 전쟁을 멈추러 평화유지군이 도착했습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

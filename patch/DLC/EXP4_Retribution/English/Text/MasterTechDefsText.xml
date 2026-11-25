@@ -1,0 +1,5324 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- MasterTechDefsText.xml -->
+ 
+  <StringTable>
+    <Label>MasterTechTree_Name</Label>
+    <String>전체 기술 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechTree_ShortDec</Label>
+    <String>모든 기술</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechTree_Dec</Label>
+    <String>모든 1.83 기술</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterColonizationTech_Name</Label>
+    <String>식민지화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationTech_ShortDec</Label>
+    <String>식민 모듈과 기본 식민지 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationTech_Dec</Label>
+    <String>인류는 여러 세대 동안 다른 세계에 발을 딛는 꿈을 꾸어 왔습니다. 그 꿈이 이제 현실이 되었습니다. 다른 세계에 발이 디뎌지고 있습니다. 우리는 다른 세계에 온갖 것을 디디고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDepartmentofColonization_Name</Label>
+    <String>식민 행정</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDepartmentofColonization_ShortDec</Label>
+    <String>식민부를 신설합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDepartmentofColonization_Dec</Label>
+    <String>새 식민지를 관리하기 위해 식민부가 신설되었습니다.  정찰대는 이 행성들이 우리 생명 형태와 완전히 맞지 않는 경우가 많다는 것을 알아내고 있습니다.  이 새 부서는 이런 행성에서 무엇을 예상해야 하는지, 어떻게 하면 가장 잘 활용할 수 있는지 더 잘 파악하기 위해 설립되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterResourceExploitationTech_Name</Label>
+    <String>식민 정착</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResourceExploitationTech_ShortDec</Label>
+    <String>개선된 식민지 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResourceExploitationTech_Dec</Label>
+    <String>외계 행성의 표면에서는 모든 것이 더 어렵습니다. 우리가 가진 모든 기계를 중력과 대기의 차이에 맞춰 조정해야 하고, 기존의 상수와 경험적 지름길은 모두 버리고 다시 써야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoManufacturingTech_Name</Label>
+    <String>외계 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoManufacturingTech_ShortDec</Label>
+    <String>개선된 식민지 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoManufacturingTech_Dec</Label>
+    <String>외계 행성의 표면에서는 모든 것이 더 어렵습니다. 우리가 가진 모든 기계를 중력과 대기의 차이에 맞춰 조정해야 하고, 기존의 상수와 경험적 지름길은 모두 버리고 다시 써야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterResourceProcessingTech_Name</Label>
+    <String>자원 가공</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResourceProcessingTech_ShortDec</Label>
+    <String>자원이 많이 드는 고유 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResourceProcessingTech_Dec</Label>
+    <String>흙에서 금속을 꺼낼 수는 있어도 금속에서 흙을 꺼낼 수는 없습니다. 적어도 지금까지는요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoIndustrializationTech_Name</Label>
+    <String>외계 산업화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoIndustrializationTech_ShortDec</Label>
+    <String>개선된 식민지 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoIndustrializationTech_Dec</Label>
+    <String>외계 행성의 표면에서는 모든 것이 더 어렵습니다. 우리가 가진 모든 기계를 중력과 대기의 차이에 맞춰 조정해야 하고, 기존의 상수와 경험적 지름길은 모두 버리고 다시 써야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAdvancedConstruction_Name</Label>
+    <String>고급 건설</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedConstruction_ShortDec</Label>
+    <String>고급 생산 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedConstruction_Dec</Label>
+    <String>재료 과학의 발전으로 더 크고 대담하게 지을 도구를 얻었고, 마침내 건축가들이 떠올린 기상천외한 구상 일부를 따라잡을 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoResourceMiningTech_Name</Label>
+    <String>외계 자원 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoResourceMiningTech_ShortDec</Label>
+    <String>자원이 많이 드는 고유 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoResourceMiningTech_Dec</Label>
+    <String>자원은 원래도 캐기 힘들었지만 외계 자원은 더 힘듭니다. 우선 이상한 미생물이 가득한 경우가 많습니다. 게다가 가공할 때 비명을 지르는 것도 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeXenoResourceMiningTech_Name</Label>
+    <String>외계 자원 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeXenoResourceMiningTech_ShortDec</Label>
+    <String>자원이 많이 드는 고유 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeXenoResourceMiningTech_Dec</Label>
+    <String>자원은 원래도 캐기 힘들었지만 외계 자원은 더 힘듭니다. 우선 이상한 미생물이 가득한 경우가 많습니다. 게다가 가공할 때 비명을 지르는 것도 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterIndustrialExpertise_Name</Label>
+    <String>산업 전문성</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialExpertise_ShortDec</Label>
+    <String>궁극의 생산 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialExpertise_Dec</Label>
+    <String>원자 수준에서 물질을 다룰 수 있게 되면서 이제 비할 데 없이 정밀한 물건을 만들 수 있습니다. 덕분에 산업 역량이 크게 늘었고, 꽤 끔찍한 산업 안전 문제라는 완전히 새로운 분야도 생겨났습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAdvancedResourceMiningTech_Name</Label>
+    <String>고급 자원 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedResourceMiningTech_ShortDec</Label>
+    <String>자원이 많이 드는 고유 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedResourceMiningTech_Dec</Label>
+    <String>우주에 우리가 갈아서 더 나은 무언가로 빚어내지 못할 바위는 없습니다. 그게 그저 더 멋진 바위일지라도요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeAdvancedResourceMiningTech_Name</Label>
+    <String>고급 자원 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeAdvancedResourceMiningTech_ShortDec</Label>
+    <String>자원이 많이 드는 고유 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeAdvancedResourceMiningTech_Dec</Label>
+    <String>우주에 우리가 갈아서 더 나은 무언가로 빚어내지 못할 바위는 없습니다. 그게 그저 더 멋진 바위일지라도요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterManufacturingFocus1_Name</Label>
+    <String>군수 산업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterManufacturingFocus1_ShortDec</Label>
+    <String>모든 기술자 레벨 +2.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterManufacturingFocus1_Dec</Label>
+    <String>새로운 분산 기술과 앱 덕분에 흥미진진한 함선 생산의 세계가 대중에게 열렸습니다. 이제 행성 곳곳의 시민들이 다음 항성 파괴 병기 건조에 손을 보탤 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterManufacturingFocus_Name</Label>
+    <String>생산 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterManufacturingFocus_ShortDec</Label>
+    <String>생산 건물이 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterManufacturingFocus_Dec</Label>
+    <String>어쩔 수 없는 사실이지만, '생산 기법의 점진적 개선'은 별로 눈길을 끄는 헤드라인이 아닙니다. 거기서 기대되는 이득을 생각하면 아쉬운 일이죠.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeManufacturingFocus1_Name</Label>
+    <String>군수 산업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeManufacturingFocus1_ShortDec</Label>
+    <String>군수 생산이 20% 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeManufacturingFocus1_Dec</Label>
+    <String>노동자들은 일하지 않으면 총에 맞는다는 걸 알면 훨씬 열심히 일합니다. 병사들에게 일을 맡기면 노동력의 효율이 높아질 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterManufacturingFocus2_Name</Label>
+    <String>사회 산업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterManufacturingFocus2_ShortDec</Label>
+    <String>모든 노동자 레벨 +2.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterManufacturingFocus2_Dec</Label>
+    <String>노동자들은 일하지 않으면 총에 맞는다는 걸 알면 훨씬 열심히 일합니다. 병사들에게 일을 맡기면 노동력의 효율이 높아질 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeManufacturingFocus2_Name</Label>
+    <String>사회 산업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeManufacturingFocus2_ShortDec</Label>
+    <String>생산력이 20% 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeManufacturingFocus2_Dec</Label>
+    <String>새로운 분산 기술과 앱 덕분에 흥미진진한 함선 생산의 세계가 대중에게 열렸습니다. 이제 행성 곳곳의 시민들이 다음 항성 파괴 병기 건조에 손을 보탤 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterManufacturing Stimulus_Name</Label>
+    <String>생산 촉진</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterManufacturing Stimulus_ShortDec</Label>
+    <String>15턴 동안 문명의 생산량이 크게 증가합니다. (최종 기술)</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterManufacturing Stimulus_Dec</Label>
+    <String>모든 연구 시설을 생산 증대에 집중하면 생산 능력을 크게 높일 수 있습니다. 적어도 연구원들이 더 특이한 실험을 못 하게 한다고 불평하기 시작할 때까지는요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoExperimentationTech_Name</Label>
+    <String>외계 실험</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoExperimentationTech_ShortDec</Label>
+    <String>개선된 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoExperimentationTech_Dec</Label>
+    <String>우리는 이 우주에서 그저 살아갈 때가 아니라 관찰할 때 가장 빛납니다. 알아내고, 때로는 작은 부분을 분해해 보면서 말이죠. 그런 일을 할 특별한 장소를 마련하면 연구 돌파구가 훨씬 자주 나올 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSpaceLaboratoriesTech_Name</Label>
+    <String>우주 연구소</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSpaceLaboratoriesTech_ShortDec</Label>
+    <String>심층 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSpaceLaboratoriesTech_Dec</Label>
+    <String>우주에 대한 우리의 이해는 비약적으로 커졌습니다. 속도를 늦추고 이 발견들의 의미를 곰곰이 따져 본 연구팀들이 이제 현실의 구조 속에 숨은 더 깊은 패턴을 밝혀내고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoResearch_Name</Label>
+    <String>외계 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoResearch_ShortDec</Label>
+    <String>개선된 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoResearch_Dec</Label>
+    <String>우리는 이 우주에서 그저 살아갈 때가 아니라 관찰할 때 가장 빛납니다. 알아내고, 때로는 작은 부분을 분해해 보면서 말이죠. 그런 일을 할 특별한 장소를 마련하면 연구 돌파구가 훨씬 자주 나올 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInstitutionalResearchCrusade_Name</Label>
+    <String>제도적 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInstitutionalResearchCrusade_ShortDec</Label>
+    <String>개선된 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInstitutionalResearchCrusade_Dec</Label>
+    <String>우리는 이 우주에서 그저 살아갈 때가 아니라 관찰할 때 가장 빛납니다. 알아내고, 때로는 작은 부분을 분해해 보면서 말이죠. 그런 일을 할 특별한 장소를 마련하면 연구 돌파구가 훨씬 자주 나올 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterResearchCenters_Name</Label>
+    <String>협력 실험</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchCenters_ShortDec</Label>
+    <String>은하 대학을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchCenters_Dec</Label>
+    <String>가장 똑똑한 사람들과 그들이 가장 좋아하는 장난감을 한 건물에 몰아넣으면 새로운 분야를 연구하는 능력이 크게 향상될 것입니다. 밖으로 나갈 이유가 없도록 식사도 제공할 겁니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterIntegratedResearch_Name</Label>
+    <String>통합 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIntegratedResearch_ShortDec</Label>
+    <String>특수 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIntegratedResearch_Dec</Label>
+    <String>우리는 우주에 대한 이해에서 큰 진전을 이루었고, 이제 장막을 더 걷어 내는 데 필요한 학제 간 연구를 위해 더 큰 학술원이 필요합니다. 연구원들은 '교수 전용 바'라는 것도 요구하고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterResearchMatrixTech_Name</Label>
+    <String>연구 매트릭스</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchMatrixTech_ShortDec</Label>
+    <String>궁극의 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchMatrixTech_Dec</Label>
+    <String>날씨나 기본적인 사회적 접촉 같은 바깥세상의 방해 없이, 도시만 한 연구 시설에서 일하는 수백만 명의 과학자를 상상해 보십시오. 네, 일부는 사이코패스가 되겠죠. 하지만 어차피 계속 지켜볼 생각이었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterResearchStimulus_Name</Label>
+    <String>연구 부양책</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchStimulus_ShortDec</Label>
+    <String>10턴 동안 문명의 연구 수준을 크게 끌어올립니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchStimulus_Dec</Label>
+    <String>미지의 연구에 계속 집중한 덕분에 은하에서 가장 뛰어난 인재들을 우리 연구 시설로 끌어들일 수 있었습니다. 하지만 그들을 붙잡아 두려면 이 부양책에 계속 크레딧을 쏟아부어야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStarbaseNetworkingTech_Name</Label>
+    <String>스타베이스 네트워크</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseNetworkingTech_ShortDec</Label>
+    <String>심층 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseNetworkingTech_Dec</Label>
+    <String>우주에 대한 우리의 이해는 비약적으로 커졌습니다. 속도를 늦추고 이 발견들의 의미를 곰곰이 따져 본 연구팀들이 이제 현실의 구조 속에 숨은 더 깊은 패턴을 밝혀내고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNeroLinking_Name</Label>
+    <String>신경 연결</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNeroLinking_ShortDec</Label>
+    <String>개선된 연구 지원 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNeroLinking_Dec</Label>
+    <String>뇌와 뇌가 직접 소통하는 이점은 다양한 분야에서 체감되겠지만, 사회성이 부족한 연구원이 많다는 점을 생각하면 잡담 없는 세상에서 사는 그들이 가장 큰 덕을 볼 것 같습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDeeperKnowledge_Name</Label>
+    <String>더 깊은 지식</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDeeperKnowledge_ShortDec</Label>
+    <String>심층 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDeeperKnowledge_Dec</Label>
+    <String>우주에 대한 우리의 이해는 비약적으로 커졌습니다. 속도를 늦추고 이 발견들의 의미를 곰곰이 따져 본 연구팀들이 이제 현실의 구조 속에 숨은 더 깊은 패턴을 밝혀내고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterQuantumUnderstanding_Name</Label>
+    <String>양자적 이해</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterQuantumUnderstanding_ShortDec</Label>
+    <String>개선된 심층 연구 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterQuantumUnderstanding_Dec</Label>
+    <String>최신 시설은 더 이상 아원자 세계의 가장자리에서 맹목적으로 더듬거리지 않습니다. 우선 가장자리는 스무 개이고, 가장자리라기보다는 원환체에 가깝습니다. 그리고 실은 이제 하나도 없습니다. 현실은 엄청나게 복잡한 것으로 드러났습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBeyondMortality_Name</Label>
+    <String>필멸을 넘어서</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeyondMortality_ShortDec</Label>
+    <String>고급 심층 연구 시설을 건설할 수 있습니다. 문명이 승천을 준비합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeyondMortality_Dec</Label>
+    <String>승천은 우리를 불멸로 만들고, 이 세계 너머의 현실로 이끌 것입니다. 그곳에 무엇이 있는지는 여전히 수수께끼지만, 우리는 그런 수수께끼 앞에서 물러선 적이 없습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXeonMysticism_Name</Label>
+    <String>외계 신비주의</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXeonMysticism_ShortDec</Label>
+    <String>사회 매트릭스를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXeonMysticism_Dec</Label>
+    <String>사회 매트릭스는 모든 알타리안이 동료들과 교류하고 서로를 평가하는 장을 제공하여, 생산과 연구 부문의 생산성을 모두 높여 줍니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorLegacy_Name</Label>
+    <String>선조 종족의 유산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorLegacy_ShortDec</Label>
+    <String>선조 우주 유물을 더 잘 연구할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorLegacy_Dec</Label>
+    <String>우리의 고대 문명은 선조 종족과 직접 접촉했습니다.  그들은 엘란니르와 드레드니르, 아르노르와 드레드 로드 등 여러 이름으로 불려 왔습니다.  은하는 그들의 놀이터였고, 그 곳곳에 그들의 유물이 흩어져 있습니다. </String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorRelicUnderstanding_Name</Label>
+    <String>선조 유물 이해</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicUnderstanding_ShortDec</Label>
+    <String>선조 유물을 더 잘 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicUnderstanding_Dec</Label>
+    <String>은하에는 선조 종족이라 불리는 고대 문명의 유물이 널려 있습니다.  그들은 내전 중에 우리에게 알려진 수많은 유물과 아티팩트를 남겼습니다.  우리의 고대 문명은 이 유물을 활용하는 법을 더 직관적으로 이해합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorHistory1_Name</Label>
+    <String>아르노르의 길</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorHistory1_ShortDec</Label>
+    <String>연구와 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorHistory1_Dec</Label>
+    <String>아르노르 선조들의 지혜와 지성을 기리면 우리 문명의 모든 행성이 연구에 힘을 얻고, 이웃들 사이에서 영향력도 커질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorHistory_Name</Label>
+    <String>선조 종족의 역사</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorHistory_ShortDec</Label>
+    <String>선조 종족의 지혜로 우리 사회를 발전시킵니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorHistory_Dec</Label>
+    <String>선조 종족의 역사를 더 잘 이해하면, 이미 위대한 우리 종족을 더욱 위대하게 만들 조치를 취하기 시작할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorHistory2_Name</Label>
+    <String>드레드 로드의 길</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorHistory2_ShortDec</Label>
+    <String>군사 생산과 병사 훈련이 강화됩니다 </String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorHistory2_Dec</Label>
+    <String>드레드 로드가 지녔던 강인한 의지를 기리면 우리 문명의 모든 행성이 군수 생산 능력에 힘을 얻고, 모든 병사가 더 효과적으로 싸우게 됩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDarkEnergeyReseach_Name</Label>
+    <String>암흑 에너지 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDarkEnergeyReseach_ShortDec</Label>
+    <String>암흑 에너지 연구소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDarkEnergeyReseach_Dec</Label>
+    <String>암흑 에너지 연구소는 선조 종족의 비밀 에너지원을 이용하여 행성의 연구와 생산에 막대한 보너스를 줍니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMolecularFabricationTech_Name</Label>
+    <String>분자 제작</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMolecularFabricationTech_ShortDec</Label>
+    <String>분자 제작기를 만들 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMolecularFabricationTech_Dec</Label>
+    <String>분자 제작은 생산을 늘리는 수단 이상으로, 더 효율적인 무기부터 더 영양가 있는 식량까지 무엇이든 만드는 데 쓸 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMolecularSpecialization1_Name</Label>
+    <String>분자 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMolecularSpecialization1_ShortDec</Label>
+    <String>식민지의 생산량이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMolecularSpecialization1_Dec</Label>
+    <String>분자 제작 기술을 이용해 추가 자원이나 비용 없이 공장의 산출량을 크게 늘릴 수 있었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterMolecularSpecialization_Name</Label>
+    <String>분자 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMolecularSpecialization_Dec</Label>
+    <String>분자 제작으로 할 수 있는 일은 놀랍습니다. 특화한다면 더욱 그렇습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterMolecularSpecialization2_Name</Label>
+    <String>분자 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMolecularSpecialization2_ShortDec</Label>
+    <String>식민지의 식량 공급이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMolecularSpecialization2_Dec</Label>
+    <String>분자 제작 기술을 이용해 추가 자원이나 비용 없이 농장의 산출량을 크게 늘릴 수 있었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMolecularSpecialization3_Name</Label>
+    <String>분자 컴퓨터</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMolecularSpecialization3_ShortDec</Label>
+    <String>식민지의 연구 산출량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMolecularSpecialization3_Dec</Label>
+    <String>분자 제작 기술을 이용해 추가 자원이나 비용 없이 연구 시설의 산출량을 크게 늘릴 수 있었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterIndustrialReplicationTech_Name</Label>
+    <String>산업 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialReplicationTech_ShortDec</Label>
+    <String>산업 복제기를 만들 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialReplicationTech_Dec</Label>
+    <String>분자 제작의 궁극적 진화입니다. 산업 복제로 우리가 가진 무엇으로든 원하는 무엇이든 만들어 낼 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPlanetaryImprovement_Name</Label>
+    <String>행성학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetaryImprovement_ShortDec</Label>
+    <String>행성을 연구하는 학문입니다. 행성의 생태를 개선하기 시작할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetaryImprovement_Dec</Label>
+    <String>새 집으로 이사하는 재미의 절반은 내 입맛에 맞게 고치는 데 있습니다. 새 집이 외계 행성 하나 전체라면 더 어렵겠지만, 마침내 그 일을 해낼 도구와 기술이 갖춰지고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEnvironmentalEngineering_Name</Label>
+    <String>환경 공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnvironmentalEngineering_ShortDec</Label>
+    <String>토양 개량이 가능해지고 인접 지형 효과가 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnvironmentalEngineering_Dec</Label>
+    <String>우리가 일하는 환경을 개선하고 강화하는 능력은 식민지화의 거의 모든 측면에 도움이 될 것이고, 야외 산책도 조금 덜 치명적으로 만들어 줄 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoAdaptationTech_Name</Label>
+    <String>외계 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoAdaptationTech_ShortDec</Label>
+    <String>극한 행성에 정착할 수 있지만, 생산 잠재력이 낮아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoAdaptationTech_Dec</Label>
+    <String>우리는 더 이상 은하의 행성 중 손쉬운 것들에만 머물지 않아도 됩니다. 이 새로운 세계에서 사는 삶이 누구에게도 쉽지는 않겠지만, 그래도 삶은 삶입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPlanetaryEnhancement_Name</Label>
+    <String>행성 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetaryEnhancement_ShortDec</Label>
+    <String>식민지와 수도를 강화할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetaryEnhancement_Dec</Label>
+    <String>식민지와 수도를 강화할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCoordinationTempleTech_Name</Label>
+    <String>조정의 신전</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCoordinationTempleTech_ShortDec</Label>
+    <String>조정의 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCoordinationTempleTech_Dec</Label>
+    <String>헌신적인 노동자들의 노동 조율과 영적 건강은 이미 길의 핵심을 통달한, 특별히 훈련받은 보좌 사제들이 돌볼 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLaborMissionTech_Name</Label>
+    <String>노동 사절단</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLaborMissionTech_ShortDec</Label>
+    <String>노동 사절단을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLaborMissionTech_Dec</Label>
+    <String>길의 목적은 모든 이가 자신만의 행복, 그리고 결국 도를 찾는 데 필요한 규칙과 체계를 갖추게 하는 것입니다. 노동자들의 이 여정을 돕는 시설은 그들이 문명에 더 잘 기여하게 해 줄 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLaborOracleTech_Name</Label>
+    <String>노동 신탁소</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLaborOracleTech_ShortDec</Label>
+    <String>노동 신탁소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLaborOracleTech_Dec</Label>
+    <String>드문 밤에, 다른 이의 눈을 들여다보고 그 진정한 잠재력을 가늠하는 능력을 지닌 크린이 태어납니다. 이 재능 있는 이들을 알맞은 자리에 배치하면 모든 노동자가 자신에게 맞는 길을 걷게 할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterExtremeWorldColonization_Name</Label>
+    <String>극한 식민지화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterExtremeWorldColonization_ShortDec</Label>
+    <String>극한 행성에 정착할 수 있지만, 생산 잠재력이 낮아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterExtremeWorldColonization_Dec</Label>
+    <String>우리는 더 이상 은하의 행성 중 손쉬운 것들에만 머물지 않아도 됩니다. 이 새로운 세계에서 사는 삶이 누구에게도 쉽지는 않겠지만, 그래도 삶은 삶입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterColonialEngineering_Name</Label>
+    <String>식민 공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonialEngineering_ShortDec</Label>
+    <String>토목 공학 프로젝트를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonialEngineering_Dec</Label>
+    <String>행성을 어떻게 식민화하느냐에 따라 산출이 크게 늘어날 수 있다는 것을 금세 깨달았습니다. 식민 초기에 그곳에서 살아야 하는 불쌍한 사람들의 삶의 질은 말할 것도 없고요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterColonizationFocus1_Name</Label>
+    <String>해양 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationFocus1_ShortDec</Label>
+    <String>해양 행성의 생산량을 정상화하고, 재화와 관광 수입을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationFocus1_Dec</Label>
+    <String>해양 행성에서의 삶이 주는 어려움을 겪어 온 경험 덕분에, 이제 그곳의 생활도 문명의 다른 어느 곳 못지않게 편안해졌습니다. 수영모 착용은 더 이상 의무가 아닙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterColonizationFocus_Name</Label>
+    <String>식민지화 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationFocus_ShortDec</Label>
+    <String>해양 행성의 생산량을 정상화하고, 재화와 관광 수입을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationFocus_Dec</Label>
+    <String>극한 행성에서 사는 법을 완벽히 익히면, 거기 가겠다고 자원한 불쌍한 바보들의 삶이 훨씬 견딜 만해질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterColonizationFocus2_Name</Label>
+    <String>빙결 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationFocus2_ShortDec</Label>
+    <String>빙결 행성의 생산량을 정상화하고, 연구와 영향력을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationFocus2_Dec</Label>
+    <String>이제 우리는 눈덩이 같은 행성에서 사는 데 너무 능숙해져서, 많은 정착민이 며칠씩 벙어리장갑 없이 지냅니다. 불과 몇 년 전만 해도 무모하기 짝이 없는 짓으로 여겨졌을 일입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterColonizationFocus3_Name</Label>
+    <String>불모 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationFocus3_ShortDec</Label>
+    <String>불모 행성의 생산량을 정상화하고, 생산과 군사력을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterColonizationFocus3_Dec</Label>
+    <String>비싸고 대단히 침습적인 수분 재활용 기술이 필요했지만, 이제 불모 행성의 삶도 다른 곳과 거의 비슷하게 생산적입니다. 카테터도 훨씬 편해졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAtmosphericCleansing_Name</Label>
+    <String>대기 정화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAtmosphericCleansing_ShortDec</Label>
+    <String>생산 잠재력은 줄지만 더 극한의 행성에 정착할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAtmosphericCleansing_Dec</Label>
+    <String>이제 가장 지독하고 유독한 행성 환경조차 식민지로 만들 수 있습니다. 그곳으로 가는 불쌍한 사람들에게 행운을 빕니다. 그래도 최소한 싸워 볼 기회는 생겼습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeAtmosphericCleansing_Name</Label>
+    <String>대기 정화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeAtmosphericCleansing_ShortDec</Label>
+    <String>생산 잠재력은 줄지만 더 극한의 행성에 정착할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeAtmosphericCleansing_Dec</Label>
+    <String>이제 가장 지독하고 유독한 행성 환경조차 식민지로 만들 수 있습니다. 그곳으로 가는 불쌍한 사람들에게 행운을 빕니다. 그래도 최소한 싸워 볼 기회는 생겼습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBiospherePerfection1_Name</Label>
+    <String>방사능 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBiospherePerfection1_ShortDec</Label>
+    <String>방사능 행성의 생산량을 정상화하고, 생산 산출량을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBiospherePerfection1_Dec</Label>
+    <String>방사능 행성의 초기 정착민들이 당연하게 겪던 돌연변이와 유전적 결함은 이제 과거의 일입니다. 앞으로 생기는 돌연변이는 순전히 미용 목적으로만 남겨 둘 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBiospherePerfection_Name</Label>
+    <String>생물권 완성</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBiospherePerfection_ShortDec</Label>
+    <String>방사능 행성의 생산량을 정상화하고, 생산 산출량을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBiospherePerfection_Dec</Label>
+    <String>더 이상 정착민들이 이유 없이 죽지 않아도 됩니다. 가장 치명적인 행성조차 이제 우리에게는 완벽하게 살 만한 곳입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBiospherePerfection2_Name</Label>
+    <String>유독 행성 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBiospherePerfection2_ShortDec</Label>
+    <String>유독 행성의 생산량을 정상화하고, 연구 산출량을 늘립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBiospherePerfection2_Dec</Label>
+    <String>가장 독성이 강한 행성에서 사는 어려움조차 극복했습니다. 여전히 헬멧 없이 밖에 나가고 싶지는 않겠지만, 어차피 갈 만한 곳은 대부분 실내로 옮겨 두었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterUltimateAdaptability_Name</Label>
+    <String>궁극의 적응력</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUltimateAdaptability_ShortDec</Label>
+    <String>모든 종류의 극한 행성에서 불이익이 사라지고 생산 보너스를 얻습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUltimateAdaptability_Dec</Label>
+    <String>고대 종족으로서 우리는 살아남기 위해 적응해 왔고, 가장 적대적인 환경에서도 최대한을 얻어 내는 법을 배웠습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTerraformingTech_Name</Label>
+    <String>테라포밍</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTerraformingTech_ShortDec</Label>
+    <String>테라포밍 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTerraformingTech_Dec</Label>
+    <String>테라포밍은 까다로운 일입니다. 생물권 전체를 파괴하지 않으면서 행성을 우리가 살기 좋게 만드는, 아슬아슬한 균형 위에 있기 때문입니다. 게다가 다시 할 기회도 없습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterResourceHarvestingTech_Name</Label>
+    <String>지상 수확</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResourceHarvestingTech_ShortDec</Label>
+    <String>민간 건물을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResourceHarvestingTech_Dec</Label>
+    <String>새 집으로 이사하는 재미의 절반은 내 입맛에 맞게 고치는 데 있습니다. 새 집이 외계 행성 하나 전체라면 더 어렵겠지만, 마침내 그 일을 해낼 도구와 기술이 갖춰지고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeResourceHarvestingTech_Name</Label>
+    <String>지상 수확</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeResourceHarvestingTech_ShortDec</Label>
+    <String>민간 건물을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeResourceHarvestingTech_Dec</Label>
+    <String>새 집으로 이사하는 재미의 절반은 내 입맛에 맞게 고치는 데 있습니다. 새 집이 외계 행성 하나 전체라면 더 어렵겠지만, 마침내 그 일을 해낼 도구와 기술이 갖춰지고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHabitatImprovement_Name</Label>
+    <String>거주지 개선</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHabitatImprovement_ShortDec</Label>
+    <String>고급 테라포밍 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHabitatImprovement_Dec</Label>
+    <String>생물권을 조작하는 능력이 발전하여 이제 대륙 전체를 하나의 캔버스처럼 다룰 수 있습니다. 우리는 번영하는 문명의 초상화를 그리게 될까요? 아니면 눈밭에 오줌으로 이름을 쓰는 것과 다를 바 없는 짓을 하게 될까요?</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAdvancedResourceHarvestingTech_Name</Label>
+    <String>고급 자원 수확</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedResourceHarvestingTech_ShortDec</Label>
+    <String>민간 건물을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedResourceHarvestingTech_Dec</Label>
+    <String>새 집으로 이사하는 재미의 절반은 내 입맛에 맞게 고치는 데 있습니다. 새 집이 외계 행성 하나 전체라면 더 어렵겠지만, 마침내 그 일을 해낼 도구와 기술이 갖춰지고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeAdvancedResourceHarvestingTech_Name</Label>
+    <String>고급 자원 수확</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeAdvancedResourceHarvestingTech_ShortDec</Label>
+    <String>민간 건물을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeAdvancedResourceHarvestingTech_Dec</Label>
+    <String>새 집으로 이사하는 재미의 절반은 내 입맛에 맞게 고치는 데 있습니다. 새 집이 외계 행성 하나 전체라면 더 어렵겠지만, 마침내 그 일을 해낼 도구와 기술이 갖춰지고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSoilReclamation_Name</Label>
+    <String>토양 개간</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSoilReclamation_ShortDec</Label>
+    <String>거의 쓸모없는 지형을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSoilReclamation_Dec</Label>
+    <String>많은 행성은 식민지로 쓰기 좋은 지형을 거의 제공하지 않습니다. 자연이 손을 놓은 곳에 우리가 나서서, 이제는 한때 아주 척박했던 곳도 개발할 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEnvironmentalResequencing_Name</Label>
+    <String>환경 재배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnvironmentalResequencing_ShortDec</Label>
+    <String>모든 식민 행성의 사용 가능한 토지가 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnvironmentalResequencing_Dec</Label>
+    <String>우리는 이제 전례 없는 규모로 행성 지형을 조작할 수 있는 강력한 힘을 다루고 있습니다. 이 힘을 현명하게, 적어도 대놓고 악하게는 쓰지 않도록 조심해야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoAgriculturalAdaptation_Name</Label>
+    <String>농업 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoAgriculturalAdaptation_ShortDec</Label>
+    <String>개선된 농장을 건설할 수 있습니다. 식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoAgriculturalAdaptation_Dec</Label>
+    <String>농업 노하우를 다양한 외계 환경에 맞추는 일은 어려웠고, 토양, 대기 과학, 그리고 삽에 대한 이해가 동시에 여러 번 발전해야 했습니다. 그렇습니다. 어떤 행성에서는 특수한 삽이 필요합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeAgriculturalAdaption_Name</Label>
+    <String>농업 적응</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeAgriculturalAdaption_ShortDec</Label>
+    <String>행성의 인구 수용력이 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeAgriculturalAdaption_Dec</Label>
+    <String>농업 노하우를 다양한 외계 환경에 맞추는 일은 어려웠고, 토양, 대기 과학, 그리고 삽에 대한 이해가 동시에 여러 번 발전해야 했습니다. 그렇습니다. 어떤 행성에서는 특수한 삽이 필요합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterIntensiveFarming_Name</Label>
+    <String>다수확 작물</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIntensiveFarming_ShortDec</Label>
+    <String>고급 농장을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIntensiveFarming_Dec</Label>
+    <String>주어진 토지에서 식량 생산을 극대화하는 일은 비용이 많이 들지만, 경작지가 귀한 행성에서는 꼭 필요한 단계입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeIntensiveFarming_Name</Label>
+    <String>다수확 작물</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeIntensiveFarming_ShortDec</Label>
+    <String>고급 농장을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeIntensiveFarming_Dec</Label>
+    <String>주어진 토지에서 식량 생산을 극대화하는 일은 비용이 많이 들지만, 경작지가 귀한 행성에서는 꼭 필요한 단계입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLosslessFarming_Name</Label>
+    <String>무손실 농업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLosslessFarming_ShortDec</Label>
+    <String>특수 농장을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLosslessFarming_Dec</Label>
+    <String>재활용 및 영양 공급 체계가 개선되어 거의 완벽하게 효율적인 농장이 탄생했습니다. 이제 농부들은 손에 흙을 묻힐 필요조차 없고, 그 점을 좀 유난스럽게 여기고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterFoodDistributionTech_Name</Label>
+    <String>식량 분배</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFoodDistributionTech_ShortDec</Label>
+    <String>농업 지원 건물을 건설할 수 있습니다. 식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFoodDistributionTech_Dec</Label>
+    <String>지루하게 들리고, 실제로도 지루하지만, 외계 회계학의 발전과 그에 따른 식량 유통 체계의 물류 개선 덕분에 예전에는 버려지던 많은 식량을 이제 아끼고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoIrrigation_Name</Label>
+    <String>외계 관개</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoIrrigation_ShortDec</Label>
+    <String>개선된 농업 지원 건물을 건설할 수 있습니다. 식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoIrrigation_Dec</Label>
+    <String>외계 행성에 관개를 하다 보면 마주치는 중력, 토양, 대기 조건이 워낙 다양해서 놀라운 난관이 많습니다. 게다가 물이 숨어 있는 경우도 많습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBiomassResequencing_Name</Label>
+    <String>바이오매스 재배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBiomassResequencing_ShortDec</Label>
+    <String>고급 농업 지원 건물을 건설할 수 있습니다. 식량 생산량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBiomassResequencing_Dec</Label>
+    <String>근본적으로 식량이란 우리가 소화할 수 있고 맛있다고 느끼는 분자로 배열된 긴 탄소 사슬에 불과합니다. 지금까지는 동식물이 이 사슬을 꽤 잘 배열해 왔지만, 이제 로봇에게 한번 맡겨 볼 때도 되지 않았을까요?</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSlavelingRecycling_Name</Label>
+    <String>노예 재활용</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSlavelingRecycling_ShortDec</Label>
+    <String>재활용 노예 </String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSlavelingRecycling_Dec</Label>
+    <String>노예 고기는 별미라서, 놈들과 나눠 먹을 생각은 절대 없다. 하지만 노예 놈들의 쓰지 않는 부위는 영양가 있고 맛있는 반죽으로 만들어, 놈들이 자기 식사에 곁들일 수 있다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterProteinResequencing_Name</Label>
+    <String>단백질 재배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterProteinResequencing_ShortDec</Label>
+    <String>단백질 배열 농장을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterProteinResequencing_Dec</Label>
+    <String>연구 노예 놈들이 고기 작물 없이 고기를 만드는 방법을 찾아냈다. 생 바이오매스를 재배열하면 비명 소리 하나 없이 막대한 양의 식량을 만들 수 있다. 그래도 먹을 만하게 하려고 식량이 비명을 조금은 지르게 만들었다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoBiology_Name</Label>
+    <String>외계 생물학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoBiology_ShortDec</Label>
+    <String>개선된 의료 시설을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoBiology_Dec</Label>
+    <String>인간이 외계 행성의 미생물 환경에 어떻게 적응하는지 이해하는 것은 별을 식민지화할 때 생존 가능성을 좌우할 것입니다. 재앙적인 설사로 식민지 하나를 잃는 일은 절대 있어선 안 됩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPopulationEnhancement_Name</Label>
+    <String>인구 증진</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPopulationEnhancement_ShortDec</Label>
+    <String>고급 의료 시설을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPopulationEnhancement_Dec</Label>
+    <String>낭만은 좀 사라지지만, 식민지가 성공하려면 아기가 필요하고, 그것도 빨리 필요합니다. 출산율 향상과 분위기 있는 음악에 자원을 더 투입하면 도움이 될 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBioReplication_Name</Label>
+    <String>생체 복제</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBioReplication_ShortDec</Label>
+    <String>특수 의료 시설을 건설할 수 있습니다. 인구 증가율이 오릅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBioReplication_Dec</Label>
+    <String>번식에서 재미있는 부분을 전부 빼 버리자 증가율을 극적으로 높일 수 있었습니다. 물론 생체 복제가 우리를 획일성과 주차 공간 부족으로 가득한 악몽 같은 세상으로 이끌고 있을지도 모릅니다. 그래도 어떻게든 해낼 겁니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoGeology_Name</Label>
+    <String>외계 지질학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoGeology_ShortDec</Label>
+    <String>모든 식민지의 유지비를 낮추고 사기를 높여 식민지의 질을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoGeology_Dec</Label>
+    <String>오랜 세월 동안 우리는 한 행성을 최대한 활용하려면 그 강점과 약점을 이해해야 한다는 것을 배웠습니다. 개발하기 전에 행성을 연구하면 모든 시민의 전반적인 삶의 질을 높일 수 있다는 것을 알게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWeatherControlTech_Name</Label>
+    <String>기상 조절</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeatherControlTech_ShortDec</Label>
+    <String>아르케안 기상 조절 시설을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeatherControlTech_Dec</Label>
+    <String>균형 잡힌 기상 체계를 유지하면 행성의 전반적인 질을 높여, 거의 모든 사업의 전반적인 효용을 끌어올릴 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWeatherControlZenithTech_Name</Label>
+    <String>기상 조절 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeatherControlZenithTech_ShortDec</Label>
+    <String>아르케안 기상 조절 정점을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeatherControlZenithTech_Dec</Label>
+    <String>새로운 기상 조절 정점 체계로 식민지의 안정된 기상 패턴을 유지할 뿐 아니라 날씨를 우리 뜻대로 휘게 할 수 있어, 어떤 행성이든 전반적인 생산성을 크게 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEngineeringTech_Name</Label>
+    <String>공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEngineeringTech_ShortDec</Label>
+    <String>하이퍼드라이브와 극소형 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEngineeringTech_Dec</Label>
+    <String>여러 세대 동안 우리는 별을 올려다보며 '만약에?'라고 생각했습니다. 자, 안전벨트를 매십시오. '만약'이 현실이 되었습니다. 함선 주위의 공간을 휘게 하면, 정상 공간의 주머니 안에서 기존 추진 방식을 쓰면서도 엄청난 속도로 가속할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArtificialGravity_Name</Label>
+    <String>인공 중력</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArtificialGravity_ShortDec</Label>
+    <String>무궁무진하게 응용할 수 있는 중력 조작이 가능해집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArtificialGravity_Dec</Label>
+    <String>중력을 만들어 내는 게 아니라 끌어다 쓰는 것입니다.  이를 통해 행성 밖 생활을 훨씬 생산적으로 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarTravel_Name</Label>
+    <String>성간 여행</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarTravel_ShortDec</Label>
+    <String>모든 함선의 센서, 생명 유지 장치, 속도가 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarTravel_Dec</Label>
+    <String>지금처럼 엄청난 속도로 이동할 수 있다 해도, 가장 가까운 별 너머로 여행하려면 항법 및 생명 유지 체계를 크게 개선해야 합니다. 더 정교한 하이퍼드라이브도 있어서 나쁠 건 없겠죠.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterIonDriveTech_Name</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonDriveTech_ShortDec</Label>
+    <String>개선된 하이퍼드라이브를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonDriveTech_Dec</Label>
+    <String>하이퍼드라이브 비행 중 자기장으로 성간 물질의 이온을 포집하면, 이 추가 질량을 엔진 배기구로 흘려보내 전체 속도를 높일 수 있습니다. 이온 드라이브라고 부르는데, 쉽게 말해 더 빨리 가게 해 줍니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWarpFieldTheory_Name</Label>
+    <String>워프 필드 이론</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldTheory_ShortDec</Label>
+    <String>고급 하이퍼드라이브를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldTheory_Dec</Label>
+    <String>연구원들은 이제 하이퍼드라이브의 공간 왜곡 필드를 '겹쳐 쌓아' 가속 효과를 증폭할 수 있습니다. 이렇게 겹친 배열을 '워프 필드'라고 부르며, 이를 이용해 훨씬 강력한 엔진을 만들고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDeepFieldInspection_Name</Label>
+    <String>심우주 관측</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDeepFieldInspection_ShortDec</Label>
+    <String>초광속 천문학이 가능해집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDeepFieldInspection_Dec</Label>
+    <String>심우주 관측은 여러 세대 동안 천문학계의 목표였습니다. 관측 가능한 우주는 빛이 관측자에게 도달해야만 볼 수 있습니다.  심우주 관측 기술은 휘어진 공간을 통해 우주 먼 곳을 들여다보게 해 주어, 빛이 관측자에게 닿기 훨씬 전에 일어나는 사건을 볼 수 있게 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSubatomicOrganization_Name</Label>
+    <String>아원자 조직화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSubatomicOrganization_ShortDec</Label>
+    <String>질량을 유지한 채 소형화할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSubatomicOrganization_Dec</Label>
+    <String>공간 조작이 계속 성과를 내고 있습니다.  특수 제조 공정으로 물체의 질량은 유지하면서 크기를 크게 줄일 수 있습니다. 이 기술로 우주선은 질량을 유지하면서 더 많은 장비를 실을 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHyperlaneTunneling_Name</Label>
+    <String>하이퍼레인 터널링</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperlaneTunneling_ShortDec</Label>
+    <String>하이퍼레인에서 함선의 이동력이 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperlaneTunneling_Dec</Label>
+    <String>하이퍼레인 안에 초공간 거품을 만들어, 함선이 실공간과의 마찰을 최소화하고 하이퍼레인에서의 속도를 극적으로 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDimensionalFatigue_Name</Label>
+    <String>차원 피로</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFatigue_ShortDec</Label>
+    <String>우리 우주의 이론적 취약점을 연구합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFatigue_Dec</Label>
+    <String>우리 우주가 다른 많은 우주와 연결되어 있다는 이론이 있습니다.  연구 결과 이 우주가 실제로 다른 많은 우주와 연결되어 있을지도 모른다는 것이 드러나고 있습니다. 우리 우주가 다른 우주와 연결되어 있을 수 있는 특정 지점을 찾아내기를 기대합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHyperlaneStreaming_Name</Label>
+    <String>하이퍼레인 스트리밍</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperlaneStreaming_ShortDec</Label>
+    <String>하이퍼레인에서 함선의 이동력이 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperlaneStreaming_Dec</Label>
+    <String>고차원을 통과하는 터널을 뚫어, 두 하이퍼게이트 사이에 있는 물질이 그 사이의 모든 지점을 실제로 지나가지 않고도 A 지점과 B 지점 사이를 사실상 이동할 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHyperwarpWaves_Name</Label>
+    <String>하이퍼워프 파동</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpWaves_ShortDec</Label>
+    <String>특수 하이퍼드라이브를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpWaves_Dec</Label>
+    <String>하이퍼워프 파동은 함선 앞쪽에서 연쇄적으로 펼쳐지는 워프 필드로, 워프 드라이브가 이미 압축된 공간을 한 번 더 압축할 수 있게 해 줍니다. 복잡한 수학적 문제를 여럿 대충 넘긴 설명이지만, 결론은 드라이브가 더 빨라진다는 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStellarFoldingTech_Name</Label>
+    <String>항성 접기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellarFoldingTech_ShortDec</Label>
+    <String>궁극의 하이퍼드라이브를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellarFoldingTech_Dec</Label>
+    <String>항성 접기는 전례 없는 규모로 공간을 휘게 하며, 하이퍼필드의 지름이 항성에 맞먹습니다. 이제 우리 함선은 은하에서 가장 빠르며, 어쩌면 은하 역사상 가장 빠를지도 모릅니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDriveOptimization._Name</Label>
+    <String>드라이브 체계 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDriveOptimization._ShortDec</Label>
+    <String>15턴 동안 모든 함선의 속도가 크게 증가합니다. (최종 기술)</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDriveOptimization._Dec</Label>
+    <String>약간의 설득 끝에 많은 연구원이 아늑한 연구 센터를 떠나 함선에 탑승해 실용적인 연구를 하도록 만들 수 있었습니다.  그 결과 함선의 평균 속도가 인상적으로 증가했습니다. 안타깝게도 이 사업에 계속 자금을 대지 않으면 연구원들은 머지않아 사무실로 돌아가야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHyperfieldProjection_Name</Label>
+    <String>하이퍼필드 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperfieldProjection_ShortDec</Label>
+    <String>속도 증강 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperfieldProjection_Dec</Label>
+    <String>함선들이 편대를 이뤄 이동할 때 하이퍼필드 파동이 서로 어떻게 작용하는지 면밀히 분석한 결과, 함대 전체의 드라이브 효율을 높일 수 있는 더 큰 필드 발생기를 만들 가능성이 드러났습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGravityFieldManipulation_Name</Label>
+    <String>중력장 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravityFieldManipulation_ShortDec</Label>
+    <String>고급 속도 증강 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravityFieldManipulation_Dec</Label>
+    <String>중력자를 마침내 찾아내기까지 오랜 시간이 걸렸습니다. 알고 보니 처음부터 우리 안에 있었더군요. 이제 이를 이용해 거대한 인공 중력장을 만들 수 있어, 전투에서 함선의 기동성과 전술적 선택지가 넓어질 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHyperfieldDisruption_Name</Label>
+    <String>하이퍼필드 교란</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperfieldDisruption_ShortDec</Label>
+    <String>적 속도 감소 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperfieldDisruption_Dec</Label>
+    <String>가까이서 함께 이동하는 여러 함선의 하이퍼파동 필드가 일으키는 간섭 효과를 분석한 결과, 이제 제대로 장비를 갖춘 스타베이스의 범위 안에서 적 함선의 속도를 제한할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStellarFieldProjection_Name</Label>
+    <String>항성 필드 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellarFieldProjection_ShortDec</Label>
+    <String>고급 속도 증강 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellarFieldProjection_Dec</Label>
+    <String>항성 필드 투사기를 갖춘 함선은 드라이브 성능이 낮은 함선을 사실상 '견인'할 수 있습니다. 같은 기술로 지원 모듈의 하이퍼필드 강화 능력도 개선할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarNavigation_Name</Label>
+    <String>성간 항법</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarNavigation_ShortDec</Label>
+    <String>항법 센터 업적을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarNavigation_Dec</Label>
+    <String>고향 행성을 떠난 이후로 아르케안 민족은 언제나 위대한 항해자였으며, 하이퍼드라이브가 발명되기 전부터 별들을 누빌 수 있었습니다. 초광속 여행의 등장도 우리의 실력을 조금도 깎아내리지 못했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNavagation Network_Name</Label>
+    <String>항법 네트워크</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNavagation Network_ShortDec</Label>
+    <String>은하 항법 네트워크를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNavagation Network_Dec</Label>
+    <String>우리 성간 항해사들은 은하 전체에 걸친 방대한 네트워크를 구축했습니다. 이 네트워크를 지휘하고 지식을 더 잘 조율할 본부를 세우면 성간 공간에 대한 그들의 숙달이 깊어져, 우리 함선은 열등한 종족들이 꿈도 꾸지 못할 확신을 가지고 은하를 누빌 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNavigationalExpertise_Name</Label>
+    <String>항법 전문성</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNavigationalExpertise_ShortDec</Label>
+    <String>은하 항해사 길드를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNavigationalExpertise_Dec</Label>
+    <String>은하 최고의 항해사들은 전적으로 우리 항법 네트워크에 의존합니다. 그들이 네트워크 이용을 관리하려고 결성한 길드 덕분에 은하 전역의 항법 노하우를 얻게 되어, 우리 제국은 은하 최고의 항법 기술을 갖추었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarSurvey_Name</Label>
+    <String>성간 탐사</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSurvey_ShortDec</Label>
+    <String>개선된 센서와 탐사 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSurvey_Dec</Label>
+    <String>'뛰기 전에 살펴보라'는 말은 인생과 은하 문명 건설의 온갖 측면에서 훌륭한 조언입니다. 이제 마침내 우리 함선도 그렇게 할 수 있는 센서와 탐사 장비를 갖추었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEnergyFieldSensors_Name</Label>
+    <String>에너지장 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldSensors_ShortDec</Label>
+    <String>고급 센서를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldSensors_Dec</Label>
+    <String>공간 접기의 효과에 대한 이해가 깊어지면서, 하이퍼드라이브가 예전에 생각했던 것보다 훨씬 먼 거리에서도 탐지된다는 사실이 밝혀졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSubspaceSensors_Name</Label>
+    <String>아공간 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSubspaceSensors_ShortDec</Label>
+    <String>특수 센서를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSubspaceSensors_Dec</Label>
+    <String>아공간은 우리 우주와 직각을 이루며 살짝 뒤편에 놓인 12차원 공간으로, 그것을 들여다보는 법을 알아내는 데 아주 오랜 시간이 걸렸습니다. 그 결과 이제 매우 강력한 차세대 센서를 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInherentMagic_Name</Label>
+    <String>타고난 재능</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInherentMagic_ShortDec</Label>
+    <String>명중률이 오르고 적의 조준을 방해합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInherentMagic_Dec</Label>
+    <String>빠른 사고와 위치 판단이라는 알타리안의 타고난 재능을 활용하는 제어 체계를 개발했습니다. 이는 조준 및 대응 장비 체계의 효과를 크게 높여 줄 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLifeSupport_Name</Label>
+    <String>생명 유지</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupport_ShortDec</Label>
+    <String>개선된 생명 유지 장치를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupport_Dec</Label>
+    <String>함선의 이동 거리를 제한하는 요인이 생명 유지 장치라는 게 놀랍지만, 사실이 그렇습니다. 식민선보다 작은 함선이라면, 이제 탑승자를 살려 두는 일이 엔진에 연료를 대는 일보다 더 어렵습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSupportFieldGeneration_Name</Label>
+    <String>지원 필드 생성</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSupportFieldGeneration_ShortDec</Label>
+    <String>고급 생명 유지 장치를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSupportFieldGeneration_Dec</Label>
+    <String>역장에 점점 익숙해지면서 기계식 생명 유지 장치를 더 우아한 필드 기반 처리 장치로 대체할 수 있게 되었습니다. 이제 식량은 영양이 풍부한 덩어리 죽 하나에 저장되어 사용자의 입으로 곧장 공급됩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSupportFieldMastery_Name</Label>
+    <String>지원 필드 정복</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSupportFieldMastery_ShortDec</Label>
+    <String>함대 생명 유지 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSupportFieldMastery_Dec</Label>
+    <String>필드 기반 생명 유지 장치로 전환하면서 일부 물자를 다른 함선에 덜어 줄 수 있게 되었습니다. 또한 적절한 장비를 갖춘 시설에서 발사한 무인 보급 탐사정으로 함대를 보충하는 것도 가능해질 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLosslessSupportSystems_Name</Label>
+    <String>무손실 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLosslessSupportSystems_ShortDec</Label>
+    <String>궁극의 생명 유지 장치를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLosslessSupportSystems_Dec</Label>
+    <String>우리의 생명 유지 장치는 이제 거의 완벽하여, 자원을 전혀 낭비하지 않고 사실상 모든 폐기물을 재활용합니다. 덤으로 필드의 크기가 줄어서 승무원들이 훨씬 덜 굴욕적으로 느낍니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSpacialManipulation_Name</Label>
+    <String>공간 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSpacialManipulation_ShortDec</Label>
+    <String>공간을 조작하고 하이퍼게이트를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSpacialManipulation_Dec</Label>
+    <String>중력 제어는 우주를 활용하기 위한 중요한 첫걸음입니다.  공간 조작으로 우주적 규모에서 중력을 조작할 수 있어, 본래 중력과 관계없이 어디서든 물품을 생산하고 운송할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSpaceElevators_Name</Label>
+    <String>우주 엘리베이터</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSpaceElevators_ShortDec</Label>
+    <String>보급선과 우주 엘리베이터를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSpaceElevators_Dec</Label>
+    <String>인공 중력 덕분에 마침내 우주 엘리베이터를 비롯해 물품을 우주로 올리는 일을 훨씬 쉽게 해 주는 경이로운 시설을 짓기 시작할 수 있게 되었습니다.  이로써 행성 표면에서 생산한 물품을 빠르게 궤도에 올린 뒤 다른 행성으로 보내, 외계 표면으로 손쉽게 운송할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOrbitalManufacturing_Name</Label>
+    <String>궤도 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalManufacturing_ShortDec</Label>
+    <String>더 큰 선체 크기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalManufacturing_Dec</Label>
+    <String>함선 건조 작업을 미세 중력 환경으로 옮기면 언젠가 거대한 구조물도 지을 수 있을 것입니다. 아직 거기까지는 아니지만, 중력 우물에서 벗어나는 첫걸음은 언제나 가장 큰 법입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAdvancedEngineering_Name</Label>
+    <String>고급 공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedEngineering_ShortDec</Label>
+    <String>무중력 환경에서 복잡한 체계를 설계하고 제작하는 길을 엽니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedEngineering_Dec</Label>
+    <String>어떤 종류의 기계 공학 사업을 시도하든, 기존 기법은 모두 중력의 존재를 전제로 합니다.  이 돌파구로 일련의 정책이 마련되어, 미세 중력 환경에서 이루어지는 완전히 새로운 공학 분야를 빠르게 시작할 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterZeroGravityConstruction_Name</Label>
+    <String>무중력 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityConstruction_ShortDec</Label>
+    <String>중형 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityConstruction_Dec</Label>
+    <String>미세 중력 건조에 대한 초기 시도는 대부분 지상 기술을 어설프게 변형한 것으로, 돌멩이를 서로 부딪치는 수준에서 크게 벗어나지 못했습니다. 이제 경험이 좀 쌓였으니 훨씬 큰 규모로 지을 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLargeScaleConstruction_Name</Label>
+    <String>대규모 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLargeScaleConstruction_ShortDec</Label>
+    <String>대형 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLargeScaleConstruction_Dec</Label>
+    <String>더 큰 선체를 짓는 일은 그냥 뭔가를 더 붙이는 것보다 훨씬 복잡합니다. 가속 중에 무너지지 않게 하는 것이 큰 과제입니다. 승무원이 가속 중에 쓰러지지 않게 할 좌석도 의외로 큰 과제입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMassiveScaleConstruction_Name</Label>
+    <String>초대형 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMassiveScaleConstruction_ShortDec</Label>
+    <String>초대형 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMassiveScaleConstruction_Dec</Label>
+    <String>우리는 별빛을 가릴 만큼 거대한 함선을 짓고 있습니다. 물론 어떤 함선이든 충분히 가까이 가면 별빛을 가립니다. 이 함선들은 그렇게 가까이 갈 필요가 없을 뿐입니다. 가까이 가고 싶지도 않을 테고요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorTraditions_Name</Label>
+    <String>선조 종족의 전통</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditions_ShortDec</Label>
+    <String>조선소의 산출량과 품질이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditions_Dec</Label>
+    <String>선조 종족의 후계자로서 우리는 함선이 단순한 도구가 아니라 충실한 동반자임을 압니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization1_Name</Label>
+    <String>치유하는 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization1_ShortDec</Label>
+    <String>함선이 전투 중에 스스로 수리합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization1_Dec</Label>
+    <String>우리 함선은 여전히 한때 별들을 누비던 위대한 생명체들에 견줄 바가 못 되지만, 전투 중에 스스로 천천히 치유할 수 있을 만큼은 배웠습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization_Name</Label>
+    <String>선조 종족 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization_ShortDec</Label>
+    <String>함선이 전투 중에 스스로 수리합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization_Dec</Label>
+    <String>선조 종족의 전통에서 배운 교훈 덕분에 우리 함선을 다른 모든 함선보다 우월하게 만들 새로운 방법을 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization2_Name</Label>
+    <String>지능형 함선</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization2_ShortDec</Label>
+    <String>함선의 군수 요구량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization2_Dec</Label>
+    <String>우리 함선은 우리의 도움 없이도 말 그대로 협력할 수 있습니다. 덕분에 더 적은 군수 부담으로 더 많은 함선을 운용할 수 있어, 선조 종족의 시대 이후 본 적 없는 규모로 함대를 키울 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization3_Name</Label>
+    <String>유기 소재</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization3_ShortDec</Label>
+    <String>함선의 내구도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorTraditionSpecialization3_Dec</Label>
+    <String>함선을 만드는 데 쓰는 유기 소재는 더 아름다울 뿐 아니라 더 강합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorMysteries_Name</Label>
+    <String>선조 종족의 신비</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorMysteries_ShortDec</Label>
+    <String>선조 보호장 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorMysteries_Dec</Label>
+    <String>강력한 선조 아티팩트를 복제하는 방법을 알아냈습니다. 생산하기는 어렵지만, 거의 모든 함대를 사실상 파괴 불가능하게 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLivingShipsTech_Name</Label>
+    <String>살아 있는 함선</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLivingShipsTech_ShortDec</Label>
+    <String>함선에 더 이상 유지비가 들지 않으며, 스스로 치유합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLivingShipsTech_Dec</Label>
+    <String>이제 살아 있는 함선을 만들 수 있습니다. 인공 생명에 대한 이전의 시도와 달리, 이들은 충실하고 도움이 되는 동반자임이 입증되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHullStrengthening_Name</Label>
+    <String>선체 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullStrengthening_ShortDec</Label>
+    <String>더 튼튼한 선체를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullStrengthening_Dec</Label>
+    <String>새로운 역장 기술로 함선 구조 내부에 강화 필드를 심을 수 있게 되어, 손상에 대한 저항력이 크게 높아졌습니다. 이제 핥으면 찌릿찌릿합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCarrierTech_Name</Label>
+    <String>항공모함</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierTech_ShortDec</Label>
+    <String>항공모함 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierTech_Dec</Label>
+    <String>항모 전투를 통해 주력함을 위험에서 멀리 두면서도 무력을 투사할 수 있습니다. 전투기는 교체하기가 훨씬 쉽고, 조종하겠다는 지원자도 넘쳐납니다. 아주 작은 함선 안에서 죽는 데는 뭔가 멋진 구석이 있나 봅니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHullRepairSystems_Name</Label>
+    <String>선체 수리 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullRepairSystems_ShortDec</Label>
+    <String>선체 지원 및 수리 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullRepairSystems_Dec</Label>
+    <String>함선을 강화하는 데 쓰는 필드 기술로 이제 부분 수리도 할 수 있어, 전투에서 손상된 구조 부재를 바로잡고 보강할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCarrierFocus1_Name</Label>
+    <String>요격 드론</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierFocus1_ShortDec</Label>
+    <String>저렴하고 가벼운 요격 드론을 건조할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierFocus1_Dec</Label>
+    <String>이 작은 드론들은 빠르고 치명적이며, 무엇보다 저렴합니다. 게다가 승무원이 필요 없다는 장점도 있어 인명을 아낄 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCarrierFocus2_Name</Label>
+    <String>수호 드론</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierFocus2_ShortDec</Label>
+    <String>저렴하고 가벼운 수호 드론을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierFocus2_Dec</Label>
+    <String>이 튼튼한 작은 드론들은 지원함과 주력함을 끝까지 지키며, 파괴되더라도 인명 손실은 없습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSelfHealingHulls_Name</Label>
+    <String>자가 치유 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSelfHealingHulls_ShortDec</Label>
+    <String>전술 수리 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSelfHealingHulls_Dec</Label>
+    <String>자기 복제하는 아주 작은 나노봇은 우리가 너무 많이 캐묻지만 않는다면 거의 무엇이든 할 수 있습니다. 함선과 스타베이스에 나노봇 수리 모듈을 달면 전투 도중에도 손상을 수리할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHighCapacityCarriers_Name</Label>
+    <String>고용량 항공모함</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighCapacityCarriers_ShortDec</Label>
+    <String>고용량 항공모함 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighCapacityCarriers_Dec</Label>
+    <String>더 작고 싣기 쉽게 설계된 최신 세대 전투기와, 이에 맞춰 개선된 수리, 재장전, 회수 시설 덕분에 이제 고용량 항공모함을 배치할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterRecovery_Name</Label>
+    <String>회수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterRecovery_ShortDec</Label>
+    <String>이미 은하를 떠다니는 자원을 활용하는 법을 배우자.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterRecovery_Dec</Label>
+    <String>은하에는 우리가 쓸 수 있는 멀쩡한 물건이 잔뜩 있어. 조금만 애쓰면 누구보다 먼저 그 물건에 작은 손을 댈 수 있지.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterScavenging_Name</Label>
+    <String>회수 작업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavenging_ShortDec</Label>
+    <String>전투에서 승리할 때 회수율이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavenging_Dec</Label>
+    <String>새 함선을 왜 만들어? 조금만 수리하면 적의 함선으로 적을 칠 수 있는데.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterScavengingSpecialization1_Name</Label>
+    <String>연구용 회수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavengingSpecialization1_ShortDec</Label>
+    <String>회수한 함선으로 턴당 연구가 늘어납니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavengingSpecialization1_Dec</Label>
+    <String>회수한 적 함선 일부를 조심스럽게 분해하면 재밌는 새 재주를 배울 수 있다는 걸 알아냈어.  연구 속도가 크게 늘어날 거야.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterScavengingSpecialization_Name</Label>
+    <String>회수 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavengingSpecialization_ShortDec</Label>
+    <String>회수한 함선에서 더 많은 것을 얻습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavengingSpecialization_Dec</Label>
+    <String>함선을 건져 내는 우리 재주는 쓸모가 많지만, 조금만 애쓰면 거기서 좋은 걸 더 뜯어낼 수 있어.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterScavengingSpecialization2_Name</Label>
+    <String>구조 회수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavengingSpecialization2_ShortDec</Label>
+    <String>회수한 함선으로 함대를 강화합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavengingSpecialization2_Dec</Label>
+    <String>회수한 함선 몇 척을 연구해 보니 선체 완전성에 더 신경 써야겠다는 걸 깨달았어. 함선이 한 덩어리로 유지된다는 덤도 있는 것 같고.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterScavengingSpecialization3_Name</Label>
+    <String>영리한 회수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavengingSpecialization3_ShortDec</Label>
+    <String>전투 후 회수한 함선을 더 빨리 수리할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterScavengingSpecialization3_Dec</Label>
+    <String>승무원들이 회수한 함선을 기록적인 속도로 수리하는 신나는 새 방법을 찾아냈어. 덤으로 자기 함선 수리도 더 효율적이 됐지.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCreativeRecycling_Name</Label>
+    <String>창의적 재활용</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCreativeRecycling_ShortDec</Label>
+    <String>회수율이 높아지고 군사 생산이 강화됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCreativeRecycling_Dec</Label>
+    <String>우리 함대는 적 함선 회수에 워낙 능숙해져서 이 함선들을 재활용할 더 나은 방법을 찾아냈습니다. 덕분에 모든 식민지의 생산력이 크게 올랐습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterUltimateScavengers_Name</Label>
+    <String>궁극의 청소부</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUltimateScavengers_ShortDec</Label>
+    <String>전투에서 승리할 때 회수율이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUltimateScavengers_Dec</Label>
+    <String>함대가 함선을 무력화하려면 정확히 어디를 때려야 하는지 배웠어.  그 결과 회수율이 사상 최고야.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStellarForgeTech_Name</Label>
+    <String>항성 용광로</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellarForgeTech_ShortDec</Label>
+    <String>항성 용광로 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellarForgeTech_Dec</Label>
+    <String>연구원들이 함선 건조를 최적화할 흥미로운 새 방법을 여럿 연구하고 있습니다. 이 연구원들을 한 시설에 모으면 이런 돌파구가 확실히 나오고, 함선을 건조하는 모든 행성으로 퍼져 나갈 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStellerOptimization1_Name</Label>
+    <String>항성 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellerOptimization1_ShortDec</Label>
+    <String>모든 함선의 내구도가 약간 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellerOptimization1_Dec</Label>
+    <String>항성 용광로 연구팀이 내구성에 노력을 집중한 결과, 어디서 건조되든 모든 함선의 내구성을 높이는 기법을 여럿 찾아냈습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterStellerOptimization_Name</Label>
+    <String>항성 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellerOptimization_ShortDec</Label>
+    <String>함선 건조가 개선됩니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellerOptimization_Dec</Label>
+    <String>항성 용광로에서 일하는 아르케안 연구원들이 연구를 어디에 집중할지 지시를 요청했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterStellerOptimization2_Name</Label>
+    <String>항성 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellerOptimization2_ShortDec</Label>
+    <String>모든 함선의 유지비가 크게 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellerOptimization2_Dec</Label>
+    <String>항성 용광로 연구팀이 함선 내 모든 핵심 부품의 내구성, 정비 편의성, 건조 비용을 개선했습니다. 이제 함대 전체의 유지비가 크게 줄어들 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterRobustHullConstruction_Name</Label>
+    <String>견고한 선체 건조</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterRobustHullConstruction_ShortDec</Label>
+    <String>고유한 선체 강화 부품을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterRobustHullConstruction_Dec</Label>
+    <String>항성 용광로 연구팀이 함선을 건조할 때 쓰는 구조 보전 필드의 휴대용 버전을 함선 안에 설치하는 방법을 찾아냈습니다. 이로써 함선마다 내구도가 증가하고 수리 속도가 크게 빨라집니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArceanHullRepairSystems_Name</Label>
+    <String>선체 수리 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArceanHullRepairSystems_ShortDec</Label>
+    <String>선체 지원 및 수리 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArceanHullRepairSystems_Dec</Label>
+    <String>함선을 강화하는 데 쓰는 필드 기술로 이제 부분 수리도 할 수 있어, 전투에서 손상된 구조 부재를 바로잡고 보강할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGravitonics_Name</Label>
+    <String>중력학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonics_ShortDec</Label>
+    <String>함선의 선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonics_Dec</Label>
+    <String>중력에 대한 우리의 지식은 이 우주의 토착 종족들을 훨씬 뛰어넘습니다. 이를 함선 건조에 적용해 어떤 종류의 부품이든 더 많이 실을 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGravitonicSpecialization1_Name</Label>
+    <String>공격 중력학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicSpecialization1_ShortDec</Label>
+    <String>무기 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicSpecialization1_Dec</Label>
+    <String>중력 기술에 특화하여 무기 체계를 크게 소형화했고, 더 많이 실을 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterGravitonicSpecialization_Name</Label>
+    <String>중력학 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicSpecialization_ShortDec</Label>
+    <String>무기 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicSpecialization_Dec</Label>
+    <String>중력학 연구를 집중하면 특정 체계의 질량을 낮출 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterGravitonicSpecialization2_Name</Label>
+    <String>방어 중력학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicSpecialization2_ShortDec</Label>
+    <String>방어 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicSpecialization2_Dec</Label>
+    <String>중력 기술에 특화하여 방어 체계를 크게 소형화했습니다. 덕분에 이 우주의 토착민들로부터 우리 자신을 더 잘 지킬 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGravitonicSpecialization3_Name</Label>
+    <String>체계 중력학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicSpecialization3_ShortDec</Label>
+    <String>드라이브, 생명 유지 장치, 센서 체계의 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicSpecialization3_Dec</Label>
+    <String>중력 기술에 특화하여 은하 탐사에 필요한 부품을 소형화했고, 새 행성을 찾을 때 토착민들보다 상당한 우위를 갖게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGravitonicManipulating_Name</Label>
+    <String>중력 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicManipulating_ShortDec</Label>
+    <String>함선의 선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicManipulating_Dec</Label>
+    <String>추가 연구로 중력자 지식을 새로운 수준으로 끌어올렸습니다. 이제 함선은 온갖 종류의 부품을 더 많이 실을 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGravitonicMastery_Name</Label>
+    <String>중력학의 정점</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicMastery_ShortDec</Label>
+    <String>함선의 선체 용량이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonicMastery_Dec</Label>
+    <String>질량과 중력을 완벽히 익혀, 이제 우리 함선은 이 우주의 어떤 종족보다 많은 장비를 실을 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarResupply_Name</Label>
+    <String>성간 재보급</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarResupply_ShortDec</Label>
+    <String>병참과 스타베이스 효율이 높아집니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarResupply_Dec</Label>
+    <String>공급망의 가치는 흔히 제대로 평가받지 못합니다. 하지만 행성에서 궤도나 성간을 오가는 함선과 스타베이스로 필수 보급품을 보내는 능력은 생사가 걸린 문제입니다.  이 돌파구는 새로운 기술이라기보다는, 행성에서 우주에 있는 이들에게 물자와 용역을 효율적으로 전달하는 방법에 관한 일련의 혁신입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarLogistics_Name</Label>
+    <String>성간 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarLogistics_ShortDec</Label>
+    <String>채굴 시설을 건설할 수 있습니다. 군수가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarLogistics_Dec</Label>
+    <String>함선을 만드는 것과 계속 굴러가게 하는 것은 전혀 다른 일입니다. 물론 신나는 일은 하나도 없습니다. 군수 장교는 살면서 만나게 될 사람 중 가장 지루한 축에 속합니다. 하지만 필요악입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterFleetLogisticsTech_Name</Label>
+    <String>함대 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFleetLogisticsTech_ShortDec</Label>
+    <String>군수가 크게 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFleetLogisticsTech_Dec</Label>
+    <String>해군 작전을 여러 함선으로 이뤄진 대함대 규모로 키우면서 이제야 겨우 감을 잡아 가는 군수 문제가 여럿 생겼습니다. 그래도 이제 산소 없이 함선을 내보내는 일은 확실히 없을 겁니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDeepSpaceLogistics_Name</Label>
+    <String>심우주 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDeepSpaceLogistics_ShortDec</Label>
+    <String>군수가 크게 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDeepSpaceLogistics_Dec</Label>
+    <String>무인 탐사정이든, 심우주 보급 저장고든, 상선 네트워크든, 문명이 확장되는 동안 함대에 물자를 넉넉히 대는 일은 엄청난, 그러면서도 여전히 매우 지루한 과제로 드러났습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGalacticLogistics_Name</Label>
+    <String>은하 군수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticLogistics_ShortDec</Label>
+    <String>군수가 크게 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticLogistics_Dec</Label>
+    <String>대규모 군수를 다루는 우리의 솜씨는 은하의 부러움을 사고 있습니다. 음. 군수에 흥분하는 은하의 일부에서는요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarMining_Name</Label>
+    <String>성간 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarMining_ShortDec</Label>
+    <String>채굴 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarMining_Dec</Label>
+    <String>함선을 만들 자원 없이는 함선도 없습니다. 사실 많은 것이 그렇습니다. 채굴 기술이 개선되면 문명의 모든 측면이 혜택을 볼 것입니다. 적어도 무언가를 지어야 하는 측면은요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHighEfficiencyMining_Name</Label>
+    <String>고효율 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEfficiencyMining_ShortDec</Label>
+    <String>개선된 채굴 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEfficiencyMining_Dec</Label>
+    <String>우리의 채굴 작업은 그 어느 때보다 광부를 덜 잃으면서 더 많은 자원을 만들어 낼 수 있습니다. 광부들이 환호합니다! 음. 환호까지는 아니고요. 평소보다 덜 툴툴대는 것 같습니다. 그래도 그게 어딥니까.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterResourceExtraction_Name</Label>
+    <String>자원 추출</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResourceExtraction_ShortDec</Label>
+    <String>고급 채굴 시설을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResourceExtraction_Dec</Label>
+    <String>대부분의 소행성에는 귀중한 자원이 극히 낮은 농도로 들어 있습니다. 지하를 스스로 누비며 속에 든 보물을 수집할 수 있는 탐사정이 개발되기 전까지는 이를 추출하는 것이 현실적이지 않았습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLosslessMining_Name</Label>
+    <String>무손실 채굴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLosslessMining_ShortDec</Label>
+    <String>표적 자원 추출 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLosslessMining_Dec</Label>
+    <String>자원 추출 탐사정을 나노 단위로 소형화하면서 거의 완벽하게 손실 없는 자원 추출이 가능해졌습니다. 또한 희귀 자원 중에서도 가장 희귀한 것까지 표적으로 삼아 추출할 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWarfareTech_Name</Label>
+    <String>전쟁</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarfareTech_ShortDec</Label>
+    <String>무기 기술을 연구할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarfareTech_Dec</Label>
+    <String>은하에서 누구를, 혹은 무엇을 만날지에 대해 순진하게 굴 수는 없습니다. 아직 보지 못한 적으로부터든, 우리 자신으로부터든, 이제부터 우리 함선은 무장해야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMilitarizationTech_Name</Label>
+    <String>군사화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMilitarizationTech_ShortDec</Label>
+    <String>우주 해군 건설의 길로 들어섭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMilitarizationTech_Dec</Label>
+    <String>우리는 이미 궤도와 지상에 상당한 구조물을 가지고 있으며, 약간의 추가 투자와 새 제복만 있으면 모두 군사화할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWeaponsSystemsTech_Name</Label>
+    <String>무기 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSystemsTech_ShortDec</Label>
+    <String>기본 무기 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSystemsTech_Dec</Label>
+    <String>최선의 방어는 좋은 공격입니다. 흥미롭게도 최선의 공격도 좋은 공격입니다. 이를 염두에 두고, 우주 방어에 아주 적합할 무기 체계를 개발했습니다. 그리고 말씀드렸듯이, 공격에도요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBeamWeapons_Name</Label>
+    <String>빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeapons_ShortDec</Label>
+    <String>개선된 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeapons_Dec</Label>
+    <String>빛이든, 입자든, 둘 다든, 한곳에 갑자기 대량으로 쏘아 보내면 엄청난 파괴력을 지니게 됩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization1_Name</Label>
+    <String>집속 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization1_ShortDec</Label>
+    <String>빔 무기의 피해가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization1_Dec</Label>
+    <String>집속 결정에 쓰는 초투명 소재의 신세대 덕분에 빔 무기의 피해량을 높일 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization_Name</Label>
+    <String>빔 무기 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization_ShortDec</Label>
+    <String>빔 무기가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization_Dec</Label>
+    <String>무기 연구원들은 발명품을 최대한 활용하려면 다른 여러 분야의 발전도 따라잡아야 합니다. 지금은 재료 과학의 최근 발전이 더 효율적인 신세대 무기로 가는 문을 열고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization2_Name</Label>
+    <String>저비용 빔 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization2_ShortDec</Label>
+    <String>빔 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization2_Dec</Label>
+    <String>빔 무기가 저렴해질 일은 없겠지만, 규모의 경제 덕분에 이 무기가 의존하는 증폭 및 집속 장비의 가격이 내려갔습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization3_Name</Label>
+    <String>빔 무기 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization3_ShortDec</Label>
+    <String>빔 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponOptimization3_Dec</Label>
+    <String>탄약을 보관할 필요가 없는 빔 무기는 언제나 질량 효율이 좋았습니다. 그리고 연구소 친구들이 열심히 일한 끝에, 이제 조금 더 좋아졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponMiniaturization_Name</Label>
+    <String>광선 무기 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMiniaturization_ShortDec</Label>
+    <String>일정 공간에 광선 무기를 더 많이 장착할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMiniaturization_Dec</Label>
+    <String>과학자가 아닌 기술자들이 훨씬 적은 질량과 공간으로 광선 무기를 생산할 수 있는 새로운 제조 기법을 알아냈습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMatterDisruption_Name</Label>
+    <String>물질 붕괴</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMatterDisruption_ShortDec</Label>
+    <String>고급 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMatterDisruption_Dec</Label>
+    <String>연구원들이 강한 핵력을 교란하는 평행 입자 빔을 무기화하는 데 성공했습니다. 이 빔은 원자핵을 묶어 두는 결합을 끊어, 물질을 더 작은 물질 조각으로 만들어 버립니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPlasmaProjection_Name</Label>
+    <String>플라스마 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlasmaProjection_ShortDec</Label>
+    <String>특수 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlasmaProjection_Dec</Label>
+    <String>이제 엄청난 거리에서 평행 플라스마 봉쇄 필드를 생성할 수 있습니다. 요컨대, 우리가 별로 좋아하지 않는 무언가를 향해 막대한 양의 플라스마를 상대론적 속도로 보낼 수 있게 되었다는 뜻입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEnergyPhasing_Name</Label>
+    <String>에너지 위상</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyPhasing_ShortDec</Label>
+    <String>파괴적인 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyPhasing_Dec</Label>
+    <String>페이저 입자는 고급 학위 몇 개와 어쩌면 여분의 뇌 하나 없이는 이해하기가 거의 불가능합니다. 간단히 말해, 이 입자는 적을 중성미자로 분해하는 연쇄 반응을 일으켜 사실상 증발시켜 버립니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDoomRayTech_Name</Label>
+    <String>파멸 광선</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDoomRayTech_ShortDec</Label>
+    <String>궁극의 빔 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDoomRayTech_Dec</Label>
+    <String>페이저 입자 방사기를 개량하여 유도 물질 분해 반응을 대폭 강화했습니다. 또한 과학자들은 이 반응이 우주 전체를 집어삼키지는 않을 거라고 꽤 확신하고 있습니다. 좋은 소식이죠.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponAugmentation_Name</Label>
+    <String>빔 무기 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponAugmentation_ShortDec</Label>
+    <String>빔 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponAugmentation_Dec</Label>
+    <String>빔 에너지 저장 체계의 용량을 외부 필드로 증강하면 빔 출력을 높일 수 있다는 것을 발견했습니다. 이런 필드는 원거리로 투사할 수 있어 함대 전체의 빔 출력을 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHighEnergyTransfer_Name</Label>
+    <String>고에너지 전달</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyTransfer_ShortDec</Label>
+    <String>개선된 빔 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyTransfer_Dec</Label>
+    <String>빔 무기가 실드 체계 및 선체와 아원자 수준에서 상호 작용하는 방식을 오랫동안 연구한 끝에, 적 실드의 효과를 떨어뜨리거나 아군 함선에 가해지는 적의 빔 공격을 흡수하는 체계를 개발했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHighEnergyMagnification_Name</Label>
+    <String>고에너지 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyMagnification_ShortDec</Label>
+    <String>고급 빔 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyMagnification_Dec</Label>
+    <String>빔 증강 필드의 효과를 더 잘 이해하게 되면서 빔 출력을 더욱 높일 가능성이 열렸습니다. 또한 이제 적 실드를 무력화하는 빔도 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMissileWeapons_Name</Label>
+    <String>미사일 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileWeapons_ShortDec</Label>
+    <String>개선된 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileWeapons_Dec</Label>
+    <String>개념은 단순하지만, 그게 부끄러운 일은 아닙니다. 미사일 기반 무기는 비용 대비 엄청난 타격력을 제공합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMissileOptimization1_Name</Label>
+    <String>속사 미사일</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileOptimization1_ShortDec</Label>
+    <String>미사일 무기의 발사 속도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileOptimization1_Dec</Label>
+    <String>무기 기술자들은 무언가에 미사일을 더 많이 쏘면 더 빨리 터진다는 결론을 내렸습니다. 돌이켜 보면 당연한 얘기 같습니다. 아무튼, 이제 미사일 발사기가 더 많이 쏩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterMissileOptimization_Name</Label>
+    <String>미사일 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileOptimization_ShortDec</Label>
+    <String>미사일 무기가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileOptimization_Dec</Label>
+    <String>표적 드론 수천 대와 불운한 소행성 하나를 날려 버린 끝에, 무기 기술자들이 미사일 플랫폼에 적용할 수 있는 여러 개선안을 내놓았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterMissileOptimization2_Name</Label>
+    <String>저비용 미사일</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileOptimization2_ShortDec</Label>
+    <String>미사일 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileOptimization2_Dec</Label>
+    <String>미사일은 원래부터 무언가에 고통을 주는 가장 비용 효율적인 수단이었는데, 이제 조금 더 그렇게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMissileOptimization3_Name</Label>
+    <String>미사일 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileOptimization3_ShortDec</Label>
+    <String>미사일 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileOptimization3_Dec</Label>
+    <String>훈련 데이터와 교전 기록을 검토한 결과, 현장에서 가장 많이 나온 요청은 하나였습니다. '미사일을 더 주십시오. 미사일을 더요.' 발사기와 탄약 거치대의 질량을 줄인 덕분에 이제 바로 그렇게 할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHarpoonTech_Name</Label>
+    <String>하푼</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHarpoonTech_ShortDec</Label>
+    <String>고급 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHarpoonTech_Dec</Label>
+    <String>하푼급 미사일은 속도, 사거리, 추적, 탄두 위력에서 여러 개선이 적용된 덕분에, 지금까지 우리가 가진 가장 강력한 재래식 미사일 체계가 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMissileMiniautrization_Name</Label>
+    <String>미사일 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileMiniautrization_ShortDec</Label>
+    <String>같은 탄두를 운반하는 더 작은 미사일을 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileMiniautrization_Dec</Label>
+    <String>과학자들이 실패한 곳에서 바통을 이어받은 놀라운 기술팀이 폭발 탄두를 담는 새로운 형태의 외피를 개발했습니다. 말 그대로 무언가 무언가 대비 더 큰 한 방을 얻을 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPhotonicWarheads_Name</Label>
+    <String>광자 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPhotonicWarheads_ShortDec</Label>
+    <String>특수 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPhotonicWarheads_Dec</Label>
+    <String>충돌 순간 고에너지 광자를 방출하는 장치를 탄두에 심으면 장갑과 실드 체계를 모두 상당히 관통할 수 있어, 탄두의 파괴력이 크게 늘어납니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPhotonTorpedos_Name</Label>
+    <String>광자 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPhotonTorpedos_ShortDec</Label>
+    <String>파괴적인 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPhotonTorpedos_Dec</Label>
+    <String>광자 피막 장갑 관통 기술의 광대역 버전을 최신 반물질 탄두와 결합하여, 실로 어마어마한 피해 잠재력을 지닌 무기를 만들어 냈습니다. 게다가 새로운 색으로 빛나기도 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNightmareTorpedoTech_Name</Label>
+    <String>악몽 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNightmareTorpedoTech_ShortDec</Label>
+    <String>궁극의 미사일 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNightmareTorpedoTech_Dec</Label>
+    <String>악몽 어뢰에는 주머니 우주에 갇힌 작은 특이점이 들어 있습니다. 이것이 풀려나면, 우리가 악몽 어뢰라는 걸 쏘고 있는 곳 근처에 서 있을 만큼 어리석은 모든 것에 끔찍한 피해를 줍니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMissileAugmentation_Name</Label>
+    <String>미사일 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileAugmentation_ShortDec</Label>
+    <String>미사일 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMissileAugmentation_Dec</Label>
+    <String>무기 연구원들이 미사일의 추적 능력, 나아가 사거리를 높여 줄 함선 및 스타베이스 모듈을 여럿 고안했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAdvancedMissileGuidance_Name</Label>
+    <String>고급 미사일 유도</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedMissileGuidance_ShortDec</Label>
+    <String>개선된 미사일 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedMissileGuidance_Dec</Label>
+    <String>개선된 기만체와 위장 체계 덕분에 요격 방어에 맞서는 미사일의 생존성이 크게 높아질 것입니다. 또한 미사일 지원 모듈에는 이제 사거리를 더욱 늘려 줄 예측 체계가 여럿 탑재되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterIntelligentWarheads_Name</Label>
+    <String>지능형 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIntelligentWarheads_ShortDec</Label>
+    <String>고급 미사일 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIntelligentWarheads_Dec</Label>
+    <String>집속 탄두는 적의 요격 방어 체계를 골라 겨냥해 무력화할 수 있습니다. 또한 미사일 지원 체계는 이제 정보를 공유하는 '선도' 미사일을 활용할 수 있어, 더 효율적인 유도와 늘어난 사거리를 얻을 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterKineticWeapons_Name</Label>
+    <String>키네틱 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticWeapons_ShortDec</Label>
+    <String>개선된 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticWeapons_Dec</Label>
+    <String>발사체에는 뭔가 멋지고 정직한 구석이 있지 않나요? 거대한 전자석 무리의 도움을 조금 받은 덕분에 이제 엄청나게 빠른 발사체를 다룰 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterKineticOptimization1_Name</Label>
+    <String>키네틱 사거리 확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticOptimization1_ShortDec</Label>
+    <String>키네틱 무기의 사거리가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticOptimization1_Dec</Label>
+    <String>발사체를 약간 작게 바꾸고 에너지 공급 체계를 개선한 결과, 발사체 하나하나의 속도가 크게 빨라졌고, 따라서 각 무기의 유효 사거리도 늘어났습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticOptimization_Name</Label>
+    <String>키네틱 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticOptimization_ShortDec</Label>
+    <String>키네틱 무기가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticOptimization_Dec</Label>
+    <String>키네틱 무기의 에너지 공급 체계를 조금만 개선해도 무기 하나하나의 비용, 질량, 사거리를 개선할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticOptimization2_Name</Label>
+    <String>키네틱 무기 생산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticOptimization2_ShortDec</Label>
+    <String>키네틱 무기 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticOptimization2_Dec</Label>
+    <String>이렇게 많은 전자기 코일을 만들어야 했던 적은 없었고, 키네틱 무기 초창기에는 공급 문제가 끊이지 않았습니다. 하지만 마침내 해결되었으니 모든 키네틱 무기 사업에서 비용이 절감될 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterKineticOptimization3_Name</Label>
+    <String>키네틱 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticOptimization3_ShortDec</Label>
+    <String>키네틱 무기 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticOptimization3_Dec</Label>
+    <String>전자기 코일의 감는 방식을 실험해 보다가 활용할 수 있는 미묘한 상승 효과를 여럿 발견했고, 그 결과 더 촘촘하고 간결한 코일, 나아가 더 가벼운 무기를 만들 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPulseCannonTech_Name</Label>
+    <String>펄스 캐논</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPulseCannonTech_ShortDec</Label>
+    <String>고급 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPulseCannonTech_Dec</Label>
+    <String>고속으로 방출되는 촘촘한 입자 다발은 탄환 기반 질량 투사기의 현실적인 한계 일부를 우회합니다. 이 펄스 캐논은 이전 키네틱 무기와 전술적 특성이 비슷합니다. 그저 더 강력할 뿐입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHyperfieldMassLaunchers_Name</Label>
+    <String>하이퍼 필드 질량 발사기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperfieldMassLaunchers_ShortDec</Label>
+    <String>운동 에너지 무기에 필요한 크기가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperfieldMassLaunchers_Dec</Label>
+    <String>기술자들이 돌을 더 효율적으로 던지는 방법을 계속 찾는 동안, 과학자들은 약실 안에 아공간 필드를 만드는 완전히 새로운 발사 체계를 개발해 문제를 해결했습니다. </String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGravitonThrower_Name</Label>
+    <String>중력자 투척기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonThrower_ShortDec</Label>
+    <String>특수 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitonThrower_Dec</Label>
+    <String>중력자 펄스를 발사하면 맞은 적 함선의 국지 중력에 엄청난 변화를 일으킬 수 있습니다. 이는 막대한 피해를 입히고, 아마 근처에 서 있던 이들은 죽기 직전에 심한 어지럼증을 느낄 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterQuantumDrivers_Name</Label>
+    <String>양자 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterQuantumDrivers_ShortDec</Label>
+    <String>파괴적인 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterQuantumDrivers_Dec</Label>
+    <String>양자 드라이버는 충돌 시 이웃 차원에서 막대한 질량을 끌어오는 작은 양자장이 담긴 포탄을 발사합니다. 어느 차원인지는 우리도 모릅니다. 그쪽에서 그 질량이 필요하지 않았기를 바랄 뿐입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSingularityDrivers_Name</Label>
+    <String>특이점 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSingularityDrivers_ShortDec</Label>
+    <String>궁극의 키네틱 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSingularityDrivers_Dec</Label>
+    <String>키네틱 무기 기술의 정점인 이 무기는 충돌 직후 현실에 붕괴해 들어오는 미세 특이점을 발사합니다. 피하지 못하는 이에게는 나쁜 소식, 아니 정말 최악의 소식입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterKineticAugmentation_Name</Label>
+    <String>키네틱 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAugmentation_ShortDec</Label>
+    <String>키네틱 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAugmentation_Dec</Label>
+    <String>관성 감쇠는 이 우주에서 불가능해야 하기 때문에, 우리가 그걸 해냈다는 데 조금 놀랐습니다. 이 행운을 살려 키네틱 무기의 속도와 유효 사거리를 높이는 체계를 만들었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMassManipulation_Name</Label>
+    <String>질량 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMassManipulation_ShortDec</Label>
+    <String>개선된 키네틱 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMassManipulation_Dec</Label>
+    <String>이제 발사체 안에 관성 변형 기술을 심어, 잠시 동안 초고밀도 외피를 만들어 장갑 관통력을 높일 수 있습니다. 키네틱 증강 체계도 조금 더 좋아졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInertialMagnification_Name</Label>
+    <String>관성 증폭</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInertialMagnification_ShortDec</Label>
+    <String>고급 키네틱 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInertialMagnification_Dec</Label>
+    <String>이제 우리 발사체는 장갑을 직접 공격하여 저밀도 균열을 만들어 구조 전체를 산산조각 낼 수 있습니다. 또한 키네틱 증강 체계의 사거리 증가 효과도 다시 한번 커졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWarMachine_Name</Label>
+    <String>사관학교</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarMachine_ShortDec</Label>
+    <String>지휘관을 훈련시킬 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarMachine_Dec</Label>
+    <String>최고 중의 최고만이 사관학교에 들어갈 수 있습니다. 그 결과로 탄생하는 정예 지도자가 바로 지휘관입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSporeWeapon_Name</Label>
+    <String>포자 병기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSporeWeapon_ShortDec</Label>
+    <String>포자 병기를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSporeWeapon_Dec</Label>
+    <String>행성 인구를 완전히 몰살하고 행성을 유독하게 만들 수 있는 포자 병기를 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDimensionalWeapons_Name</Label>
+    <String>차원 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeapons_ShortDec</Label>
+    <String>모든 종류의 무기 공격력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeapons_Dec</Label>
+    <String>차원 너머의 원천에서 동력을 끌어와 무기가 이 우주의 법칙이 정한 한계를 넘어서게 할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus1_Name</Label>
+    <String>빔 위상 이동</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus1_ShortDec</Label>
+    <String>빔 무기의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus1_Dec</Label>
+    <String>차원 위상 이동을 통해 빔 무기가 아주 약간 미래를 조준하게 하여 명중률을 크게 높일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus_Name</Label>
+    <String>차원 이동 무기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus_ShortDec</Label>
+    <String>빔 무기의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus_Dec</Label>
+    <String>차원 이동을 조작해 무기 체계를 더 정확하게 만들 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus2_Name</Label>
+    <String>미사일 위상 이동</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus2_ShortDec</Label>
+    <String>미사일 무기의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus2_Dec</Label>
+    <String>차원 위상 이동을 통해 미사일 무기가 아주 약간 미래를 조준하게 하여 명중률을 크게 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus3_Name</Label>
+    <String>키네틱 위상 이동</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus3_ShortDec</Label>
+    <String>키네틱 무기의 명중률이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalWeaponFocus3_Dec</Label>
+    <String>차원 위상 이동을 통해 키네틱 무기가 아주 약간 미래를 조준하게 하여 명중률을 크게 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTerritorialReinforcement_Name</Label>
+    <String>영토 증원</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTerritorialReinforcement_ShortDec</Label>
+    <String>어떤 스타베이스에든 건설할 수 있는 특수 군사 스타베이스 모듈을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTerritorialReinforcement_Dec</Label>
+    <String>최근의 경험을 통해, 우리 행성들을 건드리지 못하게 하는 최선의 방법은 적을 아주, 아주 멀리 떼어 놓는 것임을 배웠습니다. 가장 실용적인 용도의 스타베이스에도 군사 역량을 더하면, 우리 군은 언제나 안전하게 집결하고 재보급할 곳을 갖게 될 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterReinforcementOptimization1_Name</Label>
+    <String>스타베이스 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterReinforcementOptimization1_ShortDec</Label>
+    <String>모든 스타베이스의 내구도가 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterReinforcementOptimization1_Dec</Label>
+    <String>제국이 확장될수록 스타베이스를 잘 보호하여 가장 공격적인 해적의 습격도 견디게 하는 것이 점점 중요해지고 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterReinforcementOptimization_Name</Label>
+    <String>증강 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterReinforcementOptimization_ShortDec</Label>
+    <String>스타베이스 방어가 개선됩니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterReinforcementOptimization_Dec</Label>
+    <String>스타베이스 사령관들은 큰 정치적 권력을 지니고 있으며, 방어 역량을 높이는 데 더 많은 자원을 써야 한다고 주장합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterReinforcementOptimization2_Name</Label>
+    <String>스타베이스 수호자</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterReinforcementOptimization2_ShortDec</Label>
+    <String>모든 스타베이스가 기존 방어를 보강할 요격 드론 2기를 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterReinforcementOptimization2_Dec</Label>
+    <String>아르케안 영토를 지키는 데는 무기 하나하나가 중요합니다. 기존의 모든 스타베이스에 요격 드론을 설치하면 영토와 자원을 더 잘 지킬 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStarbaseFortification_Name</Label>
+    <String>스타베이스 요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseFortification_ShortDec</Label>
+    <String>어떤 스타베이스에든 성간 방어 모듈을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseFortification_Dec</Label>
+    <String>연구팀이 비군사용 스타베이스에 군용 방어 증강 체계를 설치하는 방법을 찾아냈습니다. 이 돌파구로 국경을 더 단단히 지키고 우리 행성과 자산을 보호할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStarbaseFortificationFocus1_Name</Label>
+    <String>스타베이스 전투 조율</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseFortificationFocus1_ShortDec</Label>
+    <String>스타베이스에 있는 모든 무기의 위력이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseFortificationFocus1_Dec</Label>
+    <String>최근의 사격 범위 조율 기술 돌파구를 활용해, 기존 무기 체계의 피해량을 높이는 스타베이스 방어 모듈용 펌웨어 업데이트를 설계할 수 있었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterStarbaseFortificationFocus_Name</Label>
+    <String>스타베이스 요새화 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseFortificationFocus_ShortDec</Label>
+    <String>스타베이스 요새가 개선됩니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseFortificationFocus_Dec</Label>
+    <String>아르케안 민족은 은하가 주는 위협에 불안해하며, 제국의 요새를 강화하는 데 더 많은 자원을 써야 한다고 주장합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterStarbaseFortificationFocus2_Name</Label>
+    <String>스타베이스 방어 조율</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseFortificationFocus2_ShortDec</Label>
+    <String>모든 스타베이스의 방어력이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarbaseFortificationFocus2_Dec</Label>
+    <String>구조 보전 필드 강화 기술을 확대한 새 버전으로 모든 스타베이스의 전반적인 방어력을 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterZalonDefenseSystemTech_Name</Label>
+    <String>잘론 방어 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZalonDefenseSystemTech_ShortDec</Label>
+    <String>스타베이스나 함선에 잘론 방어 체계를 건설합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZalonDefenseSystemTech_Dec</Label>
+    <String>스타베이스 요새화 연구는 상당한 결실을 맺었습니다. 잘론 방어 체계는 알려진 은하에서 가장 발전된 '민간' 스타베이스 방어 체계가 될 뿐 아니라, 함선에도 장착할 수 있을 만큼 작습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPlanetaryInvasion_Name</Label>
+    <String>행성 침공</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetaryInvasion_ShortDec</Label>
+    <String>수송 모듈을 건조할 수 있습니다. 군단 10개를 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetaryInvasion_Dec</Label>
+    <String>행성에 상륙해 무력으로 점령하는 데 필요한 장비와 전술을 개발했습니다. 상상하기는 좀 어렵지만, 이제 인류가 외계 침략자라는 사실을 받아들여야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadePlanetaryInvasion_Name</Label>
+    <String>행성 침공</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadePlanetaryInvasion_ShortDec</Label>
+    <String>수송 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadePlanetaryInvasion_Dec</Label>
+    <String>행성에 상륙해 무력으로 점령하는 데 필요한 장비와 전술을 개발했습니다. 상상하기는 좀 어렵지만, 이제 인류가 외계 침략자라는 사실을 받아들여야 합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInvasionOptimization1_Name</Label>
+    <String>행성 폭격</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvasionOptimization1_ShortDec</Label>
+    <String>침공 중 행성 폭격을 실행할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvasionOptimization1_Dec</Label>
+    <String>질량의 성질 덕분에, 무언가를 진압하는 가장 쉬운 방법은 그냥 위에다 뭔가를 떨어뜨리는 것이라는 사실이 밝혀졌습니다. 제대로 하려면 연습이 좀 필요하지만, 연습 자체가 재미있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterInvasionOptimization_Name</Label>
+    <String>침공 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvasionOptimization_ShortDec</Label>
+    <String>고급 침공 전술이 해금됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvasionOptimization_Dec</Label>
+    <String>좋은 소식입니다! 적 지상군을 진압할, 비도덕적일 수도 있지만 확실히 효과적인 새 기법을 몇 가지 개발했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterInvasionOptimization2_Name</Label>
+    <String>정보전</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvasionOptimization2_ShortDec</Label>
+    <String>침공 중 정보전 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvasionOptimization2_Dec</Label>
+    <String>정보전에는 본능적인 매력이 좀 부족합니다. 하지만 EMP와 표적 해킹 공격은 우리 쪽 피 한 방울 흘리지 않고도 적의 협조 체계를 마비시키고 방어 효과를 떨어뜨릴 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInvasionOptimization3_Name</Label>
+    <String>생물학전</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvasionOptimization3_ShortDec</Label>
+    <String>침공 중 생물학전 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvasionOptimization3_Dec</Label>
+    <String>솔직해집시다. 이제 우리가 외계 침략자라면, 굳이 착한 척할 이유가 없습니다. 네, 생물 무기를 쓴 대가를 안고 살아야겠죠. 하지만 적어도 살아남는 쪽은 우리일 겁니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStallerMarines_Name</Label>
+    <String>항성 해병대</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStallerMarines_ShortDec</Label>
+    <String>병사의 전투력과 수송 용량이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStallerMarines_Dec</Label>
+    <String>효과적인 지상전에 필요한 전술과 훈련을 더 깊이 이해하면서, 적대적인 중력 우물에 교두보를 확보하는 데 특화된 새로운 형태의 군사 부대가 탄생했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGravitationalFocus1_Name</Label>
+    <String>조석 교란</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitationalFocus1_ShortDec</Label>
+    <String>침공 중 조석 교란 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitationalFocus1_Dec</Label>
+    <String>적의 지상 방어 시설에 강력한 중력장을 쏘아 홍수는 물론 지각 활동까지 일으킬 수 있습니다. 적의 발, 또는 발에 해당하는 무언가 아래에서 땅이 흔들릴 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterGravitationalFocus_Name</Label>
+    <String>중력 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitationalFocus_ShortDec</Label>
+    <String>고급 침공 전술이 해금됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitationalFocus_Dec</Label>
+    <String>중력장을 조작하는 능력은 지상군에 독특한 전술적 가능성을 여럿 열어 줍니다. 꽤 둔한 친구들에게 강력한 무기를 쥐여 주는 셈이니, 반드시 잘 지켜봐야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterGravitationalFocus2_Name</Label>
+    <String>행성 핵 폭파</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitationalFocus2_ShortDec</Label>
+    <String>침공 중 행성 핵 폭파 전술을 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGravitationalFocus2_Dec</Label>
+    <String>행성 전체에 갑작스러운 대규모 화산 활동을 일으키는 건 꽤 극단적인 조치입니다. 그렇긴 해도 적대 세력을 확실히 진압할 수 있습니다. 녹여 버리기도 하고요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDroneSoldiers_Name</Label>
+    <String>드론 병사</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSoldiers_ShortDec</Label>
+    <String>병사의 전투력과 수송 용량이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSoldiers_Dec</Label>
+    <String>병력이 우리가 시키는 일을 어김없이 하도록 프로그래밍되어 있으면 부대의 신뢰성과 협동 면에서 엄청난 이점이 있습니다. 게다가 이들을 잃어도 그렇게까지 마음 아프지 않을 겁니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAdvancedInvasionTactics_Name</Label>
+    <String>고급 침공 전술</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedInvasionTactics_ShortDec</Label>
+    <String>병사의 전투력이 향상되고 고급 수송선을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAdvancedInvasionTactics_Dec</Label>
+    <String>신세대 침공 수송선과, 장작처럼 쌓여도 개의치 않는 신세대 병사 덕분에 그 어느 때보다 빠르게 지상에 병력을 투입할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDefensiveMeditation_Name</Label>
+    <String>방어 명상</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveMeditation_ShortDec</Label>
+    <String>챔피언의 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveMeditation_Dec</Label>
+    <String>챔피언의 신전은 알타리안에게 다양한 무술의 정수와 함께, 깨우친 종족이라도 때로는 약자를 지키기 위해 힘을 써야 하는 이유를 가르칩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAcquisitionTech_Name</Label>
+    <String>인수</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionTech_ShortDec</Label>
+    <String>스타베이스 범위가 늘어나고, 프리깃 1척을 무료로 받습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionTech_Dec</Label>
+    <String>우리 사업은 성장해야 합니다. 은하가 성장할 빈 행성을 내주지 않는다면, 다른 당사자에게서 인수해야 할지도 모릅니다. 지금 그 도구와 기법을 개발해 두는 것은 신중함 이상의 일입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization1_Name</Label>
+    <String>무기 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization1_ShortDec</Label>
+    <String>무기 체계의 품질이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization1_Dec</Label>
+    <String>무기 체계의 효율을 높이는 데 내부 R and D 자원을 투입하면, 보안군이 무기를 써야 할 때 두 번 쓸 필요가 없을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization_Name</Label>
+    <String>인수 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization_ShortDec</Label>
+    <String>군사 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization_Dec</Label>
+    <String>보안 부대가 쓰는 도구가 최고 수준이라면 다른 자산을 인수하기가 훨씬 수월해질 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization2_Name</Label>
+    <String>방어 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization2_ShortDec</Label>
+    <String>방어 체계의 품질이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization2_Dec</Label>
+    <String>보안 함대를 보호하는 방어 기술 개선에 집중하면, 보안 작전이나 인수 작전 중에 그 귀중한 자산이 낭비되지 않을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization3_Name</Label>
+    <String>함선 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization3_ShortDec</Label>
+    <String>함선의 내구도가 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAcquisitionSpecialization3_Dec</Label>
+    <String>보안 함대가 쓰는 함선을 더 튼튼하게 만들면 고위험 보안 작전이나 인수 작전에서 효과와 지구력이 높아집니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterJihadTech_Name</Label>
+    <String>성전</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadTech_ShortDec</Label>
+    <String>성전을 시작할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadTech_Dec</Label>
+    <String>은하는 길을 보여 주려 해도 거부하거나 심지어 맞서 싸우는 닫힌 마음의 존재들로 가득합니다. 그들은 가혹하게 다뤄야 합니다. 우리 자신의 구원이 그들의 개종에 달려 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterJihadFocus1_Name</Label>
+    <String>그림자 전사</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadFocus1_ShortDec</Label>
+    <String>병사 능력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadFocus1_Dec</Label>
+    <String>그림자의 길을 따르는 이들은 힘이 필요할 때 그 힘은 완전하고, 압도적이며, 막을 수 없어야 한다는 것을 압니다. 불신자들이 우리의 그림자 전사를 만나면 길의 진리를 직접 보게 될 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterJihadFocus_Name</Label>
+    <String>크린 성전</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadFocus_ShortDec</Label>
+    <String>행성의 성전 능력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadFocus_Dec</Label>
+    <String>길을 따르는 이들은 두려움이 없으며, 신앙이 그들을 자신감과 힘으로 채워 불신자들에게 다양한 방식으로 맞설 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterJihadFocus2_Name</Label>
+    <String>독실한 수호자</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadFocus2_ShortDec</Label>
+    <String>행성 방어력이 증가합니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadFocus2_Dec</Label>
+    <String>길은 우리의 삶과 구원이 위협받을 때, 계급이나 씨족을 막론하고 길을 걷는 모든 이가 마지막 숨이 다할 때까지 도를 지켜야 한다고 가르칩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterJihadFocus3_Name</Label>
+    <String>굳건한 신앙</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadFocus3_ShortDec</Label>
+    <String>행성이 문화 전향에 훨씬 오래 저항합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterJihadFocus3_Dec</Label>
+    <String>길은 그것만이 구원을 찾는 유일하게 허용된 수단이며, 불신자들의 관습은 도에 대한 저주이므로 멀리해야 한다고 가르칩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDevineFleets_Name</Label>
+    <String>신성한 함대</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDevineFleets_ShortDec</Label>
+    <String>신성한 신전 지원 모듈을 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDevineFleets_Dec</Label>
+    <String>신성한 신전은 알맞게 성유를 바른 함선에 설치할 수 있으며, 함대의 모든 함선에 자신들이 의로운 대의를 위해 싸운다는 확고한 목적의식을 줍니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterUndauntedCrews_Name</Label>
+    <String>불굴의 승무원</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUndauntedCrews_ShortDec</Label>
+    <String>모든 함선의 내구도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUndauntedCrews_Dec</Label>
+    <String>진정으로 길을 걷는 이는 세상이 주는 고통을 느끼지 않으며, 함선이 주위에서 무너져 내려도 당황하지 않고 마지막 숨이 다할 때까지 버티며 싸웁니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDevineMastery_Name</Label>
+    <String>신성한 통달</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDevineMastery_ShortDec</Label>
+    <String>함선의 성전 능력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDevineMastery_Dec</Label>
+    <String>길을 완전히 통달하고 도를 그 모든 아름다움 속에서 이해한 승무원과 장교들은 불신자들의 무기가 덜 위협적이라는 것을 알게 될 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterRighteousStrength_Name</Label>
+    <String>의로운 힘</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterRighteousStrength_ShortDec</Label>
+    <String>모든 함선의 방어력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterRighteousStrength_Dec</Label>
+    <String>승무원의 독창성 덕분이든 더 높은 힘의 개입 덕분이든, 길에 대한 헌신은 함선의 방어에 의로운 힘을 불어넣어 가장 파괴적인 공격으로부터도 보호하는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterVicious_Name</Label>
+    <String>악랄함</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterVicious_ShortDec</Label>
+    <String>병사 능력과 저항력이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterVicious_Dec</Label>
+    <String>스나티는 몸집이 작아서 큰 종족들에게 취약하다는 걸 알아. 하지만 우린 순수한 악랄함으로 덩치를 메우지. 늘 비열한 한 방으로 싸움을 시작하는 데는 이점이 많아.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterUnbrokenSpirt_Name</Label>
+    <String>꺾이지 않는 영혼</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUnbrokenSpirt_ShortDec</Label>
+    <String>함선의 내구도를 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUnbrokenSpirt_Dec</Label>
+    <String>우리 승무원들은 노예의 채찍을 맛보았지만 꺾이지 않았습니다. 이제 그들과 그들의 함선은 가장 혹독한 맹공도 견딜 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDefensiveDiscipline_Name</Label>
+    <String>방어 수련</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveDiscipline_ShortDec</Label>
+    <String>방어 기동 중 함선 승무원의 효율이 높아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveDiscipline_Dec</Label>
+    <String>조종사들은 함선과 연결하는 법을 익혔으며, 수련된 생각으로 일반적인 수동 조종을 훨씬 뛰어넘는 민첩함으로 함선을 움직일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDefensiveTrance_Name</Label>
+    <String>방어 무아지경</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveTrance_ShortDec</Label>
+    <String>함선의 피해 저항 능력이 크게 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveTrance_Dec</Label>
+    <String>재능이 뛰어난 일부 조종사들이 방어 수련을 새로운 경지로 끌어올렸습니다. 무아지경에 빠져 함선과 하나가 되어, 자기 몸처럼 함선을 조종할 수 있습니다. 그 결과 집중 포화 속에서도 흔들림 없이 움직일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterFortification_Name</Label>
+    <String>요새화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFortification_ShortDec</Label>
+    <String>방어 요새를 건설할 수 있고, 행성 방어력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFortification_Dec</Label>
+    <String>우리 자신의 방어를 소홀히 해서는 안 됩니다. 최신 세대 방어 요새 덕분에 우리 행성과 스타베이스는 훨씬 끈질기게 싸울 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOrbitalDefencePlatform_Name</Label>
+    <String>궤도 방어 플랫폼</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalDefencePlatform_ShortDec</Label>
+    <String>궤도에 방어 전투기를 배치하고, 행성 방어력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalDefencePlatform_Dec</Label>
+    <String>전용 궤도 방어 플랫폼은 행성계에 추가 방어선을 제공하고, 스타베이스의 방어 부담을 일부 덜어 줄 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPlanetaryDefenseDome_Name</Label>
+    <String>행성 방어 돔</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetaryDefenseDome_ShortDec</Label>
+    <String>행성 방어 돔을 건설할 수 있고, 행성 방어력이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetaryDefenseDome_Dec</Label>
+    <String>지상 구조물이 쓸 수 있는 자원과 에너지를 활용해, 이제 겹겹이 이중화된 실드 돔을 건설할 수 있습니다. 사실상 어떤 궤도 폭격에도 끄떡없습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDefenseSystemTech_Name</Label>
+    <String>방어 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefenseSystemTech_ShortDec</Label>
+    <String>기본 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefenseSystemTech_Dec</Label>
+    <String>해군 승무원은 악명 높을 만큼 물렁하고, 진공 속에서 움직이는 함선 안에서 보호하기도 어렵습니다. 하지만 뭔가 조치를 해야 합니다. 안 그러면 아무도 함선에 타지 않을 겁니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterShieldSystems_Name</Label>
+    <String>실드 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldSystems_ShortDec</Label>
+    <String>개선된 실드 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldSystems_Dec</Label>
+    <String>우리 함선은 더 이상 조잡한 굴절장 뒤에서 움츠러들 필요가 없습니다. 최신 세대 실드는 비싸긴 하지만, 공격을 굴절시키거나 분산시키는 데 그치지 않고 아예 막아 낼 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterShieldOptimization1_Name</Label>
+    <String>실드 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldOptimization1_ShortDec</Label>
+    <String>실드 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldOptimization1_Dec</Label>
+    <String>실드 체계 개선에 관해 현장에서 받은 모든 제안 중에 '좀 더 크게 만들어 주세요'가 가장 인기 있었습니다. 그래서 그렇게 했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterShieldOptimization_Name</Label>
+    <String>실드 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldOptimization_ShortDec</Label>
+    <String>실드 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldOptimization_Dec</Label>
+    <String>실전에서 실드 체계가 보인 성능에 관한 유용한 데이터를 꽤 받았고, 이를 바탕으로 적용할 수 있는 여러 개선안을 고안했습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterShieldOptimization2_Name</Label>
+    <String>저비용 실드 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldOptimization2_ShortDec</Label>
+    <String>실드 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldOptimization2_Dec</Label>
+    <String>실드 체계를 더 싸게 만들려는 노력은 병사들 앞에서 얘기하지 않는 게 좋겠습니다. 모두에게 실드가 더 돌아간다는 뜻이라 해도요. 그들은 그렇게 받아들이지 않을 테니까요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterShieldOptimization3_Name</Label>
+    <String>실드 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldOptimization3_ShortDec</Label>
+    <String>실드 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldOptimization3_Dec</Label>
+    <String>실드 체계에 쓰인 초기 몇 세대의 필드 방사기는 엄청나게 크고 거추장스러웠습니다. 솔직히 지금도 그렇습니다. 조금 덜할 뿐이죠.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBarrierFieldGeneration_Name</Label>
+    <String>방벽장 생성</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierFieldGeneration_ShortDec</Label>
+    <String>고급 실드 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierFieldGeneration_Dec</Label>
+    <String>최신 세대 실드, 이른바 방벽장은 자신을 때리는 에너지의 일부를 흡수할 수 있습니다. 이로써 체계의 에너지 효율이 극적으로 높아져, 결과적으로 훨씬 강력한 실드를 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEnergyDefenseMiniauturization_Name</Label>
+    <String>에너지 방어 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyDefenseMiniauturization_ShortDec</Label>
+    <String>보호막 방사기의 크기가 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyDefenseMiniauturization_Dec</Label>
+    <String>다시 한번 우리 문명의 놀라운 기술자들이 해냈습니다.  승무원들은 함선 방어 장비의 크기를 줄여 준 유능한 기술자들에게 영원히 감사할 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterForceFieldTech_Name</Label>
+    <String>역장</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterForceFieldTech_ShortDec</Label>
+    <String>특수 실드 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterForceFieldTech_Dec</Label>
+    <String>최신 세대 실드는 피격 순간으로부터 나노초 안에 막대한 추가 에너지를 실드의 특정 부위로 돌릴 수 있어, 무게 대비 훨씬 강한 실드를 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInvulnerabilityTech_Name</Label>
+    <String>무적</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvulnerabilityTech_ShortDec</Label>
+    <String>궁극의 실드 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInvulnerabilityTech_Dec</Label>
+    <String>'무적'은 조금 과장일지도 모릅니다. 연구원들은 이론상 일부 무기가 이 실드를 뚫을 수 있다고 인정합니다. 하지만 그건 꽤 끔찍한 무기일 테고, 그런 무기 앞에서도 이 실드 뒤에 있는 편이 없는 것보다 낫습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterShieldSupportSystems_Name</Label>
+    <String>실드 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldSupportSystems_ShortDec</Label>
+    <String>실드 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldSupportSystems_Dec</Label>
+    <String>실드 발생기의 집속 능력이 발전하면서 아군 함선의 실드를 생성하고 증강할 수 있게 되었습니다. 이는 함대 작전에 막대한 전술적, 전략적 선택지를 제공할 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterShieldAugmentation_Name</Label>
+    <String>실드 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldAugmentation_ShortDec</Label>
+    <String>개선된 실드 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldAugmentation_Dec</Label>
+    <String>원거리에서 실드를 생성하는 데 쓰던 기술을 이제 방벽장 체계에도 적용할 수 있어, 함대의 생존성을 한층 더 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEnergyFieldManipulation_Name</Label>
+    <String>에너지장 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldManipulation_ShortDec</Label>
+    <String>고급 실드 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldManipulation_Dec</Label>
+    <String>실드를 만들고 유지하는 데 필요한 에너지장을 완벽히 익히면서, 적의 실드 체계를 방해하거나 범위 안의 아군 부대에 강력한 실드를 씌우는 흥미로운 신기술이 몇 가지 탄생했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPointDefenses_Name</Label>
+    <String>요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenses_ShortDec</Label>
+    <String>요격 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenses_Dec</Label>
+    <String>날아오는 미사일을 추적해 파괴하는 컴퓨터 제어 소형 레일건 배열은 미사일 공격으로부터 함선과 스타베이스를 지키는 데 타의 추종을 불허합니다. 다만 다른 종류의 무기를 막는 데는 여전히 별 도움이 안 됩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPointDefenseOptimization1_Name</Label>
+    <String>지능형 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseOptimization1_ShortDec</Label>
+    <String>요격 방어 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseOptimization1_Dec</Label>
+    <String>다양한 미사일의 성능 범위를 면밀히 분석한 끝에 요격 방어 체계의 사격 패턴을 조정하여 조금 더 효과적으로 만들었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPointDefenseOptimization_Name</Label>
+    <String>요격 방어 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseOptimization_ShortDec</Label>
+    <String>요격 방어 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseOptimization_Dec</Label>
+    <String>요격 방어 체계를 최적화하면 여러 성능 향상을 얻을 수 있을 것입니다. 이를테면 폭발하는 함선이 줄어든다든가요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPointDefenseOptimization2_Name</Label>
+    <String>저비용 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseOptimization2_ShortDec</Label>
+    <String>요격 방어 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseOptimization2_Dec</Label>
+    <String>요격 방어 체계가 쓰는 센서 장비는 꽤 특수한 장비라 처음에는 상당히 귀하고 비쌌습니다. 이제 요격 방어를 많이 만들고 있으니 그 가격이 내려가기 시작했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPointDefenseOptimization3_Name</Label>
+    <String>요격 방어 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseOptimization3_ShortDec</Label>
+    <String>요격 방어 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseOptimization3_Dec</Label>
+    <String>요격 방어가 쏘는 탄환은 클 필요가 없지만, 레일건을 더 작게 만들 수 없다는 점이 한계였습니다. 이제 더 작은 장치를 만들 수 있으니 모든 요격 방어 체계의 무게가 크게 줄어들 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCounterMeasures_Name</Label>
+    <String>대응 장비</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasures_ShortDec</Label>
+    <String>고급 요격 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasures_Dec</Label>
+    <String>날아오는 미사일 공격을 방해하고 혼란시키는 전자 대응 장비를 배치하여 함선과 스타베이스의 생존성을 크게 높였습니다. 적어도 미사일에 대해서는요. 레이저를 혼란시키기는 여전히 어렵습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCounterTargetingComputers_Name</Label>
+    <String>대응 조준 컴퓨터</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterTargetingComputers_ShortDec</Label>
+    <String>요격 방어에 조준 컴퓨터용 공간을 따로 확보할 필요가 없어집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterTargetingComputers_Dec</Label>
+    <String>과학자들이 함선 전체의 요격 방어를 관리하는 중앙 컴퓨터 체계를 개발하는 데 성공해, 각 방어 모듈의 개별 컴퓨터가 필요 없어졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDroneSentrySystems_Name</Label>
+    <String>드론 감시 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSentrySystems_ShortDec</Label>
+    <String>특수 요격 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSentrySystems_Dec</Label>
+    <String>함선 주위를 일정 거리에서 도는 드론 플랫폼에 요격 방어 체계를 달면, 미사일 공격에 대한 귀중한 방어층을 하나 더할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArreonMissileDefenseTech_Name</Label>
+    <String>에레온 미사일 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArreonMissileDefenseTech_ShortDec</Label>
+    <String>궁극의 요격 방어 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArreonMissileDefenseTech_Dec</Label>
+    <String>레일건, 전자전 장비, 지능형 채프로 무장한 최신 세대 초소형 드론을 갖춘 요격 방어 기술의 정점입니다. 에레온 체계는 함선 주위 공간을 아주 짙은 파편 구름으로 채워, 어떤 적 미사일도 살아남기 어렵게 만듭니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPointDefenseSupportSystem_Name</Label>
+    <String>요격 방어 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseSupportSystem_ShortDec</Label>
+    <String>요격 방어 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseSupportSystem_Dec</Label>
+    <String>소규모 요격 방어를 다뤄 본 경험을 바탕으로, 함대 전체의 요격 방어 능력을 높여 줄 장거리 미사일 추적 체계를 만들었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPointDefenseAugmentation_Name</Label>
+    <String>요격 방어 증강</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseAugmentation_ShortDec</Label>
+    <String>개선된 요격 방어 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseAugmentation_Dec</Label>
+    <String>광역 미사일 교란기는 기존 대응 장비의 효과를 높여, 함대에 꼭 필요했던 미사일 방어층을 하나 더해 줍니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPointDefenseManipulation_Name</Label>
+    <String>요격 방어 조작</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseManipulation_ShortDec</Label>
+    <String>고급 요격 방어 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPointDefenseManipulation_Dec</Label>
+    <String>함대 전체를 아우르는 드론 체계는 함대 전체에 강력한 미사일 방어를 제공할 것입니다. 또한 이제 일종의 대응 장비 무력화 장치인 요격 방어 교란기를 장착할 수 있어, 우리 미사일 공격의 효과도 높아질 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArmorSystems_Name</Label>
+    <String>장갑 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorSystems_ShortDec</Label>
+    <String>개선된 장갑 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorSystems_Dec</Label>
+    <String>초고밀도 소재 덩어리는 세련되진 않아도 현대 우주 무기로부터 몸을 지키는 효과적인 방법입니다. 사실 세련됨은 과대평가되어 있죠.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArmorOptimization1_Name</Label>
+    <String>강화 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorOptimization1_ShortDec</Label>
+    <String>장갑 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorOptimization1_Dec</Label>
+    <String>제작자 한 명의 단순한 실수로 이전보다 약간 더 조밀하고 질긴 장갑판이 만들어졌습니다. 그 실수를 재현하는 데 오래 걸렸지만, 이제 해냈으니 우리 함선은 조금 더 쉽게 죽지 않을 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorOptimization_Name</Label>
+    <String>장갑 최적화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorOptimization_ShortDec</Label>
+    <String>장갑 체계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorOptimization_Dec</Label>
+    <String>시험장에서 장갑판을 수도 없이 날려 버린 끝에, 장갑 체계에 적용할 수 있는 개선안을 몇 가지 내놓았습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorOptimization2_Name</Label>
+    <String>저비용 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorOptimization2_ShortDec</Label>
+    <String>장갑 비용이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorOptimization2_Dec</Label>
+    <String>장갑 생산의 가장 큰 어려움 중 하나는 희귀하고 무거운 자원과 재료를 옮기는 물류 문제였습니다. 이제 공급망을 정비했으니 꽤 쏠쏠한 비용 절감을 기대할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArmorOptimization3_Name</Label>
+    <String>장갑 소형화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorOptimization3_ShortDec</Label>
+    <String>장갑 질량이 줄어듭니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorOptimization3_Dec</Label>
+    <String>장갑은 본질적으로 질량이 많이 드는 보호 수단일 수밖에 없습니다. 그렇긴 해도 장갑판의 정밀도와 맞춤새를 개선할 방법이 몇 가지 있으며, 이로써 무게를 조금 줄일 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDurantiumCompositeTech_Name</Label>
+    <String>듀란티움 복합재</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDurantiumCompositeTech_ShortDec</Label>
+    <String>고급 장갑 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDurantiumCompositeTech_Dec</Label>
+    <String>특정 소재들은 특정 배열로 쌓으면 압축력을 받을 때 이웃 소재의 강도를 높이는 상승 효과를 냅니다. 이 새로운 복합재를 듀란티움이라 부르며, 이는 함선의 생존성을 엄청나게 높여 줄 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArmorMaterialsScience_Name</Label>
+    <String>장갑 재료 과학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMaterialsScience_ShortDec</Label>
+    <String>운동 에너지 방어에 대한 이해가 깊어져 장갑 재료를 더 최적화해 사용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMaterialsScience_Dec</Label>
+    <String>과학계가 마침내 우주선 방어 장갑판의 재료 과학을 체계화하는 것이 중요하다는 것을 인정했습니다.  이전까지 우리 장갑은 민간 재화와 용역의 제조 개선에서 파생된 것이었습니다.  장갑 과학을 전담하는 분야가 생기면서 우주선을 염두에 둔 새로운 장갑 재료를 개발할 수 있게 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterKanviumLaminateTech_Name</Label>
+    <String>칸비움 적층재</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKanviumLaminateTech_ShortDec</Label>
+    <String>특수 장갑 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKanviumLaminateTech_Dec</Label>
+    <String>칸비움 장갑은 새로운 방식의 적층 기술을 써서, 충격을 받으면 주변 소재가 부분적으로 유체화되어 복구 가능한 방식으로 변형됩니다. 충격은 훨씬 넓은 면적으로 퍼진 뒤 원래 모양으로 다시 흘러 돌아갑니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterZeroPointArmorTech_Name</Label>
+    <String>영점 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroPointArmorTech_ShortDec</Label>
+    <String>궁극의 장갑 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroPointArmorTech_Dec</Label>
+    <String>영점 장갑은 존재한다는 것조차 증명하기 어렵고, 그 효과를 통해서만 알 수 있습니다. 양자 진공의 영점 에너지를 끌어다 날아오는 에너지를 밀어내는 것으로 보입니다. 거의 불가능할 만큼 튼튼하다는 것만큼은 증명할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArmorSupportSystems_Name</Label>
+    <String>장갑 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorSupportSystems_ShortDec</Label>
+    <String>장갑 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorSupportSystems_Dec</Label>
+    <String>공장에서는 다양한 역장 기반 기술로 장갑판을 생산하기 시작했습니다. 이 필드를 함선 모듈에 적용하면 원거리에서 경화 효과를 만들어, 함대의 모든 함선을 상당히 튼튼하게 만들 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArmorEnhancement_Name</Label>
+    <String>장갑 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorEnhancement_ShortDec</Label>
+    <String>개선된 장갑 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorEnhancement_Dec</Label>
+    <String>경화 효과를 만드는 데 쓰는 필드에는 순환시킬 수 있는 27개의 '극'이 있어, 대상 소재에서 경화 효과의 정렬을 바꿔 훨씬 강하고 질긴 소재를 만들어 냅니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterIntegrityFieldProjection_Name</Label>
+    <String>구조 보전 필드 투사</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIntegrityFieldProjection_ShortDec</Label>
+    <String>고급 장갑 지원 체계를 건조할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIntegrityFieldProjection_Dec</Label>
+    <String>최신 세대 장갑 필드는 원거리에서 경화 효과를 만드는 데 그치지 않고, 소재의 유체화와 형태 복원까지 일으킬 수 있습니다. 이 새로운 구조 보전 필드는 가장 강력한 공격을 제외한 모든 공격으로부터 함대를 보호할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCommunicationsTech_Name</Label>
+    <String>통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommunicationsTech_ShortDec</Label>
+    <String>통신 기술을 연구할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommunicationsTech_Dec</Label>
+    <String>우리가 이 은하에 혼자가 아니라는 증거를 이미 얼핏 보았습니다. 이는 엄청난 위험이자, 어쩌면 기회이기도 합니다. 하지만 다시 한번 강조하자면, 위험입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTranslatorTech_Name</Label>
+    <String>만능 번역기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTranslatorTech_ShortDec</Label>
+    <String>외계인과 소통을 시작할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTranslatorTech_Dec</Label>
+    <String>외계 문자와 언어의 단편을 집중적으로 연구한 끝에, 앞으로 만날 어떤 새로운 종족과도 소통할 수 있는 만능 번역기를 만들었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeTranslatorTech_Name</Label>
+    <String>만능 번역기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeTranslatorTech_ShortDec</Label>
+    <String>외계인과 소통을 시작할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeTranslatorTech_Dec</Label>
+    <String>외계 문자와 언어의 단편을 집중적으로 연구한 끝에, 앞으로 만날 어떤 새로운 종족과도 소통할 수 있는 만능 번역기를 만들었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMinistryOfAliensAffairs_Name</Label>
+    <String>외계 업무부</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMinistryOfAliensAffairs_ShortDec</Label>
+    <String>식민지가 외계 종족과 교류할 수 있는 틀을 마련합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMinistryOfAliensAffairs_Dec</Label>
+    <String>외계인에 대해 아는 것과 그들과 함께 일하는 법을 아는 것은 전혀 다른 문제입니다.  외계 업무부는 외계 종족과의 교류 절차를 간소화하기 위해 만든 새 기관입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarGovernance_Name</Label>
+    <String>성간 통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarGovernance_ShortDec</Label>
+    <String>지도자를 제공하고 행정력을 높입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarGovernance_Dec</Label>
+    <String>이 정도 규모의 문명을 다스리는 일은 수백 년 전 우리 세계를 탐험하던 경험과 닮았습니다. 그 역사를 서둘러 다시 익혀 두는 게 좋겠습니다. 누가 우리 항구에 우주 차를 쏟아붓기 전에요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeInterstellarGovernance_Name</Label>
+    <String>성간 통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeInterstellarGovernance_ShortDec</Label>
+    <String>행정력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeInterstellarGovernance_Dec</Label>
+    <String>이 정도 규모의 문명을 다스리는 일은 수백 년 전 우리 세계를 탐험하던 경험과 닮았습니다. 그 역사를 서둘러 다시 익혀 두는 게 좋겠습니다. 누가 우리 항구에 우주 차를 쏟아붓기 전에요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGalacticGovernance_Name</Label>
+    <String>은하 통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticGovernance_ShortDec</Label>
+    <String>무료 지도자 1명과 행정 점수 3을 추가로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticGovernance_Dec</Label>
+    <String>가장 중요한 기능은 중앙 정부에 남겨 두고, 사회의 여러 요소에 제한된 자치권을 부여하면 대중의 만족도가 높아지고 그에 따른 온갖 이점을 누릴 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeGalacticGovernance_Name</Label>
+    <String>은하 통치</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeGalacticGovernance_ShortDec</Label>
+    <String>행정 점수 3을 추가로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeGalacticGovernance_Dec</Label>
+    <String>가장 중요한 기능은 중앙 정부에 남겨 두고, 사회의 여러 요소에 제한된 자치권을 부여하면 대중의 만족도가 높아지고 그에 따른 온갖 이점을 누릴 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarDemocracyTech_Name</Label>
+    <String>기술 관료정</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarDemocracyTech_ShortDec</Label>
+    <String>무료 지도자 1명과 행정 점수 3을 추가로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarDemocracyTech_Dec</Label>
+    <String>사람들이 직접 통치자를 고르게 하는, 아니면 적어도 직접 고른다고 믿게 하는 체제는 지지율과 생산성 면에서 분명한 장점이 있습니다. 다만 이렇게 큰 문명에 맞추기는 쉽지 않았습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeInterstellarDemocracyTech_Name</Label>
+    <String>기술 관료정</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeInterstellarDemocracyTech_ShortDec</Label>
+    <String>행정 점수 3을 추가로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeInterstellarDemocracyTech_Dec</Label>
+    <String>사람들이 직접 통치자를 고르게 하는, 아니면 적어도 직접 고른다고 믿게 하는 체제는 지지율과 생산성 면에서 분명한 장점이 있습니다. 다만 이렇게 큰 문명에 맞추기는 쉽지 않았습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStarFederationTech_Name</Label>
+    <String>항성 연방</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarFederationTech_ShortDec</Label>
+    <String>무료 지도자 1명과 행정 점수 3을 추가로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStarFederationTech_Dec</Label>
+    <String>우주 통치의 정점으로, 이상적인 시민 생활을 이루는 모든 자유, 책임, 그리고 맛있는 양념이 이상적으로 어우러진 형태입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeStarFederationTech_Name</Label>
+    <String>항성 연방</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeStarFederationTech_ShortDec</Label>
+    <String>행정 점수 3을 추가로 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeStarFederationTech_Dec</Label>
+    <String>우주 통치의 정점으로, 이상적인 시민 생활을 이루는 모든 자유, 책임, 그리고 맛있는 양념이 이상적으로 어우러진 형태입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDiplomacyTech_Name</Label>
+    <String>외교</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomacyTech_ShortDec</Label>
+    <String>대사관을 건설하고 기본 조약을 맺을 수 있습니다. 외교관을 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomacyTech_Dec</Label>
+    <String>이웃과의 동맹이 가져올 수 있는 이익은 늘 고려해야 합니다. 그게 안 되더라도, 대화하는 비용은 전쟁을 벌이는 비용의 극히 일부에 불과할 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeDiplomacyTech_Name</Label>
+    <String>외교</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeDiplomacyTech_ShortDec</Label>
+    <String>대사관을 건설하고 기본 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeDiplomacyTech_Dec</Label>
+    <String>이웃과의 동맹이 가져올 수 있는 이익은 늘 고려해야 합니다. 그게 안 되더라도, 대화하는 비용은 전쟁을 벌이는 비용의 극히 일부에 불과할 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarAlliances_Name</Label>
+    <String>성간 동맹</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarAlliances_ShortDec</Label>
+    <String>개선된 외교 건물을 건설할 수 있습니다. 외교가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarAlliances_Dec</Label>
+    <String>우호적인 종족을 공식 동맹으로 만드는 일은 극도로 섬세한 과정입니다. 협상이 잘 풀리는 길은 단 하나지만, 틀어지는 길은 천 가지나 됩니다. 외계인과의 악수 예절 하나만 해도 위험천만합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEminenceTech_Name</Label>
+    <String>탁월</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEminenceTech_ShortDec</Label>
+    <String>고급 외교 건물을 건설할 수 있습니다. 외교가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEminenceTech_Dec</Label>
+    <String>외교를 진지하게 여기고 오랫동안 공정하게 거래해 온 문명은 협상 테이블에서 언제나 더 큰 목소리를 냅니다. 우리 국민은 지금 그런 평판을 쌓고 있으며, 그 덕분에 더 강해지고 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMajestyTech_Name</Label>
+    <String>위엄</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMajestyTech_ShortDec</Label>
+    <String>동화 조약을 맺을 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMajestyTech_Dec</Label>
+    <String>은하는 우리가 하는 말을 한 마디도 빠짐없이 믿고 싶어 합니다. 우리의 평판이 워낙 훌륭해서, 외교관들은 우리 문화에 합류하게 해 달라고 애원하는 행성들을 종종 만납니다. 펜이 칼을 이긴 정도가 아니라, 칼에게 망신을 줬습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEspionageTech_Name</Label>
+    <String>첩보</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageTech_ShortDec</Label>
+    <String>다른 종족을 불안정하게 만들고 감시하는 데 쓸 수 있는 요원을 훈련시킬 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageTech_Dec</Label>
+    <String>좀 더 교활한 연구원들이 첩보 요원 훈련 프로그램을 마련했습니다. 이 요원들을 위한 훈련 센터를 지을 의향만 있다면, 머지않아 다른 종족이 무슨 일을 꾸미는지 더 잘 지켜볼 수 있고, 마음에 들지 않으면 그들을 좀 곤란하게 만들 수도 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoCommerce_Name</Label>
+    <String>외계 상업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoCommerce_ShortDec</Label>
+    <String>기본 경제 건물과 화물선을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoCommerce_Dec</Label>
+    <String>별들에 걸친 경제는 꽤 복잡한 괴물입니다. 물론 전부 이해할 필요는 없고, 자유 시장이 가장 잘하는 일을 할 수 있도록 시설과 가벼운 규제만 마련해 주면 됩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDigitalExchange_Name</Label>
+    <String>디지털 거래소</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDigitalExchange_ShortDec</Label>
+    <String>식민지와 다른 종족 간 교역의 효율이 높아집니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDigitalExchange_Dec</Label>
+    <String>식민지와 다른 종족 간 교역의 효율이 높아집니다. </String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalExchange_Name</Label>
+    <String>문화 교류</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalExchange_ShortDec</Label>
+    <String>은하 전역에 문화적 영향력을 퍼뜨리고 그로부터 이익을 얻기 시작합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalExchange_Dec</Label>
+    <String>우리 영향권에 들어오는 1파섹 1파섹이 그곳에 노출된 이들을 우리 생활 방식으로 설득할 기회입니다. </String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalExchange_Name</Label>
+    <String>문화 교류</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalExchange_ShortDec</Label>
+    <String>은하 전역에 문화적 영향력을 퍼뜨리고 그로부터 이익을 얻기 시작합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalExchange_Dec</Label>
+    <String>우리 영향권에 들어오는 1파섹 1파섹이 그곳에 노출된 이들을 우리 생활 방식으로 설득할 기회입니다. </String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterImmigration_Name</Label>
+    <String>성간 이민</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterImmigration_ShortDec</Label>
+    <String>외계인이 우리 행성에 정착하도록 장려합니다. 인구 증가율이 높아지지만 지지율이 낮아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterImmigration_Dec</Label>
+    <String>이민은 인구를 늘리고 귀중한 노동력을 공급하는 훌륭한 방법입니다. 하지만 모두가 외계인 이민을 찬성하는 것은 아닙니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOpenImmigration_Name</Label>
+    <String>개방 이민</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOpenImmigration_ShortDec</Label>
+    <String>외계인이 우리 행성에 정착하도록 장려합니다. 인구 증가율이 높아지지만 지지율이 낮아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOpenImmigration_Dec</Label>
+    <String>행성을 더 폭넓은 이민에 개방하면 인구 증가율을 크게 높일 수 있습니다. 하지만 일자리를 빼앗을지도 모르는 외계인이 함께 사는 것을 모든 백성이 반기지는 않을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOpenCitizenship_Name</Label>
+    <String>개방 시민권</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOpenCitizenship_ShortDec</Label>
+    <String>외계인이 우리 행성에 정착하도록 장려합니다. 인구 증가율이 높아지지만 지지율이 낮아집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOpenCitizenship_Dec</Label>
+    <String>어디서 왔는지는 더 이상 상관없습니다. 우리 행성을 집으로 삼고 싶다면 시민권을 드립니다.  이 정책이 모두를 기쁘게 하지는 않겠지만, 인구를 빠르게 늘리는 데 도움이 될 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalInfluence_Name</Label>
+    <String>문화적 영향력</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalInfluence_ShortDec</Label>
+    <String>기본 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다. 유명인을 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalInfluence_Dec</Label>
+    <String>우리 행성과 이웃 행성에서의 강한 문화적 존재감은 장기적으로 엄청난 잠재력을 지닙니다. 새로운 질량 투사기처럼 본능적인 매력은 없지만, 길게 보면 인류의 미래를 지키는 데 훨씬 효과적일지도 모릅니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalInfluence_Name</Label>
+    <String>문화적 영향력</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalInfluence_ShortDec</Label>
+    <String>기본 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalInfluence_Dec</Label>
+    <String>우리 행성과 이웃 행성에서의 강한 문화적 존재감은 장기적으로 엄청난 잠재력을 지닙니다. 새로운 질량 투사기처럼 본능적인 매력은 없지만, 길게 보면 인류의 미래를 지키는 데 훨씬 효과적일지도 모릅니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalOutreach_Name</Label>
+    <String>문화 확산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOutreach_ShortDec</Label>
+    <String>개선된 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOutreach_Dec</Label>
+    <String>우리의 문화적 성취를 시민과 이웃에게 퍼뜨리는 데 집중하는 시설을 지으면, 이 우주 영역에서 영향력이 한층 커지거나, 적어도 예술계에서 상을 더 받게 될 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalOutreach_Name</Label>
+    <String>문화 확산</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalOutreach_ShortDec</Label>
+    <String>개선된 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalOutreach_Dec</Label>
+    <String>우리의 문화적 성취를 시민과 이웃에게 퍼뜨리는 데 집중하는 시설을 지으면, 이 우주 영역에서 영향력이 한층 커지거나, 적어도 예술계에서 상을 더 받게 될 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterStellarEmigration_Name</Label>
+    <String>항성 이주</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellarEmigration_ShortDec</Label>
+    <String>고급 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterStellarEmigration_Dec</Label>
+    <String>인류는 은하 곳곳에서 존경받고 있으며, 이는 우리 문명의 성공을 보여 줍니다. 이주 절차를 더 쉽게 만들면 영향력을 더욱 넓게 퍼뜨릴 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeStellarEmigration_Name</Label>
+    <String>항성 이주</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeStellarEmigration_ShortDec</Label>
+    <String>고급 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeStellarEmigration_Dec</Label>
+    <String>인류는 은하 곳곳에서 존경받고 있으며, 이는 우리 문명의 성공을 보여 줍니다. 이주 절차를 더 쉽게 만들면 영향력을 더욱 넓게 퍼뜨릴 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalAssimilation_Name</Label>
+    <String>문화 동화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalAssimilation_ShortDec</Label>
+    <String>특수 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalAssimilation_Dec</Label>
+    <String>외계 문화에는 워낙 시대착오적인 생각이 많아서, 새로 온 이들의 문화적 겉치레를 재빨리 동화시키고 벗겨 내는 것이 큰 가치가 있을 것입니다. 그렇게 하면 우리 문화의 침투력과 수용도를 더욱 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalAssimilation_Name</Label>
+    <String>문화 동화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalAssimilation_ShortDec</Label>
+    <String>특수 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeCulturalAssimilation_Dec</Label>
+    <String>외계 문화에는 워낙 시대착오적인 생각이 많아서, 새로 온 이들의 문화적 겉치레를 재빨리 동화시키고 벗겨 내는 것이 큰 가치가 있을 것입니다. 그렇게 하면 우리 문화의 침투력과 수용도를 더욱 높일 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalDomination_Name</Label>
+    <String>문화 지배</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalDomination_ShortDec</Label>
+    <String>궁극의 문화 건물을 건설할 수 있습니다. 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalDomination_Dec</Label>
+    <String>은하에 우리 문화 말고 다른 문화란 없으며, 그렇지 않다고 주장하는 자는 이단자입니다. 아니면 그냥 멍청하거나요. 제정신인 모든 존재는 곧 우리의 유명인과 사상가 앞에 무릎 꿇을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalAffinity_Name</Label>
+    <String>문화적 친화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalAffinity_ShortDec</Label>
+    <String>문명이 승천을 준비합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalAffinity_Dec</Label>
+    <String>다른 우주들도 인류의 지혜와 문화의 혜택을 누릴 자격이 있습니다. 사실 그들이 아직 그걸 모른다는 게 좀 불쾌할 정도입니다. 우리 사상가들은 이제 다음 세계, 그리고 그 너머에 우리의 빛을 비출 계획을 준비하기 시작했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTechnologicalOutreach_Name</Label>
+    <String>기술 교류</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalOutreach_ShortDec</Label>
+    <String>15턴 동안 식민지 영향력 확산이 크게 늘어납니다. (최종 기술)</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalOutreach_Dec</Label>
+    <String>연구원들에게 그 거대한 두뇌를 다른 종족의 과학자와 연구원들에게 손을 내미는 방법, 그리고 우리 방식이 은하 전체의 기술 발전을 보장하는 최선의 방식임을 설득할 방법을 찾는 데 쓰라고 지시했습니다. </String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeTechnologicalOutreach_Name</Label>
+    <String>기술 교류</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeTechnologicalOutreach_ShortDec</Label>
+    <String>15턴 동안 식민지 영향력 확산이 크게 늘어납니다. (최종 기술)</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeTechnologicalOutreach_Dec</Label>
+    <String>연구원들에게 그 거대한 두뇌를 다른 종족의 과학자와 연구원들에게 손을 내미는 방법, 그리고 우리 방식이 은하 전체의 기술 발전을 보장하는 최선의 방식임을 설득할 방법을 찾는 데 쓰라고 지시했습니다. </String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoArtifacts_Name</Label>
+    <String>외계 아티팩트 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoArtifacts_ShortDec</Label>
+    <String>행성에서 발견한 외계 아티팩트를 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoArtifacts_Dec</Label>
+    <String>인류학자들은 여러 해 동안 다양한 아티팩트를 발굴해 왔습니다. 흔히 이 아티팩트들은 원시 토착 사회가 남긴 정체 모를 유물일 뿐이라고 여겨졌습니다.  그러나 우리 기술이 발전하면서, 이 아티팩트 중 일부가 실은 어떤 고대 외계 문명이 남긴 기술이라는 결론에 이르렀습니다.  이 새로운 이해를 바탕으로, 최고 과학자들은 발견하는 아티팩트마다 파운데이션을 지어 그 비밀을 풀자고 제안했습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoArcheology_Name</Label>
+    <String>외계 고고학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoArcheology_ShortDec</Label>
+    <String>선조 종족 연구가 늘어나 그들의 기술을 더 잘 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoArcheology_Dec</Label>
+    <String>우리는 꽤 오래전부터 선조 종족이라 불리는, 오래전에 사라진 외계 종족(또는 종족들)의 존재를 알고 있었습니다. 그들의 유물을 식별하도록 탐사 체계를 조정하는 데 시간이 걸렸지만, 이제 해냈으니 그들의 비밀 몇 가지를 알아낼 수 있기를 바랍니다.   선조 아티팩트 위에 파운데이션이라는 특수 과학 연구 시설을 지으면, 언론이 "충전"이라 부르는 선조 아티팩트의 1회 사용이 가능해집니다.  이 선조 기술을 활용하면 다른 문명보다 엄청난 우위를 차지할 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorStudies_Name</Label>
+    <String>선조 종족 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorStudies_ShortDec</Label>
+    <String>선조 종족 연구가 늘어나 그들의 기술을 더 잘 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorStudies_Dec</Label>
+    <String>선조 종족의 유물 몇 개를 연구할 기회를 얻으면서 그 속의 패턴을 감지할 수 있었고, 이를 바탕으로 앞으로의 선조 종족 연구에 큰 도움이 될 틀을 세웠습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecusorFoundations_Name</Label>
+    <String>고급 파운데이션</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecusorFoundations_ShortDec</Label>
+    <String>선조 종족 연구가 늘어나 그들의 기술을 더 잘 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecusorFoundations_Dec</Label>
+    <String>이번 기술 돌파구로 우리가 발견한 선조 아티팩트 위에 이른바 '파운데이션'을 짓기 시작할 수 있습니다. 파운데이션은 우리 기술을 그들의 기술과 연결해 선조 아티팩트를 한 번 더 사용(충전)할 수 있게 해 줍니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrescursorInsight_Name</Label>
+    <String>선조 통찰</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrescursorInsight_ShortDec</Label>
+    <String>선조 종족 연구가 늘어나 그들의 기술을 더 잘 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrescursorInsight_Dec</Label>
+    <String>선조 파운데이션 덕분에 우리 고유 기술을 선조 종족의 기술에 맞출 수 있었습니다. 그들의 기술은 여전히 대부분 수수께끼지만, 우리는 계속해서 그것을 우리 용도에 맞게 쓰는 방법을 찾고 있습니다.  이번 돌파구로 발견한 아티팩트 위에 더 강력한 파운데이션을 지어, 신비롭지만 강력한 선조 기술을 다시 한번 활용할 수 있게 됩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorInvestigation_Name</Label>
+    <String>선조 조사</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorInvestigation_ShortDec</Label>
+    <String>선조 종족 연구가 늘어나 그들의 기술을 더 잘 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorInvestigation_Dec</Label>
+    <String>선조 종족 유물을 연구하려면 매우 특수한 장비가 필요합니다. 선조 종족 전문가들이 상주하는 전용 시설을 지으면 이 놀라운 아티팩트를 최대한 활용할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorExploitation_Name</Label>
+    <String>선조 종족 활용</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorExploitation_ShortDec</Label>
+    <String>선조 종족 연구가 늘어나 그들의 기술을 더 잘 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorExploitation_Dec</Label>
+    <String>선조 종족 유물을 연구하려면 매우 특수한 장비가 필요합니다. 선조 종족 전문가들이 상주하는 전용 시설을 지으면 이 놀라운 아티팩트를 최대한 활용할 수 있을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorEngineering_Name</Label>
+    <String>선조 종족 공학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorEngineering_ShortDec</Label>
+    <String>선조 종족 연구가 늘어나 그들의 기술을 더 잘 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorEngineering_Dec</Label>
+    <String>이제 선조 종족의 기술 일부를 재현해 볼 수 있습니다. 이 작업을 계속하려면 극도로 발전된 제작 장비가 필요하겠지만, 다른 연구 프로그램에 줄 이득은 헤아릴 수 없을 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorUnderstanding_Name</Label>
+    <String>선조 종족 이해</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorUnderstanding_ShortDec</Label>
+    <String>선조 종족 연구가 늘어나 그들의 기술을 더 잘 활용할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorUnderstanding_Dec</Label>
+    <String>이제 선조 종족의 유물은 손쉽게 비밀을 드러내며, 우리는 직접 유물을 만들어 내기 직전까지 왔습니다. 선조 종족 기술에 대한 우리의 이해는 선조 종족 자신의 이해에 거의 맞먹습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterThePathTech_Name</Label>
+    <String>길</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterThePathTech_ShortDec</Label>
+    <String>크린 신전과 부처를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterThePathTech_Dec</Label>
+    <String>길은 고대 크린 종교의 핵심 교리입니다. 크린이 우주의 참된 도를 깨닫는 데 더 가까이 다가가기 위해 따라야 하는 핵심 가르침, 이상, 율법의 총체입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTheCallingTech_Name</Label>
+    <String>부름</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheCallingTech_ShortDec</Label>
+    <String>크린 선교회를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheCallingTech_Dec</Label>
+    <String>크린이 길을 걷기 시작하면, 다음 단계는 자신의 부름을 찾는 것입니다. 크린은 자신의 부름을 섬김으로써 크린의 도를 전한다는 우리 민족의 궁극적 목표에 이바지합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTheOrderTech_Name</Label>
+    <String>교단</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheOrderTech_ShortDec</Label>
+    <String>크린 교단과 성역을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheOrderTech_Dec</Label>
+    <String>크린 교단은 크린이 길의 마지막 걸음을 내디뎌 도를 찾도록 돕기 위해 세워졌습니다. 교단은 크린을 하나로 묶는 접착제이며, 결국 모든 이가 크린의 도를 찾도록 보장합니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTheWayTech_Name</Label>
+    <String>도</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheWayTech_ShortDec</Label>
+    <String>크린 신탁소를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheWayTech_Dec</Label>
+    <String>길의 끝에서 도를 찾게 됩니다. 도는 그것을 마주한 이에게 우주의 진리를 드러내며, 그렇게 깨우친 이에게 우주의 모든 존재가 하나로 살게 될 때까지 영원히 다른 이들이 길을 걷도록 도와야 한다고 가르칩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTheWayPerfection1_Name</Label>
+    <String>지도력의 도</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheWayPerfection1_ShortDec</Label>
+    <String>문명 전체의 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheWayPerfection1_Dec</Label>
+    <String>도를 따르는 이들은 길 잃은 이들을 가르치고 이끌 수 있어야 합니다. 선택된 소수는 크린과 모든 지성체의 미래를 지키는 데 더 알맞은 능력을 갖추기 위해 지도력의 도를 걷기로 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTheWayPerfection_Name</Label>
+    <String>크린의 도</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheWayPerfection_ShortDec</Label>
+    <String>문명 전체를 깨우칩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheWayPerfection_Dec</Label>
+    <String>도를 찾은 이들은 은하 전체가 우리와 함께 길을 걷도록 설득하는 일이 얼마나 중요한지 압니다. 그들의 일을 돕기 위해 할 수 있는 모든 일을 해야 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTheWayPerfection2_Name</Label>
+    <String>지복의 도</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheWayPerfection2_ShortDec</Label>
+    <String>문명 전체의 지지율이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTheWayPerfection2_Dec</Label>
+    <String>지복의 도는 크린이 모든 지성체를 길로 이끌려면 먼저 우리 문명 안에서 완벽한 조화를 이뤄야 한다고 가르칩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoEconomics_Name</Label>
+    <String>외계 경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoEconomics_ShortDec</Label>
+    <String>개선된 경제 건물을 건설할 수 있습니다. 기업가를 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoEconomics_Dec</Label>
+    <String>이 경제에서는 구매자와 판매자 사이의 거리가 워낙 멀어서 여러 경제학 이론을 다시 써야 했습니다. 최소한 온갖 복잡한 문제를 처리할 새로운 은행 및 경제 구조가 필요할 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterNonCrusadeXenoEconomics_Name</Label>
+    <String>외계 경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeXenoEconomics_ShortDec</Label>
+    <String>개선된 경제 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterNonCrusadeXenoEconomics_Dec</Label>
+    <String>이 경제에서는 구매자와 판매자 사이의 거리가 워낙 멀어서 여러 경제학 이론을 다시 써야 했습니다. 최소한 온갖 복잡한 문제를 처리할 새로운 은행 및 경제 구조가 필요할 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarBanking_Name</Label>
+    <String>성간 은행업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarBanking_ShortDec</Label>
+    <String>고급 경제 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarBanking_Dec</Label>
+    <String>이제 자본을 즉시 이전할 수 있습니다. 이로써 다양하고 창의적인 차익 거래 기회가 생겼고, 이를 통제하려면 새로운 규제와 은행 이론이 필요할 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterFinancialSectorsTech_Name</Label>
+    <String>금융 부문</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFinancialSectorsTech_ShortDec</Label>
+    <String>특수 경제 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFinancialSectorsTech_Dec</Label>
+    <String>전용 금융 부문은 문명 전체에 걸친 자본의 흐름을 원활하게 해, 필요한 곳에 더 많은 것이 지어지게 할 것입니다. 다시 말해 부의 창출이며, 이는 다양한 목적에 활용할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGalacticStockMarket_Name</Label>
+    <String>은하 증권 거래소</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticStockMarket_ShortDec</Label>
+    <String>궁극의 경제 건물을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticStockMarket_Dec</Label>
+    <String>이 은하에서 증권 거래소를 세우는 일은 놀라울 만큼 어려웠으며, 가장 최근의 통신 기술과 규제 역량의 발전 덕분에야 비로소 가능해졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEconomicStudy_Name</Label>
+    <String>경제 연구</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicStudy_ShortDec</Label>
+    <String>15턴 동안 문명의 재화가 크게 증가합니다. (최종 기술)</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicStudy_Dec</Label>
+    <String>적절한 대가만 치르면 연구원들이 식민지의 재화를 늘리는 여러 방법에 집중하도록 유도할 수 있는 모양입니다. 안타깝게도 이걸 오래 유지할 수는 없을 것입니다. 안 그러면 다들 민간 부문에서 훨씬 잘 먹고살 수 있다는 걸 깨닫게 될 테니까요. </String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarTrade_Name</Label>
+    <String>성간 무역</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarTrade_ShortDec</Label>
+    <String>기본 교역 건물을 건설할 수 있습니다. 교역로가 하나 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarTrade_Dec</Label>
+    <String>이웃과 물자를 교환하면 이론상 양쪽 모두 부유해지며, 그것만으로도 추구할 가치가 있습니다. 게다가 영리하게 굴면 상대보다 우리가 훨씬 더 부유해질 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGalacticTrade_Name</Label>
+    <String>은하 무역</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticTrade_ShortDec</Label>
+    <String>개선된 무역 건물을 건설할 수 있습니다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticTrade_Dec</Label>
+    <String>고정된 무역 거점을 세우고 그 주변에 생겨나는 시장을 장려하면, 은하 공동체 전체의 부가 우리 손을 거쳐 흐르게 될 것입니다. 아주 살짝 끈적한 우리 손을요.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterGalacticFacilitation_Name</Label>
+    <String>은하 무역 촉진</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticFacilitation_ShortDec</Label>
+    <String>고급 무역 건물을 건설할 수 있습니다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticFacilitation_Dec</Label>
+    <String>무역항을 거쳐 가는 물동량은 어마어마해서, 물자의 흐름을 원활하게 관리할 새 시설이 필요할 것입니다. 안전하게도요. 커다란 화물이 부두 노동자를 아주, 아주 납작하게 만든 일이 너무 잦았습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTradeMasters_Name</Label>
+    <String>무역의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeMasters_ShortDec</Label>
+    <String>특수 무역 건물을 건설할 수 있습니다. 무역로가 2개 추가됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeMasters_Dec</Label>
+    <String>우리 문명은 부와 무역의 대명사이며, 모든 지성체는 상품을 내놓을 만한 곳이 우리 시장뿐이라는 것을 압니다. 그리고 물론 그런 독점의 주인에게는 몇 가지 이점이 따라옵니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoEntertainment_Name</Label>
+    <String>외계 오락</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoEntertainment_ShortDec</Label>
+    <String>기본 오락 건물을 건설할 수 있습니다. 지지율이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoEntertainment_Dec</Label>
+    <String>국민의 지지 없이는 많은 것을 이룰 수 없습니다. 갖가지 오락으로 그들의 관심을 돌리는 것은 냉소적인 술책일지도 모르지만, 그들이 자주 그렇지 못한데도 이성적인 존재로 대하려 애쓰는 것보다는 쉬울 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarTourism_Name</Label>
+    <String>성간 관광</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarTourism_ShortDec</Label>
+    <String>개선된 오락 건물을 건설할 수 있습니다. 관광 수입을 거두기 시작합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarTourism_Dec</Label>
+    <String>우리 시민을 오락으로 즐겁게 할 뿐 아니라, 은하 이웃들의 우호적인 방문객도 끌어들일 수 있습니다. 이는 관계 개선에 도움이 될 뿐 아니라 추가 수입도 가져다줄 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWondersoftheGalaxy_Name</Label>
+    <String>은하의 경이</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWondersoftheGalaxy_ShortDec</Label>
+    <String>고급 관광 시설을 건설할 수 있습니다. 관광 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWondersoftheGalaxy_Dec</Label>
+    <String>은하 공동체가 인류가 얼마나 멋진지 깨닫기 시작했습니다. 아직 모른다면 곧 그렇게 말해 주는 맞춤형 광고를 내보낼 겁니다. 늘어날 관광 수입은 꽤 짭짤한 보너스가 될 것으로 보입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPilgrimageTech_Name</Label>
+    <String>순례</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPilgrimageTech_ShortDec</Label>
+    <String>특수 관광 시설을 건설할 수 있습니다. 관광 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPilgrimageTech_Dec</Label>
+    <String>이 은하에서 인류의 영역을 방문하고 싶어 하지 않는 존재는 단 하나도 없습니다. 많은 이에게는 종교적 의무이기도 합니다. 우리의 고향은 지성체가 알아 온 가장 중요한 목적지가 되었습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBlackMarketTech_Name</Label>
+    <String>암시장</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBlackMarketTech_ShortDec</Label>
+    <String>암시장을 만들 수 있다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBlackMarketTech_Dec</Label>
+    <String>우리가 최선을 다했는데도 노예 놈들은 종종 이런저런 돈 부스러기를 손에 넣는다. 거래할 장소를 주면 생산성을 높여 생산과 연구를 개선할 수 있다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDimensionalFazing_Name</Label>
+    <String>차원 위상화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazing_ShortDec</Label>
+    <String>적의 조준 체계를 교란합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazing_Dec</Label>
+    <String>차원 위상을 조작해 모든 함선을 조준하기 어렵게 만들고 방어 체계를 더 강력하게 할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus1_Name</Label>
+    <String>실드 위상화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus1_ShortDec</Label>
+    <String>함선의 실드 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus1_Dec</Label>
+    <String>실드 체계에 차원 위상화를 적용하는 방법을 찾아내, 이 우주의 빔 무기에 더 강해졌습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus_Name</Label>
+    <String>차원 방어 집중</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus_ShortDec</Label>
+    <String>함선의 실드 강도가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus_Dec</Label>
+    <String>차원 위상화로 기존 방어 체계를 더 강인하게 만들 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus2_Name</Label>
+    <String>위상 요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus2_ShortDec</Label>
+    <String>함선의 요격 방어가 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus2_Dec</Label>
+    <String>요격 방어 체계에 차원 위상화를 적용하는 방법을 찾아내, 이 우주의 미사일 무기에 훨씬 강해졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus3_Name</Label>
+    <String>위상 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus3_ShortDec</Label>
+    <String>함선의 장갑이 강화됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDimensionalFazingFocus3_Dec</Label>
+    <String>장갑에 차원 위상화를 적용하는 방법을 찾아내, 이 우주의 키네틱 무기에 더 강해졌습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterXenoAnthropology_Name</Label>
+    <String>외계 인류학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoAnthropology_ShortDec</Label>
+    <String>외계 인류학 센터를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoAnthropology_Dec</Label>
+    <String>이 우주의 토착민들을 연구하면 그들과 더 잘 교류할 수 있습니다. 또한 그들에게 일을 처리하는 올바른 방식, 즉 우리 방식을 가르칠 수도 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAnthropologySpecialization1_Name</Label>
+    <String>적응형 인류학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAnthropologySpecialization1_ShortDec</Label>
+    <String>다른 종족과의 관계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAnthropologySpecialization1_Dec</Label>
+    <String>이 우주의 토착 방식에 적응하면 다른 종족들과 더 잘 교류하고 불행한 오해를 피할 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAnthropologySpecialization_Name</Label>
+    <String>인류학 특화</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAnthropologySpecialization_ShortDec</Label>
+    <String>다른 종족과의 관계가 개선됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAnthropologySpecialization_Dec</Label>
+    <String>이 우주의 토착 존재에 대한 연구를 특화하면 매우 도움이 될 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAnthropologySpecialization2_Name</Label>
+    <String>교육 인류학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAnthropologySpecialization2_ShortDec</Label>
+    <String>우리 영향력을 퍼뜨리는 데 도움이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAnthropologySpecialization2_Dec</Label>
+    <String>이 우주의 토착민들을 교육하면 영향력을 더 잘 퍼뜨릴 수 있습니다. 덕분에 분쟁 없이도 확장할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAnthropologySpecialization3_Name</Label>
+    <String>경제 인류학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAnthropologySpecialization3_ShortDec</Label>
+    <String>경제를 키우는 데 도움이 됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAnthropologySpecialization3_Dec</Label>
+    <String>이 우주의 토착민들을 연구하면 그들이 무엇을 가장 중시하는지 알아내, 그들의 욕망을 활용할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterUniversalOutreach_Name</Label>
+    <String>만능 교류</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUniversalOutreach_ShortDec</Label>
+    <String>만능 교류 센터를 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterUniversalOutreach_Dec</Label>
+    <String>우리는 이 우주의 방식을 통달했습니다. 이제 그 지식으로 토착민들과 더 잘 교류하며 은하에 영향력을 더욱 넓힐 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterFutureStudies_Name</Label>
+    <String>미래학</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFutureStudies_ShortDec</Label>
+    <String>미래학 센터를 만들 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFutureStudies_Dec</Label>
+    <String>우리가 아는 미래를 연구하면 이 차원의 운명에 영향을 미칠 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMarketingTech_Name</Label>
+    <String>마케팅</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMarketingTech_ShortDec</Label>
+    <String>이리디움 상점을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMarketingTech_Dec</Label>
+    <String>우리 매장과 시장은 단순히 이익을 내는 곳 이상입니다. 물론 이익도 확실히 냅니다만. 이곳은 회사의 얼굴이자 우리가 누구인지를 가장 진실하게 보여 주는 곳이며, 시장에서 영향력을 넓히는 데 도움이 됩니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarCommerce_Name</Label>
+    <String>성간 상업</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarCommerce_ShortDec</Label>
+    <String>이리디움 센터 시설을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarCommerce_Dec</Label>
+    <String>최신 제품과 서비스를 가장 돋보이게 선보이려면 신세대 소매 거점이 필요할 것입니다. 이리디움 센터는 건설되는 모든 행성의 경제 산출량을 높여 줄 것입니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterMarketingMasters_Name</Label>
+    <String>마케팅의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMarketingMasters_ShortDec</Label>
+    <String>이리디움 월드 시설을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterMarketingMasters_Dec</Label>
+    <String>은하 곳곳의 지성체가 이리디움 월드 복합 단지의 경이로움을 이야기합니다. 궁극의 소비 경험을 제공하는 이리디움 월드는 다른 어떤 구조물도 따라오지 못할 만큼 해당 행성의 경제를 끌어올립니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterThePathofShadows_Name</Label>
+    <String>그림자의 길</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterThePathofShadows_ShortDec</Label>
+    <String>그림자 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterThePathofShadows_Dec</Label>
+    <String>길을 찾지 못하는 이들, 심지어 길의 존재를 위협하는 이들은 언제나 있었습니다. 이런 영향에 맞서기 위해 크린 신앙은 그림자의 길을 세웠으며, 그 추종자들은 자신들만의 방식으로 크린의 번영을 지킵니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterShadowEnforcers_Name</Label>
+    <String>그림자 집행자</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShadowEnforcers_ShortDec</Label>
+    <String>집행의 신전을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShadowEnforcers_Dec</Label>
+    <String>길은 허가 없는 착취를 허락하지 않습니다. 허가는 그림자의 길을 걷는 이들에게 주어지며, 그들은 독실한 상인과 은행가들의 사업에 불운이 닥치지 않도록 그들에게서 십일조를 자유롭게 거둘 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterShadowTrade_Name</Label>
+    <String>그림자 무역</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShadowTrade_ShortDec</Label>
+    <String>수상한 물품의 거래를 허용하여 무역로 수입이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShadowTrade_Dec</Label>
+    <String>그림자의 길은 불신자들에게 가장 원하는 것을 주면 스스로 파멸할 것이라고 가르칩니다. 알맞은 '상품'을 갖춘 우리 상인들은 이제 고객들의 탐욕으로 이익을 낼 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterKrynnConversionTech_Name</Label>
+    <String>크린 개종</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKrynnConversionTech_ShortDec</Label>
+    <String>모든 행성의 관광 수입과 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKrynnConversionTech_Dec</Label>
+    <String>관광 분야의 통달이 마침내 결실을 맺고 있습니다. 우리 행성을 방문한 모든 이가 고향으로 돌아가 동족에게 길의 미덕을 찬양하고 싶은 충동에 사로잡힙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Master_Dec</Label>
+    <String>C</String>
+  </StringTable>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+</StringTableList>

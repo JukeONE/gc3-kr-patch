@@ -1,0 +1,1203 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the GalCiv editor -->
+<!-- ShipComponentText.xml -->
+ 
+  <StringTable>
+    <Label>PrototypeHyperDrive_Name</Label>
+    <String>시제 하이퍼드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrototypeHyperDrive_Dec</Label>
+    <String>건조하려면 프로메시온이 필요합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperDrive_Name</Label>
+    <String>하이퍼드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperDrive_Dec</Label>
+    <String>함선 이동력을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperdrivePlus_Name</Label>
+    <String>하이퍼드라이브 플러스</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperdrivePlus_Dec</Label>
+    <String>함선 이동력을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IonDrive_Name</Label>
+    <String>이온 드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>IonDrive_Dec</Label>
+    <String>함선 이동력을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarpDrive_Name</Label>
+    <String>워프 드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarpDrive_Dec</Label>
+    <String>함선 이동력을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperwarpDrive_Name</Label>
+    <String>하이퍼 워프 드라이브</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperwarpDrive_Dec</Label>
+    <String>함선 이동력을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarFolding_Name</Label>
+    <String>항성 접기</String>
+  </StringTable>
+  <StringTable>
+    <Label>StellarFolding_Dec</Label>
+    <String>함선 이동력을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thrusters_Name</Label>
+    <String>추진기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thrusters_Dec</Label>
+    <String>함선이 더 빨라지고 전투에서 기동성이 좋아집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IonThrusters_Name</Label>
+    <String>이온 추진기</String>
+  </StringTable>
+  <StringTable>
+    <Label>IonThrusters_Dec</Label>
+    <String>함선이 더 빨라지고 전투에서 기동성이 좋아집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldThrusters_Name</Label>
+    <String>필드 추진기</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldThrusters_Dec</Label>
+    <String>함선이 더 빨라지고 전투에서 기동성이 좋아집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InertialAcceleration_Name</Label>
+    <String>관성 가속</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialAcceleration_Dec</Label>
+    <String>함선이 더 빨라지고 전투에서 기동성이 좋아집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GravityManipulationField_Name</Label>
+    <String>중력 조작장</String>
+  </StringTable>
+  <StringTable>
+    <Label>GravityManipulationField_Dec</Label>
+    <String>함선이 더 빨라지고 전투에서 기동성이 좋아집니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrototypeSurveyModule_Name</Label>
+    <String>시제 탐사 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrototypeSurveyModule_Dec</Label>
+    <String>함선이 이상 현상을 탐사할 수 있게 하지만, 건조하려면 툴륨이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SurveyModule_Name</Label>
+    <String>탐사 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>SurveyModule_Dec</Label>
+    <String>함선이 이상 현상을 탐사할 수 있게 합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NavigationalSensors_Name</Label>
+    <String>항법 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>NavigationalSensors_Dec</Label>
+    <String>함선의 센서 범위를 넓힙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellerSensors_Name</Label>
+    <String>성간 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellerSensors_Dec</Label>
+    <String>함선의 센서 범위를 넓힙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SensorArray_Name</Label>
+    <String>센서 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>SensorArray_Dec</Label>
+    <String>함선의 센서 범위를 넓힙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldDetectors_Name</Label>
+    <String>장 탐지기</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldDetectors_Dec</Label>
+    <String>함선의 센서 범위를 넓힙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSensor_Name</Label>
+    <String>아공간 센서</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceSensor_Dec</Label>
+    <String>함선의 센서 범위를 넓힙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TargetingScanners_Name</Label>
+    <String>조준 스캐너</String>
+  </StringTable>
+  <StringTable>
+    <Label>TargetingScanners_Dec</Label>
+    <String>함선의 무기 명중률을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StealthField_Name</Label>
+    <String>회피 추진기</String>
+  </StringTable>
+  <StringTable>
+    <Label>StealthField_Dec</Label>
+    <String>함선이 적의 사격을 피하도록 돕습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JammingArray_Name</Label>
+    <String>회피 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>JammingArray_Dec</Label>
+    <String>함선이 적의 사격을 피하도록 돕습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BasicLifeSupport_Name</Label>
+    <String>생명 유지</String>
+  </StringTable>
+  <StringTable>
+    <Label>BasicLifeSupport_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnvironmentalSupport_Name</Label>
+    <String>환경 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnvironmentalSupport_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarSupport_Name</Label>
+    <String>항성 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>StellarSupport_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeepSpaceSupport_Name</Label>
+    <String>심우주 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>DeepSpaceSupport_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SupportFieldGenerator_Name</Label>
+    <String>지원장 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>SupportFieldGenerator_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StasisFieldGenerator_Name</Label>
+    <String>정체장 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>StasisFieldGenerator_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticSupport_Name</Label>
+    <String>수중 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>AquaticSupport_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticSupportSystem_Name</Label>
+    <String>수중 지원 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>AquaticSupportSystem_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LongRangeAquaticSupport_Name</Label>
+    <String>장거리 수중 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>LongRangeAquaticSupport_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RecyclingAquaticSupport_Name</Label>
+    <String>재활용 수중 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>RecyclingAquaticSupport_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LosslessAquaticSupport_Name</Label>
+    <String>무손실 수중 지원</String>
+  </StringTable>
+  <StringTable>
+    <Label>LosslessAquaticSupport_Dec</Label>
+    <String>함선의 사거리를 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrototypeEleriumWeapon_Name</Label>
+    <String>시제 엘레리움 빔</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrototypeEleriumWeapon_Dec</Label>
+    <String>빔 공격력을 높이지만, 제조하려면 엘레리움이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Lasers_Name</Label>
+    <String>레이저</String>
+  </StringTable>
+  <StringTable>
+    <Label>Lasers_Dec</Label>
+    <String>빔 공격력을 높입니다. 명중률이 높고
+발사 속도와 사거리의 균형이 잘 잡혀 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ParticalBeam_Name</Label>
+    <String>입자 빔</String>
+  </StringTable>
+  <StringTable>
+    <Label>ParticalBeam_Dec</Label>
+    <String>빔 공격력을 높입니다. 명중률이 높고
+발사 속도와 사거리의 균형이 잘 잡혀 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disrupters_Name</Label>
+    <String>디스럽터 포대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disrupters_Dec</Label>
+    <String>빔 공격력을 높입니다. 명중률이 높고
+발사 속도와 사거리의 균형이 잘 잡혀 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plasma_Name</Label>
+    <String>플라스마 포드</String>
+  </StringTable>
+  <StringTable>
+    <Label>Plasma_Dec</Label>
+    <String>빔 공격력을 높입니다. 명중률이 높고
+발사 속도와 사거리의 균형이 잘 잡혀 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Phasors_Name</Label>
+    <String>페이저 포드</String>
+  </StringTable>
+  <StringTable>
+    <Label>Phasors_Dec</Label>
+    <String>빔 공격력을 높입니다. 명중률이 높고
+발사 속도와 사거리의 균형이 잘 잡혀 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DoomRay_Name</Label>
+    <String>파멸 광선</String>
+  </StringTable>
+  <StringTable>
+    <Label>DoomRay_Dec</Label>
+    <String>빔 공격력을 높입니다. 명중률이 높고
+발사 속도와 사거리의 균형이 잘 잡혀 있습니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RapidRecharger_Name</Label>
+    <String>고속 재충전기</String>
+  </StringTable>
+  <StringTable>
+    <Label>RapidRecharger_Dec</Label>
+    <String>빔 무기의 발사 속도가 30% 늘어나지만 피해는 15% 줄어듭니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnergyAccelerator_Name</Label>
+    <String>에너지 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnergyAccelerator_Dec</Label>
+    <String>빔 사거리를 30% 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldLeach_Name</Label>
+    <String>실드 흡수</String>
+  </StringTable>
+  <StringTable>
+    <Label>ShieldLeach_Dec</Label>
+    <String>빔 무기가 실드의 50%를 무시하지만 피해는 25% 줄어듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldPunch_Name</Label>
+    <String>실드 관통</String>
+  </StringTable>
+  <StringTable>
+    <Label>ShieldPunch_Dec</Label>
+    <String>빔 무기가 실드의 66%를 무시합니다. 그래도 피해는 그대로입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeAntiMatterMissile_Name</Label>
+    <String>시제 반물질 미사일</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProtoTypeAntiMatterMissile_Dec</Label>
+    <String>미사일 공격력을 높이지만, 제조하려면 반물질이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Sparrow_Name</Label>
+    <String>반물질 미사일</String>
+  </StringTable>
+  <StringTable>
+    <Label>Sparrow_Dec</Label>
+    <String>미사일 공격력을 높이지만, 제조하려면 반물질이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Stinger_Name</Label>
+    <String>스팅어</String>
+  </StringTable>
+  <StringTable>
+    <Label>Stinger_Dec</Label>
+    <String>미사일 공격력을 높입니다. 피해가 크고 사거리가
+길며 명중률도 좋지만 발사 속도가 느립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Harpoon_Name</Label>
+    <String>하푼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Harpoon_Dec</Label>
+    <String>미사일 공격력을 높입니다. 피해가 크고 사거리가
+길며 명중률도 좋지만 발사 속도가 느립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhotonicWarhead_Name</Label>
+    <String>광자 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhotonicWarhead_Dec</Label>
+    <String>미사일 공격력을 높입니다. 피해가 크고 사거리가
+길며 명중률도 좋지만 발사 속도가 느립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhotonTorpedoes_Name</Label>
+    <String>광자 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhotonTorpedoes_Dec</Label>
+    <String>미사일 공격력을 높입니다. 피해가 크고 사거리가
+길며 명중률도 좋지만 발사 속도가 느립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NightmareTorpedoes_Name</Label>
+    <String>악몽 어뢰</String>
+  </StringTable>
+  <StringTable>
+    <Label>NightmareTorpedoes_Dec</Label>
+    <String>미사일 공격력을 높입니다. 피해가 크고  사거리가
+길며 명중률도 좋지만 발사 속도가 느립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissleAssister_Name</Label>
+    <String>미사일 보조 장치</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissleAssister_Dec</Label>
+    <String>미사일 무기의 발사 속도를 25% 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlingshotBooster_Name</Label>
+    <String>슬링샷 부스터</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlingshotBooster_Dec</Label>
+    <String>미사일 사거리를 25% 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ClusterWarheads_Name</Label>
+    <String>집속 탄두</String>
+  </StringTable>
+  <StringTable>
+    <Label>ClusterWarheads_Dec</Label>
+    <String>미사일 무기가 요격 방어를 100% 효율로 무력화합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaunchAssister_Name</Label>
+    <String>발사 보조 장치</String>
+  </StringTable>
+  <StringTable>
+    <Label>LaunchAssister_Dec</Label>
+    <String>미사일 무기의 발사 속도를 50% 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeDurantiumDriver_Name</Label>
+    <String>시제 듀란티움 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProtoTypeDurantiumDriver_Dec</Label>
+    <String>키네틱 공격력을 높이지만, 제조하려면 듀란티움이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cannon_Name</Label>
+    <String>듀란티움 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>Cannon_Dec</Label>
+    <String>키네틱 공격력을 높이지만, 제조하려면 듀란티움이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Railgun_Name</Label>
+    <String>레일건</String>
+  </StringTable>
+  <StringTable>
+    <Label>Railgun_Dec</Label>
+    <String>키네틱 공격력을 높입니다. 발사 속도가 매우 빠르지만,
+사거리가 짧고 명중률이 낮은 편입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PulseCannon_Name</Label>
+    <String>펄스 캐논</String>
+  </StringTable>
+  <StringTable>
+    <Label>PulseCannon_Dec</Label>
+    <String>키네틱 공격력을 높입니다. 발사 속도가 매우 빠르지만,
+사거리가 짧고 명중률이 낮은 편입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GravitonDriver_Name</Label>
+    <String>중력자 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>GravitonDriver_Dec</Label>
+    <String>키네틱 공격력을 높입니다. 발사 속도가 매우 빠르지만,
+사거리가 짧고 명중률이 낮은 편입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumDriver_Name</Label>
+    <String>양자 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>QuantumDriver_Dec</Label>
+    <String>키네틱 공격력을 높입니다. 발사 속도가 매우 빠르지만,
+사거리가 짧고 명중률이 낮은 편입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityDriver_Name</Label>
+    <String>특이점 드라이버</String>
+  </StringTable>
+  <StringTable>
+    <Label>SingularityDriver_Dec</Label>
+    <String>키네틱 공격력을 높입니다. 발사 속도가 매우 빠르지만,
+사거리가 짧고 명중률이 낮은 편입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RapidReload_Name</Label>
+    <String>고속 재장전</String>
+  </StringTable>
+  <StringTable>
+    <Label>RapidReload_Dec</Label>
+    <String>키네틱 무기의 발사 속도가 50% 늘어나지만, 키네틱 명중률은 15% 줄어듭니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KineticAccelerator_Name</Label>
+    <String>키네틱 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>KineticAccelerator_Dec</Label>
+    <String>키네틱 무기 사거리를 50% 늘립니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArmorPiercing_Name</Label>
+    <String>철갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArmorPiercing_Dec</Label>
+    <String>키네틱 무기가 장갑을 100% 효율로 무력화합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Deflectors_Name</Label>
+    <String>디플렉터</String>
+  </StringTable>
+  <StringTable>
+    <Label>Deflectors_Dec</Label>
+    <String>실드 강도를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldGenerators_Name</Label>
+    <String>실드 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>ShieldGenerators_Dec</Label>
+    <String>실드 강도를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BarrierFields_Name</Label>
+    <String>방벽장</String>
+  </StringTable>
+  <StringTable>
+    <Label>BarrierFields_Dec</Label>
+    <String>실드 강도를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceFields_Name</Label>
+    <String>역장</String>
+  </StringTable>
+  <StringTable>
+    <Label>ForceFields_Dec</Label>
+    <String>실드 강도를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InvulnerabilityField_Name</Label>
+    <String>무적장</String>
+  </StringTable>
+  <StringTable>
+    <Label>InvulnerabilityField_Dec</Label>
+    <String>실드 강도를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Chaff_Name</Label>
+    <String>채프</String>
+  </StringTable>
+  <StringTable>
+    <Label>Chaff_Dec</Label>
+    <String>요격 방어를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointDefense_Name</Label>
+    <String>요격 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointDefense_Dec</Label>
+    <String>요격 방어를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ECM_Name</Label>
+    <String>ECM</String>
+  </StringTable>
+  <StringTable>
+    <Label>ECM_Dec</Label>
+    <String>요격 방어를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DroneSentries_Name</Label>
+    <String>드론 보초</String>
+  </StringTable>
+  <StringTable>
+    <Label>DroneSentries_Dec</Label>
+    <String>요격 방어를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArreonMissileDefense_Name</Label>
+    <String>아레온 미사일 방어</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArreonMissileDefense_Dec</Label>
+    <String>요격 방어를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HullPlating_Name</Label>
+    <String>선체 도금</String>
+  </StringTable>
+  <StringTable>
+    <Label>HullPlating_Dec</Label>
+    <String>장갑 등급을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TitaniumPlating_Name</Label>
+    <String>티타늄 도금</String>
+  </StringTable>
+  <StringTable>
+    <Label>TitaniumPlating_Dec</Label>
+    <String>장갑 등급을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumComposite_Name</Label>
+    <String>듀란티움 복합재</String>
+  </StringTable>
+  <StringTable>
+    <Label>DurantiumComposite_Dec</Label>
+    <String>장갑 등급을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KanviumLaminate_Name</Label>
+    <String>칸비움 적층재</String>
+  </StringTable>
+  <StringTable>
+    <Label>KanviumLaminate_Dec</Label>
+    <String>장갑 등급을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZeroPointArmor_Name</Label>
+    <String>영점 장갑</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZeroPointArmor_Dec</Label>
+    <String>장갑 등급을 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumHullReinforcement_Name</Label>
+    <String>툴륨 선체 보강</String>
+  </StringTable>
+  <StringTable>
+    <Label>DurantiumHullReinforcement_Dec</Label>
+    <String>함선의 내구도를 높이지만, 제조하려면 툴륨이 필요합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hull Integrity Generator_Name</Label>
+    <String>선체 무결성 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>Hull Integrity Generator_Dec</Label>
+    <String>함선의 내구도를 높이고 수리 속도도 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArceanHullReinforcement_Name</Label>
+    <String>아르케안 선체 보강</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHullReinforcement_Dec</Label>
+    <String>함선의 내구도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StructuralEnhancement_Name</Label>
+    <String>구조 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>StructuralEnhancement_Dec</Label>
+    <String>함선이 전투 중에 스스로 수리할 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SelfHealingHulls_Name</Label>
+    <String>자가 치유 선체</String>
+  </StringTable>
+  <StringTable>
+    <Label>SelfHealingHulls_Dec</Label>
+    <String>함선이 전투 중에 스스로 수리할 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonyModule_Name</Label>
+    <String>식민 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>ColonyModule_Dec</Label>
+    <String>함선이 식민지를 건설할 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TorianColonyModule_Name</Label>
+    <String>식민 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianColonyModule_Dec</Label>
+    <String>함선이 식민지를 건설할 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConstructorModule_Name</Label>
+    <String>건설 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConstructorModule_Dec</Label>
+    <String>함선이 스타베이스를 건설할 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CargoModule_Name</Label>
+    <String>화물 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>CargoModule_Dec</Label>
+    <String>함선이 교역로를 개설할 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TorianCargoModule_Name</Label>
+    <String>화물 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCargoModule_Dec</Label>
+    <String>함선이 교역로를 개설할 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TransportModule_Name</Label>
+    <String>수송 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>TransportModule_Dec</Label>
+    <String>함선이 행성을 침공할 수 있게 합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdvancedTransportModule_Name</Label>
+    <String>고급 수송 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdvancedTransportModule_Dec</Label>
+    <String>함선이 행성을 침공할 수 있게 하며, 요격 드론 2기를 싣고 다닙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AssaultCarrier Module_Name</Label>
+    <String>함재기 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>AssaultCarrier Module_Dec</Label>
+    <String>빠르고 치명적인 강습 전투기 2기를 싣고 다닙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DroneCarrierModule_Name</Label>
+    <String>드론 항공모함 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>DroneCarrierModule_Dec</Label>
+    <String>작지만 고약한 요격 드론 2기를 싣고 다닙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GuardianCarrierModule_Name</Label>
+    <String>수호 드론 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>GuardianCarrierModule_Dec</Label>
+    <String>작지만 튼튼한 수호 드론 2기를 싣고 다닙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EscortCarrierModule_Name</Label>
+    <String>대용량 함재기 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>EscortCarrierModule_Dec</Label>
+    <String>빠르고 치명적인 강습 전투기 3기를 싣고 다닙니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldGenerator_Name</Label>
+    <String>장 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldGenerator_Dec</Label>
+    <String>함대의 모든 함선에 기본 실드 체계를 만들어 줍니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldAugmentationArray_Name</Label>
+    <String>장 증폭 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldAugmentationArray_Dec</Label>
+    <String>함대 내 모든 함선의 실드 강도를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeachingField_Name</Label>
+    <String>흡수장</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeachingField_Dec</Label>
+    <String>적 함선의 실드 강도를 50% 낮춥니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BarrierFieldGenerator_Name</Label>
+    <String>방벽장 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>BarrierFieldGenerator_Dec</Label>
+    <String>함대의 모든 함선에 강력한 실드 체계를 만들어 줍니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileDisruptor_Name</Label>
+    <String>미사일 교란기</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileDisruptor_Dec</Label>
+    <String>함대 전체를 보호하는 기본 요격 방어 체계를 만듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointAugmentationArray_Name</Label>
+    <String>요격 증폭 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointAugmentationArray_Dec</Label>
+    <String>함대 전체의 요격 방어를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointDisruption_Name</Label>
+    <String>요격 교란</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointDisruption_Dec</Label>
+    <String>적 함대의 요격 방어를 50% 낮춥니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointDefenseArray_Name</Label>
+    <String>요격 방어 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointDefenseArray_Dec</Label>
+    <String>함대 전체를 보호하는 강력한 요격 방어 배열을 만듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntegrityField_Name</Label>
+    <String>무결성장</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntegrityField_Dec</Label>
+    <String>함대 내 모든 함선의 장갑 강도를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HullEnhancementField_Name</Label>
+    <String>선체 강화장</String>
+  </StringTable>
+  <StringTable>
+    <Label>HullEnhancementField_Dec</Label>
+    <String>함대 내 모든 함선의 장갑 강도를 높입니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntegrityDisruptor_Name</Label>
+    <String>무결성 교란기</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntegrityDisruptor_Dec</Label>
+    <String>적 함대 장갑의 무결성을 낮춥니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StructuralEnhancementField_Name</Label>
+    <String>구조 강화장</String>
+  </StringTable>
+  <StringTable>
+    <Label>StructuralEnhancementField_Dec</Label>
+    <String>전투 중 함대의 모든 함선을 천천히 수리합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepairDrones_Name</Label>
+    <String>수리 드론</String>
+  </StringTable>
+  <StringTable>
+    <Label>RepairDrones_Dec</Label>
+    <String>전투 중 함대의 모든 함선을 수리합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteProjectionArray_Name</Label>
+    <String>나노봇 투사 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteProjectionArray_Dec</Label>
+    <String>전투 중 함대의 모든 함선을 빠르게 수리합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeamAssist_Name</Label>
+    <String>빔 보조</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeamAssist_Dec</Label>
+    <String>함대 내 모든 빔 무기의 발사 속도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeamMagnificationArray_Name</Label>
+    <String>빔 증폭 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeamMagnificationArray_Dec</Label>
+    <String>함대 내 모든 함선의 빔 공격력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileGuidanceSystem_Name</Label>
+    <String>미사일 유도 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceSystem_Dec</Label>
+    <String>함대 내 모든 미사일 무기의 명중률을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileGuidanceArray_Name</Label>
+    <String>미사일 유도 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceArray_Dec</Label>
+    <String>함대 내 모든 미사일 무기의 피해를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InertialDampeners_Name</Label>
+    <String>관성 감쇠기</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialDampeners_Dec</Label>
+    <String>함대 내 모든 키네틱 무기의 피해를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InertialFieldProjector_Name</Label>
+    <String>관성장 투사기</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialFieldProjector_Dec</Label>
+    <String>함대 내 모든 키네틱 무기의 피해를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AccelerationField_Name</Label>
+    <String>가속장</String>
+  </StringTable>
+  <StringTable>
+    <Label>AccelerationField_Dec</Label>
+    <String>함대 내 모든 키네틱 무기의 사거리를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TargetingArray_Name</Label>
+    <String>조준 배열</String>
+  </StringTable>
+  <StringTable>
+    <Label>TargetingArray_Dec</Label>
+    <String>함대 내 모든 함선의 무기 명중률을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceTargetingGrid_Name</Label>
+    <String>아공간 조준 격자</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceTargetingGrid_Dec</Label>
+    <String>함대 내 모든 함선의 무기 명중률을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JammingFieldGenerator_Name</Label>
+    <String>회피장 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>JammingFieldGenerator_Dec</Label>
+    <String>함대가 적의 사격을 피하도록 조율합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldDisruption_Name</Label>
+    <String>장 교란</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldDisruption_Dec</Label>
+    <String>함대가 적의 사격을 피하도록 조율합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WakeGenerator_Name</Label>
+    <String>항적 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>WakeGenerator_Dec</Label>
+    <String>함대 내 모든 함선의 전술 속도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlipstreamGenerator_Name</Label>
+    <String>슬립스트림 생성기</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlipstreamGenerator_Dec</Label>
+    <String>함대 내 모든 함선의 전술 속도를 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepulsorField_Name</Label>
+    <String>척력장</String>
+  </StringTable>
+  <StringTable>
+    <Label>RepulsorField_Dec</Label>
+    <String>전투 중 모든 적 함선의 전술 속도를 낮춥니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarAccelerator_Name</Label>
+    <String>항성 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>StellarAccelerator_Dec</Label>
+    <String>함대 내 모든 함선의 이동력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlipstreamAccelerator_Name</Label>
+    <String>슬립스트림 가속기</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlipstreamAccelerator_Dec</Label>
+    <String>함대 내 모든 함선의 이동력을 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnvironmentalShieldModule_Name</Label>
+    <String>환경 차폐 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnvironmentalShieldModule_Dec</Label>
+    <String>함대의 모든 함선을 해로운 성운 효과에 면역으로 만듭니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StasisFieldModule_Name</Label>
+    <String>정체장 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>StasisFieldModule_Dec</Label>
+    <String>함대 내 모든 함선의 사거리를 늘립니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DivineTempleSupportModule_Name</Label>
+    <String>신성한 신전 모듈</String>
+  </StringTable>
+  <StringTable>
+    <Label>DivineTempleSupportModule_Dec</Label>
+    <String>함대 내 모든 함선의 모든 방어를 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProtectionField_Name</Label>
+    <String>선조 보호장</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorProtectionField_Dec</Label>
+    <String>함대 내 모든 함선의 모든 방어를 크게 높입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZalonDefenseSystem_Name</Label>
+    <String>잘론 방어 체계</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZalonDefenseSystem_Dec</Label>
+    <String>함대 내 모든 함선의 공격력을 높이고, 전투 중 모든 적 함선의 방어를 낮춥니다.</String>
+  </StringTable>
+ 
+</StringTableList>

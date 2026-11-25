@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+	<StringTable>
+		<Label>SnathiModel_01_Name</Label>
+		<String>스나시 모델 01</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_02_Name</Label>
+		<String>스나시 모델 02</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_03_Name</Label>
+		<String>스나시 모델 03</String>
+	</StringTable>
+	
+	<StringTable>
+	<Label>SnathiModel_04_Name</Label>
+	<String>스나시 모델 04</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_05_Name</Label>
+		<String>스나시 모델 05</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_06_Name</Label>
+		<String>스나시 모델 06</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_07_Name</Label>
+		<String>스나시 모델 07</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_08_Name</Label>
+		<String>스나시 모델 08</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_09_Name</Label>
+		<String>스나시 모델 09</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_10_Name</Label>
+		<String>스나시 모델 10</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_11_Name</Label>
+		<String>스나시 모델 11</String>
+	</StringTable>
+
+	<StringTable>
+	<Label>SnathiModel_12_Name</Label>
+	<String>스나시 모델 12</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_13_Name</Label>
+		<String>스나시 모델 13</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_14_Name</Label>
+		<String>스나시 모델 14</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_15_Name</Label>
+		<String>스나시 모델 15</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_16_Name</Label>
+		<String>스나시 모델 16</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_17_Name</Label>
+		<String>스나시 모델 17</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_18_Name</Label>
+		<String>스나시 모델 18</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_19_Name</Label>
+		<String>스나시 모델 19</String>
+	</StringTable>
+	
+	<StringTable>
+	<Label>SnathiModel_20_Name</Label>
+	<String>스나시 모델 20</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_21_Name</Label>
+		<String>스나시 모델 21</String>
+	</StringTable>
+	
+	<StringTable>
+	<Label>SnathiModel_22_Name</Label>
+	<String>스나시 모델 22</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_23_Name</Label>
+		<String>스나시 모델 23</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_24_Name</Label>
+		<String>스나시 모델 24</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_25_Name</Label>
+		<String>스나시 모델 25</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_26_Name</Label>
+		<String>스나시 모델 26</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_27_Name</Label>
+		<String>스나시 모델 27</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_28_Name</Label>
+		<String>스나시 모델 28</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>SnathiModel_29_Name</Label>
+		<String>스나시 모델 29</String>
+	</StringTable>
+
+
+	<StringTable>
+	<Label>SnathiModel_30_Name</Label>
+	<String>스나시 모델 30</String>
+	</StringTable>
+
+  <StringTable>
+    <Label>SnathiModel_31_Name</Label>
+    <String>스나시 모델 31</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SnathiModel_32_Name</Label>
+    <String>스나시 모델 32</String>
+  </StringTable>
+
+</StringTableList>

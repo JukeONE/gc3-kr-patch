@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_AbilityText.xml -->
+ 
+  <StringTable>
+    <Label>WarProfiteersAbility_Name</Label>
+    <String>[ICON=RaceType_CarbonBased_Icon] 전쟁 모리배</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarProfiteersAbility_ShortName</Label>
+    <String>전쟁 모리배</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarProfiteersAbility_Dec</Label>
+    <String>전쟁 중인 종족과 맺은 교역로에서 200% 보너스를 받습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ExterminatorsAbility_Name</Label>
+    <String>[ICON=RaceType_Synthetic_Icon] 박멸자</String>
+  </StringTable>
+  <StringTable>
+    <Label>ExterminatorsAbility_ShortName</Label>
+    <String>박멸자</String>
+  </StringTable>
+  <StringTable>
+    <Label>ExterminatorsAbility_Dec</Label>
+    <String>적 행성을 박멸하고 독성화하는 데 쓸 수 있는 포자 무기를 건조할 수 있습니다.</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

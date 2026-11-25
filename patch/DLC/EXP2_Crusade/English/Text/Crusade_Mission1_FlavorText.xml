@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Crusade_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴을 물리친 인류는 마땅히 자신의 것이었던 것을 되찾았고, 증오하는 적의 콧대를 꺾었습니다.
+
+하지만 드렝긴은 여전히 엄청난 위협입니다. 드렝긴의 위협을 영원히 끝낼 수 있는 유물이 있다는 알타리안의 소식은 조사해 볼 가치가 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>압도적인 힘에도 불구하고 테란 함대는 지구를 지키지 못했습니다. 인류에게 암흑의 시대가 다가옵니다...</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>D.L. 브래들리다. 대단한 함대를 모았군, 앨런 장군. 선조 방어막 뒤에서 보낸 시간을 잘 활용한 모양이야.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>딱 맞춰 돌아오셨습니다. 함선을 세워 둘 자리가 모자라던 참이었거든요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 방어막을 우리 손으로 없애지 못한 게 좀 아쉽습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneMessage_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이제야 오셨군요, 제독님. 지구 사람들은 드렝긴이 저지른 죄의 대가를 치르게 할 준비가 되어 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드디어 자유로워진 걸 보니 기쁘군. 이제 드렝긴을 은하에서 몰아내는 걸 도와줄 수 있겠어.
+
+지구 주변 섹터를 확보할 만한 함대가 있는 것 같으니 그것부터 부탁하지. 나는 크루세이더를 이끌고 돌아가 아르케안의 도움을 얻어 오겠네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리에게 신세 진 동맹이 있으면 좋겠지요. 그럼 주변 섹터 확보를 맡겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋으실 대로 하십시오. 제독님 없이도 해낼 수 있습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>의욕이 넘치는군, 장군. 더 좋은 건 유능해 보인다는 거지. 그렇다면 드렝긴을 마침내 은하에서 몰아낼 수 있게 해 줄 임무를 주겠네. 지구 주변 성계들을 확보하라. 
+
+그동안 나는 크루세이더를 이끌고 아르케아로 돌아가 그들을 괴롭히는 적들로부터 지켜 줄 생각이네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아르케안을 쓸모 있는 동맹으로 만들 수 있다면 그만한 가치가 있겠지요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 주변 섹터를 확보한 다음, 우리가 잃은 나머지 모든 걸 되찾겠습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리도 쉬운 길을 걸어온 건 아니네, 장군. 은하의 4분의 1을 뚫고 와야 했고, 손실도 적지 않았지. 
+
+그런데 자네 함대의 역량을 보니 나머지 주변 섹터 확보는 자네에게 맡겨도 될 것 같군. 우리는 아르케아로 돌아가야 하네. 우리가 돌아오는 데 그들이 큰 도움을 줬고, 드렝긴을 짓밟으려면 얻을 수 있는 동맹은 모두 필요하네.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>요즘 지구 사람들은 우호적인 외계인의 운명에도 별 관심이 없습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제독님, 매번 우리를 실망시키는 이 외계인들을 그만 구해 줘야 하지 않겠습니까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse3a_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이해하네, 장군. 하지만 드렝긴과의 전쟁에서 이긴다 해도 모두와 싸울 수는 없네. 언젠가는 친구가 필요할 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse3a_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇게 말씀하신다면야.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse3b_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아니, 그렇게 생각하지 않네, 장군. 드렝긴과의 전쟁에서 이긴다 해도 모두와 싸울 수는 없네. 언젠가는 친구가 필요할 걸세.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnOneResponse3b_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇게 말씀하신다면야.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnThreeMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>장군님, 드렝긴 함대 여럿이 지구로 접근하는 것이 포착되었습니다. 크루세이더가 떠나는 걸 본 게 틀림없습니다.
+
+그래도 무장은 꽤 가벼워 보입니다. 우리가 그동안 무엇을 했는지 모르는 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnThreeMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럼 보여 주자고, 안 그래?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_TurnThreeMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>이놈들은 그만둘 때를 모르는군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DrenginFleet1Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>장군님, 그 드렝긴 박멸자 함선의 잔해를 분석해 보니 포자 모듈을 싣고 있었던 것 같습니다. 코라스 몰락 이후로 처음 보는 겁니다. 다만 이번 것은 훨씬 강력해 보입니다. 이런 장치에 당한 행성은 다시는 생명을 유지할 수 없을 겁니다.  
+
+더 나쁜 건 한 척이 더 오고 있다는 겁니다. 그게 지구에 닿으면 인류의 요람은 영원히 사라집니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DrenginFleet1Destroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇게 되게 둘 순 없지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DrenginFleet2Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>장군님, 그 드렝긴 박멸자 함선의 잔해를 분석해 보니 포자 모듈을 싣고 있었던 것 같습니다. 코라스 몰락 이후로 처음 보는 겁니다. 다만 이번 것은 훨씬 강력해 보입니다. 이런 장치에 당한 행성은 다시는 생명을 유지할 수 없을 겁니다.  
+
+더 나쁜 건 한 척이 더 오고 있다는 겁니다. 그게 지구에 닿으면 인류의 요람은 영원히 사라집니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DrenginFleet2Destroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇게 되게 둘 순 없지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DrenginSpore2DestroyedSecond_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>두 번째 박멸자 함선도 처리했습니다, 장군님. 탐지기에는 아무것도 없습니다. 더는 없기를 바랍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DrenginSpore2DestroyedSecond_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그러길 바라야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DrenginSpore1DestroyedSecond_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>두 번째 박멸자 함선도 처리했습니다, 장군님. 탐지기에는 아무것도 없습니다. 더는 없기를 바랍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DrenginSpore1DestroyedSecond_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그러길 바라야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_IncomingMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>잠깐만요. 옛 외교 채널로 메시지가 들어오고 있습니다. 알타리안입니다!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_IncomingMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_IncomingMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그 잘난 척하는 파란 친구들이 이번엔 또 뭘 원하는지 궁금하군. 연결하게.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>인간 여러분. 저는 알타리안 연맹의 아카리 말라라 대사입니다. 우리의 사촌이 그 방어막 뒤에서 기나긴 세월을 견디고 살아남은 것을 보니 이루 말할 수 없이 기쁩니다. 
+
+아주 중대한 일로 의논드릴 것이 있습니다. 다만 무엇보다 보안이 중요합니다. 이 만남은 저희 종족에게조차 비밀로 해야 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>물론입니다, 아카리. 이 만남을 어떻게 준비하길 원하십니까?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>지금은 우리 행성부터 챙겨야 합니다, 아카리. 만나는 드리겠지만, 그 이상은 없습니다.   </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다. 저희가 계약한 용병이 한 명 있는데, 남다른 재주를 가진 밀수업자입니다. 지금 그에게 지구에서 여러분을 만나라고 지시하겠습니다. 그가 도착하면 저를 어디서 태우면 될지 알려 줄 겁니다. 지구에서 꽤 떨어진 경유지가 될 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>감사합니다. 곧 다시 이야기하지요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianMessage2NoBazaar_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>좋습니다. 저희가 계약한 용병이 한 명 있는데, 남다른 재주를 가진 밀수업자입니다. 그와 접촉하려면 은하 바자를 찾으셔야 합니다. 그렇게 하시면 그가 저를 어디서 태우면 될지 알려 줄 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianMessage2NoBazaar_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>감사합니다. 곧 다시 이야기하지요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_HireMercenary_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>반갑소, 인간. 밀수업자요. 날 찾는 데 꽤 오래 걸렸군. 
+
+아카리 말라라가 이미 날 고용했으니 아직 지갑은 열지 마시오. 그녀는 여기서 꽤 떨어진 경유지에서 자기를 태워 오라고 했소. 어떻게 하는 게 좋을지는 당신들이 정하시오.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_HireMercenary_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇게 하지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_HireMercenary_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>고맙소, 밀수업자 씨.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_CollectAltarianLeaderTrigger_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아카리 말라라를 태웠소, 인간. 이제 그녀를 지구로 데려갈 차례요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_CollectAltarianLeaderTrigger_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠소, 밀수업자.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DeliverAltarianLeaderTrigger_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>만나 주셔서 감사합니다, 앨런 장군. 인간을 다시 직접 보니 반갑군요. 은하는 여러분이 있어서 더 나은 곳이라고 생각합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DeliverAltarianLeaderTrigger_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>감사합니다. 저도 다시 뵙게 되어 반갑습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_DeliverAltarianLeaderTrigger_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴은 기회가 있을 때 우리를 죽이지 않은 걸 후회하게 될 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianInterruption1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>감사합니다.
+
+솔직히 장군님의 태도에 놀랐습니다. 선조 방어막 뒤에 오래 갇혀 있었으니 원한이 깊을 줄 알았거든요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianInterruption1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>조금은요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianInterruption1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>아, 깊지요. 드렝긴은 자기들이 한 짓의 대가를 치를 겁니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianInterruption2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴에게 복수하고 싶은 마음은 충분히 이해합니다. 하지만 그게 현명한 일일까요?
+
+주제넘은 말을 하려는 건 아닙니다. 하지만 고통을 독점한 건 여러분만이 아닙니다. 많은 알타리안도 드렝긴의 손에 목숨을 잃었습니다. 그래도 저희 종족은 오직 평화만을 원합니다. 복수가 아니라요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianInterruption2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>잘됐군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianInterruption2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>우리가 어떻게 느껴야 할지 가르치려 들지 마시오, 알타리안.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianInterruption3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>알겠습니다. 원래 전하려던 소식에서 벗어났군요. 
+
+D.L. 브래들리가 이 우주로 가져온 거대한 함선 크루세이더는 베인이라는 무시무시한 유물로 움직입니다. 저희 종족은 이 유물과 얽힌 역사가 있습니다. 저희 역사 속 수많은 대재앙의 한가운데에 이 유물이 있었습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianInterruption3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>끔찍하게 들리는군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianInterruption3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그렇다면 그게 이제 우리 손에 있다니 다행이군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>끔찍하지요. 더 나쁜 건, 베인이 이 우주에 나타나면서 드레드 로드의 다른 강력한 유물들이 깨어났다는 겁니다. 이 유물들이 베인과 합쳐지면 은하를 파괴할 힘을 갖게 됩니다. 
+
+저희는 이를 막아야 한다고 봅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>합당한 말씀 같군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럴지도요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>다행일 리 없습니다. 베인이 이 우주에 나타나면서 드레드 로드의 다른 강력한 유물들이 깨어났습니다. 이 유물들이 베인과 합쳐지면 은하를 파괴할 힘을 갖게 됩니다. 
+
+저희는 이를 막아야 한다고 봅니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>합당한 말씀 같군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그럴지도요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>저희는 여러분과 동맹을 맺고 문명 재건을 도울 용의가 있습니다. 다만 저희 식민지를 지키는 데 도움이 좀 필요한데, 여러분처럼 강력한 함대에게는 사소한 일일 겁니다. 
+
+하지만 가장 중요한 건, 이 드레드 로드 유물들을 손에 넣으려 하지 않겠다고 약속하셔야 한다는 겁니다. 베인 하나만으로도 충분히 위험합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>물론 돕겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>먼저 그 유물들이 어디 있는지 알려 주시죠. 우리가 지킬 수 있도록.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>저희는 여러분과 동맹을 맺고 문명 재건을 도울 용의가 있습니다. 다만 저희 식민지를 지키는 데 도움이 좀 필요한데, 여러분처럼 강력한 함대에게는 사소한 일일 겁니다. 
+
+하지만 가장 중요한 건, 이 드레드 로드 유물들을 손에 넣으려 하지 않겠다고 약속하셔야 한다는 겁니다. 베인 하나만으로도 충분히 위험합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>물론 돕겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse4_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>먼저 그 유물들이 어디 있는지 알려 주시죠. 우리가 지킬 수 있도록.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>제가 바라던 바로 그 대답입니다. 그럼 결정되었습니다. 오늘 알타리안과 테란은 새롭고 위대한 동맹을 맺습니다. 우리 종족들이 영원히 평화 속에 살기를.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>동의합니다. 우리가 영원히 평화 속에 살기를.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse5_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그러죠. 좋습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse6_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>어두운 면이 드러나는군요, 인간. 탈란이 여러분에 대해 옳았던 게 아닐까 걱정됩니다. 안타깝군요. 이 만남은 완전히 시간 낭비였습니다. </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianResponse6_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>당신만 그런 게 아니오, 알타리안.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianGift1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>안녕하십니까, 앨런 장군. 드렝긴과의 싸움을 돕기 위해 크레딧과 연구 자료를 좀 보내 드렸습니다. 여러분의 지능을 얕보는 것으로 받아들이지 말아 주십시오. 그저 다시 일어서는 걸 돕고 싶을 뿐입니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianGift1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>도와주셔서 감사합니다, 아카리.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianGift1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>얕보는 걸로 받아들이지 않도록 노력하지요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianGift2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>또 뵙는군요. 아직 이 지역의 드렝긴을 물리치지 못하셨군요. 너무 상심하지 마세요! 아직 은하 무대에서 다시 일어서는 중이시니까요. 도움이 되도록 크레딧과 연구 자료를 더 보내 드리겠습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianGift2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>도와주셔서 감사합니다, 아카리.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianGift2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>방금 전까지는 상심하지 않았는데요. 아무튼 고맙습니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianGift3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>드렝긴이 아직 이 섹터를 어슬렁거리는군요, 인간. 여러분처럼 막강한 함대를 가진 이를 붙잡아 둘 정도라면 꽤 만만찮은 상대인가 봅니다. 크레딧과 연구 자료를 더 보내 드리겠습니다. 이걸로 끝을 내실 수 있기를 바랍니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianGift3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>도와주셔서 감사합니다, 아카리.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianGift3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그러길 바랍니다. 당신들 선물을 더 받다간 못 견딜 것 같으니까요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianColonyLost_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>저희 식민지 하나를 잃었습니다, 앨런 장군! 저희를 지켜 주지 않을 거라면 이 동맹이 무슨 소용입니까? 
+
+이런 연극은 이제 그만하지요. 앞으로 저희 종족에게서 어떤 협력도 기대하지 마십시오. 탈란이 여러분에 대해 옳았던 게 아닐까 걱정됩니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianColonyLost_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>유감이군요.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_AltarianColonyLost_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>별 손해도 아니군.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_OnDrenginDefeat_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>잘했네, 앨런 장군. 자네가 주변 섹터를 확보한 덕분에 인류는 드렝긴과의 전쟁에서 튼튼한 기반을 갖게 될 걸세.
+
+지금쯤이면 드렝기에도 소식이 들어갔을 거야. 우리가 그들을 치러 간다는 걸 알겠지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_OnDrenginDefeat_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>그러길 바라야지.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission1_OnDrenginDefeat_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>다행입니다, 제독님.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

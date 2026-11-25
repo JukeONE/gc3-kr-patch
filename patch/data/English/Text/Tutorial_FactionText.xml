@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- FactionText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_Name</Label>
+    <String>테란 잔존 세력</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_ShortName</Label>
+    <String>테란</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_LeaderName</Label>
+    <String>코리 사령관</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_Dec</Label>
+    <String>살아남은 테란 함선들로 이루어진 작은 무리로, 소규모 함대를 꾸려 새 보금자리를 찾아 나섰습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_StartupTitle</Label>
+    <String>안식처를 찾아서</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_StartupDescription</Label>
+    <String>드렝긴이 옛 행성들을 장악한 뒤, 프리깃 T.A.S. 리벤지와 그 지휘관 마커스 코리 아래 뭉친 소수의 함선들이 탈출했습니다. 이제 그들은 회복할 안전한 장소를 찾아, 언젠가 한때 위대했던 테란 연합을 재건하려 합니다. 
+
+그들은 성운과 우주 폭풍으로 오랫동안 고립되어 있던 은하계의 외딴 구석에 이르렀습니다. 그들은 이 거대한 공허 속에서 안식처를 찾기를 바랍니다.
+
+그들은 혼자가 아닙니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>테란 잔존 세력에게는 낡아 빠진 구식 군함으로 이루어진 소규모 함대와 귀중한 식민선 한 척뿐입니다. 유일한 희망은 보급품이 바닥나기 전에 이 식민선을 새 행성에 보내는 것입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_ShortName</Label>
+    <String>드렝긴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_LeaderName</Label>
+    <String>코나 경</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_Dec</Label>
+    <String>드렝긴은 뼛속까지 사악하고 호전적인 문명입니다. 지극히 영리하고 잔인해서, 드렝긴을 만나고도 다음 끼니가 되지 않을 수 있는 존재는 드뭅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_StartupTitle</Label>
+    <String>정복할 은하계 전체</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_StartupDescription</Label>
+    <String>드렝긴은 은하계에서 오래된 종족 중 하나로, 정복과 유혈로 점철된 역사를 지니고 고향 행성의 열등한 종들을 지배해 왔습니다. 
+
+잔인하지만 창의적인 그들에게 당한 많은 희생자들은, 드렝긴이 생각 없는 멍청이가 아니며 악행을 저지르는 데 있어서는 꽤 창의적일 수도 있다는 사실을 깨달았습니다. 드렝긴이 생각해 내지 못한 노예 잡아먹는 방법은 거의 없지만, 대부분은 그냥 두들겨 패는 편이 보통 경제적으로 더 현명하다고 인정합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>드렝긴 병사들은 지상전에서 잔혹할 만큼 강하고, 그들의 함선은 튼튼하기로 유명합니다. 군사 생산 능력도 인상적이지만, 드렝긴 식민지는 때때로 불만에 시달립니다. 그들의 유명한 창의력 상당 부분은 노예 반란을 막는 데 쓰입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_Name</Label>
+    <String>아이코니안 피난처</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_ShortName</Label>
+    <String>아이코니안</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_LeaderName</Label>
+    <String>현자 이소</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_Dec</Label>
+    <String>임시</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_LeaderDec</Label>
+    <String>지도자 설명이 여기에 들어갑니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_Callsign</Label>
+    <String>I.R.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_StartupTitle</Label>
+    <String>아이코니안의 유산</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_StartupDescription</Label>
+    <String>아이코니안은 젊은 종족들 중 가장 오래된 종족으로, 한때 선조 종족의 하인이었습니다. 요르의 창조주인 그들은 드레드 로드가 피조물에게 지각을 부여하면서 거의 멸망할 뻔했습니다. 머나먼 식민지에 숨은 극소수의 아이코니안만이 살아남았습니다.  
+
+이유 있는 신중함이 지나칠 정도인 아이코니안은 강한 숙명론을 지니고 있습니다. 그럼에도 조상의 고향을 되찾겠다는 꿈은 결코 포기하지 않았지만, 신중한 성격 탓에 그 꿈을 실제로 추구한 적은 없었습니다. 어쩌면 지금까지는.
+ </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_StartupTraitsDescription</Label>
+    <String>아이코니안은 여러 세대 동안 숨어 산 탓에 지나치게 신중하고 편집증적이기까지 합니다. 그렇긴 해도 부족한 자원으로 살아온 덕분에 뛰어난 농부이자 수리공이며, 놀라울 만큼 정확한 사수이기도 합니다. 그들의 문화 전체가 낭비를 최소화하는 데 맞춰져 있습니다. 그리고 그들이 따르는 엄격한 인구 통제는 번식에 대한 이해를 더욱 깊게 해 주었습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_Name</Label>
+    <String>우주 해적</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_ShortName</Label>
+    <String>해적</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_LeaderName</Label>
+    <String>커그</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_Dec</Label>
+    <String>살아남기 위해 필요한 것은 무엇이든 빼앗으며, 그 일에 대해 이야기할 생각은 없는 여러 종족 출신의 절박한 존재들입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_Callsign</Label>
+    <String>해적</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_StartupTraitsDescription</Label>
+    <String>해적 세력은 분권적이고 잔혹합니다. 대부분의 종족만큼 자원이 없어 전력을 늘리는 속도는 느리지만, 내버려 두면 시간이 지나 강력한 위협이 될 수 있습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SurveyShipStaticBlueprint_Name</Label>
+    <String>디스커버리</String>
+  </StringTable>
+
+</StringTableList>

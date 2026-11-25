@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_IridiumTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_IridiumTechTree_Name</Label>
+    <String>귀환 이리디움 트리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumTechTree_ShortDec</Label>
+    <String>상업에 집중한 기술 트리입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumColonizationTech_Name</Label>
+    <String>확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumXenoIndustrializationTech_Name</Label>
+    <String>자본 투자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAdvancedConstruction_Name</Label>
+    <String>산업 투자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInstitutionalResearch_Name</Label>
+    <String>연구 &amp; 개발</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumResearchCenters_Name</Label>
+    <String>싱크탱크</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumResearchCoordination_Name</Label>
+    <String>정보 공유</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumPlanetaryImprovement_Name</Label>
+    <String>행성 강화</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumIntensiveFarming_Name</Label>
+    <String>다수확 작물</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumEnvironmentalEngineering_Name</Label>
+    <String>자산 관리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumLifeSupport_Name</Label>
+    <String>사거리 연장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumLifeSupportOptimization1_Name</Label>
+    <String>개선된 사거리</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumSupportFieldGeneration_Name</Label>
+    <String>시장 확장</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumSupportFieldMastery_Name</Label>
+    <String>장거리 수송대</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarMining_Name</Label>
+    <String>자원 조달</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionTech_Name</Label>
+    <String>인수</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionTech_ShortDec</Label>
+    <String>군사 효율이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization1_Name</Label>
+    <String>무기 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization1_ShortDec</Label>
+    <String>무기 체계의 품질이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization2_Name</Label>
+    <String>방어 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization2_ShortDec</Label>
+    <String>방어 체계의 품질이 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization3_Name</Label>
+    <String>함선 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization3_ShortDec</Label>
+    <String>함선의 내구도가 향상됩니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumEconomicsTech_Name</Label>
+    <String>경제학</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumDiplomacyTech_Name</Label>
+    <String>계약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumDiplomaticOptimization1_Name</Label>
+    <String>경제 계약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumDiplomaticOptimization2_Name</Label>
+    <String>문화 계약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumDiplomaticOptimization3_Name</Label>
+    <String>연구 계약</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarAlliances_Name</Label>
+    <String>성간 협력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAllianceFocus1_Name</Label>
+    <String>군사 협력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAllianceFocus2_Name</Label>
+    <String>기술 협력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAllianceFocus3_Name</Label>
+    <String>문화 협력</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumEminenceTech_Name</Label>
+    <String>탁월함</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMajestyTech_Name</Label>
+    <String>우월성</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingTech_Name</Label>
+    <String>마케팅</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingTech_ShortDec</Label>
+    <String>이리디움 상점을 건설할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingSpecialization1_Name</Label>
+    <String>브랜드 인지도</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingSpecialization1_ShortDec</Label>
+    <String>상점 영향력이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingSpecialization2_Name</Label>
+    <String>브랜드 품질</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingSpecialization2_ShortDec</Label>
+    <String>상점 수익이 증가합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumXenoCommerce_Name</Label>
+    <String>고객 관계</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumCommerceSpecialization2_Name</Label>
+    <String>고객 지지</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumCommerceSpecialization3_Name</Label>
+    <String>고객 만족</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarCommerce_Name</Label>
+    <String>성간 상업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarCommerce_ShortDec</Label>
+    <String>이리디움 센터 시설을 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarBanking_Name</Label>
+    <String>성간 금융</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarBanking_ShortDec</Label>
+    <String>투자 센터를 건설할 수 있습니다</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingMasters_Name</Label>
+    <String>마케팅의 달인</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingMasters_ShortDec</Label>
+    <String>이리디움 월드 시설을 건설할 수 있습니다</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

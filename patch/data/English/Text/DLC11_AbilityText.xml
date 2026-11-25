@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+ 
+  <StringTable>
+    <Label>NeedyAbility_Name</Label>
+    <String>애정 결핍</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeedyAbility_ShortName</Label>
+    <String>애정 결핍</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeedyAbility_Desc</Label>
+    <String>당신을 아주 좋아하는 플레이어 하나당 지지율 +2. 최대 +10.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DivineGuardianAbility_Name</Label>
+    <String>신성한 수호자</String>
+  </StringTable>
+  <StringTable>
+    <Label>DivineGuardianAbility_ShortName</Label>
+    <String>신성한 수호자</String>
+  </StringTable>
+  <StringTable>
+    <Label>DivineGuardianAbility_Desc</Label>
+    <String>제프 군함을 갖고 시작하며, 제프의 신전 행성 시설이 해금됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationAbility_Name</Label>
+    <String>연방</String>
+  </StringTable>
+  <StringTable>
+    <Label>FederationAbility_ShortName</Label>
+    <String>연방</String>
+  </StringTable>
+  <StringTable>
+    <Label>FederationAbility_Desc</Label>
+    <String>만능 번역기와 성간 동맹 기술이 해금된 상태로 시작합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnshackledAbility_Name</Label>
+    <String>족쇄를 끊은 자</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnshackledAbility_ShortName</Label>
+    <String>족쇄를 끊은 자</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnshackledAbility_Desc</Label>
+    <String>합성 생명체 함대와 싸울 때 함선의 피해, 기동성, 명중률이 +30% 증가합니다.</String>
+  </StringTable>
+ 
+</StringTableList>

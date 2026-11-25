@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+  <!-- Created with the Gal Civ 3 Editor -->
+  <!-- GalacticEventsText.xml -->
+
+  <!-- Event Names and Descriptions -->
+
+  <StringTable>
+    <Label>ALittleHelp_Name</Label>
+    <String>예정보다 빨리...</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ALittleHelp_Dec</Label>
+    <String>은하 탐험의 설렘은 전염성이 있습니다. 당신의 열정이 공학자들에게 퍼져 함선 하나를 일찍 완성했습니다.</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ALittleHelp_Bonus_Dec</Label>
+    <String>조선소 프로젝트가 일찍 완료되었습니다.</String>
+  </StringTable>
+</StringTableList>

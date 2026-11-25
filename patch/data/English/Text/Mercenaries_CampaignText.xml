@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Mercenaries_Name</Label>
+    <String>용병</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Name</Label>
+    <String>용병</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Dec</Label>
+    <String>테란이 귀환하자 드렝긴은 점령지에서 군함을 빼내야 했습니다. 토리안은 이 틈을 타 자유를 얻습니다. 하지만 그들은 여전히 드렝긴 영역 안에 있으며, 이 섹터를 차지하지 못하면 다시 노예가 될 것입니다. 설령 그것이 은하 시장의 용병들과 거래해야 한다는 뜻일지라도.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_ShortDec</Label>
+    <String>테란이 귀환하자 드렝긴은 점령지에서 군함을 빼내야 했습니다. 토리안은 이 틈을 타 자유를 얻습니다. 하지만 그들은 여전히 드렝긴 영역 안에 있으며, 이 섹터를 차지하지 못하면 다시 노예가 될 것입니다. 설령 그것이 은하 시장의 용병들과 거래해야 한다는 뜻일지라도.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Mercenaries_DLC_Torians_Name</Label>
+    <String>토리안 정권</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Mercenaries_FACTION_DRENGIN_Name</Label>
+    <String>드렝긴 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Mercenaries_DLC_Arceans_Name</Label>
+    <String>아르케안 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Mercenaries_FACTION_TERRAN_Name</Label>
+    <String>테란 연합</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_CaptureBlight_Message</Label>
+    <String>블라이트 II 점령</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_ColonizeBlue_Ocean_Message</Label>
+    <String>드렝긴 영토에 식민지 건설</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_DestroytheDrengin_Message</Label>
+    <String>드렝긴 격파 (선택)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_CaptureDarkSky_Message</Label>
+    <String>다크 스카이 점령</String>
+  </StringTable>
+ 
+</StringTableList>

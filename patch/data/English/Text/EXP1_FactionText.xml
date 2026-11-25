@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP1_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>FACTION_TORIAN_Name</Label>
+    <String>토리안 정권</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_ShortName</Label>
+    <String>토리안</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_LeaderName</Label>
+    <String>틀라스 크지엔타</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_Dec</Label>
+    <String>두 번이나 드렝긴 제국의 노예가 되었던 토리안은 이제 한때 위대했던 문명을 재건하려 애쓰고 있습니다. 여전히 다른 종족을 믿지 못하지만, 미래를 지키기 위해서라면 가장 달갑지 않은 세력과도 기꺼이 손잡습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_LeaderDec</Label>
+    <String>10년 가까운 드렝긴의 투옥과 고문에도 굴복하지 않아, 이제 백성들에게 '꺾이지 않는 자'라 불립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_StartupTitle</Label>
+    <String>다시는 안 된다!</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_StartupDescription</Label>
+    <String>토리안 정권은 두 번이나 드렝긴 제국의 노예가 되었습니다. 은하계의 나머지는 토리안이 완전히 패배했다고 여겼지만, 토리안은 드렝긴에 맞선 테란 성전을 틈타 다시 한번 스스로를 해방시켰습니다.  고용한 용병의 도움으로 고향 행성을 드렝긴의 점령에서 해방시킨 그들은 이제 정권을 재건하고 은하계에서 자리를 확보하려 분투하며, 다시는 노예가 되지 않겠다고 맹세합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_StartupTraitsDescription</Label>
+    <String>토리안 정권은 많은 것을 잃었지만, 그들의 정신은 꺾이지 않았습니다. 또한 강력한 용병 세력의 호의를 얻었으며, 이들을 아주 유리하게 활용하는 법을 익혔습니다. 
+
+고향 행성의 바다에서 처음 지성을 얻은 종족이기에, 수중 행성을 식민지로 삼을 수 있는 이점이 있으며 대부분의 종족에게 우호적입니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_ARCEAN_Name</Label>
+    <String>아르케안 제국</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_ShortName</Label>
+    <String>아르케안</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_LeaderName</Label>
+    <String>베르가 경</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_Dec</Label>
+    <String>아르케안 제국은 오랜 중립의 역사를 지닌 고귀한 종족입니다. 테란 연합에 의해 해방된 그들은 이제 제국을 재건하려 애쓰고 있습니다. 다시는 굴복하지 않겠다고 맹세한 그들은 이제 무엇보다도 전사를 존중합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_LeaderDec</Label>
+    <String>베르가 경은 지난 10년 동안 지하 저항군을 이끌었으며, 이제 아르케안 역사상 가장 위대한 전사 중 한 명으로 여겨집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_StartupTitle</Label>
+    <String>결코 꺾이지 않고, 언제나 경계한다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_StartupDescription</Label>
+    <String>아르케안 종족은 드렝긴에 의해 멸망 직전까지 내몰렸습니다.   하지만 테란 연합의 도움으로 고향 행성을 되찾았고, 한때 강대했던 제국을 재건할 기회를 얻었습니다.
+
+ 드렝긴 점령기 내내 아르케안 저항군은 싸움을 멈추지 않았습니다. 그들의 지도자 베르가 경은 가장 잔혹한 드렝긴 병사들조차 그 이름만 들어도 두려워하는 전설이 되었습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_StartupTraitsDescription</Label>
+    <String>아르케안 제국에 남은 것은 많지 않습니다. 고향 행성과 드렝긴에게서 되찾은 몇 안 되는 귀중한 자원뿐입니다. 그들은 벼랑 끝에서 돌아왔으며, 그 어느 때보다 강인하고 끈질겨졌습니다. 
+
+아르케안 민족은 고귀함과 중립의 오랜 역사를 지니고 있지만, 점령을 겪으며 모욕을 용서하거나 자유에 대한 위협을 참는 데 훨씬 인색해졌습니다.</String>
+  </StringTable>
+ 
+</StringTableList>

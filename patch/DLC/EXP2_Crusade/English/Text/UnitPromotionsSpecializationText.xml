@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- UnitPromotionsSpecializationText.xml -->
+ 
+  <StringTable>
+    <Label>Promotion_Minister_Name</Label>
+    <String>장관</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Minister_Dec</Label>
+    <String>부서는 정치적 지원이 있을 때 훨씬 효과적이며, 장관을 앉히는 것만큼 그 지원을 확실히 보여 주는 것은 없습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Minister_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Admin_Icon] 행정 자원을 5 더 제공합니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Minister_ActionTriggerDec_1</Label>
+    <String>[ICON=Cruel_Trait_Icon] 장관이 은퇴합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Mobster_Name</Label>
+    <String>조직폭력배</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mobster_Dec</Label>
+    <String>목숨을 은근히 위협하면 기꺼이 일을 해 주는 사람이 얼마나 많은지 놀라울 정도입니다. 아니면 대놓고 위협하거나. 조직폭력배는 둘 다 할 수 있습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mobster_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Maintenance_Icon] 식민지 유지비 -100%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Supreme_General_Name</Label>
+    <String>최고 사령관</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Supreme_General_Dec</Label>
+    <String>우리 문명에서 가장 예리한 군사적 두뇌 중 하나입니다. 군복도 잘 어울립니다.  최고 사령관은 군단을 늘려 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Supreme_General_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Invading_Legion_Icon] 군단 5개를 추가로 모집합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Admiral_Name</Label>
+    <String>제독</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Admiral_Dec</Label>
+    <String>평생을 별들 사이에서 보낸 제독은 살아 있는 누구보다도 우주 전투를 잘 압니다. 외로움도요. 함대 전체에 강력한 보너스를 주는 기함으로 업그레이드합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Admiral_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 지휘함을 기함으로 업그레이드합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Navigator_Name</Label>
+    <String>내비게이터</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Navigator_Dec</Label>
+    <String>항해사만큼 우주의 주름을 잘 보고 현실의 모퉁이를 교묘하게 질러가는 이는 없습니다. 강력한 장거리 탐사선인 스타 서퍼로 업그레이드합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Navigator_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 지휘함을 항해사 함선으로 업그레이드합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Invader_Name</Label>
+    <String>침공군</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Invader_Dec</Label>
+    <String>수많은 전투에서 살아남은 모든 전투 방식의 전문가인 침공 전문가는 아직 제압하지 못한 외계인을 만나 본 적이 없습니다. 침공용 강력한 수송선으로 업그레이드합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Invader_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 지휘함을 수송선으로 업그레이드합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Privateer_Name</Label>
+    <String>사략선</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Privateer_Dec</Label>
+    <String>속임수와 계략의 달인인 사략선장은 자신이 진짜 누구를 위해 일하는지 들키지 않고 적을 괴롭힐 수 있습니다. 함선을 어느 문명에도 속하지 않은 듯 보이는 강력한 함선으로 바꿉니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Privateer_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 지휘함을 사략선으로 업그레이드합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Exterminator_Name</Label>
+    <String>박멸자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Exterminator_Dec</Label>
+    <String>냉혹한 천재(다들 그렇지만)인 박멸자는 그 잔인한 재능으로 행성의 모든 생명을 쓸어버릴 수 있습니다. 함선을 행성의 모든 생물학적 생명을 박멸할 수 있는 치명적인 포자선으로 바꿉니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Exterminator_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 지휘함을 포자선으로 업그레이드합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Martyr_Name</Label>
+    <String>순교자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Martyr_Dec</Label>
+    <String>순교자만큼 우리 백성을 사랑하는 (혹은 적을 증오하는) 이는 없습니다. 그들은 우리 백성의 번영을 위해 모든 것을 바칠 것입니다. 스스로를 파괴하며 접촉한 적 함대도 함께 파괴하는 순교자로 업그레이드합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Infiltrator_Name</Label>
+    <String>잠입 요원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Infiltrator_Dec</Label>
+    <String>눈앞에서 빤히 쳐다봐도 생김새가 기억나지 않습니다. 잠입 요원의 유일한 특징은 엄청나게 끈적한 손버릇입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Infiltrator_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Research_Icon] 잠입 요원이 붙잡히기 전에 무작위 기술 하나를 훔칩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Worker_Crunch Time_Name</Label>
+    <String>총력 작업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Crunch Time_Dec</Label>
+    <String>노동자들은 마감에 쫓겨 일하다 보면 지쳐 버리곤 하지만, 지금 당장 프로젝트를 끝내야 한다면 무슨 선택지가 있겠습니까? 노동자가 행성의 현재 프로젝트를 끝내고 은퇴자가 됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Worker_Recall_Name</Label>
+    <String>소환</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Recall_Dec</Label>
+    <String>생산적인 노동자를 어딘가에서 헛바퀴 돌게 두지 마십시오. 더 쓸모 있는 곳으로 재배치하십시오. 노동자가 행성을 떠나 정부를 위해 일하거나 다른 곳으로 보내집니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Recall_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Productive_Icon] 노동자가 전체 인력 풀로 소환됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Worker_Forced_labor_Name</Label>
+    <String>강제 노동</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Forced_labor_Dec</Label>
+    <String>강제 노동은 노동자를 소진시키지만, 결과에는 이의를 달 수 없습니다. 당신이 그 노동자가 아니라면 말이죠.
+대상 행성에 사회 건설을 단번에 크게 만들어 냅니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Forced_labor_TriggerName_0</Label>
+    <String>강제 노동</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Forced_labor_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 노동자가 은퇴합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_Name</Label>
+    <String>초과 근무</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_Dec</Label>
+    <String>경력을 단축시키긴 하지만, 초과 근무는 잠시 동안 노동자의 생산성을 확실히 높여 줍니다. 초과 근무는 모든 식민지의 사회 건설을 잠시 크게 끌어올립니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_TriggerName_0</Label>
+    <String>노동자 초과 근무</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_TriggerDec_0</Label>
+    <String>[ICON=Stat_Productive_Icon] 10턴 동안 전체 보너스.  </String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 노동자가 은퇴합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Epiphany_Name</Label>
+    <String>에피퍼니</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Epiphany_Dec</Label>
+    <String>경력 내내 다른 건 아무것도 못 해내더라도, 충분히 큰 돌파구만 이룬다면 아무도 신경 쓰지 않을 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Epiphany_ActionTriggerDec_0</Label>
+    <String>[ICON=Total_Research_Stat_Icon] 현재 연구 프로젝트를 완료합니다. </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Coerced_Invention_Name</Label>
+    <String>강요된 발명</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Coerced_Invention_Dec</Label>
+    <String>창의적인 일조차 강요할 수 있습니다. 다만 그 일을 하는 두뇌를 소진시키는 경향이 있습니다. 이 희생으로 많은 연구를 얻습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Coerced_Invention_ActionTriggerDec_0</Label>
+    <String>[ICON=Total_Research_Stat_Icon] 한 턴 동안 연구를 대폭 늘려 줍니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Coerced_Invention_ActionTriggerDec_1</Label>
+    <String>[ICON=Cruel_Trait_Icon] 과학자가 은퇴합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Scientist_Recall_Name</Label>
+    <String>소환</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Scientist_Recall_Dec</Label>
+    <String>때로는 연구자를 더 큰 도움이 되는 곳으로 옮겨야 합니다.  더 좋은 현미경이 있는 행성으로요? 물론이죠.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Scientist_Recall_ActionTriggerDec_0</Label>
+    <String>[ICON=Total_Research_Stat_Icon]  과학자가 전체 인력 풀로 소환됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_Name</Label>
+    <String>대풍작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_Dec</Label>
+    <String>지금 당장 식량이 필요하다면 농부들이 아마 구해 줄 수 있을 겁니다. 다 끝나고 나면 진로를 다시 생각해 볼지도 모르지만요. 대풍작은 행성의 식량 생산을 늘려 줍니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_TriggerName_0</Label>
+    <String>대풍작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_TriggerDec_0</Label>
+    <String>대풍작</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 농부가 은퇴합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_Name</Label>
+    <String>강제 노동</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_Dec</Label>
+    <String>기술자들은 직접 많이 들어 올리지는 못하지만, 사람들에게 더 잘 들어 올리는 법을 알려 줄 수는 있습니다. 그로 인한 미움이 경력을 단축시키곤 하지만요. 조선소 건설을 단번에 크게 만들어 냅니다.
+</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_TriggerName_0</Label>
+    <String>강제 노동</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_TriggerDec_0</Label>
+    <String>[ICON=Stat_Productive_Icon] 함선 건설 점수 1000.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 기술자가 은퇴합니다</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Engineer_Crunch_Time_Name</Label>
+    <String>총력 작업</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Crunch_Time_Dec</Label>
+    <String>함선을 바로 지금 당장 완성해야 할 때면, 기술자들의 복지는 뒷전이 되기도 합니다. 이 희생으로 가장 가까운 조선소의 프로젝트를 완료합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Crunch_Time_ActionTriggerDec_0</Label>
+    <String>[ICON=MilitaryManufacturingStatIcon] 함선 건조 프로젝트를 완료합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Crunch_Time_ActionTriggerDec_1</Label>
+    <String>[ICON=Cruel_Trait_Icon] 기술자가 사망합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Engineer_Recall_Name</Label>
+    <String>소환</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Recall_Dec</Label>
+    <String>기술자를 가장 필요한 곳으로 옮기십시오. 솔직히 그들은 개의치 않습니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Recall_ActionTriggerDec_0</Label>
+    <String>[ICON=Engineers_Ability_Icon]  기술자가 전체 인력 풀로 소환됩니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Scholar_Name</Label>
+    <String>학자</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Scholar_Dec</Label>
+    <String>약간의 이론 지식만으로도 거의 모든 사업의 생산성을 높일 수 있습니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Ambassador_Name</Label>
+    <String>대사</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Ambassador_Dec</Label>
+    <String>현지 관습과 멋진 외계인 악수법을 대사만큼 잘 아는 이는 없습니다. 대사는 자신이 있는 행성에서 턴당 영향력 10점을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Statesmen_Name</Label>
+    <String>정치가</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Statesmen_Dec</Label>
+    <String>외교관은 정치가로서 조용한 삶을 살며 은퇴할 수 있습니다. 그 과정에서 현재 정착한 행성에 영향력 1000을 만들어 냅니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Diplomat_Recall_Name</Label>
+    <String>소환</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Diplomat_Recall_Dec</Label>
+    <String>대사를 가장 필요한 곳으로 옮기십시오. 당신을 정말 좋아하는 이들에게, 아니면 정말, 정말 싫어하는 이들에게.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Mogul_Name</Label>
+    <String>거물</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mogul_Dec</Label>
+    <String>기업가가 회사를 상장해 자신은 막대한 재산을, 정부는 5000bc의 자본 이득을 얻습니다. 완료되면 은퇴합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mogul_TriggerName_0</Label>
+    <String>거물</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mogul_TriggerDec_0</Label>
+    <String>[ICON=Wealthy_Icon] 5,000bc를 제공합니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mogul_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 거물이 은퇴합니다.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Saboteur_Name</Label>
+    <String>파괴 공작원</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Saboteur_Dec</Label>
+    <String>폭발물, 기반 시설, 배신의 전문가인 파괴 공작원은 적의 하루를, 아니 그 이상을 망쳐 놓을 것입니다.
+[ICON=Stat_Productive_Icon] 행성을 방사능으로 오염시킵니다. 레벨 5 필요.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_Name</Label>
+    <String>은하 순회공연</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_Dec</Label>
+    <String>유명인을 순회공연에 보내면 영향력이 (그리고 그들의 앨범 판매량도) 크게 늘어납니다. 순회공연은 전체 영향력을 적당히 높여 줍니다. </String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_TriggerName_0</Label>
+    <String>은하 순회공연</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_TriggerDec_0</Label>
+    <String>은하 순회공연</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 유명인이 은퇴합니다.</String>
+  </StringTable>
+ 
+ 
+ 
+</StringTableList>

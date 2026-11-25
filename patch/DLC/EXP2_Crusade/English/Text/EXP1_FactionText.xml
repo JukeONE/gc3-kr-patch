@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP1_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_Name</Label>
+    <String>임시 세력</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_ShortName</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_LeaderName</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_Dec</Label>
+    <String>EXP1 세력은 성전 세력 파일로 옮겨졌습니다. 이 항목은 EXP1이 설치된 경우 핵심 게임의 기존 데이터를 덮어쓰기 위한 것입니다.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_Callsign</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_StartupTitle</Label>
+    <String>임시 세력</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_StartupDescription</Label>
+    <String>임시 세력</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_StartupTraitsDescription</Label>
+    <String>임시 세력</String>
+  </StringTable>
+ 
+</StringTableList>
