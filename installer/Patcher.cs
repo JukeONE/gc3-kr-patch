@@ -9,7 +9,7 @@
 //       REPLACE|파일|원본MD5|kjdata/파일|설명                  (원본이 맞을 때만 통째로 교체)
 //       KVADD  |파일|토큰|값                                    (Source 엔진 UTF-16 문구 파일에 없는 줄만 추가)
 //       LEGACY |폴더|지울파일;지울파일                          (예전 bat 패치 백업 폴더가 있으면 먼저 되돌림)
-//       PATTERN|파일|설명|원래16진수|새16진수                   (파일 안에서 딱 한 곳만 있는 바이트열을 바꿈.
+//       PATTERN|파일|설명|원래16진수|새16진수                   (파일 안에서 딱 한 곳만 있는 바이트열을 바꿈. ??는 아무 값이나(주소 등).
 //                                                               같은 파일의 PATTERN은 전부 찾았을 때만 한꺼번에 적용)
 //       REGEX  |파일|설명|정규식|바꿀글                         (UTF-8 텍스트 파일 찾아 바꾸기, 대소문자 무시)
 //       DELETE |파일|설명                                       (백업한 뒤 지움 — 게임이 다시 만드는 캐시 등)
@@ -288,34 +288,45 @@ static class Patcher
     }
 
     // ---------------------------------------------------------------- PATTERN
-    static int Find(byte[] hay, byte[] pat, int start)
+    // mask[i]가 true인 자리는 아무 값이나 허용 (패턴의 ??: 빌드마다 다른 주소 값)
+    static int Find(byte[] hay, byte[] pat, bool[] mask, int start)
     {
         if (pat.Length == 0) return -1;
-        byte f = pat[0];
+        int first = 0;
+        while (first < pat.Length && mask[first]) first++;
+        if (first == pat.Length) return -1;
+        byte f = pat[first];
         int last = hay.Length - pat.Length;
         for (int i = start; i <= last; i++)
         {
-            if (hay[i] != f) continue;
-            int j = 1;
-            while (j < pat.Length && hay[i + j] == pat[j]) j++;
+            if (hay[i + first] != f) continue;
+            int j = 0;
+            while (j < pat.Length && (mask[j] || hay[i + j] == pat[j])) j++;
             if (j == pat.Length) return i;
         }
         return -1;
     }
 
     // 몇 군데 있는지 (2 이상이면 2)
-    static int CountOf(byte[] hay, byte[] pat, out int pos)
+    static int CountOf(byte[] hay, byte[] pat, bool[] mask, out int pos)
     {
-        pos = Find(hay, pat, 0);
+        pos = Find(hay, pat, mask, 0);
         if (pos < 0) return 0;
-        return Find(hay, pat, pos + 1) < 0 ? 1 : 2;
+        return Find(hay, pat, mask, pos + 1) < 0 ? 1 : 2;
     }
 
-    static byte[] Hex(string s)
+    // "4c89??00" 같은 16진수 → 바이트와 ?? 자리 표시
+    static byte[] Hex(string s, out bool[] mask)
     {
         s = s.Replace(" ", "");
         var b = new byte[s.Length / 2];
-        for (int i = 0; i < b.Length; i++) b[i] = Convert.ToByte(s.Substring(i * 2, 2), 16);
+        mask = new bool[b.Length];
+        for (int i = 0; i < b.Length; i++)
+        {
+            var t = s.Substring(i * 2, 2);
+            if (t == "??") { mask[i] = true; continue; }
+            b[i] = Convert.ToByte(t, 16);
+        }
         return b;
     }
 
@@ -324,15 +335,16 @@ static class Patcher
         var rel = Rel(file); var path = Path.Combine(gameDir, rel);
         if (!File.Exists(path)) { Log("! " + file + " 없음 → 건너뜀"); return false; }
         var b = File.ReadAllBytes(path);
-        var todo = new List<KeyValuePair<int, byte[]>>();
+        var todo = new List<KeyValuePair<int, KeyValuePair<byte[], bool[]>>>();
         int done = 0;
         foreach (var c in list)
         {
-            var o = Hex(c[3]); var n = Hex(c[4]);
+            bool[] mo, mn;
+            var o = Hex(c[3], out mo); var n = Hex(c[4], out mn);
             if (o.Length != n.Length) throw new Exception("패턴 길이가 다름: " + c[2]);
             int po, pn;
-            int co = CountOf(b, o, out po), cn = CountOf(b, n, out pn);
-            if (co == 1 && cn == 0) todo.Add(new KeyValuePair<int, byte[]>(po, n));
+            int co = CountOf(b, o, mo, out po), cn = CountOf(b, n, mn, out pn);
+            if (co == 1 && cn == 0) todo.Add(new KeyValuePair<int, KeyValuePair<byte[], bool[]>>(po, new KeyValuePair<byte[], bool[]>(n, mn)));
             else if (co == 0 && cn == 1) done++;
             else
             {
@@ -341,7 +353,12 @@ static class Patcher
             }
         }
         if (todo.Count == 0) { Log("이미 적용: " + file + " 한글 표시 패치"); return null; }
-        foreach (var t in todo) Buffer.BlockCopy(t.Value, 0, b, t.Key, t.Value.Length);
+        // ?? 자리는 그대로 두고 나머지만 씀
+        foreach (var t in todo)
+        {
+            var nb = t.Value.Key; var nm = t.Value.Value;
+            for (int i = 0; i < nb.Length; i++) if (!nm[i]) b[t.Key + i] = nb[i];
+        }
         Backup(gameDir, rel, record);
         File.WriteAllBytes(path, b);
         Log("적용: " + file + " 한글 표시 패치 (" + todo.Count + "곳)");

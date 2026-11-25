@@ -1,11 +1,11 @@
 # Galactic Civilizations III 한글패치
 
 **갤럭틱 시빌라이제이션 3 (Galactic Civilizations III)** 한글패치입니다.
-GOG 최종판(모든 확장팩 포함)에서 만들고 시험했습니다. 오리지널만 가지고 있어도 쓸 수 있습니다.
+**GOG판·스팀판** 모두 지원합니다 (GOG 최종판, 스팀 현재판에서 확인). 오리지널만 가지고 있어도 쓸 수 있습니다.
 
 ## 설치
-1. **[GalCiv3_KR_v1.02.zip 받기](https://github.com/JukeONE/gc3-kr-patch/raw/main/dist/GalCiv3_KR_v1.02.zip)** — 받은 파일의 압축을 풉니다.
-2. 게임을 끈 상태에서 `GalCiv3_KR_v1.02.exe`를 실행합니다. GOG·스팀 게임 폴더를 자동으로 찾습니다 (못 찾으면 **[폴더]**로 `GalCiv3.exe`가 있는 폴더를 고르세요).
+1. **[GalCiv3_KR_v1.03.zip 받기](https://github.com/JukeONE/gc3-kr-patch/raw/main/dist/GalCiv3_KR_v1.03.zip)** — 받은 파일의 압축을 풉니다.
+2. 게임을 끈 상태에서 `GalCiv3_KR_v1.03.exe`를 실행합니다. GOG·스팀 게임 폴더를 자동으로 찾습니다 (못 찾으면 **[폴더]**로 `GalCiv3.exe`가 있는 폴더를 고르세요).
 3. **[설치]**를 누른 뒤 설치기를 닫고, 평소처럼 게임을 실행합니다.
    - 첫 실행은 평소보다 조금 오래 걸립니다. 지운 캐시(문구 캐시 `English\Core.bin`, 글자 캐시 `K2Font*`)를 게임이 새로 만들기 때문입니다. 두 번째 실행부터는 평소 속도입니다.
 
@@ -17,7 +17,7 @@ GOG 최종판(모든 확장팩 포함)에서 만들고 시험했습니다. 오�
 
 ## 원리
 - **실행 파일(`GalCiv3.exe`)**: 글꼴에서 읽어 들이는 글자 범위에 한글(가~힣, U+AC00~D7A3)을 넣고, 글자를 그려 두는 글자판(아틀라스)을 2048에서 8192로 키웁니다.
-  - 고정 위치가 아니라 **바이트 패턴 9개를 찾아** 고칩니다. 다른 판(스팀 등)에서 패턴을 못 찾으면 고치지 않고 알려 줍니다.
+  - 고정 위치가 아니라 **바이트 패턴 9개를 찾아** 고칩니다. 빌드마다 다른 주소 자리는 `??`로 비워 두어 GOG판·스팀판에 모두 맞습니다. 패턴을 못 찾는 판에서는 고치지 않고 알려 줍니다.
 - **글꼴**: Juke Sans 3종(Regular·SemiBold·Bold)을 `Fonts\`에 넣고, `data\English\Fonts\FontDefs.xml`에서 글꼴 이름만 바꿉니다.
   - Juke Sans는 Pretendard를 게임에 맞게 고친 수정본입니다. OFL의 예약 글꼴 이름 조항에 따라 이름을 바꿨습니다.
   - 게임 글자판에 맞춰 0.92배로 줄이고 기준선을 내렸으며, 라틴·키릴·한글 음절만 남겨 크기를 줄였습니다.
@@ -42,7 +42,7 @@ GOG 최종판(모든 확장팩 포함)에서 만들고 시험했습니다. 오�
   - 영어 원문(게임 파일)은 들어 있지 않습니다. 다시 만들려면 게임의 영어 XML이 필요합니다.
 - `skin/`, `music/`, `lib/`, `tools/` 설치기 스킨·배경음 박자 자료·빌드 도구 (배경음 곡 파일은 포함하지 않음)
 - `licenses/` 글꼴 라이선스
-- 빌드: 배경음 `music/bgm.mp3`를 넣고 → `NAME=GalCiv3_KR_v1.02 sh tools/build.sh`
+- 빌드: 배경음 `music/bgm.mp3`를 넣고 → `NAME=GalCiv3_KR_v1.03 sh tools/build.sh`
 
 ## 감사
 - 글꼴: [Pretendard](https://github.com/orioncactus/pretendard) (길형진) — SIL Open Font License 1.1, 이름을 바꾼 수정본(Juke Sans)으로 포함

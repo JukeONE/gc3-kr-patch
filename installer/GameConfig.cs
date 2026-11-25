@@ -14,7 +14,7 @@ static class GameConfig
     public const string PatchName = "한글패치";
 
     // 패치 버전. 올리면 이미 설치한 사람에게 "업데이트 있음"으로 표시됨
-    public const string Version = "1.02";
+    public const string Version = "1.03";
 
     // 스팀 앱 번호 (참고용 — 실행 버튼은 2026-11-25에 없앰)
     public const string SteamAppId = "226860";
