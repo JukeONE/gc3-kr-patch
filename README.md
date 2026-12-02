@@ -4,7 +4,7 @@
 **GOG판·스팀판** 모두 지원합니다 (GOG 최종판, 스팀 현재판에서 확인). 오리지널만 가지고 있어도 쓸 수 있습니다.
 
 ## 설치
-1. **[GalCiv3_KR_v1.03.zip 받기](https://github.com/JukeONE/gc3-kr-patch/raw/main/dist/GalCiv3_KR_v1.03.zip)** — 받은 파일의 압축을 풉니다.
+1. [Releases](../../releases)에서 `GalCiv3_KR_v1.03.zip`을 받아 압축을 풉니다.
 2. 게임을 끈 상태에서 `GalCiv3_KR_v1.03.exe`를 실행합니다. GOG·스팀 게임 폴더를 자동으로 찾습니다 (못 찾으면 **[폴더]**로 `GalCiv3.exe`가 있는 폴더를 고르세요).
 3. **[설치]**를 누른 뒤 설치기를 닫고, 평소처럼 게임을 실행합니다.
    - 첫 실행은 평소보다 조금 오래 걸립니다. 지운 캐시(문구 캐시 `English\Core.bin`, 글자 캐시 `K2Font*`)를 게임이 새로 만들기 때문입니다. 두 번째 실행부터는 평소 속도입니다.
@@ -34,7 +34,6 @@
 - 오역이나 칸을 넘치는 글씨를 발견하면 [Issues](../../issues)에 알려 주세요.
 
 ## 저장소 구성
-- `dist/` 배포 파일 (설치기 zip)
 - `patch/` 게임에 들어가는 자료 (한글 XML, 글꼴, `kjpatch.txt` 명령 파일)
 - `installer/` 설치기 소스 (C# WinForms, 주크박스 창·패치 로직)
   - `kjpatch.txt` 명령: `PATTERN`(유일 바이트열 치환), `REGEX`(텍스트 찾아 바꾸기), `CACHE`(캐시 삭제), `CLEAN`(게임 밖 캐시 삭제) 등. 형식은 `installer/Patcher.cs` 맨 위 설명 참고
