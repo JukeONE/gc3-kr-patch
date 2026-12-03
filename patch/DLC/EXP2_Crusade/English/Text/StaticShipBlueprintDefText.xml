@@ -1062,7 +1062,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>CampaignTerranTransport_Class_Name</Label>
-	<String>수송</String>
+	<String>수송선</String>
   </StringTable>  
 
   <StringTable>

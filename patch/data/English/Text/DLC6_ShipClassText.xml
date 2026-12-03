@@ -339,7 +339,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarSurvey_Class_Name</Label>
-    <String>탐사</String>
+    <String>탐사선</String>
   </StringTable>
  
   <StringTable>
@@ -909,7 +909,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarTransport_Class_Name</Label>
-    <String>수송</String>
+    <String>수송선</String>
   </StringTable>
  
   <StringTable>
@@ -989,7 +989,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarStartingSurvey_Class_Name</Label>
-    <String>탐사</String>
+    <String>탐사선</String>
   </StringTable>
  
   <StringTable>
@@ -1049,7 +1049,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AwardXendarSurvey_Class_Name</Label>
-    <String>탐사</String>
+    <String>탐사선</String>
   </StringTable>
  
   <StringTable>
@@ -1109,7 +1109,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AwardXendarTransport_Class_Name</Label>
-    <String>수송</String>
+    <String>수송선</String>
   </StringTable>
  
   <StringTable>

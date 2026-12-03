@@ -2153,7 +2153,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PASS_BUTTON_LABEL</Label>
-    <String>통과</String>
+    <String>넘기기</String>
   </StringTable>
 
   <StringTable>
@@ -4935,7 +4935,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Battle_Viewer_Attacker_Label</Label>
-    <String>공격선</String>
+    <String>공격 측</String>
   </StringTable>
 
   <StringTable>
@@ -7991,7 +7991,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TRANSPORT_NAME</Label>
-    <String>수송</String>
+    <String>수송선</String>
   </StringTable>
 
   <StringTable>
@@ -11854,7 +11854,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>CONVENTIONAL_WARFARE_TITLE</Label>
     <!--  <String>[ICON=Stat_Militant_Icon] Conventional Warfare</String> BaseVersion-->
-    <String>Conventional Warfare</String>
+    <String>재래식 전쟁</String>
   </StringTable>
 
   <StringTable>
@@ -11865,7 +11865,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>INFORMATION_WARFARE_TITLE</Label>
     <!--  <String>[ICON=Stat_Militant_Icon] Information Warfare</String> :BaseVersion-->
-    <String>Information Warfare</String>
+    <String>정보전</String>
   </StringTable>
 
   <StringTable>
@@ -11876,7 +11876,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>BIOLOGICAL_WARFARE_TITLE</Label>
     <!--  <String>[ICON=Stat_Militant_Icon] Biological Warfare</String> BaseVersion-->
-    <String>Biological Warfare</String>
+    <String>생물학전</String>
   </StringTable>
 
   <StringTable>
@@ -11887,7 +11887,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>PLANETARY_BOMBARDMENT_TITLE</Label>
     <!--  <String>[ICON=Stat_Militant_Icon] Planetary Bombardment</String> BaseVersion-->
-    <String>Planetary Bombardment</String>
+    <String>행성 폭격</String>
   </StringTable>
 
   <StringTable>
@@ -11898,7 +11898,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>TIDAL_DISRUPTION_TITLE</Label>
     <!-- <String>[ICON=Stat_Militant_Icon] Tidal Disruption</String> BaseVersion-->
-    <String>Tidal Disruption</String>
+    <String>조석 교란</String>
   </StringTable>
 
   <StringTable>
@@ -11909,7 +11909,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>CORE_DETONATION_TITLE</Label>
     <!--  <String>[ICON=Stat_Militant_Icon] Core Detonation</String> BaseVersion-->
-    <String>Core Detonation</String>
+    <String>행성 핵 폭파</String>
   </StringTable>
 
   <StringTable>
@@ -16117,7 +16117,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hotkey_FleetContext_PassTurn</Label>
-    <String>함대 - 통과</String>
+    <String>함대 - 넘기기</String>
   </StringTable>
 
   <StringTable>
@@ -17393,7 +17393,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>UISize_Small</Label>
-    <String>소형</String>
+    <String>작게</String>
   </StringTable>
 
   <StringTable>
@@ -17403,17 +17403,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>UISize_Medium</Label>
-    <String>중형</String>
+    <String>크게</String>
   </StringTable>
 
   <StringTable>
     <Label>UISize_Large</Label>
-    <String>대형</String>
+    <String>아주 크게</String>
   </StringTable>
 
   <StringTable>
     <Label>TitleWnd_Credits_Tooltip</Label>
-    <String>크레딧</String>
+    <String>제작진</String>
   </StringTable>
 
   <StringTable>

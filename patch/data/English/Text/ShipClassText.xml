@@ -263,7 +263,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranSurvey_Name</Label>
-    <String>탐사</String>
+    <String>탐사선</String>
   </StringTable>
   <StringTable>
     <Label>TerranSurvey_Dec</Label>
@@ -815,7 +815,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranTransport_Name</Label>
-    <String>수송</String>
+    <String>수송선</String>
   </StringTable>
   <StringTable>
     <Label>TerranTransport_Dec</Label>
@@ -927,7 +927,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardTerranSurvey_Name</Label>
-    <String>탐사</String>
+    <String>탐사선</String>
   </StringTable>
   <StringTable>
     <Label>AwardTerranSurvey_Dec</Label>
@@ -975,7 +975,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardTerranTransport_Name</Label>
-    <String>수송</String>
+    <String>수송선</String>
   </StringTable>
   <StringTable>
     <Label>AwardTerranTransport_Dec</Label>
@@ -4767,7 +4767,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PirateStartingSurvey_Name</Label>
-    <String>탐사</String>
+    <String>탐사선</String>
   </StringTable>
   <StringTable>
     <Label>PirateStartingColony_Name</Label>
@@ -4783,7 +4783,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TutorialPirateStartingSurvey_Name</Label>
-    <String>탐사</String>
+    <String>탐사선</String>
   </StringTable>
   <StringTable>
     <Label>TutorialPirateStartingColony_Name</Label>
@@ -6323,7 +6323,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UnitedEarthTransport_Name</Label>
-    <String>수송</String>
+    <String>수송선</String>
   </StringTable>
   <StringTable>
     <Label>UnitedEarthTransport_Dec</Label>

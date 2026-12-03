@@ -145,7 +145,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Vuresef, {PLAYERFACTION:2}. Tipot  {PLAYERFACTION:1}'s orisih beha rinin holares. Erasuto ki nakeduc menurit!
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -911,7 +911,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>Huh?</Text>
+      <Text>응?</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     
@@ -1288,7 +1288,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>You fake smile and nod as if you understand, then proceed to close the Incoming Message.</Text>
+      <Text>알아들은 척 억지 미소를 지으며 고개를 끄덕인 뒤, 수신 메시지를 닫습니다.</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1505,7 +1505,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Talotic yopitu mul nesin, {PLAYERFACTION:2}.
-        (We are at war)
+        (우리는 전쟁 중입니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -1713,7 +1713,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>I'm sorry?</Text>
+      <Text>뭐라고요?</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1806,7 +1806,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -1867,7 +1867,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>Hrm?</Text>
+      <Text>흠?</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1885,7 +1885,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>Gahr flab tou metina!
-      (You need to research Universal Translator)</Text>
+      (만능 번역기를 연구해야 합니다)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1911,7 +1911,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>How 'bout no?</Text>
+      <Text>싫은데?</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1931,7 +1931,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>Metinu harb plah...
-      (You need to research Universal Translator)</Text>
+      (만능 번역기를 연구해야 합니다)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1958,7 +1958,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>Enoreset rir Test nenat ho carasal usecares ge tek seg sanas, {LEADERNAME:2}. Rihec  {PLAYERRACE:2}'s toj ya dieno ces nomi?!
-      (You need to research Universal Translator)</Text>
+      (만능 번역기를 연구해야 합니다)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -2102,7 +2102,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>Enoreset rir nenat ho carasal usecares ge tek seg sanas, {LEADERNAME:2}. Rihec  {PLAYERRACE:2}'s toj ya dieno ces nomi?!
-      (You need to research Universal Translator)</Text>
+      (만능 번역기를 연구해야 합니다)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     
@@ -2122,7 +2122,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Erasuto ki nakeduc menurit! {LEADERNAME:2}, lesasa uwetadel ise neforal {PLAYERFACTION:1}  babenat adonecie si podotic!
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2284,7 +2284,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         {PLAYERFACTION:1}, obis iwiwilam oce geme {LEADERNAME:2}. Oti rini pe roni oten latuher ver inegur!
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2357,7 +2357,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Inibero opilide bo somufat nunor pieta oril!
-        (You need to research Universal Translator
+        (만능 번역기를 연구해야 합니다
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2385,7 +2385,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         La yol ele po. Sa riras tenalac hasec?
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2405,7 +2405,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Inibero opilide bo somufat nunor pieta oril!
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2488,7 +2488,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>I don't know what you're saying, but it's probably hostile. Prepare for war!</Text>
+      <Text>무슨 말인지는 모르겠지만, 아마 적대적인 말이겠지. 전쟁을 준비하라!</Text>
       <PreferenceWeight>5</PreferenceWeight>
     </FlavorTextOption>
 
@@ -2532,7 +2532,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>This war is tiring. I wish we could work past our differences... (you need to research Universal Translator in order to negotiate for peace)</Text>
+      <Text>이 전쟁도 지겹군. 서로의 차이를 넘어설 수 있으면 좋으련만... (평화 협상을 하려면 만능 번역기를 연구해야 합니다)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -2625,7 +2625,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>I guess you don't feel like talking.</Text>
+      <Text>이야기할 기분이 아닌가 보군.</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -2655,7 +2655,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>Yeah, you heard me! Also, you sound dumb!</Text>
+      <Text>그래, 들었지! 그리고 너 말하는 거 바보 같아!</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     <FlavorTextOption>
@@ -2669,7 +2669,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>Sorry, just kidding. You couldn't understand me... right?</Text>
+      <Text>미안, 농담이야. 내 말 못 알아들었지... 그렇지?</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     <FlavorTextOption>
@@ -2688,7 +2688,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2705,7 +2705,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2722,7 +2722,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2739,7 +2739,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2756,7 +2756,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2773,7 +2773,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2790,7 +2790,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2807,7 +2807,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2824,7 +2824,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2841,7 +2841,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2858,7 +2858,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2875,7 +2875,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2892,7 +2892,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2907,7 +2907,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>THIS SHOULD NEVER HAPPEN (translator missing)</Text>
+      <Text>이 메시지는 나오면 안 됩니다 (번역기 없음)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     <FlavorTextOption>
@@ -2923,7 +2923,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2940,7 +2940,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2957,7 +2957,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2974,7 +2974,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -2991,7 +2991,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -3008,7 +3008,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -3025,7 +3025,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -3042,7 +3042,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -3059,7 +3059,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -3076,7 +3076,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -3093,7 +3093,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Ranom lesitir yacasus cerin, sab omoric ero re metini tibu.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -3113,7 +3113,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>(you need to research Universal Translator in order to trade)</Text>
+      <Text>(교역하려면 만능 번역기를 연구해야 합니다)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3167,7 +3167,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>(you need to research Universal Translator in order to converse)</Text>
+      <Text>(대화하려면 만능 번역기를 연구해야 합니다)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3185,7 +3185,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>(you need to research Universal Translator in order to converse)</Text>
+      <Text>(대화하려면 만능 번역기를 연구해야 합니다)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3203,7 +3203,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>GO AWAY, YOU DON'T MAKE SENSE</Text>
+      <Text>저리 가, 무슨 말인지 하나도 모르겠어</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4082,7 +4082,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       </Requirements>
       <Text>
         Tallas orda cullan bana.
-        (You need to research Universal Translator)
+        (만능 번역기를 연구해야 합니다)
       </Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
@@ -4612,7 +4612,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>Huh?</Text>
+      <Text>응?</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 

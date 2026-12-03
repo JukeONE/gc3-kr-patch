@@ -14,6 +14,7 @@
 //       REGEX  |파일|설명|정규식|바꿀글                         (UTF-8 텍스트 파일 찾아 바꾸기, 대소문자 무시)
 //       DELETE |파일|설명                                       (백업한 뒤 지움 — 게임이 다시 만드는 캐시 등)
 //       CACHE  |파일|설명                                       (게임이 다시 만드는 캐시: 백업 없이 지움, 설치·복원 때 모두 실행)
+//       CACHEALL|폴더이름|파일이름|설명                          (게임 폴더 안 모든 "폴더이름\파일이름" 캐시를 찾아 지움. 예: English|Core.bin)
 //       CLEAN  |기준폴더|폴더패턴|파일패턴|설명                 (게임 폴더 밖 캐시 지우기. %ProgramData% 등 사용 가능.
 //                                                               설치·복원 때 모두 실행)
 //     줄 맨 앞이 #이면 주석. kjpatch.txt와 kjdata/ 폴더는 게임 폴더에 복사되지 않는다.
@@ -277,6 +278,7 @@ static class Patcher
                 FlushKv(gameDir, record, ref count);
                 save();
                 foreach (var c in cmds.Where(c => c[0] == "CACHE")) DoCache(gameDir, c);
+                foreach (var c in cmds.Where(c => c[0] == "CACHEALL")) DoCacheAll(gameDir, c);
                 foreach (var c in cmds.Where(c => c[0] == "CLEAN")) DoClean(c);
             }
         }
@@ -410,6 +412,23 @@ static class Patcher
             Log("캐시 삭제: " + c[1] + (c.Length > 2 && c[2] != "" ? " (" + c[2] + ")" : ""));
         }
         catch (Exception ex) { Log("! 캐시 삭제 실패: " + c[1] + " (" + ex.Message + ")"); }
+    }
+
+    // CACHEALL|폴더이름|파일이름|설명 — 게임 폴더 전체에서 해당 캐시를 찾아 지움 (캠페인·확장팩마다 따로 있는 문구 캐시)
+    static void DoCacheAll(string gameDir, string[] c)
+    {
+        int n = 0;
+        try
+        {
+            foreach (var f in Directory.GetFiles(gameDir, c[2], SearchOption.AllDirectories))
+            {
+                var parent = Path.GetFileName(Path.GetDirectoryName(f));
+                if (!string.Equals(parent, c[1], StringComparison.OrdinalIgnoreCase)) continue;
+                try { File.Delete(f); n++; } catch (Exception ex) { Log("! 캐시 삭제 실패: " + f.Substring(gameDir.Length).TrimStart(Path.DirectorySeparatorChar) + " (" + ex.Message + ")"); }
+            }
+        }
+        catch (Exception ex) { Log("! 캐시 찾기 실패: " + ex.Message); }
+        if (n > 0) Log((c.Length > 3 && c[3] != "" ? c[3] : "캐시 삭제") + ": " + n + "개");
     }
 
     // CLEAN|기준폴더|폴더패턴|파일패턴|설명 — 게임 밖 캐시 삭제
@@ -560,6 +579,7 @@ static class Patcher
             {
                 var cmds = ReadCommands(zip);
                 foreach (var c in cmds.Where(c => c[0] == "CACHE")) DoCache(gameDir, c);
+                foreach (var c in cmds.Where(c => c[0] == "CACHEALL")) DoCacheAll(gameDir, c);
                 foreach (var c in cmds.Where(c => c[0] == "CLEAN")) DoClean(c);
             }
         }

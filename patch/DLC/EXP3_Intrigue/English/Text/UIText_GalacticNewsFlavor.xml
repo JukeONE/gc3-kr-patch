@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+  <FlavorTextDef>
+    <InternalName>WARDECLARED_NEWS</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
+        <PlayerMustKnowSpeaker>true</PlayerMustKnowSpeaker>
+        <PlayerMustKnowListener>true</PlayerMustKnowListener>
+      </Requirements>
+      <Text>방금 소식통으로부터 익명의 제보가 들어왔습니다. {PLAYERFACTION:0}이(가) {PLAYERFACTION:1}에 전쟁을 선포했다고 합니다.</Text>
+    </FlavorTextOption>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
+        <PlayerMustKnowSpeaker>false</PlayerMustKnowSpeaker>
+        <PlayerMustKnowListener>true</PlayerMustKnowListener>
+      </Requirements>
+      <Text>방금 소식통으로부터 익명의 제보가 들어왔습니다. 알 수 없는 문명이 {PLAYERFACTION:1}에 전쟁을 선포했다고 합니다.</Text>
+    </FlavorTextOption>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
+        <PlayerMustKnowSpeaker>true</PlayerMustKnowSpeaker>
+        <PlayerMustKnowListener>false</PlayerMustKnowListener>
+      </Requirements>
+      <Text>방금 소식통으로부터 익명의 제보가 들어왔습니다. {PLAYERFACTION:0}이(가) 알 수 없는 문명에 전쟁을 선포했다고 합니다.</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  
+</FlavorTextDefs>
